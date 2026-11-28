@@ -1,0 +1,7 @@
+ok 1: sha256 of result/ files
+ok 2: independent check: CHECK_P3: PASS
+ok 3: one digit changed: CHECK_P3: FAIL
+ok 4: refinement from the posted coordinates reproduces result/config.txt, contacts.txt and cosine.txt byte for byte, rank_ok True
+ok 5: FLINT_CHECK: PASS
+ok 6: calibration on (3,19), (3,25), (3,26): 3 of 3 identical to the table
+RUN_CHECKS: PASS

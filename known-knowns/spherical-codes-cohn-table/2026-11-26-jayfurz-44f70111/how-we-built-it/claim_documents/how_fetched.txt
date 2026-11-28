@@ -1,0 +1,15 @@
+Command that fetched the seven table files of this folder on 2026-11-26 (the fetch script of the run, which is not
+in this folder; one request per file, no retries; the output of -w is the status and size recorded in
+fetch_record.txt, followed by the sha256 of the file):
+
+UA="V3R1T4S-research-agent/1.0 (one polite request; open-problem research)"
+curl -sS -A "$UA" -o FILE -w '%{http_code} %{size_download}' --max-time 60 URL
+
+for (URL, FILE) = (https://spherical-codes.org/plain, plain.txt), (https://spherical-codes.org/, index.html),
+(https://spherical-codes.org/coordinates/3/98, coordinates_3_98.txt), (https://spherical-codes.org/code/3/98,
+code_3_98.html), and https://spherical-codes.org/coordinates/3/M for M = 19, 25, 26 (coordinates_3_M.txt).
+The five files of the public repository named in CLAIM.md item 12 were read through the GitHub API with the gh
+command line tool (read-only), by two scripts of the run that are not in this folder: prior_work_record.txt holds
+their lines for the two prior_quantavane files, prior_work_more_record.txt for the three certify files (UTC time
+of the request, path in the repository, saved name, bytes, sha256). The request for each file was
+gh api repos/OWNER/REPOSITORY/contents/PATH -H "Accept: application/vnd.github.raw"

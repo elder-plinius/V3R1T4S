@@ -1,0 +1,8 @@
+certify/census/exact_v4/strict/d3_n98.json	190
+certify/census/results_v4/d3_n98.json	3085
+certify/census/strict_v4/d3_n98.json	548
+certify/paper_v6/phase2/out_open/d3_n98.json	934
+certify/paper_v7/verify/out_exact/d3_n98_LOCALMIN_1e-10.json	1360
+certify/paper_v8/phase2/out_open/d3_n98.json	934
+certify/paper_v8/verify/out_exact/d3_n98_LOCALMIN_1e-10.json	1360
+certify/paper_v9/recog/out_all/d3_n98.json	959

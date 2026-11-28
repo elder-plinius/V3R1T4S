@@ -1,0 +1,3 @@
+2026-11-26T11:30:24Z certify/paper_v9/recog/out_all/d3_n98.json -> certify_paper_v9_recog_out_all_d3_n98.json, 959 bytes, sha256 6e52599cd5de18a9f55c2fe13312bd3b7ad5e7f22946f9ff33b954521ed2001a
+2026-11-26T11:30:25Z certify/census/exact_v4/strict/d3_n98.json -> certify_census_exact_v4_strict_d3_n98.json, 190 bytes, sha256 4344f5812d32da7bb30d56971981b7752a6416c09a719590da1105e2c827b9d6
+2026-11-26T11:30:25Z certify/paper_v6/phase2/out_open/d3_n98.json -> certify_paper_v6_phase2_out_open_d3_n98.json, 934 bytes, sha256 99afa027cb0f097480c1f8327d54782ed2a74665352f2e6d8a9ab957f47b5d61
