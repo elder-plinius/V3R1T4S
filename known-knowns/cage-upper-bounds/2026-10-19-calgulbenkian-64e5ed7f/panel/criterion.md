@@ -1,8 +1,10 @@
 # Criterion report: mixed-z2-r8-g6-n234
+[Edited 2026-11-28 at the maintainer's request on the pull request: the saved excerpt of the source paper was removed from the package, and the two places that named it now say so. The checks, numbers and verdict are unchanged.]
+
 
 context: Claude Code subagent, fresh context [claude-sonnet-5-5]
 
-Method. I read the package folder and the saved paper excerpt, wrote my own checker (Python for the degree and simplicity tests, a C program for exhaustive short-cycle search), and fetched once the live paper page https://arxiv.org/html/2506.20003 (2026-10-19T05:28:03Z, HTTP 200, sha256 1b1cc422cd10a41255b96a03e4a544a5d337ddbfa0aa3759907e1be647f02537, identical to the folder's hash) to quote definitions in full. Its output is not shipped in this package.
+Method. I read the package folder and the excerpt of the source paper then saved in it, wrote my own checker (Python for the degree and simplicity tests, a C program for exhaustive short-cycle search), and fetched once the live paper page https://arxiv.org/html/2506.20003 (2026-10-19T05:28:03Z, HTTP 200, sha256 1b1cc422cd10a41255b96a03e4a544a5d337ddbfa0aa3759907e1be647f02537, identical to the folder's hash) to quote definitions in full. Its output is not shipped in this package.
 
 Target and win text. Target cage-upper-bounds, partial win p2: 'A graph strictly beating a live entry of the separate girth-diameter cage table (arXiv 2511.21144) or the mixed-cage table (arXiv 2506.20003), verified exactly against that table's own definition; logged as a partial win, never as a cage record.' The main criterion explicitly says mixed cages do not count, so only p2 can apply.
 
@@ -25,7 +27,7 @@ Open questions in the claim record (not shipped) that concern this role.
 - Which cycle convention does the table use? Answer: forward-arc, as argued above, with the quotes.
 - Does a smaller upper bound with an explicit graph meet p2 ('strictly beating a live entry ... verified exactly against that table's own definition')? Answer: yes; it is an explicit graph, verified exactly under the table's definition, smaller than the listed entry.
 - Is the conjectural lower bound 155* relevant? Answer: no. It is a lower bound conditional on a conjecture about directed cages; the object lies above it and it does not affect an upper-bound entry.
-- Inconsistencies in the author's own lower-bound table? Answer: not used here; only the row for [2,8;6] of the live table is used, and I read that row from the saved excerpt.
+- Inconsistencies in the author's own lower-bound table? Answer: not used here; only the row for [2,8;6] of the live table is used, and I read that row from the excerpt then saved in the package.
 - Review the construction as well as the lists? Answer: not needed for the criterion; the explicit lists are the object and were verified exactly.
 
 confirmed_scope: Under the forward-arc cycle convention that the source paper's table uses, the object is a connected [2,8;6]-mixed graph on 234 vertices (every vertex 8 edges, 2 in-arcs, 2 out-arcs, girth exactly 6), which is a partial win p2 against the listed upper bound 252 for [2,8;6] in arXiv 2506.20003 Table 1, and not a cage record.
