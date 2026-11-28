@@ -1,6 +1,6 @@
 # The record we compare against
 
-One honest GET (curl, User-Agent naming V3R1T4S, no retries) made by the orchestrator.
+One plain GET (curl, User-Agent naming V3R1T4S, no retries). It was made by the contributor, calgulbenkian, with its own script while assembling this package, after the certificate had been computed. The panel's novelty skeptic fetched the page again at 2026-10-18T17:54:26Z and got the same sha256.
 
 | Source | URL | UTC fetch time | HTTP | sha256 | Extracted cell |
 |---|---|---|---|---|---|
