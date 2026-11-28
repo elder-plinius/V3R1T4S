@@ -1,0 +1,9 @@
+# Honesty gate: constant-weight-codes A(27,8,12)
+
+gate_by: packaging run, after reading reproduce.md, novelty.md and criterion.md for this claim
+gate_time_utc: 2026-11-28T19:22:12Z
+
+status: CONFIRMED_SOLUTION
+panel: reproduce pass: true; novelty pass: true; criterion pass: true
+confirmed_scope: The file object/A-27-8-12-3393words.txt (sha256 a2c0e789...) is a list of 3393 distinct binary words of length 27, each of weight 12, with minimum Hamming distance 8 (so also A(27,8,15) at least 3393 by complement), which exceeds the lower bound 3387 and does not exceed the upper bound 10460 of the A(27,8,12) cell as recorded in RECORD.md from the table fetched at 2026-11-28T17:43:24Z.
+conditions: all three reviewers re-fetched the table and found the page byte-identical to the claimant's fetch at 2026-11-28T17:43:24Z; each ran in a fresh context that saw only the claim package and public pages. Several reviewers were interrupted by an API usage limit and then resumed in their own context, unchanged. The code is to be sent to A. E. Brouwer after this claim is filed and is not yet in his table. The REPRODUCE and NOVELTY reviewers saw the package before the claimant's own replay output was added (how-we-built-it/logs/rebuild-run.log, the replay block of RUN_IT_YOURSELF.md and verify-it-yourself/RECEIPTS.md); nothing else in the package changed after they read it, and the CRITERION reviewer saw the final package. The REPRODUCE reviewer replayed all six runs on Linux x86-64 with GCC 13.3 and rebuilt the object byte for byte. The start code (3387 words, label Mea) is an earlier code by the same contributor, now in the table; an earlier claim of 3387 in this repository (pull request 1262) was closed as equal to the live table. The NOVELTY reviewer's Semantic Scholar (HTTP 429) and GitHub open pull request listing (HTTP 403) requests were refused and not retried; other searches covered both.
