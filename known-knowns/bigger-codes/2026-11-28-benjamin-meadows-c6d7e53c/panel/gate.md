@@ -1,0 +1,9 @@
+# Honesty gate: constant-weight-codes A(26,6,11)
+
+gate_by: packaging run, after reading reproduce.md, novelty.md and criterion.md for this claim
+gate_time_utc: 2026-11-28T18:36:32Z
+
+status: CONFIRMED_SOLUTION
+panel: reproduce pass: true; novelty pass: true; criterion pass: true
+confirmed_scope: The file object/A-26-6-11-12335words.txt (sha256 c6d7e53c...) is a list of 12335 distinct binary words of length 26, each of weight 11, with minimum Hamming distance 6 (so also A(26,6,15) at least 12335 by complement), which exceeds the lower bound 12225 and does not exceed the upper bound 42017 of the A(26,6,11) cell as recorded in RECORD.md from the table fetched at 2026-11-28T17:43:24Z.
+conditions: all three reviewers re-fetched the table and found the page byte-identical to the claimant's fetch at 2026-11-28T17:43:24Z; each ran in a fresh context that saw only the claim package and public pages. Several reviewers were interrupted by an API usage limit and then resumed in their own context, unchanged. The code is to be sent to A. E. Brouwer after this claim is filed and is not yet in his table. The REPRODUCE and NOVELTY reviewers saw the package before the claimant's own replay output was added (how-we-built-it/logs/rebuild-run.log, the replay block of RUN_IT_YOURSELF.md and verify-it-yourself/RECEIPTS.md); nothing else in the package changed after they read it, and the CRITERION reviewer saw the final package. The REPRODUCE reviewer replayed all 110 runs on Linux x86-64 with GCC 13.3 and rebuilt the object byte for byte. The NOVELTY reviewer's GitHub REST API (HTTP 403) and Semantic Scholar (HTTP 429) requests were refused and not retried; GitHub's search pages and a date-sorted arXiv search covered both, and nothing was found. The search later found larger codes for this cell; they are not part of this claim.
