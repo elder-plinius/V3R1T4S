@@ -1,8 +1,12 @@
 # Constant-Weight Codes (`Andw.html`) Attack — Verified Results (`p2` + `p1` + Full Win)
 
+[Edited 2026-11-28 at the maintainer's request on the pull request: row 17, the cell of this claim, first gave `64` (unmarked UB) as printed, an iterated Johnson bound of 431 and an improvement of -83. The live table prints only the lower bound `112g` for A(33,14,14) and no upper bound; the table-implied bound is 404 and the margin is 56, as the row now says. The two links to files of the working folder were replaced by a note that those files are not shipped. Other rows are unchanged.]
+
 ## Executive Summary
 
-Against the frozen baseline snapshot [`data/Andw.html`]({WORKDIR}/data/Andw.html) (`SHA-256: bc8822714c5d0f6414f158e6f0dad6529b9253aaf33b6b4a4c620105ee7e3653`), we achieved **all three goals (`p2` + `p1` + Full Win)** with 100% standalone exact verification via [`verify_cwc.py`]({WORKDIR}/verify_cwc.py):
+Note on files: this results file and the pre-registration describe a working folder that is not part of this package. The files `data/Andw.html` (the frozen copy of the table), `verify_cwc.py` and everything under `results/` are not shipped here, and the `results/...` paths below name files in that working folder only. What is shipped for this cell is `object/cert_A33_14_14.json` and the checker in `verify-it-yourself/`.
+
+Against the frozen baseline snapshot `data/Andw.html` (a working-folder file, not shipped) (`SHA-256: bc8822714c5d0f6414f158e6f0dad6529b9253aaf33b6b4a4c620105ee7e3653`), we achieved **all three goals (`p2` + `p1` + Full Win)** with 100% standalone exact verification via `verify_cwc.py` (a working-folder script, not shipped):
 
 1. **Goal A — Partial Win `p2` (21 Cells / 22 Certificates in `results/certificates/`)**:
    - **Family A1 (11 cells / 12 certificates)**: Exact rational Delsarte + support-split ($R_x$) + shortening ($M_{1,s}$) LP upper-bound certificates strictly beating explicitly printed `lo-hi` upper bounds in `data/Andw.html` (excluding `(31,10,7)` and the 5 already-merged `L` cells).
@@ -67,7 +71,7 @@ All 22 certificates in `results/certificates/` are verified in 100% exact `fract
 | 14 | `A(29, 6, 13)` | `80837gs-...` | `297646` | **`289604`** | **`-8,042`** | `10715355/37` (`289604.1892`) | `D1..D9, D13` | `cert_A29_6_13.json` | `2d935c37e2b197f8` |
 | 15 | `A(29, 6, 14)` | `92366gs-...` | `328162` | **`322266`** | **`-5,896`** | `6123060/19` (`322266.3158`) | `D1..D9, D13, D14` | `cert_A29_6_14.json` | `476121c35ae79408` |
 | 16 | `A(32, 14, 14)` | `62` (unmarked UB) | `294` | **`233`** | **`-61`** | `12400/53` (`233.9623`) | `D1, D2, D3` | `cert_A32_14_14.json` | `49f5dd3e003afee1` |
-| 17 | `A(33, 14, 14)` | `64` (unmarked UB) | `431` | **`348`** | **`-83`** | `16368/47` (`348.2553`) | `D1, D2, D3` | `cert_A33_14_14.json` | `0189cfa6f025a7f0` |
+| 17 | `A(33, 14, 14)` | `112g` (lower bound only; no upper bound printed) | `404` (table-implied) | **`348`** | **`-56`** | `16368/47` (`348.2553`) | `D1, D2, D3` | `cert_A33_14_14.json` | `0189cfa6f025a7f0` |
 | 18 | `A(34, 14, 14)` | `68` (unmarked UB) | `726` | **`591`** | **`-135`** | `208692/353` (`591.1955`) | `D1, D2, D3, D4` | `cert_A34_14_14.json` | `55b19855bbe54648` |
 | 19 | `A(35, 12, 12)` | `267` (unmarked UB) | `3161` | **`2777`** | **`-384`** | `48694800/17531` (`2777.6396`) | `D1..D5` | `cert_A35_12_12.json` | `6b189cf6925d08bb` |
 | 20 | `A(35, 14, 14)` | `70` (unmarked UB) | `1207` | **`837`** | **`-370`** | `56100/67` (`837.3134`) | `D1..D4` | `cert_A35_14_14.json` | `5782329f280871cd` |
