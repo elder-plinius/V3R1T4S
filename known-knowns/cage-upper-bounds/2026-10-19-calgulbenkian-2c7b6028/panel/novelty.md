@@ -1,10 +1,12 @@
 context: Claude Code subagent, fresh context [Sonnet 5.5]
 
 # novelty report: mixed-z2-r11-g6-n450
+[Edited 2026-11-28 at the maintainer's request on the pull request: the saved excerpt of the source paper was removed from the package, and the one line that named it now says so. Nothing else in this report was changed; its two statements about arXiv:2610.14110 are corrected by a dated note in README.md. The checks, numbers and verdict are unchanged.]
+
 
 Claim: a [2,11;6]-mixed graph (2 in-arcs, 2 out-arcs, 11 edges per vertex) on 450 vertices with no cycle of length 2 to 5 under the forward-arc convention, below the Table 1 upper bound 480 of arXiv:2506.20003. Target cage-upper-bounds, enumerated partial win p2 (a graph strictly beating a live entry of the mixed-cage table; logged as a partial win, never as a cage record).
 
-Read from the package folder: README.md, INDEX.csv, the-record-we-beat/paper_excerpt.txt.
+Read from the package folder: README.md, INDEX.csv, and the excerpt of the source paper that was then saved in the-record-we-beat/.
 
 ## Common sources (fetched once; the time, HTTP status and sha256 of each fetch are given with its URL)
 
