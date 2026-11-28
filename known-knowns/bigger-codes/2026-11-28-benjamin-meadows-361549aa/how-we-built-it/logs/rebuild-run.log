@@ -1,0 +1,52 @@
+seed sha256 dd5d12e69e0b56364f8aef3be821c02c05960dd0425f526eace971f89bd39735
+start words: 3822
+step 1: size 4492, random seed 1003: RESULT FOUND pen 0 steps 2042 restarts 0 cpu 0.6
+step 2: size 4493, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 3: size 4494, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 4: size 4495, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 5: size 4496, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 6: size 4497, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 7: size 4498, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 8: size 4499, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 9: size 4500, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 10: size 4501, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 11: size 4502, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 12: size 4503, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 13: size 4504, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 14: size 4505, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 15: size 4506, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 16: size 4507, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 17: size 4508, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 18: size 4509, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 19: size 4510, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 20: size 4511, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 21: size 4512, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 22: size 4513, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 23: size 4514, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 24: size 4515, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 25: size 4516, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 26: size 4517, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 27: size 4518, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 28: size 4519, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 29: size 4520, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 30: size 4521, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 31: size 4522, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 32: size 4523, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 33: size 4524, random seed 1001: RESULT FOUND pen 0 steps 0 restarts 0 cpu 0.6
+step 34: size 4525, random seed 1001: RESULT FOUND pen 0 steps 92 restarts 0 cpu 0.6
+step 35: size 4526, random seed 1001: RESULT FOUND pen 0 steps 35 restarts 0 cpu 0.6
+step 36: size 4527, random seed 1001: RESULT FOUND pen 0 steps 6 restarts 0 cpu 0.6
+step 37: size 4528, random seed 1001: RESULT FOUND pen 0 steps 12 restarts 0 cpu 0.6
+step 38: size 4529, random seed 1001: RESULT FOUND pen 0 steps 981 restarts 0 cpu 0.7
+step 39: size 4530, random seed 1001: RESULT FOUND pen 0 steps 1181 restarts 0 cpu 0.7
+step 40: size 4531, random seed 1001: RESULT FOUND pen 0 steps 250 restarts 0 cpu 0.6
+step 41: size 4532, random seed 1001: RESULT FOUND pen 0 steps 321 restarts 0 cpu 0.6
+step 42: size 4533, random seed 1001: RESULT FOUND pen 0 steps 1177 restarts 0 cpu 0.7
+step 43: size 4534, random seed 1001: RESULT FOUND pen 0 steps 623 restarts 0 cpu 0.6
+step 44: size 4535, random seed 1001: RESULT FOUND pen 0 steps 1 restarts 0 cpu 0.6
+step 45: size 4536, random seed 1001: RESULT FOUND pen 0 steps 38724 restarts 0 cpu 2.8
+step 46: size 4537, random seed 1001: RESULT FOUND pen 0 steps 25077 restarts 0 cpu 2.1
+step 47: size 4538, random seed 1001: RESULT FOUND pen 0 steps 31318 restarts 0 cpu 2.4
+step 48: size 4539, random seed 1001: RESULT FOUND pen 0 steps 177792 restarts 0 cpu 10.9
+search output equals the object (without its first line), byte for byte
+PASS
