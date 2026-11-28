@@ -1,0 +1,9 @@
+Command that fetched the files of this folder on 2026-11-25 (code/fetch.sh of the run, one request per file, no
+retries; the output of -w is the status and size recorded in fetch_record.txt, followed by the sha256 of the file):
+
+UA="V3R1T4S-research-agent/1.0 (one polite request; open-problem research)"
+curl -sS -A "$UA" -o FILE -w '%{http_code} %{size_download}' --max-time 60 URL
+
+for (URL, FILE) = (https://spherical-codes.org/plain, plain.txt), (https://spherical-codes.org/, index.html),
+(https://spherical-codes.org/coordinates/3/33, coordinates_3_33.txt), (https://spherical-codes.org/code/3/33,
+code_3_33.html), and https://spherical-codes.org/coordinates/3/M for M = 19, 25, 26 (coordinates_3_M.txt).
