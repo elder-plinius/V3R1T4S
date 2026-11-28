@@ -1,0 +1,6 @@
+seed sha256 7d6670ee15184f18d8374e7d11c7fc92c0bc000c0501e0d259368f01f8e51db7
+start words: 412
+step 1: size 426, random seed 5007: RESULT FOUND pen 0 steps 36702386 restarts 18 cpu 255.9
+step 2: size 427, random seed 1001: RESULT FOUND pen 0 steps 10975 restarts 0 cpu 1.4
+search output equals the object (without its first line), byte for byte
+PASS

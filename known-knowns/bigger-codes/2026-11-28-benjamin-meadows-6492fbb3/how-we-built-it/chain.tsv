@@ -1,0 +1,3 @@
+step	size	random_seed	tabu_min	tabu_max	restart_after	steps_original
+1	426	5007	5	15	1000000	36702386
+2	427	1001	5	15	1000000	10975
