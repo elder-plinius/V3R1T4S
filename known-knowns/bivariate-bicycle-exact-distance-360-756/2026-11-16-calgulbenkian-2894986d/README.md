@@ -29,5 +29,5 @@ Snapshot details and SHA-256 digests: `the-record-we-beat/README.md`.
 
 ## Credits
 
-- **Owen R. Symons, Kaustubh Rajput, and Dan E. Browne** (<https://arxiv.org/abs/2511.13560>): introduced the `[[504, 12, <= 30]]` prime-degree (`h = 7`) covering bivariate bicycle code.
+- **Benjamin C. B. Symons, Abhishek Rajput and Dan E. Browne** (<https://arxiv.org/abs/2511.13560>): introduced the `[[504, 12, <= 30]]` prime-degree (`h = 7`) covering bivariate bicycle code.
 - **Sergey Bravyi, Andrew W. Cross, Jay M. Gambetta, Dmitri Maslov, Patrick Rall, and Theodore J. Yoder** (*Nature* 627, 778–782, 2024) and **Mohammad Rowshan and Simon J. Devitt** (<https://arxiv.org/abs/2609.39395>): BB code formulation and colon-ideal logical decomposition.
