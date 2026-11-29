@@ -19,10 +19,12 @@ About 2 minutes, 200 MB, on a laptop (check_b about 80 s).
 Calibration, from this folder:
 
     python3 -I verify-it-yourself/check_a.py verify-it-yourself/tests/lin40.json 6      # value=1.685509993354; Lin's formula (2hV-4ab)/(1+w) = 1.68550999335553
-    python3 -I verify-it-yourself/check_a.py verify-it-yourself/tests/tomar40.json 6    # value=1.702723733601; the float_ratio in Tomar's own file is 1.7027237336036, the published figure 1.7027237335
+    mkdir -p out
+    python3 -I verify-it-yourself/tests/mk_cal.py c2lower_1p70272.json                  # rebuilds out/tomar40.json (and out/lin40.json) from Tomar's file, see below
+    python3 -I verify-it-yourself/check_a.py out/tomar40.json 6                         # value=1.702723733601; the float_ratio in Tomar's own file is 1.7027237336036, the published figure 1.7027237335
     python3 -I verify-it-yourself/tests/small_cases.py                        # hand-computed cases, PASS
 
-verify-it-yourself/tests/lin40.json is Lin's measure from the page's formula rounded to 40 bits, verify-it-yourself/tests/tomar40.json Tomar's exact rational file rounded to 40 bits (verify-it-yourself/tests/mk_cal.py; Tomar's file is not shipped).
+verify-it-yourself/tests/lin40.json is Lin's measure from the page's formula rounded to 40 bits, out/tomar40.json is Tomar's published lower-bound certificate reduced to the period cell and rounded to 40 bits by verify-it-yourself/tests/mk_cal.py. Neither Tomar's file nor the 40-bit file is shipped. The source is lowerbound/c2lower_1p70272.json in Tomar's GitHub repository tejasvi/square-maximal-weak-type, tag v5 (commit 3af09fc359ce), archived under Zenodo DOI 10.5281/zenodo.23716078, sha256 e2ca1616be95afa6680e3ccf157cc16fdd39026ad0f5fa79ebd32e5214779888; save it as c2lower_1p70272.json in this folder before the mk_cal.py line.
 
 Pointwise test from the definition, finite blocks (tests only, not evidence; verify-it-yourself/tests/k56.c, verify-it-yourself/tests/dump_rects.py):
 
