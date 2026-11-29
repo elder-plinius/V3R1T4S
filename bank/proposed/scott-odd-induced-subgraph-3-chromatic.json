@@ -1,0 +1,27 @@
+{
+  "id": "scott-odd-induced-subgraph-3-chromatic",
+  "name": "Scott's odd induced subgraph bound for 3-chromatic graphs",
+  "category": "graphs-games-automata",
+  "kind": "standard",
+  "tractability": 2,
+  "compute_profile": "laptop-hours for small-graph searches. The cost of finding a counterexample or proving the bound is unknown.",
+  "statement": "For a finite simple graph G, let f_o(G) be the maximum order of an induced subgraph in which every vertex has odd degree. Alexander Scott proved f_o(G) >= n/(2 chi(G)) for graphs on n vertices with no isolated vertices and conjectured f_o(G) >= n/chi(G). Tao Wang and Baoyindureng Wu gave bipartite counterexamples, and Bo Ning proved the conjectured bound for claw-free graphs. Problem 2 of Guo, Gutin, Hao, Shi, Zhang and Zhou (arXiv:2608.02339v1) asks for the optimal factor t_k at each chromatic number k. Their Section 6 lists t_3 as open. This target asks whether t_3 = 1, equivalently whether every graph with no isolated vertices and chromatic number three has f_o(G) >= n/3.",
+  "success_criterion": "Either give a finite simple graph G on n vertices with no isolated vertices and chromatic number exactly three, plus a certificate that no induced all-odd subgraph has at least ceil(n/3) vertices, or give a kernel-checked proof of f_o(G) >= n/3 for every graph in that class. In the first case, 3 f_o(G) < n proves t_3 > 1. Recheck the status source and later work for a prior resolution.",
+  "partial_wins": [],
+  "verification_method": "For a counterexample, check the graph, a proper three-colouring and an odd cycle. Enumerate all vertex subsets of even size at least ceil(n/3) and check their induced degrees. Odd sizes are impossible by the handshaking lemma. For larger graphs, regenerate a SAT instance with one selection variable per vertex, a cardinality constraint of at least ceil(n/3), and an odd-neighbour parity constraint for each selected vertex. Check a DRAT or LRAT refutation. Calibrate on the cycle values in Ning's Lemma 2.3 and the complement of C_7 in Guo et al., Proposition 31. For a universal proof, compare the statement to Problem 2 at k = 3, check the finite simple graph and no-isolates hypotheses, and run the proof assistant kernel and axiom audit without admitted goals or extra axioms.",
+  "primary_sources": [
+    "https://arxiv.org/html/2608.02339v1",
+    "https://arxiv.org/html/2604.19727",
+    "https://arxiv.org/abs/2211.10895"
+  ],
+  "status_source": "https://arxiv.org/html/2608.02339v1",
+  "status_checked": "2026-11-29",
+  "disclosure": "open",
+  "angles": [
+    "For a counterexample search, start with graphs given by three independent vertex classes and an odd cycle. Ning's theorem lets the search omit claw-free graphs."
+  ],
+  "pitfalls": [
+    "Keep every edge between selected vertices when testing an induced subgraph.",
+    "The complement of C_7 has f_o = 2 but chromatic number four, so it serves only as a calibration case."
+  ]
+}
