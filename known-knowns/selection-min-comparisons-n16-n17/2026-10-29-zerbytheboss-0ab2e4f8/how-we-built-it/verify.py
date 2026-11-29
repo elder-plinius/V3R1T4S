@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Unified Verification Script for Minimum-Comparison Selection (n=18) Claim p2.
+"""Cross-Check Script for Minimum-Comparison Selection (n=18) Claim p2.
 
-Dual-verifies that certificates for (18, 9), (18, 8), (18, 7), and (18, 6)
-pass both:
+Runs Jonathan Cremer's two upstream checkers (both from
+https://github.com/JCremerr/selection-7-of-16):
 1. Cremer's static checker (verify_rs_algorithm.py)
-2. Independent recursive path checker (pathcheck.py)
-and strictly beat Gasarch-Kelly-Pugh 1996 Table 3 and Hadian-Sobel.
+2. Cremer's recursive path checker (pathcheck.py, SHA-256
+   4897eb4d2af7182b50c31fe42a463f6d3cb82e36510fa4dce8f1d2da0cc72b67)
+and checks bounds against Gasarch-Kelly-Pugh 1996 Table 3 and Hadian-Sobel.
+For standalone verification without Cremer's code, run verify-it-yourself/check_selection.py.
 """
 
 import os
