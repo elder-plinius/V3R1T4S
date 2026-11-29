@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: AGPL-3.0-or-later
-"""Lens 2: Multi-Item Distribution Optimization & Lazy-IC Exact Rational Lottery LP.
-Discovers and certifies explicit instances and rational menus beating the Chawla-Malec-Sivan
-bound 1 + ln(2)/5 approx 1.138629436 under conservative lowest-price tie-breaking.
+"""Lens 2: Multi-Item Distribution Optimization & Lazy-IC Lottery LP Discovery.
+Exploratory script using floating-point scipy quadrature (`scipy.integrate.quad`)
+and `scipy.optimize.linprog` for instances and rational menus beating the
+Chawla-Malec-Sivan bound 1 + ln(2)/5 approx 1.138629436 under conservative
+lowest-price tie-breaking. Exact closed-form verification is performed in
+`verify-it-yourself/verify_certificate.py`.
 
-Standard library: fractions.Fraction, json, math, sys
+Standard library: fractions.Fraction, json, math, os, sys
 Scientific: numpy, scipy.integrate.quad, scipy.optimize.linprog
 """
 
 from fractions import Fraction
 import json
 import math
+import os
 import sys
 import numpy as np
 from scipy.integrate import quad
@@ -232,14 +236,14 @@ def main():
 
     res = evaluate_analytical_continuous_menu(S=S_opt, alpha=alpha_opt, n=n_inst)
 
-    print("Interval-Certified Integration Results (n = 50000):")
+    print("Floating-Point SciPy Quadrature Results (n = 50000):")
     print(f"  Mass(R1)           = {res['mass_r1']:.9f}")
     print(f"  Mass(R2 + R3)      = {res['mass_r23']:.9f}")
     print(f"  Rev(R1)            = {res['rev_r1']:.9f}")
     print(f"  Rev(R2 + R3)       = {res['rev_r23']:.9f}")
     print(f"  Total Revenue R    = {res['total_revenue']:.9f}")
     print(f"  Upper Bound D      = {res['D']:.9f}")
-    print(f"  Certified Ratio    = {res['ratio']:.9f}")
+    print(f"  Quadrature Ratio   = {res['ratio']:.9f}")
     print(f"  CMS Benchmark Bar  = {cms_bar:.9f}")
     surplus = res['ratio'] - cms_bar
     print(f"  Surplus Delta      = {surplus:+.9f}")
@@ -250,9 +254,9 @@ def main():
 
     print("Analytical Symbolic Limiting Solution (n -> infinity):")
     print("  S = 23/5 = 4.6 (p1 = 23/10 = 2.3):")
-    print("    Limiting Rev(R1) = 1 + (5/23) * ln(18/5) approx 1.278463871")
+    print("    Limiting Rev(R1) = 1 + (5/23) * ln(18/5) approx 1.278463879")
     print("    Limiting Rev(R23)= 1.000000000")
-    print("    Limiting Rev R   = 2 + (5/23) * ln(18/5) approx 2.278463871")
+    print("    Limiting Rev R   = 2 + (5/23) * ln(18/5) approx 2.278463879")
     print("    Limiting Ratio   = 1 + (5/46) * ln(18/5) approx 1.139231940")
     limiting_surplus = res['limiting_ratio'] - cms_bar
     print(f"    Limiting Surplus = {limiting_surplus:+.9f} (> 6.0 x 10^-4 improvement over CMS)")
