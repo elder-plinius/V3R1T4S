@@ -38,32 +38,22 @@
     "S_parameter": "23/5",
     "p1_parameter": "23/10",
     "alpha_parameter": "3/8",
-    "limiting_revenue_formula": "2 + (5/46) * ln(18/5)",
-    "limiting_revenue": 2.278463870344405,
-    "limiting_ratio": 1.1392319351722026,
+    "limiting_revenue_formula": "2 + (5/23) * ln(18/5)",
+    "limiting_revenue": 2.278463879448275,
+    "limiting_ratio": 1.1392319397241375,
     "CMS_constant": "1 + ln(2)/5",
     "CMS_value": 1.138629436111989,
-    "limiting_surplus": 0.0006024990602135
+    "limiting_surplus": 0.0006025036121484
   },
   "finite_instance_certified": {
     "n": 50000,
     "alpha": "3/8",
-    "lottery_revenue_R": 2.278139987823547,
+    "lottery_revenue_R": 2.2781399836552,
     "item_bound_D": 2.0,
-    "ratio_R_over_D": 1.1390699939117735,
+    "ratio_R_over_D": 1.1390699918276,
     "CMS_bar": 1.138629436111989,
-    "surplus": 0.0004405577997844,
+    "surplus": 0.000440555716,
     "required_margin": 0.0001,
     "satisfies_criterion": true
-  },
-  "p1_partial_win": {
-    "n": 8,
-    "distribution": "discrete_equal_revenue_1_to_8",
-    "probabilities": ["1/2", "1/6", "1/12", "1/20", "1/30", "1/42", "1/56", "1/8"],
-    "lottery_lp_primal": "15/8",
-    "lottery_lp_dual": "15/8",
-    "duality_gap": "0",
-    "item_pricing_supremum": "15/8",
-    "status": "p1_certified"
   }
 }

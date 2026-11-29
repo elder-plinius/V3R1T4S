@@ -26,7 +26,7 @@ def evaluate_analytical_continuous_menu(S=4.6, alpha=0.375, n=50000):
       - Option 3: (0, 1) at price p3 = alpha * n = 18750
       - Option 0: (0, 0) at price 0
 
-    Returns exact numerical interval-certified values for mass and revenue.
+    Returns floating-point quadrature values (`scipy.integrate.quad`) for mass and revenue.
     """
     p1 = S / 2.0
     p2 = alpha * n
@@ -253,7 +253,7 @@ def main():
     print("    Limiting Rev(R1) = 1 + (5/23) * ln(18/5) approx 1.278463871")
     print("    Limiting Rev(R23)= 1.000000000")
     print("    Limiting Rev R   = 2 + (5/23) * ln(18/5) approx 2.278463871")
-    print("    Limiting Ratio   = 1 + (5/46) * ln(18/5) approx 1.139231935")
+    print("    Limiting Ratio   = 1 + (5/46) * ln(18/5) approx 1.139231940")
     limiting_surplus = res['limiting_ratio'] - cms_bar
     print(f"    Limiting Surplus = {limiting_surplus:+.9f} (> 6.0 x 10^-4 improvement over CMS)")
     print()
@@ -312,7 +312,7 @@ def main():
         "symbolic_formula": {
             "revenue": "2 + (5/23) * ln(18/5)",
             "ratio": "1 + (5/46) * ln(18/5)",
-            "ratio_decimal": 1.1392319353036495
+            "ratio_decimal": 1.1392319397241375
         }
     }
 
