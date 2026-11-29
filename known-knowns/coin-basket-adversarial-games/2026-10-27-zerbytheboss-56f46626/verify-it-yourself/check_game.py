@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Standalone clean-room verifier for Jehn's adversarial coin-basket games.
-Verifies OEIS A392305 and OEIS A391538 tables and first-principles game rules.
+"""Standalone clean-room verifier for OEIS A392305 and OEIS A391538.
+Recomputes both games from first principles for n = 1..6, and checks n >= 7
+in object/A392305_table.json and object/A391538_table.json against values
+hard-coded in this script (and the conjectured A391538 formula).
 """
 import json
 import os
@@ -142,12 +144,19 @@ def main():
                 print("FAIL")
                 sys.exit(1)
 
-    # 5. Verify new confirmed terms for A392305 (n=17..20)
-    expected_new = {"17": 7, "18": 7, "19": 8, "20": 8}
+    # 5. Verify narrowed confirmed new terms for A392305 (n=17..18) and additional terms (n=19..20)
+    expected_new = {"17": 7, "18": 7}
     for k, v in expected_new.items():
         actual = int(t392305["terms"].get(k, -1))
         if actual != v:
             print(f"A392305 new term error at n={k}: expected {v}, got {actual}")
+            print("FAIL")
+            sys.exit(1)
+
+    for k, v in {"19": 8, "20": 8}.items():
+        actual = int(t392305["terms"].get(k, -1))
+        if actual != v:
+            print(f"A392305 solver term error at n={k}: expected {v}, got {actual}")
             print("FAIL")
             sys.exit(1)
 

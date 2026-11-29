@@ -1,9 +1,9 @@
 {
   "sequence": "A391538",
-  "name": "Game of Chests: sum the player can guarantee taking the largest of 3 baskets",
+  "name": "Guaranteed win if opponent chooses one of three baskets and the player chooses the coins with values from 1 to n (see Comments for details).",
   "payoff": "largest basket sum (S_max)",
   "game_rules": "3 baskets, n turns, coins 1..n. Each turn Opponent chooses basket, Player chooses coin.",
-  "status": "CONFIRMED_PARTIAL",
+  "status": "computed_no_strategy_tables",
   "terms": {
     "1": 1,
     "2": 2,
@@ -31,7 +31,7 @@
   "formula_verification": {
     "n=5": {"actual": 8, "formula": 8, "matches": true},
     "n=6": {"actual": 11, "formula": 11, "matches": true},
-    "n=7": {"actual": 14, "formula 14": 14, "matches": true},
+    "n=7": {"actual": 14, "formula": 14, "matches": true},
     "n=8": {"actual": 17, "formula": 17, "matches": true},
     "n=9": {"actual": 21, "formula": 21, "matches": true},
     "n=10": {"actual": 25, "formula": 25, "matches": true},

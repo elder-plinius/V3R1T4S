@@ -13,6 +13,8 @@ PASS
 
 Exit code: `0`
 Execution time: ~0.1s
-- 100% reproduction of OEIS A392305 calibration ($n=1..16$) and OEIS A391538 calibration ($n=1..14$).
-- Exact match of conjectured formula $\lfloor n(n-1)/6 \rfloor + n$ for A391538 ($n=5..21$).
-- Exact confirmation of new terms $A392305(17)=7, A392305(18)=7, A392305(19)=8, A392305(20)=8$.
+
+Scope note:
+- `verify-it-yourself/check_game.py` recomputes both games from first principles only for `n = 1..6`.
+- For `n >= 7`, `check_game.py` checks `object/A392305_table.json` (`n = 7..20`) and `object/A391538_table.json` (`n = 7..21`) against values hard-coded inside `check_game.py` (and verifies that `object/A391538_table.json` matches $\lfloor n(n-1)/6 \rfloor + n$ for `n = 5..21`).
+- Recomputing `n >= 7` from scratch requires compiling and running the Rust solvers in `how-we-built-it/code/`.

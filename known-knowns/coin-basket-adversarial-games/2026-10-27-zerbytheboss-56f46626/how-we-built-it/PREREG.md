@@ -1,6 +1,7 @@
 # Preregistered Evaluation Bar (`coin-basket-adversarial-games`)
 
 frozen_utc: 2026-10-28T00:34:00Z
+revised_utc: 2026-11-29T16:59:00Z — narrowed claim to independently confirmed A392305(17)=7 and A392305(18)=7 without shipped strategy tables (removing p1/p2 claims), updated OEIS names and credits, and clarified verify-it-yourself/check_game.py recomputation scope
 target_id: coin-basket-adversarial-games
 category: graphs-games-automata
 null_test: not needed because deterministic combinatorial game minimax with two-sided strategy certificates and exhaustive game-graph verification against exact OEIS values

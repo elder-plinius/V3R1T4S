@@ -1,9 +1,9 @@
 {
   "sequence": "A392305",
-  "name": "Fill your basket: fair compensation paid to presenter under optimal play",
+  "name": "Compensation points to be given to the presenter such that the game \"Fill your basket\" with n coins is fair.",
   "payoff": "largest basket sum minus second-largest basket sum (S_max - S_mid)",
   "game_rules": "3 baskets, n turns, coins 1..n. Each turn Presenter chooses basket, Placer chooses coin.",
-  "status": "CONFIRMED_SOLUTION",
+  "status": "CONFIRMED_PARTIAL",
   "terms": {
     "1": 1,
     "2": 1,
@@ -29,9 +29,11 @@
   "calibration_reproduced": "n=1..16 matches published OEIS A392305 bit-for-bit: [1, 1, 1, 2, 3, 3, 3, 3, 3, 4, 4, 5, 5, 5, 6, 6]",
   "new_terms": {
     "A392305(17)": 7,
-    "A392305(18)": 7,
+    "A392305(18)": 7
+  },
+  "additional_solver_terms": {
     "A392305(19)": 8,
     "A392305(20)": 8
   },
-  "verification": "Two-sided decision bracket: placer forces >= a(n) and presenter caps <= a(n) (placer cannot force >= a(n) + 1)"
+  "verification": "Exact decision-bracket minimax search in two independent Rust solvers (serialized strategy tables are omitted due to multi-million-state size; n=17 and n=18 independently confirmed)"
 }

@@ -1,7 +1,7 @@
 # Run It Yourself — `coin-basket-adversarial-games`
 
 ## 1. Quick Verification (Pure Python Standard Library)
-To verify all results, first-principles game rules, calibration terms, and newly established values in under 1 second:
+To run the standalone schema, `n = 1..6` first-principles check, and stored-table check in under 1 second:
 
 ```sh
 sh verify-it-yourself/run_checks.sh
@@ -13,8 +13,10 @@ All first-principles game rules, calibration sequences, and new terms verified s
 PASS
 ```
 
+Note: `verify-it-yourself/check_game.py` recomputes minimax values from first principles only for $n = 1..6$, and checks $n \ge 7$ in `object/` against numbers hard-coded in the script (plus the conjectured A391538 formula).
+
 ## 2. Recomputing the Exact Minimax Values from Source (Compiled Rust)
-To rebuild and run the full high-performance decision-bracket minimax solver from scratch:
+To rebuild and run the compiled decision-bracket minimax solver from scratch for $n = 17..20$:
 
 ```sh
 cd how-we-built-it/code

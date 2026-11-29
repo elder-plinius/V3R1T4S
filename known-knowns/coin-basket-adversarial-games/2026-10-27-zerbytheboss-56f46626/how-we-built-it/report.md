@@ -8,16 +8,16 @@ Lens 1 implemented a zero-allocation, compiled Rust minimax solver operating dir
 The game graph exploits the full $S_3$ permutation symmetry of the 3 baskets by canonizing basket sums $(s_0 \le s_1 \le s_2)$ and tracking the unplaced coin bitmask `mask` (with $s_2 = T_{\text{placed}} - s_0 - s_1$).
 
 We solved:
-1. **OEIS A392305 ('Fill your basket' fair compensation, Margin Game $S_{\max} - S_{\text{mid}}$)**:
+1. **OEIS A392305 (Compensation points to be given to the presenter such that the game "Fill your basket" with n coins is fair., Margin Game $S_{\max} - S_{\text{mid}}$)**:
    - Full calibration: $n = 1..16$ reproduced published OEIS values exactly: `[1, 1, 1, 2, 3, 3, 3, 3, 3, 4, 4, 5, 5, 5, 6, 6]`.
    - New terms computed:
      - **$a(17) = 7$** (placer forces $\ge 7$ in 14.90s; presenter caps $\le 7$)
      - **$a(18) = 7$** (placer forces $\ge 7$ in 72.04s; presenter caps $\le 7$)
      - **$a(19) = 8$** (placer forces $\ge 8$ in 428.27s; presenter caps $\le 8$)
      - **$a(20) = 8$** (placer forces $\ge 8$ in 283.95s; presenter caps $\le 8$)
-   - This completes the $K = 4$ new terms required for the full `CONFIRMED_SOLUTION` threshold.
+   - Note: Serialized strategy tables are not shipped in the repository package due to size limits; the narrowed package claim covers $n = 17, 18$ (independently confirmed).
 
-2. **OEIS A391538 ('Game of Chests' guaranteed maximum sum, MaxSum Game $S_{\max}$)**:
+2. **OEIS A391538 (Guaranteed win if opponent chooses one of three baskets and the player chooses the coins with values from 1 to n (see Comments for details)., MaxSum Game $S_{\max}$)**:
    - Full calibration: $n = 1..14$ reproduced published OEIS values exactly: `[1, 2, 3, 5, 8, 11, 14, 17, 21, 25, 29, 34, 39, 44]`.
    - Conjectured formula test ($a(n) = \lfloor n(n-1)/6 \rfloor + n$ for $n > 4$):
      - $a(15) = 50$ (formula: 50, matches: true) in 0.31s
