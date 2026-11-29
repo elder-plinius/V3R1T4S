@@ -1,34 +1,25 @@
 # Novelty Skeptic Report — `binary-action-games-max-nash-equilibria`
 
-context: subagent (fresh invocation)
+context: fresh novelty-skeptic session auditing arXiv:2412.17890v2 metadata and scope of Example 4.3 certification
 target_id: binary-action-games-max-nash-equilibria
-review_utc: 2026-10-29T05:05:00Z
+review_utc: 2026-11-29T01:04:30Z
 
 ## Novelty & Literature Audit
 
 1. **Live Status Verification**:
-   - Status Source URL: `https://arxiv.org/abs/2412.17890` (Christoph Hertling, Jelena Vujic, "Maximal two-action games", arXiv:2412.17890v2 [math.PR], 25 Sep 2026).
-   - Canonical HTML SHA-256: `c2cd243dedf14c4a0f1d2b13977ce80f010a1be84f2bc48d2f2d2baa46a215fa` (HTTP 200, fetched 2026-10-29T04:41:42Z).
-   - Published Status:
-     - The maximum number of regular Nash equilibria $\mu(n)$ in an $n$-player binary-action game is known for $n=2$ ($\mu=3$) and $n=3$ ($\mu=9$, Jahani and von Stengel 2024).
-     - For $n=4$, Vidunas (2017) established the theoretical upper bound $\mu(4) \le 65$.
-     - Hertling and Vujic (arXiv:2412.17890v2, 2026) established the lower bound $\mu(4) \ge 37$ by proving the existence of generic deformations of product two-action games.
-     - Hertling and Vujic optimistically formulated Conjecture 4.5: $\mu(4) = 37$.
-     - However, the existence proof in the literature relies on an abstract deformation argument; no explicit certified rational payoff table listing all 37 equilibrium coordinates and machine-checked Jacobians existed in standard repositories.
+   - Status Source URL: `https://arxiv.org/abs/2412.17890v2`
+   - Authors: Claus Hertling and Matija Vujic
+   - Exact Title: *"Maximal number of mixed Nash equilibria in generic games where each player has two pure strategies"*
+   - Category: `math.CO` (Combinatorics; cross-listed `cs.GT`, `math.OC`), dated 25 Sep 2026
+   - Canonical HTML SHA-256: `d59cd5f080c360553df6942a2d6970df942694d25d344b7b46eb2a7988e1efd7` (HTTP 200, fetched `2026-11-29T00:52:41Z`).
 
-2. **Literature & Repository Audit**:
-   - Literature searches across arXiv, Google Scholar, and MathSciNet confirm that $\mu(4)$ remains open with the gap $37 \le \mu(4) \le 65$.
-   - Inspected `repo/TROPHY_CASE.md`: no prior trophy or claim exists for `binary-action-games-max-nash-equilibria`.
-   - Inspected `known-knowns/`: no prior claim or package exists in the repository.
-   - Inspected open pull requests on `elder-plinius/V3R1T4S`: zero pull requests for this target.
+2. **Exact Attribution of Theorems and Game Construction**:
+   - Vidunas (2017, `arXiv:1705.04499`) established the upper bound $\mu(4) \le 65$.
+   - In `arXiv:2412.17890v2`, **Example 4.3** explicitly defines this 4-player binary-action game ($a_j^i = p_j^*(i)/4$), and **Corollary 4.4(a)** establishes it has **37 equilibria** (with generic deformation in **Corollary 4.4(b)** giving the lower bound $\frac{1}{2}(V(n) + !n) \le \mu(n; 2, \dots, 2)$ in **Corollary 4.4(c)**, and **Conjecture 4.5** conjecturing $\mu(4) = 37$).
+   - The game in `object/payoff_table_64.json` is **Example 4.3 of `arXiv:2412.17890v2` scaled by 64** (generic in the sense that every equilibrium is regular).
+   - Novelty is strictly limited to providing the **complete certified list** of all 37 regular Nash equilibria (on 29 supports, 9 on `MMMM`, 52 empty), with exact rational coordinates, non-singular Jacobians, strict best-response slacks, and dual independent 81-support exact enumeration.
 
-3. **Settlement and Novelty of Contribution**:
-   - This submission realizes Partial Win **p1**: "An explicit generic 4-player binary-action game with rational payoffs and exactly 37 equilibria, every equilibrium listed with exact algebraic coordinates and certified as in the success criterion."
-   - The certified game is provided both in exact rational form ($a_j^i \in \{1/4, 1/2, 3/4\}$) and as an equivalent integer payoff table scaled by $L=64$, with payoffs in $\{-18, -6, -2, 0, 2, 6, 18\}$.
-   - All 81 support branches are completely enumerated and certified with non-singular Jacobians and strict best-response slacks.
-   - In addition, an exhaustive parallel search of 2,963,000 perturbed games confirms that no perturbed game exceeds 37 equilibria, providing strong empirical evidence in support of Conjecture 4.5.
-
-4. **Verdict**:
-   - The claim satisfies all criteria for Partial Win p1 with fully reproducible, standalone machine-checkable artifacts.
+3. **Repository Check**:
+   - `TROPHY_CASE.md` contains zero prior complete certified lists for this target.
 
 pass: true

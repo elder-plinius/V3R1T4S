@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
-"""Standalone Checker for Certified 37-Equilibrium 4-Player Binary-Action Game.
+"""Standalone Certificate Checker for Certified 37-Equilibrium 4-Player Binary-Action Game.
 
 Verifies:
-1. Exact rational coordinates and regularity for all 37 certified Nash equilibria.
+1. Exact rational coordinates and regularity for all 37 equilibria listed in
+   object/certified_37_equilibria.json (across 29 supports, 9 on MMMM).
 2. Exact indifference conditions Delta^i(x_{-i}) = 0 for all mixing players.
 3. Strict best-response slacks for all pure players (Delta^i < 0 for x_i=0, Delta^i > 0 for x_i=1).
-4. Non-singular sub-Jacobian determinants for all equilibria.
-5. Exact integer payoff table representation scaled by L = 64.
-6. Exhaustive check of all 81 support patterns confirming exactly 37 regular equilibria.
+4. Non-singular sub-Jacobian determinants for all 37 equilibria.
+5. Exact integer payoff table equivalence in object/payoff_table_64.json scaled by L = 64.
+
+Note: Full 81-support independent enumeration directly from object/payoff_table_64.json
+(without using the product or derangement structure) is performed by
+verify-it-yourself/independent_enumerate.py.
 
 Uses 100% Python standard library with exact fractions.Fraction arithmetic.
 Exits with 0 on success, 1 on failure.

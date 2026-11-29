@@ -1,9 +1,4 @@
 #!/bin/sh
-python3 verify-it-yourself/check_equilibria.py
-if [ $? -eq 0 ]; then
-    echo "PASS"
-    exit 0
-else
-    echo "FAIL"
-    exit 1
-fi
+python3 -B verify-it-yourself/check_equilibria.py && \
+python3 -B verify-it-yourself/independent_enumerate.py && \
+echo "PASS"
