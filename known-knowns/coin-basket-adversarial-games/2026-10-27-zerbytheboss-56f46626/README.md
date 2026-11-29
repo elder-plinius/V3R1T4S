@@ -17,7 +17,7 @@ Expected output line: `PASS` (verifies in < 0.2 seconds using pure Python standa
   - OEIS A392305 (Compensation points to be given to the presenter such that the game "Fill your basket" with n coins is fair., by Ruediger Jehn) was known only through $n=16$ (`[1, 1, 1, 2, 3, 3, 3, 3, 3, 4, 4, 5, 5, 5, 6, 6]`, Revision #13, 20 Jan 2026). All terms $n \ge 17$ were open.
   - OEIS A391538 (Guaranteed win if opponent chooses one of three baskets and the player chooses the coins with values from 1 to n (see Comments for details)., by Ruediger Jehn, referencing Game of Chests by Fabien Niessen and Silas Rathke) was known only through $n=14$ (`[1, 2, 3, 5, 8, 11, 14, 17, 21, 25, 29, 34, 39, 44]`, Revision #18, 30 Dec 2025). The conjectured formula $a(n) = \lfloor n(n-1)/6 \rfloor + n$ for $n > 4$ was unproved and unverified for $n \ge 15$.
 - This Work:
-  - Computes and confirms $A392305(17) = 7$ and $A392305(18) = 7$ via exhaustive decision-bracket minimax search in two independent Rust solvers (also confirmed by independent review), reproducing $n = 1..16$ bit-for-bit.
+  - Computes and confirms $A392305(17) = 7$ and $A392305(18) = 7$ via two-sided decision-bracket minimax search in two independent Rust solvers (also confirmed by independent review), reproducing $n = 1..16$ bit-for-bit.
   - Reports compiled Rust solver outputs $A392305(19) = 8$, $A392305(20) = 8$, and $A391538(15..21) = [50, 56, 62, 69, 76, 83, 91]$ matching $\lfloor n(n-1)/6 \rfloor + n$ (without serialized strategy tables).
 
 ## Not Claimed

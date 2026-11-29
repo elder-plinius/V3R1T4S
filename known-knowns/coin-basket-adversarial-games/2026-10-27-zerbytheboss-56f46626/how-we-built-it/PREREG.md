@@ -18,8 +18,8 @@ null_test: not needed because deterministic combinatorial game minimax with two-
 - Verification Bar:
   - Positive controls: Full exact calibration reproducing A392305 for $n=1..16$ (1, 1, 1, 2, 3, 3, 3, 3, 3, 4, 4, 5, 5, 5, 6, 6) and A391538 for $n=1..14$ (1, 2, 3, 5, 8, 11, 14, 17, 21, 25, 29, 34, 39, 44).
   - Two-sided certificate verification:
-    - Placer strategy table evaluated against ALL reachable presenter moves -> proves margin $\ge a(n)$ (or sum $\ge a(n)$).
-    - Presenter strategy table evaluated against ALL reachable placer moves -> proves margin $\le a(n)$ (or sum $\le a(n)$).
+    - Placer strategy table evaluated against ALL reachable presenter moves -> verifies margin $\ge a(n)$ (or sum $\ge a(n)$).
+    - Presenter strategy table evaluated against ALL reachable placer moves -> verifies margin $\le a(n)$ (or sum $\le a(n)$).
   - Full Win (CONFIRMED_SOLUTION): A392305 for $n \in \{17, 18, 19, 20\}$ with two-sided certificates verified by independent game-graph walker.
   - Partial Win p1: A391538 for $n \in [15..22]$ with two-sided certificates and formula comparison.
   - Partial Win p2: A392305 for $n \in \{17, 18\}$ with two-sided certificates.

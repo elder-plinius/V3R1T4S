@@ -7,7 +7,7 @@ Two adversarial 3-basket coin games were published to the OEIS in late 2025 and 
 - OEIS A392305 (Compensation points to be given to the presenter such that the game "Fill your basket" with n coins is fair., by Ruediger Jehn) had 16 known terms ($n = 1..16$), with terms beyond 16 open due to combinatorial state explosion.
 - OEIS A391538 (Guaranteed win if opponent chooses one of three baskets and the player chooses the coins with values from 1 to n (see Comments for details)., by Ruediger Jehn, referencing *Game of Chests* by Fabien Niessen and Silas Rathke) had 14 known terms ($n = 1..14$) with an unproved conjectured formula $a(n) = \lfloor n(n-1)/6 \rfloor + n$ for $n > 4$.
 
-This package establishes the independently confirmed new terms $A392305(17) = 7$ and $A392305(18) = 7$ via exhaustive decision-bracket minimax search with exact reproduction of all published calibration terms, and reports compiled Rust solver outputs for $A392305(19..20) = (8, 8)$ and $A391538(15..21) = (50, 56, 62, 69, 76, 83, 91)$.
+This package establishes the independently confirmed new terms $A392305(17) = 7$ and $A392305(18) = 7$ via two-sided decision-bracket minimax search with exact reproduction of all published calibration terms, and reports compiled Rust solver outputs for $A392305(19..20) = (8, 8)$ and $A391538(15..21) = (50, 56, 62, 69, 76, 83, 91)$.
 
 ## What Failed
 - **Naive Alpha-Beta Minimax**: Standard minimax trees evaluate unbounded integer payoffs. Because payoff branches span many distinct integers, alpha-beta windowing produced frequent hash collisions and shallow cutoffs, failing to scale beyond $n=15$ in reasonable time.

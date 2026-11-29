@@ -1,6 +1,6 @@
 # Novelty Skeptic Report — `coin-basket-adversarial-games`
 
-context: subagent (fresh verification execution)
+context: fresh novelty-skeptic session auditing live OEIS A392305 and A391538 status
 target_id: coin-basket-adversarial-games
 review_utc: 2026-10-28T01:10:00Z
 

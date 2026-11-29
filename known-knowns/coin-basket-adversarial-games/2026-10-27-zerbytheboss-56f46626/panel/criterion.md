@@ -1,6 +1,6 @@
 # Criterion Skeptic Report — `coin-basket-adversarial-games`
 
-context: subagent (fresh verification execution)
+context: fresh criterion-skeptic session auditing narrowed A392305(17..18) scope
 target_id: coin-basket-adversarial-games
 review_utc: 2026-10-28T01:10:00Z
 

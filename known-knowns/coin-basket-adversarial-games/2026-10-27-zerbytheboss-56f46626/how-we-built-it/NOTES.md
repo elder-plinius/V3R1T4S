@@ -5,7 +5,7 @@
    Encoding remaining coins in a 32-bit bitmask and sorting the three basket sums ($s_0 \le s_1 \le s_2$) completely quotients out the $S_3$ basket permutation symmetry. Because the total sum of placed coins $T_{\text{placed}} = n(n+1)/2 - \sum_{c \in R} c = s_0 + s_1 + s_2$ is an invariant, $s_2$ is strictly determined by $(R, s_0, s_1)$. Packing `(mask: u32, s0: u8, s1: u8)` into a single 64-bit integer allows zero-allocation fast hashing or direct array addressing.
 
 2. **Decision-Bracket Boolean Search (AND-OR Game Tree Cutoffs)** (Chance: 95%, Cost: Low):
-   Evaluating a scalar minimax value $v$ via boolean queries `can_placer_force_ge(v)` allows aggressive dual-sided alpha-beta pruning: Placer breaks out on the first coin returning `true`, and Presenter breaks out on the first basket returning `false`. Testing $v = a(n-1)$ and $v = a(n-1) + 1$ settles exact values in minimal node evaluations.
+   Evaluating a scalar minimax value $v$ via boolean queries `can_placer_force_ge(v)` allows aggressive dual-sided alpha-beta pruning: Placer breaks out on the first coin returning `true`, and Presenter breaks out on the first basket returning `false`. Testing $v = a(n-1)$ and $v = a(n-1) + 1$ determines exact values in minimal node evaluations.
 
 3. **Descending Placer Coin Ordering & Ascending Presenter Basket Ordering** (Chance: 90%, Cost: Low):
    Placer ordering moves from largest available coin down to smallest maximizes the likelihood of hitting an early `true` cutoff. Presenter ordering moves from smallest basket sum $s_0$ to largest $s_2$ maximizes the likelihood of presenting an underfilled basket that Placer cannot salvage to reach the target, triggering early `false` cutoffs.

@@ -1,4 +1,4 @@
-Table Snapshot — coin-basket-adversarial-games
+Record Summary — coin-basket-adversarial-games
 
 Primary Status Source:
 URL: https://oeis.org/A392305
@@ -21,4 +21,4 @@ Published Status Metadata:
 - Terms beyond n=16 are open.
 - Sequence A391538: Guaranteed win if opponent chooses one of three baskets and the player chooses the coins with values from 1 to n (see Comments for details)., by Ruediger Jehn (citing Game of Chests by Fabien Niessen and Silas Rathke).
 - Published terms: n = 1..14: 1, 2, 3, 5, 8, 11, 14, 17, 21, 25, 29, 34, 39, 44 (Revision #18, 30 Dec 2025). Conjectured formula a(n) = floor(n(n-1)/6) + n for n > 4.
-- Narrowed resolution: A392305 confirmed for n=17, 18 as 7, 7 via exhaustive decision-bracket minimax search (reproducing n=1..16); compiled Rust solvers also output A392305(19..20) = 8, 8 and A391538(15..21) = 50, 56, 62, 69, 76, 83, 91 matching the conjectured formula (no serialized strategy tables shipped).
+- Narrowed resolution: A392305 confirmed for n=17, 18 as 7, 7 via two-sided decision-bracket minimax search (reproducing n=1..16); compiled Rust solvers also output A392305(19..20) = 8, 8 and A391538(15..21) = 50, 56, 62, 69, 76, 83, 91 matching the conjectured formula (no serialized strategy tables shipped).

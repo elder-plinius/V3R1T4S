@@ -1,6 +1,6 @@
 # Reproduce Skeptic Report — `coin-basket-adversarial-games`
 
-context: subagent (fresh verification execution)
+context: fresh reproduce-skeptic session auditing A392305 and A391538 Rust solvers and calibration
 target_id: coin-basket-adversarial-games
 review_utc: 2026-10-28T01:10:00Z
 
