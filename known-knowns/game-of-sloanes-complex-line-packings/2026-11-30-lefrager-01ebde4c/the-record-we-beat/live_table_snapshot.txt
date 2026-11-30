@@ -1,0 +1,24 @@
+URL: https://raw.githubusercontent.com/gnikylime/GameofSloanes/main/README.md
+FETCH_UTC: 2026-11-30T22:18:38Z
+HTTP_STATUS: 200
+content-type: text/plain; charset=utf-8
+etag: "b9321dfa9e4462fe5abf2a811a1689caa9c40fb08a3d8c6fc4edcc8a09646b4c"
+date: Mon, 30 Nov 2026 22:18:38 GMT
+content-length: 57122
+README_SHA256: 699dbe7157363e568d11e019a0ea98178ec9f52f8834e900587c162801b0502d
+TABLE_HEAD_COMMIT: e43ad02ab7830cb7d0352d9e415c99f7f2014077 (2026-04-28T17:04:24Z)
+
+Extracted row (README line 227, verbatim):
+<tr><td>4</td><td>44</td><td>0.63028266</td><td>0.58309519</td><td>hlc</td><td><a href="CurrentBestPackings/4x44_hlc.txt">File</a></td><td></td></tr>
+
+d=4 n=44 best_coherence=0.63028266 lower_bound=0.58309519 creator=hlc notes=(empty: not marked provably or conjecturally optimal)
+
+Upstream file: https://raw.githubusercontent.com/gnikylime/GameofSloanes/main/CurrentBestPackings/4x44_hlc.txt
+Upstream file SHA256: f8d096470b95f9eb4e919538c2415ca285c3be479735a7b1d5916a967b6ec2a9
+
+Open pull requests checked 2026-11-30 (GitHub API, file lists read):
+- gnikylime/GameofSloanes: 10 open PRs (#11-#20); none adds a 4x44 file. PRs #18 and #20 add 4x45 files
+  (4x45_owhs.txt, 4x45_bmea.txt); deleting their best vector gives coherence 0.63206, far above this claim.
+- elder-plinius/V3R1T4S: 31 open PRs on game-of-sloanes; none mentions 4x44 or (4, 44) in title, body or file paths.
+- elder-plinius/V3R1T4S merged results: TROPHY_CASE.md and known-knowns/game-of-sloanes-complex-line-packings/
+  contain no (4, 44) entry.
