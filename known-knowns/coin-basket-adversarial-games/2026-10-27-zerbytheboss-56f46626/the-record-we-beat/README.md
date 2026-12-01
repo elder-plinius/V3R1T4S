@@ -16,5 +16,5 @@
    - Previous record: Published through $n = 14$ ($1, 2, 3, 5, 8, 11, 14, 17, 21, 25, 29, 34, 39, 44$). The conjectured formula $a(n) = \lfloor n(n-1)/6 \rfloor + n$ for $n > 4$ was unproved and unverified for $n \ge 15$.
 
 ## New Frontier Established
-- $A392305$: Confirmed new terms $a(17) = 7$ and $a(18) = 7$ via exhaustive decision-bracket minimax search in two independent Rust solvers (also confirmed by independent review), reproducing $n = 1..16$. Compiled Rust solver outputs also give $a(19) = 8$ and $a(20) = 8$ (no serialized strategy tables are shipped in this package).
-- $A391538$: Compiled Rust decision-bracket minimax solvers yield $a(15..21) = 50, 56, 62, 69, 76, 83, 91$, matching the conjectured formula $\lfloor n(n-1)/6 \rfloor + n$ across $n = 5..21$ while reproducing $n = 1..14$ (no serialized strategy tables are shipped).
+- $A392305$: Partial win `p2` confirmed for $a(17) = 7$ and $a(18) = 7$ via two-sided decision-bracket minimax search in two independent Rust solvers (also confirmed by independent review), reproducing $n = 1..16$, with two-sided placer and presenter strategy tables archived at `doi:10.5281/zenodo.24733935`. Compiled Rust solver outputs also give $a(19) = 8$ and $a(20) = 8$ (no serialized strategy tables archived).
+- $A391538$: Compiled Rust decision-bracket minimax solvers yield $a(15..21) = 50, 56, 62, 69, 76, 83, 91$, matching the conjectured formula $\lfloor n(n-1)/6 \rfloor + n$ across $n = 5..21$ while reproducing $n = 1..14$ (no serialized strategy tables archived).

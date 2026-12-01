@@ -2,11 +2,65 @@
 """Standalone clean-room verifier for OEIS A392305 and OEIS A391538.
 Recomputes both games from first principles for n = 1..6, and checks n >= 7
 in object/A392305_table.json and object/A391538_table.json against values
-hard-coded in this script (and the conjectured A391538 formula).
+and Zenodo strategy-table archive metadata hard-coded in this script (plus
+the conjectured A391538 formula).
 """
 import json
 import os
 import sys
+
+EXPECTED_ARCHIVE = {
+    "doi": "10.5281/zenodo.24733935",
+    "url": "https://doi.org/10.5281/zenodo.24733935",
+    "record_url": "https://zenodo.org/records/24733935",
+    "files": {
+        "a392305_n17_placer.bin.gz": {
+            "n": 17,
+            "role": "placer",
+            "bytes": 257944,
+            "sha256": "64b4d2f344fa8901c893c856668b28a8e9094501cfc78a75481d71b6eb7164ad",
+            "uncompressed_bytes": 696472,
+            "uncompressed_sha256": "e89b3eeed3cb42cba4a185c514bc3829996635454edd836399f5055c1fd7cc51",
+            "rules_count": 99496,
+            "visited_states": 35562,
+            "terminal_states": 1844,
+        },
+        "a392305_n17_presenter.bin.gz": {
+            "n": 17,
+            "role": "presenter",
+            "bytes": 18813820,
+            "sha256": "0c287d1cdfd6e0a2ca30f310e17e425f4fe148f10563802881e5887d7b7e5ced",
+            "uncompressed_bytes": 46210920,
+            "uncompressed_sha256": "9434bbe81cdecdb6a57dd532b0323b32dc2fe1f7aa9bcfaea6f53dd4e6b4a50a",
+            "rules_count": 7701820,
+            "visited_states": 7701971,
+            "terminal_states": 151,
+        },
+        "a392305_n18_placer.bin.gz": {
+            "n": 18,
+            "role": "placer",
+            "bytes": 642184,
+            "sha256": "d41618b67931d5a61e2eacc830291f1706c99c9a2bd07329c9e27047ada4b2e6",
+            "uncompressed_bytes": 1689709,
+            "uncompressed_sha256": "0067178c6c2158966b49375bed5106dc6f97df4ba6e85e49514f9569edbff17d",
+            "rules_count": 241387,
+            "visited_states": 84037,
+            "terminal_states": 2308,
+        },
+        "a392305_n18_presenter.bin.gz": {
+            "n": 18,
+            "role": "presenter",
+            "bytes": 64115454,
+            "sha256": "3b45d7e2de86b01d09e2b2d30a0e826c17864005b65a1776d8950cad081bcf8d",
+            "uncompressed_bytes": 155915268,
+            "uncompressed_sha256": "988f3f81007a828ab0e6d988cb90e4b3c93d2f06c29afb8f96170164d98aebd4",
+            "rules_count": 25985878,
+            "visited_states": 25986077,
+            "terminal_states": 199,
+        },
+    },
+}
+
 
 def solve_margin(n):
     total = n * (n + 1) // 2
@@ -144,7 +198,7 @@ def main():
                 print("FAIL")
                 sys.exit(1)
 
-    # 5. Verify narrowed confirmed new terms for A392305 (n=17..18) and additional terms (n=19..20)
+    # 5. Verify confirmed partial win p2 terms for A392305 (n=17..18) and additional terms (n=19..20)
     expected_new = {"17": 7, "18": 7}
     for k, v in expected_new.items():
         actual = int(t392305["terms"].get(k, -1))
@@ -169,7 +223,38 @@ def main():
                 print("FAIL")
                 sys.exit(1)
 
-    print("All first-principles game rules, calibration sequences, and new terms verified successfully.")
+    # 6. Verify Zenodo strategy-table archive metadata in A392305_table.json
+    arch = t392305.get("strategy_tables_archive")
+    if not isinstance(arch, dict):
+        print("Missing strategy_tables_archive in A392305_table.json")
+        print("FAIL")
+        sys.exit(1)
+    for k in ("doi", "url", "record_url"):
+        if arch.get(k) != EXPECTED_ARCHIVE[k]:
+            print(f"Archive metadata mismatch for {k}: got {arch.get(k)}, expected {EXPECTED_ARCHIVE[k]}")
+            print("FAIL")
+            sys.exit(1)
+    files_list = arch.get("files")
+    if not isinstance(files_list, list) or len(files_list) != len(EXPECTED_ARCHIVE["files"]):
+        print("Archive files list missing or wrong length")
+        print("FAIL")
+        sys.exit(1)
+    seen = set()
+    for entry in files_list:
+        name = entry.get("name")
+        if name not in EXPECTED_ARCHIVE["files"] or name in seen:
+            print(f"Unexpected or duplicate archive file entry: {name}")
+            print("FAIL")
+            sys.exit(1)
+        seen.add(name)
+        exp_entry = EXPECTED_ARCHIVE["files"][name]
+        for field, exp_val in exp_entry.items():
+            if entry.get(field) != exp_val:
+                print(f"Archive entry mismatch for {name}.{field}: got {entry.get(field)}, expected {exp_val}")
+                print("FAIL")
+                sys.exit(1)
+
+    print("All first-principles game rules, calibration sequences, p2 terms, and archive manifest verified successfully.")
     print("PASS")
     sys.exit(0)
 

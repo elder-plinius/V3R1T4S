@@ -2,7 +2,7 @@
 
 context: fresh novelty-skeptic session auditing live OEIS A392305 and A391538 status
 target_id: coin-basket-adversarial-games
-review_utc: 2026-10-28T01:10:00Z
+review_utc: 2026-12-01T23:55:00Z
 
 ## Novelty & Prior Art Audit
 
@@ -22,10 +22,10 @@ review_utc: 2026-10-28T01:10:00Z
    - The previous computational barrier at $n=16$ in A392305 was caused by combinatorial state explosion when using general-purpose game solvers without symmetric quotienting and decision-bracket pruning.
 
 3. **Strict Novelty Assessment**:
-   - The independently confirmed new terms advance the published A392305 record:
+   - Partial win `p2` establishes and certifies the new A392305 terms with archived two-sided strategy tables (`doi:10.5281/zenodo.24733935`):
      - $A392305(17) = 7$
      - $A392305(18) = 7$
-   - Additional compiled-solver outputs (without shipped strategy tables) report $A392305(19) = 8$, $A392305(20) = 8$, and $A391538(15..21) = [50, 56, 62, 69, 76, 83, 91]$.
+   - Additional compiled-solver outputs (without shipped or archived strategy tables) report $A392305(19) = 8$, $A392305(20) = 8$, and $A391538(15..21) = [50, 56, 62, 69, 76, 83, 91]$.
    - This submission strictly extends the published OEIS A392305 sequence beyond $n = 16$.
 
 pass: true

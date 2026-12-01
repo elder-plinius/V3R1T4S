@@ -10,12 +10,12 @@ The game graph exploits the full $S_3$ permutation symmetry of the 3 baskets by 
 We solved:
 1. **OEIS A392305 (Compensation points to be given to the presenter such that the game "Fill your basket" with n coins is fair., Margin Game $S_{\max} - S_{\text{mid}}$)**:
    - Full calibration: $n = 1..16$ reproduced published OEIS values exactly: `[1, 1, 1, 2, 3, 3, 3, 3, 3, 4, 4, 5, 5, 5, 6, 6]`.
-   - New terms computed:
-     - **$a(17) = 7$** (placer forces $\ge 7$ in 14.90s; presenter caps $\le 7$)
-     - **$a(18) = 7$** (placer forces $\ge 7$ in 72.04s; presenter caps $\le 7$)
+   - Partial win `p2` certified terms with two-sided strategy tables archived at `doi:10.5281/zenodo.24733935`:
+     - **$a(17) = 7$** (placer forces $\ge 7$, `99496` rules, `257944` B `.bin.gz`; presenter caps $\le 7$, `7701820` rules, `18813820` B `.bin.gz`)
+     - **$a(18) = 7$** (placer forces $\ge 7$, `241387` rules, `642184` B `.bin.gz`; presenter caps $\le 7$, `25985878` rules, `64115454` B `.bin.gz`)
+   - Additional uncertified solver outputs (no serialized strategy tables generated):
      - **$a(19) = 8$** (placer forces $\ge 8$ in 428.27s; presenter caps $\le 8$)
      - **$a(20) = 8$** (placer forces $\ge 8$ in 283.95s; presenter caps $\le 8$)
-   - Note: Serialized strategy tables are not shipped in the repository package due to size limits; the narrowed package claim covers $n = 17, 18$ (independently confirmed).
 
 2. **OEIS A391538 (Guaranteed win if opponent chooses one of three baskets and the player chooses the coins with values from 1 to n (see Comments for details)., MaxSum Game $S_{\max}$)**:
    - Full calibration: $n = 1..14$ reproduced published OEIS values exactly: `[1, 2, 3, 5, 8, 11, 14, 17, 21, 25, 29, 34, 39, 44]`.
@@ -27,14 +27,14 @@ We solved:
      - $a(19) = 76$ (formula: 76, matches: true) in 45.07s
      - $a(20) = 83$ (formula: 83, matches: true) in 121.58s
      - $a(21) = 91$ (formula: 91, matches: true) in 574.86s
-   - Confirms the conjectured formula through $n=21$ without counterexample.
+   - Matches the conjectured formula through $n=21$ without counterexample (uncertified solver outputs without strategy tables).
 
 ## 2. Technical Architecture & Invariants
 
 - **State Encoding**: 64-bit compact state key: `((mask as u64) << 32) | ((s0 as u64) << 16) | (s1 as u64)`.
 - **Transposition Table**: `FastTable` using power-of-2 open-addressing hash table with splitmix64 mixing, pre-allocated to 33,554,432 entries for $n \ge 19$ to eliminate dynamic allocation overhead and cache eviction penalties.
 - **Two-Sided Decision Brackets**: Rather than unbounded integer alpha-beta search, each value $v$ is decided via exact boolean decision queries `can_placer_force_ge(mask, s0, s1, c_rem, v)`:
-  - If `can_placer_force_ge(..., v) == true` and `can_placer_force_ge(..., v + 1) == false`, the minimax value is provably $v$.
+  - If `can_placer_force_ge(..., v) == true` and `can_placer_force_ge(..., v + 1) == false`, the minimax value is $v$.
   - Pruning invariants:
     - For Margin: if $(s_2 - s_1) + C_{\text{rem}} < v$, immediately return `false`.
     - For MaxSum: if $s_2 \ge v$, immediately return `true`; if $s_2 + C_{\text{rem}} < v$, immediately return `false`.
@@ -43,5 +43,5 @@ We solved:
 
 ## 3. Artifacts
 
-- Implementation source: `runs/2026-10-27-1730/attempts/lens1_rust_exact_decision_minimax/src/` (`main.rs`, `solve_a392305.rs`).
-- Execution log: `runs/2026-10-27-1730/attempts/lens1_rust_exact_decision_minimax/solver_output.txt`.
+- Implementation source: `how-we-built-it/code/` (`main.rs`, `solve_a392305.rs`, `generate_certificates.rs`, `generate_bin_tables.rs`, `verify_bin_tables.rs`, `lens2_verifier.rs`).
+- External strategy-table archive (`n = 17, 18` binary tables): `doi:10.5281/zenodo.24733935` (`https://zenodo.org/records/24733935`).
