@@ -36,6 +36,8 @@ Expected last line: `PASS` (a few seconds on a laptop, Python 3 standard library
   `the-record-we-beat/README.md`).
 - The same packing is also proposed to the table by the same contributor in gnikylime/GameofSloanes pull
   request #22 (draft, opened 2026-12-01); it is this object, not prior art.
+- The `lpcl` files of loopstudioapp/science (tag v1.0, 2026-11-28) were also checked: there is no (4, 45) file among
+  them.
 - Open and closed pull requests of elder-plinius/V3R1T4S whose title names game-of-sloanes (34, read on 2026-12-01):
   none claims a (4, 45) packing lower than `4x45_owhs.txt`; no merged result here covers (4, 45).
 

@@ -15,3 +15,5 @@
   <https://raw.githubusercontent.com/TheBenMeadows/GameofSloanes/cd4bf5ea596b70c1eb9c65e4cad5903018f3e1ca/SubmittedPackings/4x45_bmea.txt>
 - `4x45_bmem.txt` (bmem, the table's current file): coherence `0.63206547280822420538`, sha256 `36be4bc7e2b5f31a72c22378c37313238b5b419858fa436d99a52b1478bbf9eb`,
   <https://raw.githubusercontent.com/gnikylime/GameofSloanes/main/CurrentBestPackings/4x45_bmem.txt>
+- The `lpcl` files of loopstudioapp/science (tag v1.0, 2026-11-28) were also checked: there is no (4, 45) file among
+  them.

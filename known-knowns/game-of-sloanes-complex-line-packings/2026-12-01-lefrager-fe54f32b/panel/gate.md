@@ -16,7 +16,10 @@ file it found and with a local polish of the named starting file.
   says that the same packing is also in gnikylime/GameofSloanes pull request #22 (draft), opened by the same
   contributor on 2026-12-01, as reviewers noted.
 - `HOW_WE_FOUND_IT.md` step 4: the control sentence now also gives the starting file's own value, since the
-  polish chain can end above it, as reviewers noted. Nothing else changed.
+  polish chain can end above it, as reviewers noted.
+- `README.md` and `the-record-we-beat/README.md`: one line on the `lpcl` files of loopstudioapp/science (tag v1.0,
+  2026-11-28), found by a NOVELTY reviewer of a sibling package after this pull request was opened. Nothing else
+  changed.
 
 ## Gate decision
 The claim passes the reproduction, novelty and criterion checks. The package claims no optimality.
