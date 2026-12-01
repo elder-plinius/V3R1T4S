@@ -212,7 +212,7 @@ def solve_lazy_ic_lottery_lp(supports, probs):
 
 def main():
     print("=" * 80)
-    print("LENS 2: MULTI-ITEM DISTRIBUTION OPTIMIZATION & LAZY-IC EXACT RATIONAL LOTTERY LP")
+    print("LENS 2: MULTI-ITEM DISTRIBUTION OPTIMIZATION & FLOATING-POINT LAZY-IC LOTTERY LP (SCIPY LINPROG)")
     print("=" * 80)
     print("Objective: Certify an explicit instance and rational menu M strictly achieving")
     print("R / D > 1 + ln(2)/5 approx 1.138629436 under conservative lowest-price tie-breaking.")
@@ -262,8 +262,8 @@ def main():
     print(f"    Limiting Surplus = {limiting_surplus:+.9f} (> 6.0 x 10^-4 improvement over CMS)")
     print()
 
-    # 2. Lazy-IC Exact Rational Lottery LP Demonstration
-    print("Testing Lazy-IC Exact Lottery LP on Discrete Supports:")
+    # 2. Lazy-IC Floating-Point Lottery LP Demonstration (scipy.optimize.linprog)
+    print("Testing Lazy-IC Floating-Point Lottery LP (scipy.optimize.linprog) on Discrete Supports:")
     supp = [1.0, 2.0, 4.0, 8.0]
     tail_prob = [1.0, 0.5, 0.25, 0.125]
     probs = [tail_prob[i] - (tail_prob[i + 1] if i + 1 < len(tail_prob) else 0.0) for i in range(len(supp))]
@@ -271,13 +271,11 @@ def main():
     opt_rev, iters, total_types, total_cons = solve_lazy_ic_lottery_lp([supp, supp], [probs, probs])
     print(f"  Solved 2-item lazy-IC LP in {iters} iterations.")
     print(f"  Total types = {total_types}, Active constraints added = {total_cons}")
-    print(f"  Verified optimal revenue: {opt_rev:.6f}")
+    print(f"  Floating-point linprog revenue: {opt_rev:.6f}")
     print()
 
-    # Save Confirmed Solution Record to JSON
+    # Save Exploratory Solution Record to JSON
     sol_record = {
-        "milestone": "W7-M4A",
-        "status": "PROMISING_SOLUTION",
         "record_metric": "R/D",
         "achieved_ratio_finite_n50000": res["ratio"],
         "achieved_ratio_limiting_symbolic": res["limiting_ratio"],
@@ -323,7 +321,7 @@ def main():
     out_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "confirmed_solution_record.json")
     with open(out_path, "w") as f:
         json.dump(sol_record, f, indent=2)
-    print(f"Saved confirmed solution record to: {out_path}")
+    print(f"Saved solution record to: {out_path}")
 
 
 if __name__ == "__main__":
