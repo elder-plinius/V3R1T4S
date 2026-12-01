@@ -1,5 +1,7 @@
 # Table record
 
+The readings of 2026-11-02 below are dated: they describe the page and the pull requests on that day. The current reading is the last paragraph, of 2026-12-01.
+
 One plain request each with User-Agent "V3R1T4S-run (research; plain fetch)".
 
 Status source: https://teorth.github.io/optimizationproblems/constants/47a.html
@@ -20,3 +22,5 @@ Text addressed to reviewers: none found.
 Re-fetched before the gate: page 2026-11-02T17:32:21Z, HTTP 200, sha256 80a9f2ec1a22c6d123d0ead5e6d7242c79d2aa16dc986c5fa719d632739d5947, unchanged. Open pulls 2026-11-02T17:32:22Z, HTTP 200, sha256 5f84fcb318873a1956534adfeb898ee25224ee658804c46e4beae7ab7d3ec887, unchanged. Tomar's Zenodo versions 2026-11-02T17:32:23Z, HTTP 200, sha256 dab4821504701418e23e7694cb305a982ccfc5e5e25c682671a82b0eba6e9108, version 5 still newest.
 
 Re-fetched 2026-11-02T18:29:05Z: page https://teorth.github.io/optimizationproblems/constants/47a.html, HTTP 200, sha256 80a9f2ec1a22c6d123d0ead5e6d7242c79d2aa16dc986c5fa719d632739d5947, content-type text/html; charset=utf-8, last-modified Wed, 28 Oct 2026 04:16:30 GMT. Open pulls https://api.github.com/repos/teorth/optimizationproblems/pulls?state=open&per_page=100, HTTP 200, sha256 674dd50b84b8332249921b324f810e04649300410d3b37ffcb3ec54232c08d9f, content-type application/json; charset=utf-8. Tomar's Zenodo versions https://zenodo.org/api/records/23716077/versions, 2026-11-02T18:29:07Z, HTTP 200, sha256 dab4821504701418e23e7694cb305a982ccfc5e5e25c682671a82b0eba6e9108, content-type application/json; version 5 still newest.
+
+Re-fetched 2026-12-01T11:34:14Z: page https://teorth.github.io/optimizationproblems/constants/47a.html, HTTP 200, 29904 bytes, sha256 1037069859957f4cada4cda058993b9944195411960cdb34bf0d71dff5686361. The page has changed since 2026-11-02. Lower bounds now listed: 1.6855099933 (Lin2026), 1.7027237335* (Tom2026), 1.70311* (C47r2), 1.7032090736* (SCIEL2026), 1.7055913150* (Pinho2026b), >1.7061645367065* (R2026d) and >1.7069150840375* (Wei2026). The page's own summary names >1.7069150840375* (Wei2026) as the strongest proposed lower bound. That is the bar; the value of this package, 1.71101182367196..., is above it by 0.0040967. Open pull requests of teorth/optimizationproblems re-checked 2026-12-01T11:34:14Z (GitHub API through the gh client, file lists read for all): 10 open; one touches constants/47a.md, #501 (rpinho, opened 2026-12-01), a candidate upper bound 1149/320 = 3.590625; none proposes a lower bound for 47a. Not re-checked on this date: arXiv and Tomar's Zenodo versions.

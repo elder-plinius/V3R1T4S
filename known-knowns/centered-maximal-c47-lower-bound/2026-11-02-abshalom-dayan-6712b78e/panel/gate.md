@@ -11,3 +11,5 @@ Object unchanged across the panel: object/measure.json sha256 6712b78eb07a4accab
 Downgrade checks: no reproduction mismatch; value strictly above the live table and above the off-page 1.7027237335; scope no wider than reproduced; no capped search used as an exclusion; one object; no table value obtained by evasion; no benchmark baseline applies.
 
 Limits carried with the status: unrefereed; no formal verification; the literature search is narrow, so the scope makes no claim of being the largest value public anywhere; the construction continues Tomar's and says so.
+
+Note of 2026-12-01: the comparison in this gate dates from 2026-11-02, when page 47a listed only Lin's 1.6855099933 and Tomar's 1.7027237335 was not yet on the page. The page now lists bounds up to >1.7069150840375 (Wei2026); the dated re-fetch is in the record of the table (the-record-we-beat/record.md in the package). The value is unchanged and is above that bound by 0.0040967.
