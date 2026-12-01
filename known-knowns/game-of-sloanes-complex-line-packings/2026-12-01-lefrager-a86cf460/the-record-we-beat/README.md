@@ -15,3 +15,5 @@
   <https://raw.githubusercontent.com/TheBenMeadows/V3R1T4S/e918cac1cb281c18cc1ad42e177c50ff0df96ea7/known-knowns/game-of-sloanes-complex-line-packings/2026-11-18-benjamin-meadows-b627ac48/how-we-built-it/src/prev/out/5x34.txt>
 - `5x34_jrr.txt` (jrr, the table's current file): coherence `0.49721217230593454802`, sha256 `11e29cbef0ab3e92c955405250a60060753bc2b2e1feec0716f06a0f390b4d68`,
   <https://raw.githubusercontent.com/gnikylime/GameofSloanes/main/CurrentBestPackings/5x34_jrr.txt>
+- The `lpcl` files of loopstudioapp/science (tag v1.0, 2026-11-28) were also checked: `5x34_lpcl.txt` has coherence
+  `0.4969618284250`, higher than `5x34_owhs.txt` (sha256 `f2f5fa0cfea655fb18fc086c7657482750b5966f25228b5a4d8a258a16f0b5b5`, <https://raw.githubusercontent.com/loopstudioapp/science/a9b986c5/results/004-complex-line-packings/packings/5x34_lpcl.txt>).

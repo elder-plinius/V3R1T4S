@@ -36,6 +36,8 @@ Expected last line: `PASS` (a few seconds on a laptop, Python 3 standard library
   `the-record-we-beat/README.md`).
 - The same packing is also proposed to the table by the same contributor in gnikylime/GameofSloanes pull
   request #22 (draft, opened 2026-12-01); it is this object, not prior art.
+- The `lpcl` files of loopstudioapp/science (tag v1.0, 2026-11-28) were also checked: `5x34_lpcl.txt` has coherence
+  `0.4969618284250`, higher than `5x34_owhs.txt` (sha256 `f2f5fa0cfea655fb18fc086c7657482750b5966f25228b5a4d8a258a16f0b5b5`, <https://raw.githubusercontent.com/loopstudioapp/science/a9b986c5/results/004-complex-line-packings/packings/5x34_lpcl.txt>).
 - Open and closed pull requests of elder-plinius/V3R1T4S whose title names game-of-sloanes (34, read on 2026-12-01):
   none claims a (5, 34) packing lower than `5x34_owhs.txt`; no merged result here covers (5, 34).
 
