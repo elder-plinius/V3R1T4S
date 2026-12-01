@@ -1,0 +1,6 @@
+seed sha256 694f8a31fd4212b9d1f5243df089fefaab03b54c0b633790882f1a45e2fc6c37
+start words: 778
+step 1: size 779, random seed 5021: RESULT FOUND pen 0 steps 69037809 restarts 69 cpu 704.8
+step 2: size 780, random seed 5019: RESULT FOUND pen 0 steps 31002202 restarts 31 cpu 318.9
+search output equals the object (without its first line), byte for byte
+PASS
