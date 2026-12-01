@@ -1,0 +1,5 @@
+size	random_seed	cpu_cap_s	status	penalty	cpu_s	steps
+73	5003	1200	FOUND	0	8.8	2774178
+74	1001	120	FOUND	0	3.8	1145775
+75	1013	120	FOUND	0	7.5	2222288
+76	1005	120	FOUND	0	61.5	16096748
