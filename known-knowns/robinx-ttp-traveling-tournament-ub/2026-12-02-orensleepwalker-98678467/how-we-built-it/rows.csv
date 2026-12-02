@@ -1,0 +1,2 @@
+instance,family,best_ub,best_ub_literature,record,best_lb,ours,below_by,equals_lb,record_holder,object,object_sha256,instance_url,instance_sha256,method
+LINE32,LINE,8932,/,8932,7964,8928,4,no,David Van Bulck,object/LINE32_8928.xml,1e5b484dbf940c2a0b40e6a9f33616c3ff00fe128909f9f3223d84ad7fd7542b,https://robinxval.ugent.be/validator/Repository/TravelOptimization/Instances/LINE32.xml,c25e5a5c15a9df54acee92dd63969a55d2dbce70d45ef7ab96f1822c9af3e6bb,"TTP-v4 polygon-sweep simulated annealing (ttsa_v4.cpp, run_ttp_stage.py)"
