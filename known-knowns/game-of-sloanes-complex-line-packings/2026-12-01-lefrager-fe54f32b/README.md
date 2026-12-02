@@ -9,9 +9,9 @@ The 45 unit vectors in C^4 of `object/4x45_lfrg.txt` (sha256 fe54f32b...535a), r
 `mu = 0.632059945386204099...` (`0.632059945386204099586234201422` to 30 digits). The coordinates are float64 values written in decimal with at least
 18 significant digits; the digits above are those of these decimal strings, not extra precision of the packing.
 
-- The live Game of Sloanes table lists `0.63206547` for (4, 45) (creator bmem, not marked optimal):
+- The live Game of Sloanes table, the published bar, lists `0.63206547` for (4, 45) (creator bmem, not marked optimal):
   this packing is lower by 5.52e-06.
-- The best published packing we found for this cell is `4x45_owhs.txt` by owhs (pull request #18 of gnikylime/GameofSloanes, open), coherence
+- The best public file we found for this cell (outside the table) is `4x45_owhs.txt` by owhs (pull request #18 of gnikylime/GameofSloanes, open), coherence
   `0.6320647294098`: this packing is lower by 4.78e-06, above the table's 1e-8 resolution.
 - It is above the listed lower bound `0.58434871`. 256 pairs of vectors are within 1e-8 of mu.
 
@@ -32,19 +32,18 @@ Expected last line: `PASS` (a few seconds on a laptop, Python 3 standard library
   `699dbe7157363e568d11e019a0ea98178ec9f52f8834e900587c162801b0502d` (`the-record-we-beat/live_table_snapshot.txt`).
 - Best value public on 2026-12-01: `4x45_owhs.txt` by owhs, pull request #18 of gnikylime/GameofSloanes, open, coherence `0.6320647294098`,
   <https://raw.githubusercontent.com/owhs/GameofSloanes/b0f64bccff9751542f9cb0803131542e37cb75e5/SubmittedPackings/4x45_owhs.txt> (sha256 `ce5e70363907a08ce55d6d1ef4416672729afc287e6845bc876ad4cacdaeb2b2`). Not copied here.
-- Other published files for this cell, none lower: `4x45_bmea.txt` (GoS #20), `4x45_bmem.txt` (table) (values and sources in
+- Other public files for this cell, none lower: `4x45_bmea.txt` (GoS #20), `4x45_bmem.txt` (table) (values and sources in
   `the-record-we-beat/README.md`).
 - The same packing is also proposed to the table by the same contributor in gnikylime/GameofSloanes pull
   request #22 (draft, opened 2026-12-01); it is this object, not prior art.
-- The `lpcl` files of loopstudioapp/science (tag v1.0, 2026-11-28) were also checked: there is no (4, 45) file among
-  them.
 - Open and closed pull requests of elder-plinius/V3R1T4S whose title names game-of-sloanes (34, read on 2026-12-01):
   none claims a (4, 45) packing lower than `4x45_owhs.txt`; no merged result here covers (4, 45).
+- The `lpcl` files of loopstudioapp/science (tag v1.0, 2026-11-28) were also checked: there is no (4, 45) file among them.
 
 ## Not claimed
 
 - Not claimed optimal, nor a global minimum.
-- It is a refinement of a published packing: it was found by perturbing and re-polishing `4x45_owhs.txt` (by owhs),
+- It is a refinement of a public packing: it was found by perturbing and re-polishing `4x45_owhs.txt` (by owhs),
   repeatedly from the best point found. It builds directly on that file.
 - The search ran on a separate server; the chain of intermediate points is not included and the package does not
   rebuild the object. The claim rests on the object file and the checker only.

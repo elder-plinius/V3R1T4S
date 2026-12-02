@@ -11,10 +11,10 @@ sh verify-it-yourself/run_checks.sh
 Expected last line: `PASS`. The checker reads `object/4x45_lfrg.txt` (360 numbers, one per line: the 180 real parts vector by
 vector, then the 180 imaginary parts), normalises each vector, and computes the coherence with `decimal.Decimal`
 at 80 significant digits. It requires the coherence to be at least 1e-8 below both the table value `0.63206547`
-and the best published file `0.6320647294098053`, and above the lower bound. It also checks that a copy with one
+and the best public file `0.6320647294098053`, and above the lower bound. It also checks that a copy with one
 coordinate changed by 0.05 is rejected. Full output: `verify-it-yourself/RECEIPTS.md`.
 
-## Compare with the published files
+## Compare with the public files
 
 Download any file listed in `the-record-we-beat/README.md`, check its sha256, and run
 

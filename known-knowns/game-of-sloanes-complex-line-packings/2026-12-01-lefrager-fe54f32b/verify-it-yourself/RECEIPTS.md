@@ -11,7 +11,7 @@ max | ||phi_j|| - 1 | in file: 2.556e-16
 mu (from the decimal strings, 30 digits shown): 0.632059945386204099586234201422
 worst pair (0-based): (5, 38) ; pairs within 1e-8 of mu: 256
 table value: 0.63206547 ; table - mu = 5.524614e-6 ; required >= 1e-8
-best published file: 0.6320647294098053 ; best - mu = 4.784024e-6 ; required >= 1e-8
+best public file: 0.6320647294098053 ; best - mu = 4.784024e-6 ; required >= 1e-8
 PASS
 tampered copy rejected
 PASS

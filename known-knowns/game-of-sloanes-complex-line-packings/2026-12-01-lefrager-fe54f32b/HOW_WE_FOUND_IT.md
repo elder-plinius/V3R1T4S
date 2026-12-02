@@ -2,7 +2,7 @@
 
 *Contributor text, unverified.*
 
-1. **Starting point.** `4x45_owhs.txt`, by owhs (pull request #18 of gnikylime/GameofSloanes, open), the best published packing we found for (4, 45),
+1. **Starting point.** `4x45_owhs.txt`, by owhs (pull request #18 of gnikylime/GameofSloanes, open), a public file for (4, 45) from pull request #18 of gnikylime/GameofSloanes, open,
    coherence `0.6320647294098`. Source: <https://raw.githubusercontent.com/owhs/GameofSloanes/b0f64bccff9751542f9cb0803131542e37cb75e5/SubmittedPackings/4x45_owhs.txt> (sha256 `ce5e70363907a08ce55d6d1ef4416672729afc287e6845bc876ad4cacdaeb2b2`). Credit for the basin
    this search started from goes to owhs.
 2. **Method.** Small Gaussian perturbations (amplitudes around 0.03 to 0.1) of the current best point, each polished
