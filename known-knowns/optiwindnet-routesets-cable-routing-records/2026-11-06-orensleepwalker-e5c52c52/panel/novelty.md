@@ -1,6 +1,6 @@
 # Novelty skeptic: OptiWindNet RouteSets r26.10-v4, Cazzaro-2022G-210.solid.1_OSS, capacity 6, radial
 
-context: subagent (Claude Code Agent tool, fresh context, saw only claim/ and the public web)
+context: fresh review started for this claim only; it saw only claim/ and the public web
 
 Claim under review: claim/CLAIM.md. A radial route set (claim/object/) with length 396403.7269 m, against the stored radial best 401553.2842 m (id 25098) and the stored branched best 399738.0433 m (id 25278).
 
@@ -74,7 +74,7 @@ Each page was fetched once.
 - **The paper's own instance is a different problem:** 3 substations (R=3), capacity 7, balanced constraints, and it is the original site rather than the `.solid` single-substation variant. Its numbers are not comparable to `.solid.1_OSS` at capacity 6.
 
 **OptiWindNet docs v0.3.2**
-- https://optiwindnet.readthedocs.io/v0.3.2/ (WebFetch): navigation, with no agent instructions.
+- https://optiwindnet.readthedocs.io/v0.3.2/ (WebFetch): navigation pages only.
 - https://optiwindnet.readthedocs.io/v0.3.2/notebooks/p06_cazzaro_2022_g140_g210.html (WebFetch): reproduces Cazzaro G-210 at **κ = 7, balanced, radial MILP, feeders='min'** (Gurobi, 95 s). It reports objective 294123.1, bound 280249.41 and relgap 4.72%, and 2.40% shorter than the paper's route set. This is a different capacity, a different number of substations (3) and a different constraint set. **It is not comparable and is not a capacity-6 single-substation value.**
 - https://optiwindnet.readthedocs.io/v0.3.2/notebooks/hi12_locations.html (WebFetch): table row `Cazzaro-2022G-210 | cazzaro_2022G210 | 3 | 210`, that is R=3 and T=210, which confirms the base site has 3 substations.
 - https://optiwindnet.readthedocs.io/v0.3.2/dataset.html (WebFetch):
@@ -139,13 +139,13 @@ Findings:
 
 Provenance remark (not my lens): the claim says "seed 1 reproduces [id 25098] exactly", but the stored method options for 25098 record `seed: 20241113`. This may be a seed mapping in the wrapper. It does not affect novelty, since the object is compared by length.
 
-## 6. Access log and injection
+## 6. Access log
 
 - Blocked, each tried once and not retried:
   - Wiley full text (403)
   - Orbit PDF (403)
   - GitHub code search (401, authentication required)
-- No page instructed agents. `injection_suspected: none`. The Orbit footer contains a rights notice reserving text and data mining; that is not an instruction to agents.
+- The Orbit footer contains a rights notice reserving text and data mining.
 - No outward actions were taken, and claim/ was not modified.
 
 ## Verdict
