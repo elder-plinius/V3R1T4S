@@ -2,7 +2,7 @@
 
 context: claude-code Agent subagent
 
-## Definition used (quoted from the success criterion in `CLAIM.md`)
+## Definition used (quoted from the success criterion in the target's success criterion in the V3R1T4S bank (`game-of-sloanes-complex-line-packings`))
 
 > coherence mu = max_{j<k} |<phi_j,phi_k>|, computed in mpmath at 40 digits after normalising each vector,
 > is STRICTLY LOWER (direction: min) than the listed 'Best Coherence' by at least 1e-8 [...] the row is not

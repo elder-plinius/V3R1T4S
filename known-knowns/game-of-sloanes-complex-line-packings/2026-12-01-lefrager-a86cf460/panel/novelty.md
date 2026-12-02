@@ -24,7 +24,7 @@ The digits below are those of each file's decimal strings, not extra precision o
 | `5x34_owhs.txt` (owhs, gnikylime/GameofSloanes PR #18, sha256 `2442069e...cd91`) | 0.4969730491572736209770215 | 249 |
 | `5x34_jrr.txt` (table, sha256 `11e29cbe...4d68`) | 0.4972121723059345480241713 | 249 |
 
-Claim is below the table by 2.60e-4 and below the best published file (owhs) by 2.05e-5, both far above the 1e-8
+Claim is below the table by 2.60e-4 and below the best public file it compared, from an open pull request (owhs, gnikylime/GameofSloanes #18), by 2.05e-5, both far above the 1e-8
 resolution; it is above the lower bound.
 
 ## 3. Search for prior art

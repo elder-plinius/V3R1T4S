@@ -11,7 +11,7 @@ max | ||phi_j|| - 1 | in file: 2.570e-16
 mu (from the decimal strings, 30 digits shown): 0.496952538630254973637829401383
 worst pair (0-based): (2, 23) ; pairs within 1e-8 of mu: 249
 table value: 0.49721217 ; table - mu = 2.596314e-4 ; required >= 1e-8
-best published file: 0.4969730491572736 ; best - mu = 2.051053e-5 ; required >= 1e-8
+best public file: 0.4969618284249980 ; best - mu = 9.289795e-6 ; required >= 1e-8
 PASS
 tampered copy rejected
 PASS
@@ -22,6 +22,20 @@ PASS
 Each was downloaded fresh from the URL given and checked with
 `python3 verify-it-yourself/check_submission.py --file <downloaded copy> --d 5 --n 34 --table 0.49721217 --lb 0.46732302 --no-digits-check`
 (a PASS or FAIL there only says whether that file beats the table row by 1e-8).
+
+### `5x34_lpcl.txt` (lpcl, loopstudioapp/science, tag v1.0 (2026-11-28))
+
+<https://raw.githubusercontent.com/loopstudioapp/science/a9b986c5/results/004-complex-line-packings/packings/5x34_lpcl.txt>
+
+```text
+file: 5x34_lpcl.txt sha256: f2f5fa0cfea655fb18fc086c7657482750b5966f25228b5a4d8a258a16f0b5b5
+min significant digits per coordinate (as written): 14
+max | ||phi_j|| - 1 | in file: 1.640e-16
+mu (from the decimal strings, 30 digits shown): 0.496961828424998091493493105887
+worst pair (0-based): (13, 16) ; pairs within 1e-8 of mu: 249
+table value: 0.49721217 ; table - mu = 2.503416e-4 ; required >= 1e-8
+PASS
+```
 
 ### `5x34_owhs.txt` (owhs, pull request #18 of gnikylime/GameofSloanes, open)
 

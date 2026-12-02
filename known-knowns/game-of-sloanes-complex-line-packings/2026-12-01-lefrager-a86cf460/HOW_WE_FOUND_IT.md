@@ -2,7 +2,7 @@
 
 *Contributor text, unverified.*
 
-1. **Starting point.** `5x34_owhs.txt`, by owhs (pull request #18 of gnikylime/GameofSloanes, open), the best published packing we found for (5, 34),
+1. **Starting point.** `5x34_owhs.txt`, by owhs (pull request #18 of gnikylime/GameofSloanes, open), a public file for (5, 34) from pull request #18 of gnikylime/GameofSloanes, open,
    coherence `0.4969730491573`. Source: <https://raw.githubusercontent.com/owhs/GameofSloanes/b0f64bccff9751542f9cb0803131542e37cb75e5/SubmittedPackings/5x34_owhs.txt> (sha256 `2442069e5850fc571844744530d6f459d2a69bf8a26fddbf87e50fbd234ccd91`). Credit for the basin
    this search started from goes to owhs.
 2. **Method.** Small Gaussian perturbations (amplitudes around 0.03 to 0.1) of the current best point, each polished

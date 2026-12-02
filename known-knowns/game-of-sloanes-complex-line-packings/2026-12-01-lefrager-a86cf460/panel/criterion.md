@@ -9,7 +9,7 @@ win is invoked.
 
 ## Clause by clause
 
-| clause of the criterion (verbatim in `CLAIM.md`) | finding |
+| clause of the criterion (verbatim in the target's success criterion in the V3R1T4S bank (`game-of-sloanes-complex-line-packings`)) | finding |
 |---|---|
 | n unit vectors in C^d, 3 <= d <= 7 | d = 5, n = 34; the file holds exactly 340 = 2*5*34 numbers; each vector is normalised before computing (max deviation of the raw norms from 1 is 2.6e-16). |
 | a (d,n) row of the live leaderboard | Row (5, 34) exists: README line 261 of gnikylime/GameofSloanes, Best Coherence `0.49721217`, lower bound `0.46732302`, creator jrr. |

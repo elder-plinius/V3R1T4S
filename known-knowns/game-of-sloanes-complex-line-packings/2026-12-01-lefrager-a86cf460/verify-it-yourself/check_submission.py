@@ -78,7 +78,7 @@ if not T - mu >= Decimal("1e-8"):
     ok = False
 if a.best is not None:
     B = Decimal(a.best)
-    print("best published file:", a.best, "; best - mu =", f"{B - mu:.6e}", "; required >= 1e-8")
+    print("best public file:", a.best, "; best - mu =", f"{B - mu:.6e}", "; required >= 1e-8")
     if not B - mu >= Decimal("1e-8"):
         ok = False
 if mu < LB:
