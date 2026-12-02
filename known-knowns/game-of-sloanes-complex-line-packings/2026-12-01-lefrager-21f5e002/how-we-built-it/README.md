@@ -1,7 +1,6 @@
 # How we built it
 
-The two local optimisers used at every step of the search (the same programs as in the earlier (4, 44) package of
-this repository, `known-knowns/game-of-sloanes-complex-line-packings/2026-11-30-lefrager-01ebde4c/`):
+The two local optimisers used at every step of the search:
 
 - `gos_polish.cpp`: log-sum-exp smoothing of the coherence, then an augmented-Lagrangian minimax (mode `fine`,
   used for starts already close to a good basin; mode `full` adds coarser smoothing stages first).

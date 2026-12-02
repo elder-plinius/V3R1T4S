@@ -19,7 +19,9 @@ file it found and with a local polish of the named starting file.
   polish chain can end above it, as reviewers noted.
 - `README.md` and `the-record-we-beat/`: the `lpcl` files of loopstudioapp/science (tag v1.0, 2026-11-28), found by
   a NOVELTY reviewer, were added to the comparison (and, for (5, 38), `5x38_lpcl.txt` is now
-  the best published file and the checker's `--best` value). Nothing else changed.
+  the best published file and the checker's `--best` value).
+- `how-we-built-it/README.md` no longer cites the (4, 44) package folder, which is not on main (maintainer's remark on
+  sibling pull requests). Nothing else changed.
 
 ## Gate decision
 The claim passes the reproduction, novelty and criterion checks. The package claims no optimality.
