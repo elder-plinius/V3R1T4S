@@ -38,8 +38,13 @@ RUN_IT_YOURSELF.md has the full expected output.
 | Perminov docs/ranks.md (min over ZT / Z / Q) | 14x14x15 | ZT 1798, Z 1798, Q 1790; minimum 1790 | https://raw.githubusercontent.com/dronperminov/FastMatrixMultiplication/master/docs/ranks.md | 2026-10-25T07:05:02Z by the run; 10:09:21Z and 10:13:20Z by the panel (same sha256) |
 | MerlijnW70/fmm-schemes | 14x14x15 (any orientation) | none (no scheme for this format) | https://github.com/MerlijnW70/fmm-schemes | tree 2026-10-25T07:03:41Z and SHA256SUMS 07:05:03Z by the run; tree 10:09:21Z and 10:13:50Z, page 10:13:20Z by the panel |
 
-The minimum over the four named sources is 1789 (fmm_sota.json; the Lille index at https://fmm.univ-lille.fr/ also
-lists 1789, a plain composition <14x14x1:196> + <14x14x14:1593>); 1709 is 80 below it. No source blocked a request.
+At filing (2026-10-25) the minimum over the four named sources was 1789 (fmm_sota.json; the Lille index at
+https://fmm.univ-lille.fr/ also listed 1789, a plain composition <14x14x1:196> + <14x14x14:1593>); 1709 was 80 below
+it. No source blocked a request.
+
+Note added 2026-12-03 (later upstream publication): the same rank 1709 for <14,14,15> over Q was also published upstream by Haotian He (GitHub heht24-cyber) in https://github.com/heht24-cyber/fmm-oblique-records (file schemes_classic_le16/14x14x15_m1709_Q.json.gz, initial release commit f7f272850e, 2026-11-24), after this package was filed on 2026-10-25; the maintainer describes that publication as independent. Since then the value is listed in the Lille digest fmm_sota.json from commit 6d68730 (2026-11-24) and in Perminov's docs/ranks.md Q column from commit 861f4223 (2026-11-30). The table above and the What sentence describe the sources as they were at filing.
+
+Note added 2026-12-03 (Lille per-format row, not verified by the maintainer): the 1798 in the Lille per-format row is our own reading of https://fmm.univ-lille.fr/14x14x15.html on 2026-10-25 (07:03:39Z, re-read 11:18:27Z, same sha256 63ce18bf...). The maintainer reported on 2026-12-03 that this page timed out for them that day, so the reading is not verified by the maintainer.
 
 Values already public in this repository (not table values; the claim is below both):
 | source | cell | value | URL | fetched (UTC) |
@@ -63,8 +68,9 @@ none names this format. 1709 is 80 below the bar of 1789 and 7 below this reposi
 - Not a ring upgrade: the coefficients are rationals (denominators up to 1560); nothing is claimed over Z or GF(2).
 - Not a new search method: the scheme is built from LITA's public 15x15x15 rank-1977 scheme by two exact one-slice
   cuts, each followed by exact 2-reductions (linear dependencies among terms). It is not a composition, padding or
-  block split of known schemes, and 1709 equals no value listed in the Lille construction column or anywhere else we
-  looked.
+  block split of known schemes, and at filing (2026-10-25) 1709 equalled no value listed in the Lille construction
+  column or anywhere else we looked; for the later upstream publication of the same rank see the note dated 2026-12-03
+  under Compared to.
 - Against this repository's own record: the merged <14,14,15> entry is 1716, so 1709 is an improvement of 7 on it (and
   6 below the closed pull request #6, 1715). Whether the repository counts a further improvement of a cell it already
   lists is the maintainers' call; the panel noted the precedent of pull request #197 (1762 against a merged 1763), and the contributed ranks in #166
@@ -93,10 +99,11 @@ differently here:
   the three sha256 values with the files the panel checked and stops with FAIL on any other file (the gated version
   only printed them).
 - `claim/CLAIM.md` and `claim/REPRODUCE.md` are in how-we-built-it/. CLAIM.md has one edit (the Lille URL template
-  written {n}x{m}x{p} instead of with angle brackets, for the package checker); REPRODUCE.md is the original, and its
+  written {n}x{m}x{p} instead of with angle brackets, for the package checker) and, since 2026-12-03, one dated note
+  added at the maintainer's request; REPRODUCE.md is the original, and its
   paths refer to the claim folder. So their sha256 values in panel/claim.sha256 match REPRODUCE.md only.
-  `claim/TABLE_RECORD.md` is the-record-we-beat/TABLE_RECORD.md with one edit (a run id removed), so its hash no
-  longer matches.
+  `claim/TABLE_RECORD.md` is the-record-we-beat/TABLE_RECORD.md with one edit (a run id removed) and, since 2026-12-03, past-tense
+  wording and one dated note added at the maintainer's request, so its hash no longer matches.
 - `claim/rebuild/` is how-we-built-it/code/ (scripts byte-identical; the five files sha256-listed in claim.sha256 can
   be compared). The LITA parent file 15x15x15_r1977.npz is third-party data and is not shipped: fetch it as
   how-we-built-it/COMMANDS.md says and compare its sha256 (94515288f3079546e2c9f552bd246742ac45b2bc62b5aa908a9f491c44102a33).

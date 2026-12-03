@@ -15,7 +15,10 @@ before connecting, and no request was sent; each URL was then sent once, correct
 | 2026-10-25T07:05:03Z | 200 | https://raw.githubusercontent.com/MerlijnW70/fmm-schemes/main/SHA256SUMS (fetched immediately before claiming) | de848328881cf69cbe2a8d8309e04d94826cf1431b5b39e81db63f95af58a3fd (same as 03:46:46Z and 05:57:35Z) | 32 lines; no 14x14x15 (or 14x15x14, 15x14x14) file |
 | 2026-10-25T07:03:41Z | 200 | https://api.github.com/repos/MerlijnW70/fmm-schemes/git/trees/main?recursive=1 (full repository tree, not truncated) | e6866337cf18c6f4bb9d2b950240341d901260e28b560a301853202c03b1a5fc | 39 paths; none for 14x14x15 or a permutation of it |
 
-The minimum over the four sources the criterion names is 1789 (fmm_sota.json); the claimed rank 1709 is 80 below it.
+At filing (2026-10-25) the minimum over the four sources the criterion names was 1789 (fmm_sota.json); the claimed
+rank 1709 was 80 below it.
+
+Note added 2026-12-03: the same rank 1709 for <14,14,15> over Q was also published upstream by Haotian He (GitHub heht24-cyber) in https://github.com/heht24-cyber/fmm-oblique-records (file schemes_classic_le16/14x14x15_m1709_Q.json.gz, initial release commit f7f272850e, 2026-11-24), after this package was filed on 2026-10-25; the maintainer describes that publication as independent. Since then the value is listed in the Lille digest fmm_sota.json from commit 6d68730 (2026-11-24) and in Perminov's docs/ranks.md Q column from commit 861f4223 (2026-11-30).
 
 Values already public in this repository (the claim is below every one):
 - known-knowns/faster-matrix-multiplication (merged; README and INDEX.csv in the pinned repository copy, commit
