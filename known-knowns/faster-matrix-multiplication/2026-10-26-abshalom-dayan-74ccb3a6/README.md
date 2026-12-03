@@ -33,7 +33,7 @@ byte-identical (how-we-built-it/COMMANDS.md).
 body of this contributor's open pull request #752 (the <14,14,15> rank-1709 claim), as the unclaimed intermediate of
 its rebuild chain; that pull request ships the code that regenerates it, but not the scheme files. Under the policy for
 this family (kit/POLICY.md, fast matrix multiplication, rules 2 and 3) we ask that the credit date be that filing,
-2026-10-25T11:18:58Z. Apart from #752's own mention of this scheme, nothing at or below 1836 for this format was public then or is now.
+2026-10-25T11:18:58Z. Apart from #752's own mention of this scheme, nothing at or below 1836 for this format was public then or in the sources read when this package was filed (2026-10-26/27); for the later upstream publication of the same rank see the note dated 2026-12-03 under Compared to.
 panel/novelty.md takes #752 as setting the credit date, not as making the claim non-novel, and records the stricter
 reading (that #752's mention itself makes the value "already public") as a caveat.
 
@@ -61,6 +61,10 @@ RUN_IT_YOURSELF.md has the full expected output.
 The minimum over the four named sources is 1848 (fmm_sota.json and Perminov's Q column; the Lille index at
 https://fmm.univ-lille.fr/ also lists 1848, the per-format page 1890); 1836 is 12 below it. No source blocked a request.
 
+Note added 2026-12-03 (later upstream publication): the same rank 1836 for <14,15,15> over Q was also published upstream by Haotian He (GitHub heht24-cyber) in https://github.com/heht24-cyber/fmm-oblique-records, file schemes_classic_le16/14x15x15_m1836_Q.json.gz, released 2026-11-24 (commit f7f272850e). It entered the Lille digest fmm_sota.json that day (commit 6d68730033) and Perminov's docs/ranks.md Q column on 2026-11-30 (commit 861f4223d3). The maintainer reports that it is a different, not byte-identical file from the scheme in object/. The table and sentences above describe the sources as read on 2026-10-26.
+
+Note added 2026-12-03 (Lille per-format row, not verified by the maintainer): the 1890 in the Lille per-format row is our own reading of https://fmm.univ-lille.fr/14x15x15.html, last at 2026-10-26T22:30:40Z. The maintainer reported that they could not read that page on 2026-12-03, so 1890 is not verified by the maintainer.
+
 Values already public in this repository (not table values; the claim is below them):
 | source | cell | value | URL |
 |---|---|---|---|
@@ -78,7 +82,7 @@ criterion asks for all four sources to be re-fetched immediately before claiming
   are impossible.
 - Not a ring upgrade: the coefficients are rationals (least common denominator 5440); nothing is claimed over Z or GF(2).
 - Not a new search method: the scheme is LITA's public 15x15x15 scheme cut once and reduced by exact absorption. It is
-  not a composition, padding or block split of known schemes, and 1836 equals no value listed anywhere we looked.
+  not a composition, padding or block split of known schemes, and 1836 equalled no value listed in the sources read on 2026-10-26 (apart from #752's mention of this scheme, above).
 - Against this repository's own record: the merged <14,15,15> entry is 1842, so 1836 improves it by 6. A precedent for a
   further improvement of a cell the repository already lists: pull request #197, 1762 against a merged 1763.
 
