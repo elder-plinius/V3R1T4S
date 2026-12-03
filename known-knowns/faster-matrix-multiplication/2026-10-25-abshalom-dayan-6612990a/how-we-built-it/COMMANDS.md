@@ -70,7 +70,7 @@ summary: 6009 -[slice 1 kills 298]-> 5711 -[2-reduction]-> 5710 -[slice 2 kills 
 closed forms: step 1 removes (N^2+3N)/2 = 299 (measured 299); step 2 removes (N^2+2N-1)/2 = 287 (measured 287)
 ```
 
-In words: 6009 (LITA <23,23,23>) - 298 (slice 1: 264 + 34) = 5711, - 1 (2-reduction) = 5710 (<22,23,23>). For comparison, plain coordinate projections (deleting one index, no reductions) give 5963 from LITA 23^3 (delete row 11: 46 terms vanish); all are above 6009 (the Lille value).
+In words: 6009 (LITA <23,23,23>) - 298 (slice 1: 264 + 34) = 5711, - 1 (2-reduction) = 5710 (<22,23,23>). For comparison, plain coordinate projections (deleting one index, no reductions) give 5963 from LITA 23^3 (delete row 11: 46 terms vanish); all are above 5710 (this scheme); the best of them, 5963, is below the Lille value 6009.
 
 ## Closed forms (observed, not proved here)
 

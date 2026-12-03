@@ -23,6 +23,9 @@ No hedging panelist, no mismatch, value strictly below the live table (5710 < 60
 Disclosures to carry into the pull request description (the gated claim/ is not edited):
 - Earlier p1 claims using this slice method (#41 to #51) were closed unmerged on 2026-10-14 with no comment on
   record; no p1 claim of this method has been merged yet.
+  Dated line added 2026-12-03 at the maintainer's request (after the gate; nothing else in this file changed): since
+  the gate, the <18,19,19> rank 3424 claim (PR #708) was merged on 2026-11-05 and this batch's <26,27,27> rank 8828
+  claim (PR #747) on 2026-11-09.
 - The README's sibling-deletion figures count only deleting a column of A and a row of B; counting every single
   coordinate deletion (criterion.md) gives slightly lower numbers, still above this cell's rank where relevant.
 - The scheme is a non-coordinate slice of LITA's published square scheme followed by exact 2-reductions; LITA must be
