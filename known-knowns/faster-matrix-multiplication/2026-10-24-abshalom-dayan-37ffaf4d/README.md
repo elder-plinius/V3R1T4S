@@ -37,6 +37,8 @@ real run.
 | matmulcatalog docs/catalog.json | [18, 18, 19] | 3355 (also 3356, 3524) | https://raw.githubusercontent.com/solven-eu/matmulcatalog/master/docs/catalog.json | 2026-10-24T19:06:00Z (unchanged at 19:28:15Z) |
 | Perminov FastMatrixMultiplication; MerlijnW70/fmm-schemes | - | no entry (formats up to 16) | https://github.com/dronperminov/FastMatrixMultiplication, https://github.com/MerlijnW70/fmm-schemes | 2026-10-24T19:06:01Z to 19:06:04Z |
 
+Note added 2026-12-03 (Lille readings, not verified by the maintainer): the two Lille rows above are our own readings. We read the Lille per-format page https://fmm.univ-lille.fr/18x18x19.html on 2026-10-24T19:05:59Z (sha256 of the body 0bae85379d91e8a22a54e37fc984a936bc6885947f00ccd481ee5e97e42beab3) and it then showed 3524 (Kronecker product ⟨18×9×19:1762⟩ ⊗ ⟨1×2×1:2⟩). We read the Lille catalogue index https://fmm.univ-lille.fr/ at the same time (sha256 57e936b6aa0efe3a2e4020e14a84f5533983f66d5befd16fbb08bd448bd906a9) and it then showed 3355 for row 18x18x19, construction ⟨18×18×1:324⟩ + ⟨18×18×18:3031⟩. The maintainer reported on 2026-12-03 that the per-format page and the index both timed out for them that day, so neither reading is verified by the maintainer. The maintainer did confirm that the Lille digest fmm_sota.json lists 3355 for this format on 2026-12-03.
+
 Lowest value listed for <18,18,19> in any axis order by any table, catalogue, paper or other party's filing: 3355 (the Lille pages for 18x19x18 and 19x18x18 return 404;
 the catalogue lists sorted formats only). Snapshots with sha256, headers and the full request log:
 the-record-we-beat/RECORD.md and the-record-we-beat/FETCH_LOG.txt. INDEX.csv's table_fetched_utc (2026-10-24T19:34:29Z) is

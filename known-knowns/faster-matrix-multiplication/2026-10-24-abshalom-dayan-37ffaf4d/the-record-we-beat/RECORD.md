@@ -20,6 +20,8 @@ fmm_digest repository head when checked: commit 42d2933cf0, 2026-10-20T08:11:11Z
 The per-format page (3524, June) is older than the index and the digest (3355, October); the catalogue front page
 says its underlying data are being reconstructed. The bar from these sources is 3355.
 
+Note added 2026-12-03: the Lille index reading (3355, construction ⟨18×18×1:324⟩ + ⟨18×18×18:3031⟩) and the Lille per-format page reading (3524, Kronecker product) in the table above are our readings of 2026-10-24T19:05:59Z. The maintainer reported on 2026-12-03 that both pages timed out for them that day, so these two readings are not verified by the maintainer; the maintainer confirmed 3355 in fmm_sota.json on 2026-12-03.
+
 Re-fetched once more at 2026-10-24T19:24:24Z (fmm_sota.json) and 19:24:25Z (index, 18x18x19.html): HTTP 200,
 sha256 unchanged (2a653515..., 57e936b6..., 0bae8537...). Newest pull request at 19:24:25Z: #708; none newer.
 
