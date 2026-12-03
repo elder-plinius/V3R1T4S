@@ -1,0 +1,2 @@
+gates 40 mismatches 0 inputs_checked 8192
+PASS
