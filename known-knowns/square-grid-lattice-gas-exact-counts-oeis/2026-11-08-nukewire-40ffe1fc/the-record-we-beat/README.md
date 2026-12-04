@@ -3,7 +3,7 @@
 | source | URL | fetched (UTC) | HTTP | sha256 |
 |---|---|---|---|---|
 | OEIS A210662 b-file | https://oeis.org/A210662/b210662.txt | 2026-11-08T19:49Z, 20:12Z, 20:40Z, 21:10Z (byte-identical) | 200 | 05d85498be37eb57e7c52bb4119f70296891026c270432c8502ccf79dd9ddf7d |
-| OEIS A210662 entry page | https://oeis.org/A210662 | 2026-11-08T21:15Z | 200 | (page HTML; the load-bearing FORMULA line extracted to a210662_formula_line.txt) |
+| OEIS A210662 entry page | https://oeis.org/A210662 | 2026-11-08T21:15Z; 2026-12-04T18:05Z | 200 | (page HTML; the load-bearing FORMULA line is in a210662_formula_line.txt, copied verbatim from the 2026-12-04 fetch - the entry's revision 69 is dated Apr 22 2026, earlier than both fetches, so the line is the same; the extraction of 2026-11-08 had left that file empty) |
 
 Live state at every fetch: 378 terms = triangular rows 1..27, last term
 T(27,27); rows 28 and 29 absent. The FORMULA line maps columns 1-11 and the
