@@ -1,6 +1,8 @@
 # NOVELTY
 context: subagent
 
+> Path note (added 2026-12-04): the `claim/...` paths quoted in this report are the original run paths from the panel session and are not shipped paths. In this package, `claim/object/program.bf` is `object/program.bf` and `claim/object/metadata.json` is `object/metadata.json`; `claim/table_evidence_brainfuck_constants.html` is not included (the live table is https://esolangs.org/wiki/Brainfuck_constants).
+
 ## 1. Primary table verification (on-file live snapshot audit)
 
 Per the offline-sandbox panel protocol, `https://esolangs.org/wiki/Brainfuck_constants` was not re-fetched over the network from this sandbox. Instead, the verified on-file live snapshot `claim/table_evidence_brainfuck_constants.html` (recorded in `claim/scout_table.md` as fetched `2026-11-29T11:54:08Z`, HTTP 200, single plain `curl -sS -L`, no retry) and `claim/object/program.bf` were independently audited for byte size, SHA-256 digest, revision metadata, and cross-checked against the prior merged snapshot in `repo/known-knowns/brainfuck-constants-shorter/2026-11-03-feelvm-aaad18d3/`.

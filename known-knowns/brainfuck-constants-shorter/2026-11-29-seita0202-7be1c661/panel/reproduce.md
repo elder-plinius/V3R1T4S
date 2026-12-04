@@ -4,6 +4,8 @@ context: subagent
 role: REPRODUCE skeptic (isolated session)
 scope: `claim/` directory only (no network access)
 
+> Path note (added 2026-12-04): the `claim/...` paths quoted in this report are the original run paths from the panel session and are not shipped paths. In this package, `claim/object/program.bf` is `object/program.bf` and `claim/object/metadata.json` is `object/metadata.json`; `claim/table_evidence_brainfuck_constants.html` is not included (the live table is https://esolangs.org/wiki/Brainfuck_constants).
+
 ## 1. Quoted Definitions (Before Reading `claim/REPRODUCE.md` or `claim/scout_table.md`)
 
 ### Verbatim success criterion (from `claim/CLAIM.md`)

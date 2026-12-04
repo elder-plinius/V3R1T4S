@@ -2,9 +2,9 @@
 
 ## What
 
-For the single constant n = 100 only, the 17-instruction Brainfuck program in claim/object/program.bf (`+[>+++++<-[-<]>]>`) halts in 442 steps using 5 cells (indices 0 through 4, never moving left of cell 0) under strict unsigned 8-bit non-wrapping semantics (all intermediate and final cell values in 0..100) with the pointer on cell 4 holding 100 and all other cells zero, literally meeting the full brainfuck-constants-shorter success criterion (with no enumerated partial win applicable or claimed) by strictly beating every non-wrapping entry listed for n = 100 (smallest 23 instructions at 5 cells, non-soft) in the on-file live snapshot claim/table_evidence_brainfuck_constants.html fetched 2026-11-29T11:54:08Z (sha256 d78c05da7dbb20b80f70cceea943fdd429372ae6abfbb3fe810cc29471db0dd4), with no claim of optimality, no claim for any other constant, and no claim for the wrapping category.
+For the single constant n = 100 only, the 17-instruction Brainfuck program in object/program.bf (`+[>+++++<-[-<]>]>`) halts in 442 steps using 5 cells (indices 0 through 4, never moving left of cell 0) under strict unsigned 8-bit non-wrapping semantics (all intermediate and final cell values in 0..100) with the pointer on cell 4 holding 100 and all other cells zero, literally meeting the full brainfuck-constants-shorter success criterion (with no enumerated partial win applicable or claimed) by strictly beating every non-wrapping entry listed for n = 100 (smallest 23 instructions at 5 cells, non-soft) in the live table at https://esolangs.org/wiki/Brainfuck_constants (fetched 2026-12-04T01:08:14Z, page sha256 d78c05da7dbb20b80f70cceea943fdd429372ae6abfbb3fe810cc29471db0dd4), with no claim of optimality, no claim for any other constant, and no claim for the wrapping category.
 
-(The sentence above is the claim panel's confirmed scope, quoted word for word from `panel/gate.md`. Honesty gate status: `CONFIRMED_SOLUTION`.)
+(The sentence above states the claim panel's confirmed scope, as recorded in `panel/gate.md`. Honesty gate status: `CONFIRMED_SOLUTION`.)
 
 ## Check it yourself
 
@@ -19,7 +19,7 @@ Expected last line: `PASS`. Rough time: under a second on a laptop. The script v
 ## Compared to
 
 - Table: [esolangs.org/wiki/Brainfuck_constants](https://esolangs.org/wiki/Brainfuck_constants) (esolangs wiki, CC0), section `100`.
-- Fetched `2026-11-29T11:54:08Z`, HTTP 200, 136,940 bytes, page sha256 `d78c05da7dbb20b80f70cceea943fdd429372ae6abfbb3fe810cc29471db0dd4` (page last edited 25 June 2025, `oldid=160357`; byte-identical to the `2026-11-03T19:45:41Z` fetch recorded in `known-knowns/brainfuck-constants-shorter/2026-11-03-feelvm-aaad18d3/`).
+- Fetched `2026-12-04T01:08:14Z`, HTTP 200, 136,940 bytes, page sha256 `d78c05da7dbb20b80f70cceea943fdd429372ae6abfbb3fe810cc29471db0dd4` (page last edited 25 June 2025, `oldid=160357`; byte-identical to the fetches of `2026-11-29T11:54:08Z` and `2026-11-03T19:45:41Z`, the latter recorded in `known-knowns/brainfuck-constants-shorter/2026-11-03-feelvm-aaad18d3/`).
 - Listed non-wrapping entries for `100`: `(26, 2)`, `(25, 4)`, `(23, 5)` (all non-soft; no `(soft)` entries exist for `100`). Smallest listed non-wrapping count: **23** (at 5 cells, non-soft). The object's **17** instructions (at 5 cells, strict non-wrapping) is strictly below every listed non-wrapping count.
 - Object: `+[>+++++<-[-<]>]>` (17 bytes, sha256 `7be1c6610df40f33cda5a0f650b3ca77e68d53e2f68c7ad87d8aa91fff74a71e`).
 
