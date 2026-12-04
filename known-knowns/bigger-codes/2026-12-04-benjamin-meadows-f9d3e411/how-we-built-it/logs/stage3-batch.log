@@ -1,0 +1,13 @@
+START 21_7 target 6163 pid 1190 time 0.0
+START 22_7 target 8348 pid 1191 time 0.0
+START 21_9 target 17191 pid 1192 time 0.0
+END 22_7 rc 0 HIT copied 8348 elapsed 3.3 total 3.3
+START 19_8 target 4709 pid 1209 time 3.3
+END 21_7 rc 0 HIT copied 6163 elapsed 152.8 total 152.8
+START 19_9 target 6727 pid 1272 time 152.9
+END 21_9 rc 1 nohit elapsed 423.3 total 423.4
+START 20_9 target 10049 pid 1421 time 423.4
+END 19_8 rc 1 nohit elapsed 421.1 total 424.4
+END 19_9 rc 1 nohit elapsed 421.0 total 573.9
+END 20_9 rc 1 nohit elapsed 421.6 total 845.0
+BATCHDONE [('22_7', 0, 'HIT copied 8348'), ('21_7', 0, 'HIT copied 6163'), ('21_9', 1, 'nohit'), ('19_8', 1, 'nohit'), ('19_9', 1, 'nohit'), ('20_9', 1, 'nohit')]

@@ -1,0 +1,10 @@
+fetched https://aeb.win.tue.nl/codes/partitions/part10.3/a.pk (sha256 matches)
+fetched https://aeb.win.tue.nl/codes/partitions/part10.5/a.pk (sha256 matches)
+fetched https://aeb.win.tue.nl/codes/partitions/part12.4/by.pk (sha256 matches)
+fetched https://aeb.win.tue.nl/codes/partitions/part12.6/e.pk (sha256 matches)
+stage 1 output sha256 02b8acf9106bce1929e11bed3f0884fe5d359dc4cc833b4cea81437ba44891a0
+stage 2 last improvement: newbest 8347 thread 0 iter 5773
+stage 2 output sha256 bd8e4cccd358ddbc3892f8f407aa5531d5d80c399a059801d208140d659bc3c0
+stage 3: SUCCESS tid 0 iter 9402 size 8348
+output equals the object file byte for byte (sha256 f9d3e41194c5bbce69935f8ddc41df0716d336e2d89335a2e8e9cf379db92024)
+PASS
