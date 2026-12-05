@@ -7,7 +7,7 @@ http_status: 200
 page_sha256: 78a1f96a58a69dd70d64216fb609a7d70c1cb00dc0fa21e92de2eaacc712e6dd
 
 ## Published Incumbent Status
-- Primary Reference: Bouquet, Chikhi, Charles, Zhou, Wang, "On Lionel Levine's Hat Puzzle", arXiv:2508.01737v2 [math.PR] (19 Apr 2026).
+- Primary Reference: Clément Bouquet, Salah Chikhi, Timothé Charles, Yanghao Zhou, and Eric Wang, "An analytical framework for the Levine hats problem: new strategies, bounds and generalizations", arXiv:2508.01737v2 [math.PR] (19 Apr 2026).
 - Status Source: arXiv:2508.01737v2 retrieved 2026-10-29T08:07:00Z (HTTP 200).
 - Published Record:
   - Infinite-stack lower bound: V_2 >= 7/20 = 0.35 via the infinite 7/20 strategies of Carter and Reyes and of Tiefenbruck (OEIS A345255 / A345257), alongside the S5 and R_t families in arXiv:2508.01737v2.

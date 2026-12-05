@@ -7,7 +7,7 @@ review_utc: 2026-10-29T16:15:00Z
 ## Novelty & Literature Audit
 
 1. **Live Status & Literature Baseline**:
-   - Status Source: Bouquet, Chikhi, Charles, Zhou, and Wang, "On Lionel Levine's Hat Puzzle", arXiv:2508.01737v2 [math.PR], 19 Apr 2026.
+   - Status Source: Clément Bouquet, Salah Chikhi, Timothé Charles, Yanghao Zhou, and Eric Wang, "An analytical framework for the Levine hats problem: new strategies, bounds and generalizations", arXiv:2508.01737v2 [math.PR], 19 Apr 2026.
    - Status: Open.
    - Published State of Knowledge:
      - The general value $V_2 = \lim_{h \to \infty} V_{2,h}$ satisfies $7/20 \le V_2 \le 81/224 \approx 0.3616071429$: the infinite $7/20$ lower bound comes from the infinite strategies of Carter and Reyes and of Tiefenbruck (OEIS A345255 / A345257) alongside the $S_5$ and $R_t$ families in arXiv:2508.01737v2, and the upper bound $81/224$ is from Buhler et al. (2021).

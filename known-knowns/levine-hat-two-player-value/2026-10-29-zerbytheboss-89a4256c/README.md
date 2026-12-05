@@ -26,6 +26,6 @@ sh verify-it-yourself/run_checks.sh
 
 ## Credits
 - Lionel Levine (puzzle formulation)
-- Joe Buhler, Richard Freiling, Ronald Graham, Colin Kariv, Jim Roche, Mark Tiefenbruck, Neil Van Alten, and Dmytro Yeroshkin, "On Levine's notorious hat puzzle", INTEGERS 21A (2021), arXiv:1407.4711
+- Joe Buhler, Chris Freiling, Ron Graham, Jonathan Kariv, James R. Roche, Mark Tiefenbruck, Clint Van Alten, and Dmytro Yeroshkin, "On Levine's notorious hat puzzle", INTEGERS 21A (2021), arXiv:1407.4711
 - Carter and Reyes, and Mark Tiefenbruck, OEIS A345255 / A345257 (infinite $7/20$ strategies)
-- Thomas Bouquet, Mustapha Chikhi, Augustin Charles, Yicheng Zhou, and Bryan Wang, "On Lionel Levine's Hat Puzzle", arXiv:2508.01737v2 (2026) — reporting the brute-force finite-stack values for $h \le 3$ and the $h=4$ to $6$ lower bounds called likely sharp without proof
+- Clément Bouquet, Salah Chikhi, Timothé Charles, Yanghao Zhou, and Eric Wang, "An analytical framework for the Levine hats problem: new strategies, bounds and generalizations", arXiv:2508.01737v2 (2026) — reporting the brute-force finite-stack values for $h \le 3$ and the $h=4$ to $6$ lower bounds called likely sharp without proof
