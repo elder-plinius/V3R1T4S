@@ -1,0 +1,32 @@
+2d1
+< #include <omp.h>
+15,16c14,15
+<  if(argc<7){cerr<<"usage: ils_d4 n w input outprefix seconds [perturb]\n";return 2;}
+<  int n=atoi(argv[1]),w=atoi(argv[2]);string input=argv[3],prefix=argv[4];double timelimit=atof(argv[5]);int pertbase=argc>6?atoi(argv[6]):12;
+---
+>  if(argc<8){cerr<<"usage: ils_d4_replay n w input outprefix iterations start_time [perturb]\n";return 2;}
+>  int n=atoi(argv[1]),w=atoi(argv[2]);string input=argv[3],prefix=argv[4];uint64_t maxiter=strtoull(argv[5],nullptr,10);long long time0=atoll(argv[6]);int pertbase=argc>7?atoi(argv[7]):12;
+22d20
+<  int nth=omp_get_max_threads();
+24d21
+<  #pragma omp parallel
+26,27c23,24
+<   int tid=omp_get_thread_num();
+<   mt19937 rng(1234567+tid*100003+time(0));
+---
+>   int tid=0;
+>   mt19937 rng(1234567+tid*100003+time0);
+40,41c37,38
+<   uint64_t iter=0;double t0=omp_get_wtime();int stagn=0;
+<   while(omp_get_wtime()-t0<timelimit){
+---
+>   uint64_t iter=0;int stagn=0;
+>   while(iter<maxiter){
+65d61
+<       #pragma omp critical
+69c65
+<           cerr<<"newbest "<<sz<<" thread "<<tid<<" iter "<<iter<<" time "<<(omp_get_wtime()-t0)<<"\n";
+---
+>           cerr<<"newbest "<<sz<<" thread "<<tid<<" iter "<<iter<<"\n";
+77d72
+<   #pragma omp critical
