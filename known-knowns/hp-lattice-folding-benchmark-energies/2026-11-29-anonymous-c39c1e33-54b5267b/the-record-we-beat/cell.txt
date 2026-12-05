@@ -1,0 +1,44 @@
+the-record-we-beat/cell.txt — the cell this claim is compared against.
+NEVER the page itself: this file holds the URLs, fetch metadata and the
+extracted rows, per kit/SUBMIT.md.
+
+## The sequence's published source (bank status_source)
+URL: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2071922/fullTextXML
+(Thachuk, Shmygelska, Hoos, BMC Bioinformatics 2007, 8(Suppl 2):S2, Table 1)
+Fetches: HTTP 200 on 2026-11-29T03:48:55Z (run scout; sha256 52a882759f6799e1f83b44b5325562d24f12077ceddb2a1b7d725d7e18159015, byte-identical to the 2026-11-26/27/28 fetches), HTTP 200 on 2026-11-29T04:19:15Z (the NOVELTY panel skeptic's independent re-fetch, byte-identical) and HTTP 200 on 2026-11-29T04:43:41Z (the honesty-gate re-fetch, 196,773 bytes, byte-identical)
+The extracted row (verbatim, XML <sub> flattening only):
+  S1-10 | 100 | -50 | P3H2P2H4P2H3(PH2)2PH4P8H6P2H6P9HPH2PH11P2H3PH2PHP2HPH3P6H3
+(the -50 is the 2D-SQUARE-lattice best-known value, NOT the bar for this claim;
+the bar is the 2D-TRIANGULAR value below).
+
+## The bar's published source(s) (the record we beat)
+URL: https://ar5iv.labs.arxiv.org/html/1907.04190
+(Bouroubi & Boumedine, "A new hybrid genetic algorithm for protein structure prediction on the 2D
+triangular lattice", arXiv 1907.04190, 2019; Turkish J. Electrical Engineering & Computer Sciences
+29(2) 499-513, 2021, DOI 10.3906/elk-1909-31; the results table is the paper's Table 3)
+Fetches: HTTP 200 on 2026-11-29T03:49:00Z (run scout; sha256 3337c4b1fd4f5b3011da10ea9a615da0711990fb5a1a32996d4eab282bf945f3, byte-identical to the 2026-11-26/27/28 fetches), HTTP 200 on 2026-11-29T04:19:22Z (the NOVELTY panel skeptic's independent re-fetch, byte-identical) and HTTP 200 on 2026-11-29T04:44:06Z (the honesty-gate re-fetch, 620,696 bytes, byte-identical).
+The extracted row (verbatim):
+  10 | 100 | NA | NA | NA | NA | NA | NA | GALSTS -87 | Fig 7(j)
+The paper's own Fig. 9(j) conformation, decoded from the PSTricks source of the fetched page, scores -87
+under the six-neighbour definition (both panel skeptics re-checked it): the bar is a realisable value on
+the lattice of this claim.
+
+Another published table that names this sequence under a "2D triangular lattice" caption — NOT on
+the six-neighbour lattice (recorded so nothing is hidden; see README.md "Not claimed"):
+URL: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6031167/fullTextXML
+(Dubey, Balaji, Kini & Sathish Kumar, "A Novel Framework for Ab Initio Coarse Protein Structure Prediction", Advances in
+Bioinformatics, vol. 2018, Article ID 7607384, DOI 10.1155/2018/7607384; Table 5, captioned
+"Benchmark HP sequences [47] and their respective free energy E* value with the various methods on
+the 2D triangular lattice model.")
+Fetch: HTTP 200 on 2026-11-28T09:17:34Z, 140,807 bytes,
+sha256 9ef2114be3a5de5b1196e6c2ca707c73083bc99a7568ad53449ec2d7b63378a9.
+Its lattice definition (Section 3, verbatim): "C ∈ {F, B, U, D, FU, BU, BD, FD}^(n-1) for two-dimension
+square and triangular lattice, respectively" — eight moves (the square lattice plus all four
+diagonals), a different graph from the six-neighbour triangular lattice of this claim.
+Row B11 (printed length "100b"; as printed it is not the Thachuk S1-10 string): all comparison columns N/A; MA(EP+HC) = -72.
+Literature sweep of 2026-11-29 (run scout and the NOVELTY skeptic): OpenAlex works citing the bar paper (11, 2020-2026), arXiv
+24-month queries, GitHub code search and this repository's 1,233 pull requests — no other 2D-triangular
+value for length 100. Böckenhauer et al. WABI 2008 (Springer, paywalled; the bar paper's "TS" column is NA
+at length 100) could not be read and was not worked around.
+
+bar: -87

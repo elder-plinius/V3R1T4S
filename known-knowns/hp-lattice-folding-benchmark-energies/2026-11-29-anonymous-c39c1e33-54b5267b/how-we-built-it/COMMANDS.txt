@@ -1,0 +1,29 @@
+How the exhibit was found (workspace run 2026-11-29-0341, 2026-11-29):
+
+# engine build (from how-we-built-it/hpfold_tri5.c; sha256 23efd29b49c3fbdda585ad5184625b111276c8da028db8951f21f37890d7d75d):
+gcc -O2 -o hpfold_tri5 hpfold_tri5.c -lm
+./hpfold_tri5 selftest          # 12 lattice symmetries preserve the neighbour set; occupancy round trip
+# gates G1-G6 (attempts/optimizer/output/gate_v5.txt in the run folder): checker controls (three positives, two
+# negatives), two HPASSERT/HPCHECKALL smoke runs (incremental energy == full recount after EVERY accepted move, all
+# bonds unit steps), seeded-energy reproduction, peak memory 7.2 MB, v4-vs-v5 quench profile (8x more basins per hour).
+
+# the scored run (nice 10, PID recorded, checkpoint on every improvement, 18,000 s cap via timeout):
+HOPKICK=30 HPINIT=<our own -94 conformation of 2026-11-28> timeout 18000 ./hpfold_tri5 <seqs/s1_10.txt> 102 18000 v5_s1_10_b
+# -> timeout wrapper PID 193190, engine PID 193195, launched 2026-11-29T03:58:29Z
+# -> log: how-we-built-it/run_log_s1_10.txt (verbatim up to the 04:17Z checkpoint that is the exhibit)
+[  266s] improve energy -95
+[  598s] improve energy -96
+# verification (deterministic, independent of the engine):
+python3 check_from_def.py object/exhibit_s1_10_v5.txt <seqs/s1_10.txt>
+# -> VALID: n=100, lattice=2D-triangular, H-H contacts=96, energy=-96
+
+Engine notes (honest):
+- v5 = the v4 iterated local search of 2026-11-28 plus (1) a quench stall rule counted on ACCEPTED
+  moves (v4's "1,500 consecutive failures" never fired because plateau moves reset it, so every v4
+  quench ran to its 40,000-iteration cap) and (2) short-arm pivot kicks (HOPKICK). Same move set,
+  same hop, same accept/reheat rule; see how-we-built-it/PREREG.md.
+- The exhibit's validity is established by the deterministic checker, not by the search path. The
+  run is stochastic: a different RNG stream may or may not reach the same conformation.
+
+Engine source note: how-we-built-it/hpfold_tri5.c differs from the engine that produced the object (sha256 23efd29b49c3fbdda585ad5184625b111276c8da028db8951f21f37890d7d75d, kept in the contributors' workspace) in exactly one string on one line: the path of the file dumped when the built-in assertion fails, which was an absolute path in the system temporary directory and is now "./hpfold_tri5_assert_fail.conf" (changed because the kit's leak check rejects temporary-folder paths). The assertion never fired in the scored runs; the search behaviour is identical. Packaged source sha256: 5f3b6de24126ef233ef30917902db1d22ccd3045fe05b145524b31a09057589e.
+(Log lines quoted above and in run_log_s1_10.txt are verbatim except that the workspace's absolute path is written workspace-runs/.)
