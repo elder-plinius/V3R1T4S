@@ -1,6 +1,6 @@
 # How We Found It — `bitcoin-selfish-mining-revenue-bounds`
 
-*contributor text, unverified*
+*(contributor text, unverified)*
 
 ## Background & Problem
 Sapirshtein, Sompolinsky and Zohar (FC 2016, arXiv:1507.06183) introduced the canonical MDP model for Bitcoin selfish mining with difficulty adjustment. While they computed empirical epsilon-optimal revenues and published upper bounds in Table 2 (such as 0.70109 for alpha = 0.45 and 0.90476 for alpha = 0.475 at gamma = 0), these numbers remained floating-point approximations without machine-checkable certificates. The optimal revenue was known only to lie in wide intervals [0.66894, 0.70109] and [0.80184, 0.90476].

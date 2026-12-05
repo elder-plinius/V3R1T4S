@@ -34,7 +34,27 @@
         "violations": 0
       }
     ],
-    "partial_win_p2": [
+    "partial_win_p1": [
+      {
+        "alpha": 0.45,
+        "policy_file": "policy_alpha_0.45.json",
+        "published_bar": 0.66894,
+        "achieved_stationary_revenue": 0.66941800,
+        "improvement_over_bar": 0.00047800
+      },
+      {
+        "alpha": 0.475,
+        "policy_file": "policy_alpha_0.475.json",
+        "published_bar": 0.80184,
+        "achieved_stationary_revenue": 0.80381566,
+        "improvement_over_bar": 0.00197566
+      }
+    ]
+  },
+  "partial_win_p2_claimed": false,
+  "supplementary_unclaimed_bounds": {
+    "note": "Supplementary certified upper bounds (not claimed as partial win p2): 0.57216 and 0.48894 sit exactly 1e-4 below SSZ Table 2's 5-digit rounded 0.57226 and 0.48904, so the true margin below the unrounded SSZ bounds can fall up to 5e-6 short of the 1e-4 requirement.",
+    "certificates": [
       {
         "alpha": "17/40",
         "alpha_float": 0.425,
@@ -58,22 +78,6 @@
         "truncation_T": 95,
         "states_checked": 27648,
         "violations": 0
-      }
-    ],
-    "partial_win_p1": [
-      {
-        "alpha": 0.45,
-        "policy_file": "policy_alpha_0.45.json",
-        "published_bar": 0.66894,
-        "achieved_stationary_revenue": 0.66941800,
-        "improvement_over_bar": 0.00047800
-      },
-      {
-        "alpha": 0.475,
-        "policy_file": "policy_alpha_0.475.json",
-        "published_bar": 0.80184,
-        "achieved_stationary_revenue": 0.80381566,
-        "improvement_over_bar": 0.00197566
       }
     ]
   }

@@ -1,9 +1,9 @@
 # Skeptic Review: Reproducibility (`bitcoin-selfish-mining-revenue-bounds`)
 
-context: subagent
+context: independent skeptic review (reproducibility check, 2026-10-28, revised 2026-12-05)
 
 ## 1. Independent Verification Architecture
-The claim was independently checked using `runs/2026-10-28-1530/claim/verify_certificate.py` and the compiled Rust verifier `attempts/lens2_rust/ssz_solver`. Both verifiers rebuild the finite MDP $N_\rho^T$ and $M_\rho^T$ from first principles using the mathematical specifications of Sapirshtein, Sompolinsky, and Zohar (arXiv:1507.06183 Section 4.2).
+The claim was independently checked using `verify-it-yourself/verify_certificate.py` and the compiled Rust verifier `attempts/lens2_rust/ssz_solver`. Both verifiers rebuild the finite MDP $N_\rho^T$ and $M_\rho^T$ from first principles using the mathematical specifications of Sapirshtein, Sompolinsky, and Zohar (arXiv:1507.06183 Section 4.2).
 
 ## 2. Table 2 Calibration Reproduction
 - **Test 1**: Under-paying finite MDP $M_\rho^T$ at $\alpha = 0.425, T = 75, \rho = 0.56808$.
@@ -37,11 +37,11 @@ $$R(s, a) + \sum_{s'} P(s' \mid s, a) h(s') - h(s) \le g$$
   - Gain $g = -21434039/400000000 = -0.05358510 < 0$.
   - States checked: 27,648. Max Bellman residual: $-0.05359510 \le g$.
   - Violations: 0. Verified.
-- **`certificate_alpha_0.425.json` (p2)**:
+- **`certificate_alpha_0.425.json` (supplementary, not claimed as p2)**:
   - Parameters: $\alpha = 17/40 = 0.425$, $U = 1788/3125 = 0.57216$, $T = 95$.
   - Gain $g = -811179/400000000 = -0.00202795 < 0$.
   - States checked: 27,648. Violations: 0. Verified.
-- **`certificate_alpha_0.40.json` (p2)**:
+- **`certificate_alpha_0.40.json` (supplementary, not claimed as p2)**:
   - Parameters: $\alpha = 2/5 = 0.40$, $U = 24447/50000 = 0.48894$, $T = 95$.
   - Gain $g = -6869/50000000 = -0.00013738 < 0$.
   - States checked: 27,648. Violations: 0. Verified.

@@ -26,10 +26,12 @@ Runtime is ~10 seconds on a standard laptop in Python 3.
   - $\alpha = 0.425$: published upper bound is $0.57226$.
   - $\alpha = 0.400$: published upper bound is $0.48904$.
 - **Prior Knowledge**: Optimal revenue was known only to lie in wide intervals $[0.66894, 0.70109]$ and $[0.80184, 0.90476]$ (Bar-Zur et al. 2020), with published upper bounds being uncertified floating-point approximations.
-- **Our Value**: Certified $U = 70099/100000 = 0.70099$ at $\alpha = 0.45$ and $U = 45233/50000 = 0.90466$ at $\alpha = 0.475$, strictly improving upon the literature by $1.0 \times 10^{-4}$ with exact rational dual certificates ($g < 0$, 0 violations across up to 98,283 states).
+- **Our Value**: Certified $U = 70099/100000 = 0.70099$ at $\alpha = 0.45$ (certified under both compensation readings: $T = 95$ factored $(1-\rho)\cdot E[\text{last}]$ and $T = 180$ literal unbracketed) and $U = 45233/50000 = 0.90466$ at $\alpha = 0.475$ (certified under the factored $(1-\rho)\cdot E[\text{last}]$ reading at $T = 95$), strictly improving upon the literature by $1.0 \times 10^{-4}$ with exact rational dual certificates ($g < 0$, 0 violations across up to 98,283 states).
 
 ## Not Claimed
 - We do not claim exact equality $\max_\pi \text{REV}(\pi) = U$; $U$ is a certified strict upper bound ($\text{REV} < U$).
+- We do not claim partial win `p2` at $\alpha = 0.40$ or $\alpha = 0.425$: `certificate_alpha_0.40.json` ($U = 0.48894$) and `certificate_alpha_0.425.json` ($U = 0.57216$) sit exactly $10^{-4}$ below SSZ Table 2's 5-digit rounded bounds ($0.48904$ and $0.57226$), so the margin below the unrounded bounds can fall up to $5 \times 10^{-6}$ short; both certificates are retained as supplementary material only.
+- We do not claim a literal unbracketed Variant 1 certificate at $\alpha = 0.475$ (only the factored $(1-\rho)\cdot E[\text{last}]$ Variant 2 certificate is provided at $\alpha = 0.475$; $\alpha = 0.45$ is certified under both readings).
 - We do not claim bounds for non-zero propagation parameters $\gamma > 0$ (all certificates are established under the canonical $\gamma = 0$ communication model).
 - We do not claim bounds on Ethereum or other uncle-reward PoW protocols.
 

@@ -13,8 +13,8 @@ This verifier:
 3. Verifies exact rational dual certificates for:
    - CONFIRMED_SOLUTION: alpha=0.45, U <= 0.70099
    - CONFIRMED_SOLUTION: alpha=0.475, U <= 0.90466
-   - p2: alpha=0.425, U <= 0.57216
-   - p2: alpha=0.40, U <= 0.48894
+   - supplementary (not claimed as p2): alpha=0.425, U <= 0.57216
+   - supplementary (not claimed as p2): alpha=0.40, U <= 0.48894
 4. Verifies stationary policies for p1 (exceeding published bars by > 1e-6).
 """
 
