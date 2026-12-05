@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+small-symmetric-function-circuit-size,"MAJ_13 B2/XAIG two-input gates",40,45,2026-12-02T19:46:46Z,object/maj13_size40.ckt,66b3b545bb8b2798756a9ef4a815e5073f938859fe1e53a1955f5204b64e5ada

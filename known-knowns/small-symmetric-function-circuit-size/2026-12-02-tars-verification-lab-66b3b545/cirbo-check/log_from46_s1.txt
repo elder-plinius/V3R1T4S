@@ -1,0 +1,73 @@
+cirbo <venv>/site-packages/cirbo/__init__.py (absolute path removed for the package) start size 46
+bench file is read
+Start enumeration
+Finish enumeration
+it 1 {'max_subcircuit_size': 7, 'cut_size': 6, 'cut_limit': 10, 'solver_time_limit_sec': 15} size 46 correct True sec 32
+bench file is read
+Start enumeration
+Finish enumeration
+it 2 {'max_subcircuit_size': 6, 'cut_size': 5, 'cut_limit': 25, 'solver_time_limit_sec': 15} size 46 correct True sec 29
+bench file is read
+Start enumeration
+Finish enumeration
+it 3 {'max_subcircuit_size': 9, 'cut_size': 4, 'cut_limit': 10, 'solver_time_limit_sec': 15} size 46 correct True sec 20
+bench file is read
+Start enumeration
+Finish enumeration
+it 4 {'max_subcircuit_size': 6, 'cut_size': 5, 'cut_limit': 25, 'solver_time_limit_sec': 30} size 46 correct True sec 29
+bench file is read
+Start enumeration
+Finish enumeration
+it 5 {'max_subcircuit_size': 6, 'cut_size': 6, 'cut_limit': 25, 'solver_time_limit_sec': 15} size 46 correct True sec 29
+bench file is read
+Start enumeration
+Finish enumeration
+it 6 {'max_subcircuit_size': 7, 'cut_size': 6, 'cut_limit': 10, 'solver_time_limit_sec': 15} size 46 correct True sec 31
+bench file is read
+Start enumeration
+Finish enumeration
+it 7 {'max_subcircuit_size': 6, 'cut_size': 4, 'cut_limit': 10, 'solver_time_limit_sec': 30} size 46 correct True sec 17
+bench file is read
+Start enumeration
+Finish enumeration
+it 8 {'max_subcircuit_size': 10, 'cut_size': 4, 'cut_limit': 25, 'solver_time_limit_sec': 30} size 46 correct True sec 25
+bench file is read
+Start enumeration
+Finish enumeration
+it 9 {'max_subcircuit_size': 7, 'cut_size': 5, 'cut_limit': 50, 'solver_time_limit_sec': 5} error KeyError(6)
+bench file is read
+Start enumeration
+Finish enumeration
+it 10 {'max_subcircuit_size': 10, 'cut_size': 4, 'cut_limit': 25, 'solver_time_limit_sec': 15} size 46 correct True sec 50
+bench file is read
+Start enumeration
+Finish enumeration
+it 11 {'max_subcircuit_size': 10, 'cut_size': 4, 'cut_limit': 25, 'solver_time_limit_sec': 5} size 46 correct True sec 25
+bench file is read
+Start enumeration
+Finish enumeration
+it 12 {'max_subcircuit_size': 7, 'cut_size': 5, 'cut_limit': 25, 'solver_time_limit_sec': 5} size 46 correct True sec 111
+bench file is read
+Start enumeration
+Finish enumeration
+it 13 {'max_subcircuit_size': 9, 'cut_size': 6, 'cut_limit': 50, 'solver_time_limit_sec': 5} error KeyError(8)
+bench file is read
+Start enumeration
+Finish enumeration
+it 14 {'max_subcircuit_size': 7, 'cut_size': 6, 'cut_limit': 50, 'solver_time_limit_sec': 15} error IndexError('list index out of range')
+bench file is read
+Start enumeration
+Finish enumeration
+it 15 {'max_subcircuit_size': 6, 'cut_size': 6, 'cut_limit': 25, 'solver_time_limit_sec': 30} size 46 correct True sec 30
+bench file is read
+Start enumeration
+Finish enumeration
+it 16 {'max_subcircuit_size': 10, 'cut_size': 5, 'cut_limit': 50, 'solver_time_limit_sec': 30} error KeyError(6)
+bench file is read
+Start enumeration
+Finish enumeration
+it 17 {'max_subcircuit_size': 7, 'cut_size': 5, 'cut_limit': 25, 'solver_time_limit_sec': 30} size 46 correct True sec 197
+bench file is read
+Start enumeration
+Finish enumeration
+NOTE: process stopped by hand (kill) at the 25-minute wall-time limit, 21:52 Europe/Zurich; it was inside one minimize_subcircuits call

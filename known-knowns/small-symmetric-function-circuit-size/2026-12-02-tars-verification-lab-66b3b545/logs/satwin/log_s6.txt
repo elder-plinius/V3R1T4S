@@ -1,0 +1,5 @@
+it 56: 42 -> 41 (window 4 in 5)
+BEST 41
+it 138: 41 -> 40 (window 6 in 7)
+BEST 40
+END 40 40
