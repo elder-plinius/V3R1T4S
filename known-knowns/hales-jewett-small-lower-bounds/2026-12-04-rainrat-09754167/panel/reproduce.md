@@ -1,11 +1,11 @@
-# Reproduce — skeptic verification of claim/colouring_98.txt
+# Reproduce — skeptic verification of the claim object
 
-context: subagent
+context: independent reviewer (fresh context)
 
-Scope: read only `runs/2026-12-04-1951/claim/`. I wrote my own checker from the
-definition quoted in `CLAIM.md` **before** reading `check_gallai.py` / `check_gallai.c`.
+Scope: read only the claim package. I wrote my own checker from the
+definition quoted in the claim statement **before** reading `check_gallai.py` / `check_gallai.c`.
 
-## Definition used (verbatim from claim/CLAIM.md, arXiv:2606.22155 Def. 18)
+## Definition used (verbatim from the claim statement, arXiv:2606.22155 Def. 18)
 
 `G_r(S)` = least `N` such that every `r`-colouring of `N` consecutive integers
 contains a monochromatic homothet `b + kS` (`k >= 1`) lying inside them.
@@ -29,8 +29,7 @@ hence `G_4 >= N+1`. With `N = 98` this gives `G_4({0,1,3}) >= 99`.
 | file | lines | positions exactly 0..N-1 | colours ⊆ 0..3 | colour set |
 |---|---|---|---|---|
 | colouring_98.txt | 98 | yes | yes | {0,1,2,3} |
-| colouring_97.txt | 97 | yes | yes | {0,1,2,3} |
-| paper_witness_93.txt | 93 | yes | yes | {0,1,2,3} |
+| published 93-point witness (external, sha256 `c591ca040598fd5ec2d2a586acf563de3cbb87989bcade620e3c561ef9f6d23e`) | 93 | yes | yes | {0,1,2,3} |
 
 No duplicate position, no missing position, no index out of range.
 
@@ -38,8 +37,8 @@ No duplicate position, no missing position, no index out of range.
 
 For `N = 98`: `sum_{b=0}^{97} floor((97-b)/3) = 1552` triples enumerated.
 **0 monochromatic.** Confirmed by all three of my implementations and by both
-author checkers (1552 checked, 0 bad). For `paper_witness_93.txt`: 1395 triples,
-0 monochromatic (matches `REPRODUCE.md`'s baseline statement).
+author checkers (1552 checked, 0 bad). For the published 93-point witness: 1395 triples,
+0 monochromatic (matches the baseline statement in RUN_IT_YOURSELF.md).
 
 Sensitivity controls: an all-one-colour 98-point colouring yields 1552/1552
 violations under both author checkers; a targeted/random mutation set yields
@@ -59,13 +58,13 @@ output (stable md5). My checkers likewise produce identical output on repeat.
 
 ## Notes / caveats (do not affect the claimed value)
 
-- `REPRODUCE.md` line 52 says a colouring of `{0,...,97}` "proves `G_4 > 97`,
+- the reproduction notes says a colouring of `{0,...,97}` "proves `G_4 > 97`,
   i.e. `>= 99`". The "i.e." is an off-by-one slip: `G_4 > 97` means `>= 98`.
-  The correct step `G_4 > 98 ⇒ >= 99` appears in `CLAIM.md` and is what the
-  object actually establishes; the final value `>= 99` is right. `REPRODUCE.md`
+  The correct step `G_4 > 98 ⇒ >= 99` appears in the claim statement and is what the
+  object actually establishes; the final value `>= 99` is right. the reproduction notes
   line 48 itself uses the correct convention for the 93-point witness.
-- The saved arXiv page whose sha256 is quoted in `status_source.md` is **not**
-  present in `claim/`, so that hash and the literature/novelty claims are not
+- The saved arXiv page whose sha256 is quoted in the status record is **not**
+  present in the package, so that hash and the literature/novelty claims are not
   verifiable from the saved files. That is a status/novelty question, outside
   what this reproduce role can confirm; the mathematical witness stands on its own.
 

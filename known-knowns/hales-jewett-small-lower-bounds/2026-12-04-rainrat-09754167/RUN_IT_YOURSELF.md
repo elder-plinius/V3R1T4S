@@ -40,6 +40,7 @@ is the output for seed 11.
 
 ## Baseline
 
-`object/paper_witness_93.txt` is the 93-point witness printed in Theorem 28(i) of
-arXiv:2606.22155.  Both checkers accept it (1395 homothets, 0 monochromatic),
-reproducing the published `G_4({0,1,3}) >= 94`.
+The published 93-point witness is the certificate
+`certificates/gallai_013_window93.txt` in `ysmouhib/hj-certificates` (https://github.com/ysmouhib/hj-certificates/blob/main/certificates/gallai_013_window93.txt),
+sha256 `c591ca040598fd5ec2d2a586acf563de3cbb87989bcade620e3c561ef9f6d23e`.  Downloaded to a file, both checkers accept it (1395 homothets, 0
+monochromatic), reproducing the published `G_4({0,1,3}) >= 94`.

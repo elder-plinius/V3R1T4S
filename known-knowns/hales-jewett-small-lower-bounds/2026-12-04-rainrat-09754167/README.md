@@ -41,5 +41,6 @@ gives 98 points, so the improvement is five.
 - Younes Mouhib, *Lower bounds for the Hales-Jewett numbers via symmetric and
   one-weight colorings*, arXiv:2606.22155, Definition 18, Theorem 28(i), Remark 30.
 - The certificate repository `ysmouhib/hj-certificates`, whose
-  `certificates/gallai_013_window93.txt` is the published 93-point baseline.
+  `certificates/gallai_013_window93.txt` (https://github.com/ysmouhib/hj-certificates/blob/main/certificates/gallai_013_window93.txt, sha256 `c591ca040598fd5ec2d2a586acf563de3cbb87989bcade620e3c561ef9f6d23e`) is the published
+  93-point baseline.
 - The V3R1T4S workspace and its bank entry `hales-jewett-small-lower-bounds`.

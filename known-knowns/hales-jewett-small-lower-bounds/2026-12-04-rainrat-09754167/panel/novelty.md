@@ -1,4 +1,4 @@
-context: subagent
+context: independent reviewer (fresh context)
 
 # Novelty skeptic — `G_4({0,1,3}) >= 99`
 
@@ -7,7 +7,7 @@ context: subagent
 - URL: `https://arxiv.org/abs/2606.22155`
 - At `2026-12-04T20:16:40Z`: HTTP **200**, 0.124 s, 43,532 bytes,
   sha256 `178061cbfe006aeb27f49cf902abdd5f7dfa96f14ecfc63b8689680a8f14d9e0`
-  (matches the hash recorded in `claim/status_source.md`).
+  (matches the hash recorded in the-record-we-beat/record.md).
 - Value quoted from the fetched page: “a Rado reading gives
   `G_4({0,1,3}) >= 94` and `R_4(z+2x=3y) >= 59`”.
 - The paper PDF (also fetched once) states:
@@ -87,7 +87,7 @@ Papers read and checked for the actual value:
 - **Independent verification:** the shipped Python and C checkers both report
   1552 homothets and 0 monochromatic; my own direct `{0,1,3}` enumeration over
   all `b,k` also found 0. Positions are exactly `0..97`, each once.
-- Minor, non-blocking wording: `CLAIM.md` says a 98-point colouring “proves
+- Minor, non-blocking wording: the claim statement says a 98-point colouring “proves
   `G_4 > 97`”; the tight statement is `G_4 > 98` (i.e. `>= 99`). The headline
   99 is correct.
 

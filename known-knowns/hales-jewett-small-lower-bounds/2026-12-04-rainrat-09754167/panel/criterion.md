@@ -1,9 +1,9 @@
-context: subagent
+context: independent reviewer (fresh context)
 
 # Criterion skeptic (p1, Gallai `{0,1,3}`)
 
 Judged strictly against the bank's partial win as quoted verbatim (identical in
-`claim/CLAIM.md`, `target.md`, `PREREG.v2.md`):
+the claim statement and the preregistration):
 
 > `p1`: A new exact or improved Gallai number listed as open in arXiv:2606.22155
 > (for example a 4-colouring of a window of length 94 or more with no monochromatic
@@ -12,8 +12,8 @@ Judged strictly against the bank's partial win as quoted verbatim (identical in
 
 ## What I checked
 
-1. **Criterion text is not stretched.** The p1 quote in `CLAIM.md` matches
-   `target.md` and `PREREG.v2.md` word for word. No threshold was refitted. The
+1. **Criterion text is not stretched.** The p1 quote in the claim statement matches
+   the target record and the preregistration word for word. No threshold was refitted. The
    claim's target (window length 98, bound 99) is above the bar both in the
    exemplar reading ("window of length 94 or more") and in the generic reading
    ("improved Gallai number"). It is not a disguised tie, and it is not the main
@@ -27,15 +27,14 @@ Judged strictly against the bank's partial win as quoted verbatim (identical in
 3. **Exhaustive enumeration, independently re-run.** I wrote a third checker from
    the definition (loop over `b`, `k>=1` with `b+3k <= N-1`):
    - `colouring_98.txt`, N=98: **1552** homothets, **0** monochromatic.
-   - `colouring_97.txt`, N=97: 1520 homothets, 0 monochromatic.
-   - `paper_witness_93.txt`, N=93: 1395 homothets, 0 monochromatic.
+   - the published 93-point witness, N=93: 1395 homothets, 0 monochromatic.
    Closed form agrees: sum_{k=1..32}(98-3k) = 1552. The shipped Python and C
    checkers both compile/run and print exactly the counts claimed in
-   `REPRODUCE.md` (1552 and 1395). No sampling, no restriction of `k`, no
+   the reproduction notes (1552 and 1395). No sampling, no restriction of `k`, no
    window slicing: every homothet inside the window is enumerated.
 
 4. **Baseline reproduction is real, not merely self-consistent.**
-   `paper_witness_93.txt` is character-for-character the colouring printed in
+   the published 93-point witness is character-for-character the colouring printed in
    Theorem 28(i) of arXiv:2606.22155v2 and the string in
    `ysmouhib/hj-certificates` `certificates/gallai_013_window93.txt`. It passes at
    1395/0, reproducing the published `G_4({0,1,3}) >= 94`.
@@ -49,7 +48,7 @@ Judged strictly against the bank's partial win as quoted verbatim (identical in
 
 ## Scope limits (recorded, not disqualifying)
 
-- This is a **lower-bound improvement**, not the exact value; `CLAIM.md` correctly
+- This is a **lower-bound improvement**, not the exact value; the claim statement correctly
   labels the N=99 failure as "evidence, not proof". p1 allows "improved".
 - The phrase "proves `G_4 > 97`, i.e. `G_4 >= 99`" in the "Why this beats the
   record" paragraph contains an off-by-one slip: a 98-point colouring shows

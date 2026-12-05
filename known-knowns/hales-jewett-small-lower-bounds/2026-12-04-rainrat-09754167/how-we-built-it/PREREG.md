@@ -9,10 +9,10 @@ Success means an explicit r-colouring of [t]^n (given as a full table, or as a f
 A candidate is a table `(v, colour)` for every `v in T_22^(3)` (276 cells).  It is
 accepted iff every corner tuple `v + m e_i` (`m >= 1`) is non-monochromatic.
 
-- Checker A: `attempts/cube-walk/code/check_symmetric.py` (Python, written from the
+- Checker A: the independent Python checker (written from the
   definition; positive on the published `[3]^21` certificate, negative on a
   deliberately corrupted table, `--brute` cross-checked on `[3]^8`).
-- Checker B: `attempts/cube-sat/code/hj_check.c` (independent C enumeration).
+- Checker B: the independent C checker (enumeration).
 
 Both must report zero monochromatic lines, and the cell/constraint counts must agree.
 
@@ -38,6 +38,6 @@ period or "beats chance" statistic.
 
 ## Baseline reproduction
 
-`data/hj33_ge22_T21.cert` (253 cells) PASSes both checkers.  The 24-way split is
+the published n=21 certificate (253 cells) PASSes both checkers.  The 24-way split is
 calibrated on the same n=21 instance: its 24 corner patterns include the true one,
 and the corresponding cube must be SAT.

@@ -17,8 +17,8 @@ homothets `{b, b+k, b+3k}` with `k >= 1`, `b + 3k <= N-1` that are
 monochromatic.  Accept a window iff the count is 0.  The reported value is the
 largest `N` with an accepted colouring; it proves `G_4({0,1,3}) >= N+1`.
 
-- Checker A: `attempts/gallai-1d/code/check_gallai.py` (Python, standard library).
-- Checker B: `attempts/gallai-1d/code/check_gallai.c` (independent C).
+- Checker A: `check_gallai.py` in `verify-it-yourself/` (Python, standard library).
+- Checker B: `check_gallai.c` in `verify-it-yourself/` (independent C).
 
 Both must print zero monochromatic homothets and the same count of homothets.
 
@@ -30,7 +30,7 @@ beats it.  The claim reports the largest accepted `N`.
 
 ## Baseline reproduction
 
-`baseline/paper_witness_93.txt` is the 93-point witness printed in Theorem 28(i).
+The published 93-point witness is the certificate `certificates/gallai_013_window93.txt` in `ysmouhib/hj-certificates` (https://github.com/ysmouhib/hj-certificates/blob/main/certificates/gallai_013_window93.txt), sha256 `c591ca040598fd5ec2d2a586acf563de3cbb87989bcade620e3c561ef9f6d23e`.
 Both checkers accept it (1395 homothets, 0 monochromatic), reproducing
 `G_4 >= 94` and validating the checkers against the published object.
 
