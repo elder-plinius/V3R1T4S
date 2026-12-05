@@ -9,5 +9,6 @@
 Theorem 28(i) witness: the 4-colouring of `{0,...,92}` printed in the paper, also
 available as `certificates/gallai_013_window93.txt` in `ysmouhib/hj-certificates`
 (https://github.com/ysmouhib/hj-certificates/blob/main/certificates/gallai_013_window93.txt), sha256 `c591ca040598fd5ec2d2a586acf563de3cbb87989bcade620e3c561ef9f6d23e`.
-Downloaded to a file, it passes both checkers (1395 homothets, 0 monochromatic),
-reproducing the baseline.
+Converted (strip the two `#` lines; write `i c` for each digit) the copy passes
+both checkers (1395 homothets, 0 monochromatic), reproducing the baseline.  The
+exact conversion command is in `RUN_IT_YOURSELF.md` and `verify-it-yourself/RECEIPTS.md`.

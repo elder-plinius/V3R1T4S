@@ -31,8 +31,10 @@ beats it.  The claim reports the largest accepted `N`.
 ## Baseline reproduction
 
 The published 93-point witness is the certificate `certificates/gallai_013_window93.txt` in `ysmouhib/hj-certificates` (https://github.com/ysmouhib/hj-certificates/blob/main/certificates/gallai_013_window93.txt), sha256 `c591ca040598fd5ec2d2a586acf563de3cbb87989bcade620e3c561ef9f6d23e`.
-Both checkers accept it (1395 homothets, 0 monochromatic), reproducing
-`G_4 >= 94` and validating the checkers against the published object.
+Converted (strip the two `#` comment lines; write `i c` for each digit) it is
+accepted by both checkers (1395 homothets, 0 monochromatic), reproducing
+`G_4 >= 94` and validating the checkers against the published object.  The
+conversion command is in `RUN_IT_YOURSELF.md`.
 
 ## Null design
 

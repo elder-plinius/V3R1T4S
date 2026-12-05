@@ -41,6 +41,32 @@ is the output for seed 11.
 ## Baseline
 
 The published 93-point witness is the certificate
-`certificates/gallai_013_window93.txt` in `ysmouhib/hj-certificates` (https://github.com/ysmouhib/hj-certificates/blob/main/certificates/gallai_013_window93.txt),
-sha256 `c591ca040598fd5ec2d2a586acf563de3cbb87989bcade620e3c561ef9f6d23e`.  Downloaded to a file, both checkers accept it (1395 homothets, 0
-monochromatic), reproducing the published `G_4({0,1,3}) >= 94`.
+`certificates/gallai_013_window93.txt` in `ysmouhib/hj-certificates`.
+
+The repository file is two `#` comment lines followed by one 93-digit string.
+Convert it to the `position colour` format the checkers read, then check:
+
+```sh
+curl -sS -o gallai_013_window93.txt \
+  https://raw.githubusercontent.com/ysmouhib/hj-certificates/main/certificates/gallai_013_window93.txt
+python3 - <<'PY'
+s = ''.join(l.strip() for l in open('gallai_013_window93.txt') if not l.startswith('#'))
+with open('baseline_93.txt', 'w') as f:
+    for i, ch in enumerate(s):
+        f.write(f'{i} {int(ch)}\n')
+PY
+python3 verify-it-yourself/check_gallai.py baseline_93.txt 93
+```
+
+Verified output of the converted copy:
+
+```
+window: 93
+homothets checked: 1395
+monochromatic homothets: 0
+PASS
+```
+
+sha256 of the repository file: `c591ca040598fd5ec2d2a586acf563de3cbb87989bcade620e3c561ef9f6d23e`.
+
+The converted copy reproduces the published `G_4({0,1,3}) >= 94`.

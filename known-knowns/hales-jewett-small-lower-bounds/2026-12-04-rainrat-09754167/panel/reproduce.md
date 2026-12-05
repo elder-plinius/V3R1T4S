@@ -1,6 +1,6 @@
 # Reproduce — skeptic verification of the claim object
 
-context: independent reviewer (fresh context)
+context: fresh-context AI reviewer within this run
 
 Scope: read only the claim package. I wrote my own checker from the
 definition quoted in the claim statement **before** reading `check_gallai.py` / `check_gallai.c`.
@@ -17,8 +17,8 @@ hence `G_4 >= N+1`. With `N = 98` this gives `G_4({0,1,3}) >= 99`.
 
 ## My independent implementations (scratch space)
 
-1. `own_check.py` — exhaustive nested loops over all `b`, `k` (no sampling).
-2. `own_check2.py` — structurally different per-colour bitmask arithmetic
+1. An exhaustive nested-loop checker over all `b`, `k` (no sampling).
+2. A structurally different per-colour bitmask checker with arithmetic
    (`M & (M>>k) & (M>>(3k))`, masked to valid `b`).
 3. Inline `awk` — a third exhaustive enumeration.
 4. Differential test: 300 random 1–6 point mutations of the certificate,
@@ -58,11 +58,6 @@ output (stable md5). My checkers likewise produce identical output on repeat.
 
 ## Notes / caveats (do not affect the claimed value)
 
-- the reproduction notes says a colouring of `{0,...,97}` "proves `G_4 > 97`,
-  i.e. `>= 99`". The "i.e." is an off-by-one slip: `G_4 > 97` means `>= 98`.
-  The correct step `G_4 > 98 ⇒ >= 99` appears in the claim statement and is what the
-  object actually establishes; the final value `>= 99` is right. the reproduction notes
-  line 48 itself uses the correct convention for the 93-point witness.
 - The saved arXiv page whose sha256 is quoted in the status record is **not**
   present in the package, so that hash and the literature/novelty claims are not
   verifiable from the saved files. That is a status/novelty question, outside

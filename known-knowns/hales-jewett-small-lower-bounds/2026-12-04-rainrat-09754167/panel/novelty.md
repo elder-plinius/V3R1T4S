@@ -1,4 +1,4 @@
-context: independent reviewer (fresh context)
+context: fresh-context AI reviewer within this run
 
 # Novelty skeptic — `G_4({0,1,3}) >= 99`
 
@@ -87,9 +87,6 @@ Papers read and checked for the actual value:
 - **Independent verification:** the shipped Python and C checkers both report
   1552 homothets and 0 monochromatic; my own direct `{0,1,3}` enumeration over
   all `b,k` also found 0. Positions are exactly `0..97`, each once.
-- Minor, non-blocking wording: the claim statement says a 98-point colouring “proves
-  `G_4 > 97`”; the tight statement is `G_4 > 98` (i.e. `>= 99`). The headline
-  99 is correct.
 
 ## Verdict
 

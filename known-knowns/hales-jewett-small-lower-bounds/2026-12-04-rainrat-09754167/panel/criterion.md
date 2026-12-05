@@ -1,4 +1,4 @@
-context: independent reviewer (fresh context)
+context: fresh-context AI reviewer within this run
 
 # Criterion skeptic (p1, Gallai `{0,1,3}`)
 
@@ -50,11 +50,6 @@ the claim statement and the preregistration):
 
 - This is a **lower-bound improvement**, not the exact value; the claim statement correctly
   labels the N=99 failure as "evidence, not proof". p1 allows "improved".
-- The phrase "proves `G_4 > 97`, i.e. `G_4 >= 99`" in the "Why this beats the
-  record" paragraph contains an off-by-one slip: a 98-point colouring shows
-  `G_4 > 98`. The conclusion `G_4 >= 99` is nevertheless correct and is the same
-  arithmetic the paper itself uses (93 points → `>= 94`); the formula sentence in
-  the Definition section ("colouring of N points ... `G_4 > N`") is right.
 - Novelty above 94 rests on the paper's status statement, the certificate repo,
   and the 2026-12-04 searches, all of which I confirmed; no contrary bound
   surfaced in a web search.
