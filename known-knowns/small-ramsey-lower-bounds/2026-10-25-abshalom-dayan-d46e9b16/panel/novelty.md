@@ -1,4 +1,4 @@
-context: headless claude -p session (claude-opus-5-5, effort high), fresh, started inside a copy of claim/ .
+context: headless claude -p session (claude-opus-5-5, effort high), fresh, started inside a copy of the claim folder (this package's files as they were at the panel).
 
 # NOVELTY verdict: R(3,3,14) >= 267
 
@@ -9,11 +9,11 @@ literature, the repo or its open pull requests matches it, and no published gene
 
 - https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS1 , requested 2026-10-25T07:58:52Z:
   `HTTP 200 bytes 17621`, sha256 0a6d60699454752bbbad69c6ce2b682b8bb661352cc0224af9ca88838b55fe5e. Page text:
-  "This Version DS1: Apr 24, 2026". The sha256 differs from the scout's (ff5f...) but the byte count and version are
+  "This Version DS1: Apr 24, 2026". The sha256 differs from the run's first fetch (ff5f...) but the byte count and version are
   the same; the page probably has a per-request token. No block, no challenge.
 - https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf , requested 2026-10-25T07:59:00Z:
   `HTTP 200 bytes 585821 type application/pdf`, sha256 9519a676ee381f02f03269c22e3f101162b2fdcc9d432e4103cb1192fdff91bc
-  (same as the scout's in table_record.md), "PDF document, version 1.4, 149 pages".
+  (same as the run's first fetch in the-record-we-beat/README.md), "PDF document, version 1.4, 149 pages".
 - Value: section 6.1.2, Table XIb (pdftotext -layout), row k = 3, column m = 14:
   ```
           m          4      5       6      7       8        9     10     11    12    13    14    15    16
@@ -47,7 +47,7 @@ Computed with python3 (real output):
   (R(3,3,k) <= R(6,k)). Kuznetsov's paper (arXiv:1505.07186v5, fetched HTTP 200) states no three-colour bound: grep for
   "3, 3, 1", "multicol" and "split" finds only a bibliography entry. I confirmed that colours 1 and 2 together are exactly
   his printed (5,14) connection set: `Kuznetsov set size 47 | colour1 u colour2 == Kuznetsov set: True | disjoint: True`.
-  So the split is new, but the base graph is his. The credit for that is already in CLAIM.md.
+  So the split is new, but the base graph is his. The credit for that is already in README.md.
 
 ## 3. Literature, last 24 months (2024-10-25 to 2026-10-25)
 
@@ -80,11 +80,11 @@ Computed with python3 (real output):
 
 ## 5. Sanity check of the object (beyond novelty, short)
 
-- `shasum -a 256 object/R_3_3_14.txt` -> d46e9b167a93492eb02cabc1d2d9f81c975ea68698cb55944a4afac2463034ba (matches CLAIM.md).
-- My own exhaustive branch and bound (work/mybb.py, written before reading verify_circ.py's search; sha256
+- `shasum -a 256 object/R_3_3_14.txt` -> d46e9b167a93492eb02cabc1d2d9f81c975ea68698cb55944a4afac2463034ba (matches README.md).
+- My own exhaustive branch and bound (my own script, not shipped, written before reading verify_circ.py's search; sha256
   605204cf...afdc): `S3 size 172 clique of size 13 in S3 found: False nodes 15877186` (47.66 s); control
   `clique of size 12 in S3 found: True`. So colour 3 has clique number 13: no K14, and the bound is tight.
-- My own triangle check (work/mycheck.py): `colour 1 triangles through 0: 0`, `colour 2 triangles through 0: 0`. Its
+- My own triangle check (my own script, not shipped): `colour 1 triangles through 0: 0`, `colour 2 triangles through 0: 0`. Its
   CP-SAT part did not finish within 840 s (`status FEASIBLE ... = 12.0 bound 42.0`), so it settles nothing about K14.
 - Author's verify_circ.py: `proves R(3,3,14) >= 267`, `PASS`.
 - Process note: one run of the author's checker went without nice (the shell said "nice(5) failed: operation not

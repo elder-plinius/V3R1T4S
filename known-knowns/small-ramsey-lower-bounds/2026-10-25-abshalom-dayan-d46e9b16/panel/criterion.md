@@ -1,4 +1,4 @@
-context: headless claude -p session (claude-opus-5-5, effort high), fresh, started inside a copy of claim/ .
+context: headless claude -p session (claude-opus-5-5, effort high), fresh, started inside a copy of the claim folder (this package's files as they were at the panel).
 
 # CRITERION skeptic verdict: partial win p1, R(3,3,14) >= 267
 
@@ -6,17 +6,17 @@ Verdict: the object meets partial win p1 literally. The main success criterion i
 
 ## Object
 `shasum -a 256 object/R_3_3_14.txt` gave
-`d46e9b167a93492eb02cabc1d2d9f81c975ea68698cb55944a4afac2463034ba  ../object/R_3_3_14.txt`, which matches CLAIM.md.
+`d46e9b167a93492eb02cabc1d2d9f81c975ea68698cb55944a4afac2463034ba  ../object/R_3_3_14.txt`, which matches README.md.
 The header line is `circulant 266 3`, so N = 266 and N+1 = 267.
 
 ## Clause by clause (p1)
 
 1. **"explicit edge colouring of K_N with no monochromatic forbidden clique in each colour"**: met.
-   I wrote my own checker (work/check.py, sha256 60ee5da16634d3e73a099d7469d984302acd56b2dbb7b9c4c04b778f548c6b9d) from the
+   I wrote my own checker (my own script, not shipped, sha256 60ee5da16634d3e73a099d7469d984302acd56b2dbb7b9c4c04b778f548c6b9d) from the
    stated file format before reading verify_circ.py. It checks that the distances 1..265 are partitioned (every distance gets
    exactly one colour). It counts triangles in colours 1 and 2 directly. For colour 3 it runs a CaDiCaL SAT search with a
    sequential-counter cardinality constraint: the clique is shifted to contain 0, and then split by orbits of the multipliers
-   that preserve colour 3, with orbits already covered excluded. Output (work/k14.log):
+   that preserve colour 3, with orbits already covered excluded. Output (my own work file, not shipped):
    ```
    colour 1 degree 43
    colour 2 degree 50
@@ -32,10 +32,10 @@ The header line is `circulant 266 3`, so N = 266 and N+1 = 267.
    All 86 orbit subproblems were UNSAT (`grep -c "K12-clique: False"` = 86, `grep -c "K12-clique: True"` = 0).
    The degrees sum to 43+50+172 = 265 = N-1.
    - Null model / positive control: the same code with K=13 finds a K13 in colour 3, and the code re-checks it edge by edge
-     (work/k13.log): `WITNESS K13: [0, 2, 5, 28, 31, 78, 81, 187, 190, 235, 247, 249, 264]`, `colour 3 K13-free: False`.
+     (my own work file, not shipped): `WITNESS K13: [0, 2, 5, 28, 31, 78, 81, 187, 190, 235, 247, 249, 264]`, `colour 3 K13-free: False`.
      So the SAT encoding is not vacuous, and colour 3 is tight at 14.
 2. **"verified exhaustively"**: met by two independent exhaustive methods. The first is my SAT/UNSAT run above. The second is
-   the author's bitset branch and bound, verify_circ.py, which I ran after my own check. Its output (work/author_check.log):
+   the author's bitset branch and bound, verify_circ.py, which I ran after my own check. Its output (my own work file, not shipped):
    ```
    colour 1: degree 43, no K_3 (no K_2 among the neighbours of 0, exhaustive)
    colour 2: degree 50, no K_3 (no K_2 among the neighbours of 0, exhaustive)
