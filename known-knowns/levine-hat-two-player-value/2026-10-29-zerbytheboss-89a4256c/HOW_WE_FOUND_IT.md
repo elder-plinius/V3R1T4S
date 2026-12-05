@@ -1,9 +1,9 @@
 # How We Found It — levine-hat-two-player-value
 
-contributor text, unverified
+(contributor text, unverified)
 
 ## The Objective
-Settle the exact value of Lionel Levine's two-player hat puzzle on stack height $h=4$ ($V_{2,4}$), resolving the open conjecture of Bouquet, Chikhi, Charles, Zhou, and Wang (arXiv:2508.01737v2, 2026) that $V_{2,4} = 89/256 = 0.34765625$ is the exact optimum across all strategy pairs.
+Determine the exact value of Lionel Levine's two-player hat puzzle on stack height $h=4$ ($V_{2,4}$) across all strategy pairs. Bouquet, Chikhi, Charles, Zhou, and Wang (arXiv:2508.01737v2, 2026) report the lower bound $V_{2,4} \ge 89/256 = 0.34765625$ and call their $h=4$ to $6$ bounds likely sharp without proof (rather than stating a formal conjecture for $V_{2,4}$).
 
 ## What Failed
 Direct brute force across all two-player 4-hat strategy pairs $(f, g)$ requires testing $4^{16} \times 4^{16} = 4^{32} \approx 1.84 \times 10^{19}$ combinations, each evaluated across 256 configurations ($4.7 \times 10^{21}$ game simulations). Naive search is completely intractable on laptop hardware. Furthermore, testing only symmetric strategies (as done by Buhler et al., 2021) leaves open the possibility of an asymmetric pair achieving $\ge 90$ wins.
@@ -21,4 +21,4 @@ Direct brute force across all two-player 4-hat strategy pairs $(f, g)$ requires 
    We derived an admissible remaining-ones upper bound that pruned 27,497,355 subtrees during depth-first search.
 
 3. **Execution & Certification**:
-   The search evaluated 11,505,600 nodes in 2.180 seconds in compiled Rust. Exactly 1,152 canonical strategies attained 89 wins; zero attained $\ge 90$ wins. This proved unconditionally that $V_{2,4} = 89/256 = 0.3476562500$, converting Bouquet et al.'s conjecture into a certified theorem.
+   Built with Cargo via `how-we-built-it/Cargo.toml`, `how-we-built-it/canonical_search.rs` evaluated 11,505,600 leaf nodes and pruned 27,497,355 subtrees in a recorded run time of `5.17 s` (`5.16837375 s` in `object/v24_exact_certificate.json`). Exactly 1,152 canonical strategies attained 89 wins and no strategy attained $\ge 90$ wins. This certifies $V_{2,4} = 89/256 = 0.3476562500$ across all strategy pairs, confirming the $h=4$ bound that arXiv:2508.01737v2 calls likely sharp without proof.

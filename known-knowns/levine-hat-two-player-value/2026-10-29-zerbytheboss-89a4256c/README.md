@@ -1,7 +1,7 @@
 # Levine's Two-Player Hat Puzzle — Exact Value V_{2,4} = 89/256
 
 ## What
-Exact rational certification of V_{2,4} = 89/256 = 0.34765625 via exhaustive canonical search over all 4-hat strategies (Partial Win p1).
+Exact rational certification of V_{2,4} = 89/256 = 0.34765625 via full canonical branch-and-bound search over all 178,973,355 restricted growth string states covering all 4-hat strategies (Partial Win p1).
 
 ## Check it yourself
 Run the standalone checker from this package directory:
@@ -10,11 +10,12 @@ sh verify-it-yourself/run_checks.sh
 ```
 - Expected last line: `PASS`
 - Rough laptop time: < 1 second (pure Python standard library)
+- To rebuild the certificate from source in `how-we-built-it/`: run `cargo build --release` and `cargo run --release` (see `RUN_IT_YOURSELF.md`; recorded certificate run time is `5.17 s`).
 
 ## Compared to
 - **Table / Source**: arXiv:2508.01737v2 [math.PR], Table 1 & Section 3
 - **Cell**: $V_{2,4}$ (finite stack height $h=4$)
-- **Published Value**: $\ge 89/256 = 0.34765625$ (empirical lower bound obtained via local hill climbing, called "likely sharp, unproven")
+- **Published Value**: $\ge 89/256 = 0.34765625$ (empirical lower bound obtained via local hill climbing; arXiv:2508.01737v2 calls its $h=4$ to $6$ bounds likely sharp without proof)
 - **URL**: https://arxiv.org/abs/2508.01737
 - **Fetch Time**: 2026-10-29T08:07:00Z (HTTP 200, SHA256: `78a1f96a58a69dd70d64216fb609a7d70c1cb00dc0fa21e92de2eaacc712e6dd`)
 
@@ -26,5 +27,5 @@ sh verify-it-yourself/run_checks.sh
 ## Credits
 - Lionel Levine (puzzle formulation)
 - Joe Buhler, Richard Freiling, Ronald Graham, Colin Kariv, Jim Roche, Mark Tiefenbruck, Neil Van Alten, and Dmytro Yeroshkin, "On Levine's notorious hat puzzle", INTEGERS 21A (2021), arXiv:1407.4711
-- Alice Carter-Reyes and Mark Tiefenbruck, OEIS A345255 / A345257 (finite stack solutions for $h \le 3$)
-- Thomas Bouquet, Mustapha Chikhi, Augustin Charles, Yicheng Zhou, and Bryan Wang, "On Lionel Levine's Hat Puzzle", arXiv:2508.01737v2 (2026)
+- Carter and Reyes, and Mark Tiefenbruck, OEIS A345255 / A345257 (infinite $7/20$ strategies)
+- Thomas Bouquet, Mustapha Chikhi, Augustin Charles, Yicheng Zhou, and Bryan Wang, "On Lionel Levine's Hat Puzzle", arXiv:2508.01737v2 (2026) — reporting the brute-force finite-stack values for $h \le 3$ and the $h=4$ to $6$ lower bounds called likely sharp without proof
