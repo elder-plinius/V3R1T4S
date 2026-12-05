@@ -3,10 +3,10 @@
 ## What
 The circulant 3-colouring of K_132 in object/R_3_3_9.txt (sha256 a88af7a9fb8fc8eb0ddf226628db6f59df6c1fb8504ed3ec80d2eeaf972a64cd) has no monochromatic K_3 in colours 1 and 2 and no K_9 in colour 3 (checked exhaustively by three independent methods), so R(3,3,9) >= 133, which is strictly above the 129 in DS1 revision #18 (April 24, 2026) Table XIb and above every bound I found in arXiv papers posted or updated after that revision.
 
-Path note: the panel files and how-we-built-it/PREREG.md refer to the run's folders. There, claim/ is this package's folder, CLAIM.md is README.md, table_record.md is the-record-we-beat/README.md and verify_circ.py is verify-it-yourself/verify_circ.py; check_fast.py and alpha.c are in how-we-built-it/code/, and repo/bank/targets.json is bank/targets.json in this repository. PREREG.md names two run folders: runs/2026-10-25-0719 is weekend run 5, which found this object, and runs/2026-10-25-0610 is run 4; the run-4 files it names are shipped as how-we-built-it/code/check_fast.py, how-we-built-it/code/mcheck.py (checker/mcheck.py) and verify-it-yourself/verify_circ.py (checker/verify_circ.py). Work files and folders named there (literature_record.md, the author's search record; work/; panel/.work/; run 4's PREREG.md, checker tests and mainchk/source_agree.out; the run's REPORT.md and its "Needs you" section) are not shipped; everything REPORT.md says about this claim is in panel/gate.md. "The scout" is an earlier step of the same weekend runs.
-
 Corrections to the panel text:
 - panel/gate.md gives the monotonicity bound as 103 (from R(3,3,8) >= 103); since R(3,3,9) >= R(3,3,8) + 1, it is 104. Neither is near 133.
+
+Changes after filing (2026-12-05, at the maintainer's request): the transcribed source file under how-we-built-it/source/ was removed (how-we-built-it/README.md says how to re-type it from Kuznetsov's paper and gives its sha256); the path note that stood here was removed; and the panel files and how-we-built-it/PREREG.md were reworded so that they name shipped files by their paths in this package and say in words which files they mention are not shipped (the skeptics' own scripts and work files, the run report, the author's literature search record). No number, finding, verdict or timestamp in those files was changed, and the object is byte-identical.
 
 ## Check it yourself
 ```sh

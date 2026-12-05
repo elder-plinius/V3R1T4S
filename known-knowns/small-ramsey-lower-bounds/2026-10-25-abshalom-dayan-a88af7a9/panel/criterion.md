@@ -1,4 +1,4 @@
-context: headless claude -p session (claude-opus-5-5, effort high), fresh, started inside a copy of claim/ .
+context: headless claude -p session (claude-opus-5-5, effort high), fresh, started inside a copy of the claim folder (this package's files as they were at the panel).
 
 # CRITERION skeptic verdict: R(3,3,9) >= 133 (partial win p1)
 
@@ -12,18 +12,18 @@ confirmed_scope: The circulant 3-colouring of K_132 in object/R_3_3_9.txt (sha25
 ## Clause-by-clause check of p1
 
 **1. "an explicit edge colouring of K_N": met.**
-`shasum -a 256 object/R_3_3_9.txt` -> `a88af7a9fb8fc8eb0ddf226628db6f59df6c1fb8504ed3ec80d2eeaf972a64cd`, which matches CLAIM.md. My loader (work/check.py) asserts that every distance 1..131 gets exactly one colour and that d and N-d agree: `N 132 r 3 counts {1: 26, 2: 27, 3: 78}` (26+27+78 = 131).
+`shasum -a 256 object/R_3_3_9.txt` -> `a88af7a9fb8fc8eb0ddf226628db6f59df6c1fb8504ed3ec80d2eeaf972a64cd`, which matches README.md. My loader (my own script, not shipped) asserts that every distance 1..131 gets exactly one colour and that d and N-d agree: `N 132 r 3 counts {1: 26, 2: 27, 3: 78}` (26+27+78 = 131).
 
 **2. "no monochromatic forbidden clique in each colour ... verified exhaustively": met.** I wrote three checkers before reading verify_circ.py:
-- work/check.py: exact branch and bound for the clique number on the neighbourhood of 0. It relies on vertex-transitivity, which holds because the graph is a Cayley graph. Output: `colour 1 degree 26 clique number 2` / `colour 2 degree 27 clique number 2` / `colour 3 degree 78 clique number 8`.
-- work/sat.py: CaDiCaL 1.5.3 through python-sat, with a sequential-counter "at least k-1" constraint over the neighbourhood of 0. Output: `colour 1 K_3 through 0 satisfiable: False`, `colour 2 K_3 through 0 satisfiable: False`, `colour 3 K_9 through 0 satisfiable: False`.
-- work/full.py: no symmetry reduction. It enumerates every triple in the full 132-vertex graph and runs B&B over all 132 vertices. Output: `full-graph monochromatic triangles: colour1 0 colour2 0` / `full-graph clique number of colour 3: 8`.
+- my own script (not shipped): exact branch and bound for the clique number on the neighbourhood of 0. It relies on vertex-transitivity, which holds because the graph is a Cayley graph. Output: `colour 1 degree 26 clique number 2` / `colour 2 degree 27 clique number 2` / `colour 3 degree 78 clique number 8`.
+- my own script (not shipped): CaDiCaL 1.5.3 through python-sat, with a sequential-counter "at least k-1" constraint over the neighbourhood of 0. Output: `colour 1 K_3 through 0 satisfiable: False`, `colour 2 K_3 through 0 satisfiable: False`, `colour 3 K_9 through 0 satisfiable: False`.
+- my own script (not shipped): no symmetry reduction. It enumerates every triple in the full 132-vertex graph and runs B&B over all 132 vertices. Output: `full-graph monochromatic triangles: colour1 0 colour2 0` / `full-graph clique number of colour 3: 8`.
 - verify_circ.py (the author's checker) also ends with `proves R(3,3,9) >= 133` / `PASS`.
 
 All four agree. With N = 132, N+1 = 133.
 
 **3. "N+1 strictly above the best lower bound in DS1": met.**
-- I fetched DS1 myself at 2026-10-25T09:25:26Z. Result: HTTP `200`, 585821 bytes, sha256 `9519a676ee381f02f03269c22e3f101162b2fdcc9d432e4103cb1192fdff91bc`. pdftotext shows `revision #18: April 24, 2026`. Table XIb, row k=3, column m=9 reads `129`, reference `Ex18`. That matches table_record.md.
+- I fetched DS1 myself at 2026-10-25T09:25:26Z. Result: HTTP `200`, 585821 bytes, sha256 `9519a676ee381f02f03269c22e3f101162b2fdcc9d432e4103cb1192fdff91bc`. pdftotext shows `revision #18: April 24, 2026`. Table XIb, row k=3, column m=9 reads `129`, reference `Ex18`. That matches the-record-we-beat/README.md.
 - Hidden-quantifier check: DS1 says "Other lower bounds, implied by general constructions such as those in Section 6.2, are not listed." So I worked out what the 6.2 constructions give for R(3,3,9) from listed values:
   - 6.2.g: 4R(3,8)-3 = 4*28-3 = 109.
   - 6.2.q: >(R(3)-1)(R(3,9)-1) = 2*35 = 70.
@@ -45,7 +45,7 @@ All four agree. With N = 132, N+1 = 133.
 
 ## Null model and stretched-definition checks
 - The bound is not implied by any DS1 general construction (item 3), so it is not a trivial consequence.
-- The object depends on the circulant/Cayley structure. I removed that dependence by checking the full graph without the symmetry reduction (work/full.py).
+- The object depends on the circulant/Cayley structure. I removed that dependence by checking the full graph without the symmetry reduction (my own script, not shipped).
 - "Verified exhaustively" holds literally: B&B over the full graph plus an UNSAT result for the 8-clique-in-neighbourhood problem, not a sampled search.
 - Not covered: "newer arXiv paper" is read here as arXiv only. I did not consult Exoo's web page or other non-arXiv sources, which the p1 wording does not require. A paper that states an R(3,3,9) bound only in its body and does not match my queries could have been missed.
 
