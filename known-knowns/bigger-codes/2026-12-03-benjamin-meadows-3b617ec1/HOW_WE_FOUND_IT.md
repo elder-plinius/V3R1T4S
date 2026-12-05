@@ -4,7 +4,7 @@ Method: seeded bit-swap tabu search (Rosin's bit-swap tabu search, arXiv:2603.00
 
 What worked: 8 run(s) reached 2175 words (2225.9 CPU seconds in total); how-we-built-it/COMMANDS.md and chain.tsv list each run's seed and step count. Several random seeds ran in parallel at each size, and at 2172 words two of them found a code. Each found code names its parent; how-we-built-it/chain.tsv follows those names back from the 2175-word code to the start code. The other codes found along the way are not part of this claim.
 
-What did not: the host that ran this cell was shut down before its run records were copied, so the runs at 2176 words, if any, are not reported here. (Penalty 2 means one pair at distance 6.) The pool was still running when this package was built, so these counts are a snapshot.
+What did not: the host that ran this cell was shut down before its run records were copied, so the runs at 2176 words, if any, are not reported here. The pool was still running when this package was built, so these counts are a snapshot.
 
 ## What was not established
 
