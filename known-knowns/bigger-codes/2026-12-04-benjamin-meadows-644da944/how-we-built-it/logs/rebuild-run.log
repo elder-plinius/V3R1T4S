@@ -1,0 +1,6 @@
+fetched https://aeb.win.tue.nl/codes/cwc/d4/a25.4.6.7800H (sha256 matches)
+start words: 7800
+improvements logged: 84
+last improvement: NEWBEST 7891 tid 0 iter 1696699 sw1 223361 force 119484 refills 124847
+output equals the object file byte for byte (sha256 644da944af289434e1e2a098e24dfbd72dc00356af1b3f9d527e02f543ce340d)
+PASS
