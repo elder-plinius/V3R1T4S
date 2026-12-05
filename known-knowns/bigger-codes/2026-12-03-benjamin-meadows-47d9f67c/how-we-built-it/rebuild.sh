@@ -15,9 +15,17 @@ got=$(python3 -c 'import hashlib,sys;print(hashlib.sha256(open(sys.argv[1],"rb")
 echo "seed sha256 $got"
 [ "$got" = "$SEED_SHA" ] || { echo "seed file differs from the one used ($SEED_SHA)"; echo FAIL; exit 1; }
 python3 $H/seed_to_rows.py "$T/i26.11" 26 lengthen 0 > "$T/derived.txt" || { echo "seed conversion failed"; echo FAIL; exit 1; }
-LC_ALL=C sort $H/start-order.txt | cmp -s - "$T/derived.txt" || { echo "start-order.txt is not the same set of words as the derived start code"; echo FAIL; exit 1; }
-echo "start-order.txt holds exactly the words of the derived start code"
-cp $H/start-order.txt "$T/start.txt"
+# derived.txt lists the start words in increasing order; the search read them in the order recorded in
+# start-positions.txt (line k gives the line number in derived.txt of the k-th word read).
+python3 -c '
+import sys
+words = open(sys.argv[1]).read().split()
+pos = [int(x) for x in open(sys.argv[2]).read().split()]
+if sorted(pos) != list(range(1, len(words) + 1)):
+    sys.exit("start-positions.txt is not an ordering of the derived start code")
+sys.stdout.write("".join(words[p - 1] + "\n" for p in pos))
+' "$T/derived.txt" $H/start-positions.txt > "$T/start.txt" || { echo "building the start file failed"; echo FAIL; exit 1; }
+echo "start file built from the derived start code in the order of start-positions.txt"
 echo "start words: $(wc -l < "$T/start.txt" | tr -d ' ')"
 CXX=${CXX:-c++}
 # -mpopcnt only makes the program faster on x86-64 (a hardware popcount); the results do not depend on it.

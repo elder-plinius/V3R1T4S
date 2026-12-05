@@ -79,4 +79,6 @@ None.
 
 The object is exactly what README.md says (hash, size, weight, length, distinctness, minimum distance 12, distance histogram), its size 58 lies strictly above the table's lower bound 54 and at or below the upper bound 90 in the page fetched now (unchanged since the claimant's fetch), and the object was rebuilt byte for byte on a different architecture and compiler from the published start code, the recorded seeds and settings and a start order whose set I verified independently. Every check in this role holds.
 
+Note added 2026-12-05, after review: how-we-built-it/start-order.txt (a copy of the 41 start words in the order the search read them) was removed from the package. how-we-built-it/start-positions.txt now records only that order, as line numbers in the derived start code, and rebuild.sh builds the start file from the downloaded, sha256-checked code in that order. The positions rebuild a file byte-identical to the removed start-order.txt, and the changed rebuild.sh was re-run on 2026-12-05 (Linux x86-64, g++ 14.2): all four steps ended with the recorded step counts and the output equals the object byte for byte (how-we-built-it/logs/rebuild-run.log). The checks quoted above refer to the package before this change.
+
 pass: true

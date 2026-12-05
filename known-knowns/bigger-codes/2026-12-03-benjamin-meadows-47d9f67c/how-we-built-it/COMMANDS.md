@@ -2,12 +2,13 @@
 
 The search program is `cwbst.cpp` (C++17, standard library only): a seeded bit-swap tabu search for binary constant-weight codes. Its move scheme and parameter names (tabu tenure drawn from a range, aspiration on a new best penalty, restart after a run without improvement) follow `bit-swap-tabu.c` by Christopher D. Rosin (https://github.com/Constructive-Codes/CWBC, MIT licence; notice in `LICENSE-CWBC`); starting from a known code, and taking that code from a neighbouring cell by lengthening or shortening, follow William Echols (arXiv:2608.13906). The bitset bookkeeping is the program's own.
 
-Start code: https://aeb.win.tue.nl/codes/cwc/d12/i26.11 (sha256 e5b123755aac7dc760b69ad1d262b38cc832fac36f03862aeca038360ec24d92), words of length 26. It is converted to one 0/1 row per word by `seed_to_rows.py`. The third and later arguments of `seed_to_rows.py` (`lengthen 0`) derive the start code from the file, lengthened by appending a 0 to every word. The start file is hosted as a group description (generators and orbit representatives), so `seed_to_rows.py` expands it and writes the words in increasing order; the search itself read the same words in the order listed in `start-order.txt` (the order in which the worker pool's own expansion produced them), and the replay starts from that file after `rebuild.sh` has checked that it holds exactly the expanded, derived words. Because the search is order-dependent, the replay needs that order, not only the set.
+Start code: https://aeb.win.tue.nl/codes/cwc/d12/i26.11 (sha256 e5b123755aac7dc760b69ad1d262b38cc832fac36f03862aeca038360ec24d92), words of length 26. It is converted to one 0/1 row per word by `seed_to_rows.py`. The third and later arguments of `seed_to_rows.py` (`lengthen 0`) derive the start code from the file, lengthened by appending a 0 to every word. The start file is hosted as a group description (generators and orbit representatives), so `seed_to_rows.py` expands it and writes the words in increasing order; the search itself read the same words in another order (the order in which the worker pool's own expansion produced them). `start-positions.txt` records that order and nothing else: line k is the line number, in the expanded and derived list, of the k-th word the search read. `rebuild.sh` checks that it is an ordering of all the derived words and builds the start file from the downloaded code in that order. Because the search is order-dependent, the replay needs that order, not only the set.
 
 ```sh
 c++ -O2 -std=c++17 -o cwbst how-we-built-it/cwbst.cpp
 curl -sS -o i26.11 https://aeb.win.tue.nl/codes/cwc/d12/i26.11
-python3 how-we-built-it/seed_to_rows.py i26.11 26 lengthen 0 | cmp - <(LC_ALL=C sort how-we-built-it/start-order.txt) && cp how-we-built-it/start-order.txt start.txt
+python3 how-we-built-it/seed_to_rows.py i26.11 26 lengthen 0 > derived.txt
+awk 'NR==FNR{w[NR]=$0;next}{print w[$1]}' derived.txt how-we-built-it/start-positions.txt > start.txt
 ./cwbst 27 11 12 55 5003 3600 out-55.txt start.txt 5 15 1000000
 ```
 
