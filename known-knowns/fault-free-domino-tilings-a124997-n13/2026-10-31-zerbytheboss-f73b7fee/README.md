@@ -30,4 +30,3 @@ This executes `verify-it-yourself/check_fault_free.py` (Python 3 standard librar
   - Ronald L. Graham, "Fault-free tilings of rectangles," in *The Mathematical Gardner*, ed. D. A. Klarner (1981), 120-126.
   - Pieter W. Kasteleyn, "The statistics of dimers on a lattice: I. The number of dimer arrangements on a quadratic lattice," *Physica* 27 (1961), 1209-1225 (`https://oeis.org/A004003`).
   - Donald E. Knuth, Alois P. Heinz, and Xu Mingkuan (`https://oeis.org/A124997` and `https://oeis.org/A124997/b124997.txt`, 2008-2016).
-  - Pablo Blanco, Robert Dougherty-Bliss, Natalya Ter-Saakov, and Doron Zeilberger, "The Amazing World of Framing," `https://arxiv.org/abs/2606.05439` (2026).
