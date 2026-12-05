@@ -1,0 +1,11 @@
+row (3,36): 72 contact pairs; orthogonal maps permuting the points (floating point): 4
+sign matrices of the group in the frame V: [(-1, -1, 1), (-1, 1, -1), (1, -1, -1), (1, 1, 1)]
+orbits of points: 9; orbits of contact pairs: 19; reduced system: 28 equations, 28 unknowns
+Newton on the reduced system: 11 steps, largest |equation| 10^-17067.6
+Krawczyk: box radius 10^-16960; largest |K(X) - x0| / radius is at most 10^-106.5 (must be below 10^0): True
+(b) every one of the 72 contact pairs has the two representatives and the sign product of one of the 19 representative pairs: True
+(c) smallest c - <x_i,x_j> over the 558 other pairs on the box: at least 0.0005665926117 (must exceed 1e-8): True
+(d) full contact system: 108 equations, 109 unknowns, 3 rotation rows; ball for det((J;R)^T (J;R)) = [0.04122996944 +/- 2.21e-13]; ball for det(R R^T) = [13821.66338 +/- 2.06e-6]; both exclude 0: True
+(e) largest |Gram entry of the box - Gram entry of the saved configuration| is at most 10^-16959.4; |c of the box - cosine.txt| is at most 10^-16959.9; both at most 10^-16955: True
+seconds 34.4
+KRAWCZYK_SYM: PASS: there is an exact code of 36 unit vectors in which these 72 pairs, and no others, attain the largest inner product c^; it lies within 10^-16960 (in every coordinate of the representatives, in the frame V, and in c) of the point found by Newton's method, and its full contact system has rank 106
