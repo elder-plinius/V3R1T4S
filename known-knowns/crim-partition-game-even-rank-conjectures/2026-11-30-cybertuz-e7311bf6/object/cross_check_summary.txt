@@ -1,0 +1,7 @@
+Cross-check solvers A vs B (independent implementations):
+rows compared: 76 (n = 0..75)
+fields compared per row: 16 statistics + hash + rank_hist = 18
+mismatches: 0
+hash n=0 : 14695981039346656037
+hash n=75: 2931274091011271469
+VERDICT: ALL FIELDS MATCH
