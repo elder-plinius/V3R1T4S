@@ -1,4 +1,4 @@
-context: headless claude -p session (claude-opus-5-5, effort high), fresh, started inside a copy of claim/
+context: headless claude -p session (claude-opus-5-5, effort high), fresh, started inside a copy of the claim folder
 
 # CRITERION skeptic verdict: claim R(3,5,6) >= 183, partial win p1
 
@@ -25,19 +25,19 @@ p1, verbatim: "A multicolour classical Ramsey record: an explicit edge colouring
 $ shasum -a 256 object/R_3_5_6.txt
 436b74cecb10c8263ed5c3413d66993ce1f9d34993718f7b5bb4b31890896826  object/R_3_5_6.txt
 ```
-This matches the hash in CLAIM.md.
+This matches the hash in README.md.
 
-## Exhaustive verification (my own code: work/check.py, work/count.py)
+## Exhaustive verification (my own code: two scripts, not shipped)
 
-work/check.py builds the full 182x182 adjacency matrix for each colour (no reduction to vertex 0), asserts that it is symmetric, and runs an exhaustive bitset clique search with the target size:
+My main script (not shipped) builds the full 182x182 adjacency matrix for each colour (no reduction to vertex 0), asserts that it is symmetric, and runs an exhaustive bitset clique search with the target size:
 ```
 colour 1 deg 39 K3 found: False
 colour 2 deg 68 K5 found: False
 colour 3 deg 74 K6 found: False
 ```
-Sanity check of the same code with targets lowered to (2,4,5), which work/check_sanity.py runs: all three are found (True), so the search does find cliques that exist.
+Sanity check of the same code with targets lowered to (2,4,5), which a separate script of mine (not shipped) runs: all three are found (True), so the search does find cliques that exist.
 
-work/count.py brute-forces all triples for colour 1 and counts every clique by size in colours 2 and 3 (index = clique size):
+A second script of mine (not shipped) brute-forces all triples for colour 1 and counts every clique by size in colours 2 and 3 (index = clique size):
 ```
 colour1 triangles (all triples): 0
 colour 2 clique counts by size [1, 182, 6188, 46592, 69524, 0, 0, 0]
@@ -50,7 +50,7 @@ The edge counts agree with the degrees: 182*68/2 = 6188 and 182*74/2 = 6734. Col
 ```
 Sun Oct 25 11:21:19 UTC 2026  view/DS1 -> 200 17621 bytes; page text "DS1: Apr 24, 2026"
 Sun Oct 25 11:21:21 UTC 2026  download/DS1/pdf -> 200 585821 bytes
-sha256 pdf 9519a676ee381f02f03269c22e3f101162b2fdcc9d432e4103cb1192fdff91bc (same as table_record.md)
+sha256 pdf 9519a676ee381f02f03269c22e3f101162b2fdcc9d432e4103cb1192fdff91bc (same as the-record-we-beat/README.md)
 pdftotext line 10: "version #0: August 1, 1994; revision #18: April 24, 2026"
 ```
 Table XIb, row k=5: `89 139 181 241` with refs `Ex17 Ex17 Ex17 6.2.g`, so R(3,5,6) >= 181. Notes 6.1.2(c)-(h) give no other R(3,5,6) bound.
@@ -89,6 +89,6 @@ Extra checks:
 ## Caveats (they do not change the verdict)
 
 - "Any newer arXiv paper" is checked at title and abstract level. A paper that states a better R(3,5,6) bound only in its body text, and is outside my query results, cannot be excluded.
-- The colour-3 class is Kuznetsov's published (6,9) circulant (provenance stated in CLAIM.md). The win is the split of the other class into a triangle-free part and a K5-free part. This is a new, non-subsumed 3-colour bound and not a restatement of a two-colour result.
+- The colour-3 class is Kuznetsov's published (6,9) circulant (provenance stated in README.md). The win is the split of the other class into a triangle-free part and a K5-free part. This is a new, non-subsumed 3-colour bound and not a restatement of a two-colour result.
 
 pass: true

@@ -1,4 +1,4 @@
-context: headless claude -p session (claude-sonnet-5-5, effort high), fresh, started inside a copy of claim/ 
+context: headless claude -p session (claude-sonnet-5-5, effort high), fresh, started inside a copy of the claim folder 
 
 # NOVELTY verdict: R(3,5,6) >= 183 (claim: object/R_3_5_6.txt, 3-colouring of K_182)
 
@@ -10,14 +10,14 @@ novelty: CONFIRMED (strictly above every source I could read)
 - Table XIb (section 6.1.2), pdftotext of my own copy, row k=5: "89 139 181 241" for m=4..7 with references "Ex17 Ex17 Ex17 6.2.g". So the DS1 value for R(3,5,6) is 181 (Ex17 = Exoo, personal communication 2010-2011). The claim needs 183 > 181: strictly above.
 - DS1 two-colour table: R(6,9) >= 183 is listed (row 6, column 9), consistent with the Kuznetsov circulant used as the starting point.
 
-## 2. The object (own checker work/mine.py, written from the definition)
-- shasum -a 256 object/R_3_5_6.txt -> 436b74cecb10c8263ed5c3413d66993ce1f9d34993718f7b5bb4b31890896826 (matches CLAIM.md).
+## 2. The object (own checker, not shipped, written from the definition)
+- shasum -a 256 object/R_3_5_6.txt -> 436b74cecb10c8263ed5c3413d66993ce1f9d34993718f7b5bb4b31890896826 (matches README.md).
 - Output: "N 182 partition ok; sizes {1: 39, 2: 68, 3: 74}" / "colour 1 has K3: False | has K2: True" / "colour 2 has K5: False | has K4: True" / "colour 3 has K6: False | has K5: True".
   So the three distance sets partition 1..181 and the colourings avoid K3, K5, K6, so R(3,5,6) >= 183 holds. (Correctness is the other skeptics' job; this check was only to be sure the claimed value is real.)
 
 ## 3. Literature, last 24 months (2024-10-25 .. 2026-10-25)
 - arXiv API, one request (all:Ramsey AND multicolor/multicolour/three colors/3-colour...), fetched 2026-10-25T11:18:53Z, HTTP 200, 174 entries, sha256 prefix 0ad40ee4fcd683a0. Listed every 2024-10..2026-10 entry that mentions lower bounds or Ramsey numbers; none concerns R(3,5,6). Closest: 2509.03784 (SAT, R(K4,K4-e,K4-e) >= 35, 4-colour R(K3,K4,C4,C4) >= 49), 2601.15183 and 2602.02155 (asymptotic multicolour lower bounds), 2603.10851 (upper bounds R(3,4,5), R(3,3,6)), 2609.28455 (R(3,3,k) asymptotics). I downloaded the full text of 2601.15183 and 2509.03784 (HTTP 200 each) and grepped for "3,5,6" / "(3,5,": no match.
-- The author's own search record (literature_record.md) covers four more arXiv queries with the same outcome. I did not repeat them.
+- The author's own search record (not shipped) covers four more arXiv queries with the same outcome. I did not repeat them.
 - Two WebSearch queries ("R(3,5,6)" lower bound; R(3,k,m) circulant 2025-2026 Exoo Tatarevic Rowley): no source giving any bound for R(3,5,6) other than DS1 table; no 2025-2026 R(3,k,m) lower-bound paper surfaced.
 - Exoo's page http://cs.indstate.edu/ge/RAMSEY/ : fetched 2026-10-25T11:19:31Z, HTTP 200, 5609 bytes; text only says "Multicolor Ramsey Numbers ... colorings obtained using the growth method"; no table of values. The author recorded the ExTa/ subfolder as HTTP 403; I did not request it (no retry after a block).
 - Limit: Ex17 is a personal communication, so an unpublished Exoo colouring above 181 cannot be excluded by anything I can read. No evidence of one.

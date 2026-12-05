@@ -19,9 +19,10 @@ The object, object/R_3_5_6.txt, is a circulant 3-colouring of K_182: first line 
 
 ## Rebuild the object
 Needs Python 3 with python-sat (how-we-built-it/requirements.txt):
+The source file is not shipped: how-we-built-it/source/kuz_6_9_182.circ is a transcription of Kuznetsov's published (6,9) circulant on Z_182 (arXiv:1505.07186v5, Table 2, https://arxiv.org/abs/1505.07186v5). Re-type it first, in the exact format given in how-we-built-it/README.md (sha256 of our transcription: 2c36396093d58fac2b343466e59388074909fe859152e486f404538a8b574ff1). The commands below run on that re-typed copy and fail without it.
 ```sh
 cd how-we-built-it
 python3 code/split_circ.py source/kuz_6_9_182.circ 2 3 5 rebuilt.circ
 python3 ../verify-it-yourself/verify_circ.py rebuilt.circ 3 5 6
 ```
-The construction: take the (6,9) circulant on Z_182 of Kuznetsov (source/kuz_6_9_182.circ) and split its colour 2 into a K3-free part and a K5-free part, both circulant (SAT over distance classes). The third colour is the other source colour. how-we-built-it/README.md records what the rebuild gave on the run's machine.
+The construction: take the (6,9) circulant on Z_182 of Kuznetsov (source/kuz_6_9_182.circ, not shipped; the re-typed copy) and split its colour 2 into a K3-free part and a K5-free part, both circulant (SAT over distance classes). The third colour is the other source colour. how-we-built-it/README.md records what the rebuild gave on the run's machine.

@@ -1,18 +1,18 @@
-context: headless claude -p session (claude-sonnet-5-5, effort high), fresh, started inside a copy of claim/ 
+context: headless claude -p session (claude-sonnet-5-5, effort high), fresh, started inside a copy of the claim folder 
 
 # REPRODUCE verdict
 
 Checked on 2026-10-25 (`date -u`: Sun Oct 25 11:16:34 UTC 2026).
 
 ## Object
-`shasum -a 256 object/R_3_5_6.txt` -> `436b74cecb10c8263ed5c3413d66993ce1f9d34993718f7b5bb4b31890896826` (matches CLAIM.md).
+`shasum -a 256 object/R_3_5_6.txt` -> `436b74cecb10c8263ed5c3413d66993ce1f9d34993718f7b5bb4b31890896826` (matches README.md).
 Format: `circulant 182 3`; colours 1/2/3 have 20/34/37 distances. My parser confirms the distances of the three
 colours partition 1..91 exactly once (every edge of K_182 is coloured exactly once, 91 = N/2 is self-inverse).
 
-## Definition checked (from CLAIM.md)
+## Definition checked (from README.md)
 "no monochromatic K_3 in colour 1, no K_5 in colour 2 and no K_6 in colour 3, so R(3,5,6) >= 183" (N = 182 vertices proves R >= N+1).
 
-## My checkers (work/mycheck.py, work/sat.py, work/brute.py), written before opening verify_circ.py
+## My checkers (scripts of my own, not shipped), written before opening verify_circ.py
 1. Exhaustive branch-and-bound clique search from vertex 0 (valid by vertex-transitivity of a circulant):
    `colour 1 clique number 2 forbidden 3 ok True`, `colour 2 clique number 4 forbidden 5 ok True`,
    `colour 3 clique number 5 forbidden 6 ok True`, `RESULT PASS`.

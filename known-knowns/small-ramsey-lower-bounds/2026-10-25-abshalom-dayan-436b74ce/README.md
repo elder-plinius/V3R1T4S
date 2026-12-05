@@ -3,10 +3,10 @@
 ## What
 The circulant 3-colouring of K_182 in object/R_3_5_6.txt (sha256 436b74cecb10c8263ed5c3413d66993ce1f9d34993718f7b5bb4b31890896826) has, by exhaustive enumeration, no K_3 in colour 1, no K_5 in colour 2 and no K_6 in colour 3, so R(3,5,6) >= 183, which is strictly above the bound 181 in DS1 revision #18 (April 24, 2026) Table XIb and above every R(3,5,6) lower bound in the arXiv titles and abstracts I searched on 2026-10-25 (none of them gives one).
 
-Path note: the panel files and how-we-built-it/PREREG.md refer to the run's folders. There, claim/ is this package's folder, CLAIM.md is README.md, table_record.md is the-record-we-beat/README.md, verify_circ.py is verify-it-yourself/verify_circ.py, RUN/checker/mcheck.py is how-we-built-it/code/mcheck.py, and repo/bank/targets.json is bank/targets.json in this repository. Work files and folders named there (literature_record.md, the author's search record; work/; panel/.work/; RUN/checker/checker_tests.out; runs/2026-10-25-1101/attempts/evaluator-first/, the run's own checker in weekend run 7) are not shipped. Weekend runs 4, 5 and 7 and "the scout" are steps of the same weekend runs; the panel ran on the full run folder, and everything needed to check the claim is in this package.
-
 Corrections to the panel text:
 - panel/gate.md, panel/novelty.md and panel/criterion.md give 169 (6.2.g with R(5,5) >= 43) as the best bound from DS1's general constructions; the third form of 6.2.g gives 4R(3,3,5) - 3 = 4*45 - 3 = 177 (see Compared to). 183 is above both.
+
+Changes after filing (2026-12-05, following the maintainer's requests on the sibling packages #733, #734, #735 and #754): the transcribed source file under how-we-built-it/source/ was removed (how-we-built-it/README.md says how to re-type it from Kuznetsov's paper and gives its sha256); the path note that stood here was removed; and the panel files and how-we-built-it/PREREG.md were reworded so that they name shipped files by their paths in this package and say in words which files they mention are not shipped (the skeptics' own scripts and work files, the run report, the author's literature search record). No number, finding, verdict or timestamp in those files was changed, and the object is byte-identical.
 
 ## Check it yourself
 ```sh
