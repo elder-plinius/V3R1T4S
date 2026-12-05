@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+bernstein-constant-digits,published decimals of Bernstein constant beta,274,50,2026-12-05T15:09:26Z,object/beta_decimals_274.txt,e778440313ff8b0581f154c96a5bde2068a814d638861f998986685ca6d9921d
