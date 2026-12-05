@@ -70,7 +70,7 @@ Wording: a case-insensitive search of every .md, .txt, .csv and .tsv file in the
 
 None material. Minor, non-material notes:
 - The README's credit line puts arXiv:2611.00173 next to Jiang Chang's 373-word code. That paper is about an upper bound for A(19,6,8). Per the table's Cha entry, the lower-bound codes came in the email of 2026-11-10. The README does say "as credited in the table", so this is not a misattribution of authorship.
-- HOW_WE_FOUND_IT.md refers to "The novelty review in panel/", and no such folder is in the package.
+- (Corrected after review: an earlier note here said the package has no novelty review in panel/. That was wrong: panel/novelty.md is the novelty review that HOW_WE_FOUND_IT.md refers to.)
 - verify-it-yourself/check_cw.py uses fixed bounds rather than re-fetching the table, as the verification method asks. I re-fetched independently.
 
 ## Reasoning

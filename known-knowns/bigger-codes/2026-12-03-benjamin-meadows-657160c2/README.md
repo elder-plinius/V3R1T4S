@@ -22,7 +22,7 @@ Expected last line: `PASS`. Python 3 standard library; seconds on a laptop. It c
 |---|---|---|---|---|---|
 | Brouwer's table (Last-Modified Thu, 03 Dec 2026 01:01:20 GMT) | A(30,10,10) = A(30,10,20) | 373 | 1569 | https://aeb.win.tue.nl/codes/Andw.html | 2026-12-03T22:54:37Z |
 
-The table's lower bound 373 carries label Cha: Jiang Chang, arXiv:2611.00173 and emails 2026-11-05 and 2026-11-10. Echols (arXiv:2608.13906) and Lysenstoen (arXiv:2607.19550) list no value for this cell. Details, including the page's sha256 and the extracted cell: the-record-we-beat/RECORD.md.
+The table's lower bound 373 carries label Cha: Jiang Chang, whose 373-word code came in his email to A. E. Brouwer of 2026-11-10 (the Cha entry's arXiv:2611.00173 and email of 2026-11-05 are about upper bounds). Echols (arXiv:2608.13906) and Lysenstoen (arXiv:2607.19550) list no value for this cell. Details, including the page's sha256 and the extracted cell: the-record-we-beat/RECORD.md.
 
 ## Not claimed
 
@@ -35,7 +35,7 @@ The table's lower bound 373 carries label Cha: Jiang Chang, arXiv:2611.00173 and
 ## Credits
 
 - A. E. Brouwer, table of bounds on binary constant-weight codes: https://aeb.win.tue.nl/codes/Andw.html (the cell compared against, and the hosted start code).
-- Jiang Chang: the 373-word code for A(30,10,10) that the search started from (arXiv:2611.00173 and emails to A. E. Brouwer of 2026-11-05 and 2026-11-10, as credited in the table).
+- Jiang Chang: the 373-word code for A(30,10,10) that the search started from, sent in his email to A. E. Brouwer of 2026-11-10 (label Cha in the table).
 - Christopher D. Rosin, arXiv:2603.00174 and https://github.com/Constructive-Codes/CWBC (MIT licence): the bit-swap tabu search whose move scheme and parameters the search program follows.
 - William Echols, arXiv:2608.13906: the seeded variant of the tabu search (starting from a known code, including codes of neighbouring cells, lengthened or shortened).
 - Christian Lysenstøen, arXiv:2607.19550: compared against for this cell.
