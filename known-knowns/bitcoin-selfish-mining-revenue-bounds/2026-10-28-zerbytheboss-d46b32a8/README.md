@@ -37,5 +37,5 @@ Runtime is ~10 seconds on a standard laptop in Python 3.
 
 ## Credits
 - Ayelet Sapirshtein, Yonatan Sompolinsky, and Aviv Zohar for the MDP formulation of Bitcoin selfish mining, the over-paying finite truncation $N_\rho^T$, and Table 2 benchmarks (arXiv:1507.06183).
-- Ronen Bar-Zur, Ittay Eyal, and Aviv Tamar for the Practical Two-Dimensional Optimization (PTO) framework and lower bound baselines (arXiv:2007.05614).
+- Roi Bar-Zur, Ittay Eyal, and Aviv Tamar for the Practical Two-Dimensional Optimization (PTO) framework and lower bound baselines (arXiv:2007.05614).
 - V3R1T4S multi-agent discovery architecture.
