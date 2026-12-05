@@ -16,6 +16,8 @@ bytes) and headers/ holds selected response headers.
 
 Minimum over the four named sources: 1274. 1270 is 4 below it.
 
+Note added 2026-12-05 (later upstream publication): the same rank 1270 for <12,13,13> over Q was also published upstream by Haotian He (GitHub heht24-cyber, repository https://github.com/heht24-cyber/fmm-oblique-records) on 2026-11-24, initial commit f7f272850e, file schemes_classic_le16/12x13x13_m1270_Q.json.gz; the maintainer describes that publication as independent. fmm_sota.json lists 1270 since commit 6d68730 (2026-11-24) and Perminov's docs/ranks.md Q column since commit 861f422 (2026-11-30). This package was filed on 2026-10-28T18:20:09Z, when both fmm_sota.json and Perminov's Q column still listed 1274. The table and sentences here describe the sources as read on 2026-10-27/28.
+
 Pull requests: all 761 (numbers 1 to 790, newest created 2026-10-27T19:51:59Z), every state, read through
 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100 (pages 1-8, 2026-10-27T22:19:25Z to
 22:19:48Z, HTTP 200; page 9 empty). A regex over every title and body for 12x13x13, 13x12x13, 13x13x12, "12,13,13",

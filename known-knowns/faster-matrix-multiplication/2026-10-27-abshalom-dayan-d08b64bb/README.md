@@ -70,6 +70,8 @@ them separately) name neither (12,13,13) nor a permutation in any spelling in th
 #708 name it, see above). The criterion asks for all four sources to be re-fetched immediately before claiming; the
 last fetch of all four was at 2026-10-28T05:44:19Z/20Z (CRITERION re-run). Snapshots: the-record-we-beat/.
 
+Note added 2026-12-05 (later upstream publication): the same rank 1270 for <12,13,13> over Q was also published upstream by Haotian He (GitHub heht24-cyber, repository https://github.com/heht24-cyber/fmm-oblique-records) on 2026-11-24, initial commit f7f272850e, file schemes_classic_le16/12x13x13_m1270_Q.json.gz; the maintainer describes that publication as independent. fmm_sota.json lists 1270 since commit 6d68730 (2026-11-24) and Perminov's docs/ranks.md Q column since commit 861f422 (2026-11-30). This package was filed on 2026-10-28T18:20:09Z, when both fmm_sota.json and Perminov's Q column still listed 1274. The table and sentences here describe the sources as read on 2026-10-27/28.
+
 ## Not claimed
 - Nothing about any other format: this package is one cell, <12,13,13>.
 - Not the tensor rank of <12,13,13>: 1270 is an upper bound (a scheme with 1270 multiplications), not a proof that
@@ -78,7 +80,8 @@ last fetch of all four was at 2026-10-28T05:44:19Z/20Z (CRITERION re-run). Snaps
   also a common denominator); nothing is claimed over Z or GF(2).
 - Not a new search method: the scheme is LITA's public 13x13x13 scheme cut once and reduced by exact absorption, the
   same technique as earlier merged records of this family. It is not a composition, padding or block split of known
-  schemes, and 1270 equals no value listed anywhere we looked.
+  schemes, and no source we read listed 1270 at filing (reads of 2026-10-27/28); the later upstream entry
+  for 1270 dates from 2026-11-24 (note dated 2026-12-05 under Compared to).
 
 ## Credits
 - Kirill Khoruzhii, Luzian Serafin, Patrick Gelss and Sebastian Pokutta, LITA (Local Improvements to Trilinear
