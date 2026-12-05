@@ -1,0 +1,20 @@
+[
+  {
+    "file": "verify-it-yourself/strict_verify.py",
+    "role_reviewed_sha256": "d8dea79c0a84230b8bcb0d19210e76848954e7f69b5d44f0396a01b1fca5c493",
+    "packaged_sha256": "5f05969bd3ff177ee36150a51b5d1e53c92009bc1a7bc672c3adaf491b8e9166",
+    "reason": "JSON duplicate-key/input-error handling"
+  },
+  {
+    "file": "how-we-built-it/complement.cpp",
+    "role_reviewed_sha256": "fccd3f46c1aeb4c11d01f24833ff0cd8f656df71183f0358b76ea5828cea16fe",
+    "packaged_sha256": "964f23952acd10de0940ea3bece3ac835624a1ca2047f43f9daea4b4536a03d4",
+    "reason": "explicit argument guard; complement also includes string header"
+  },
+  {
+    "file": "how-we-built-it/unpruned.cpp",
+    "role_reviewed_sha256": "9572134cc8563eefb88cdc3525e16f128397c89dd3028a0234760dc59aa24a79",
+    "packaged_sha256": "f583a247e02e98031e2351c3d3401dcd3b03a8f18a5319fc42c718088577c748",
+    "reason": "explicit argument guard; complement also includes string header"
+  }
+]
