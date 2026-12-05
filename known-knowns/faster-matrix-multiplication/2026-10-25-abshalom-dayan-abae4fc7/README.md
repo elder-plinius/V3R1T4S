@@ -79,7 +79,8 @@ none names this format. 1709 is 80 below the bar of 1789 and 7 below this reposi
   Thresholds) is to beat the four tables and every value already public in this repository, which 1709 does.
 - Not the intermediate <14,15,15> scheme of rank 1836 that HOW_WE_FOUND_IT.md and how-we-built-it/COMMANDS.md name
   as a step of the chain: it is not part of this package and the panel did not check it.
-- The Lille per-format page (1798) lags the index and fmm_sota.json (1789); the binding bar is the minimum, 1789.
+- At filing (2026-10-25) the Lille per-format page (1798) lagged the index and fmm_sota.json (1789); the binding bar
+  was the minimum, 1789. For the later upstream publication of 1709 see the note dated 2026-12-03 under Compared to.
   MerlijnW70/fmm-schemes lists no scheme for the format, so that clause holds vacuously.
 
 ## Notes on the panel files
@@ -149,7 +150,8 @@ its sha256 is of the joined u.txt). The object, the What sentence and the panel 
   (https://arxiv.org/abs/2603.02398).
 - MerlijnW70, fmm-schemes, https://github.com/MerlijnW70/fmm-schemes (checked: no scheme for this format).
 - Benoit Chatain Lacelle, matmulcatalog (arXiv:2606.13408, https://arxiv.org/abs/2606.13408), https://github.com/solven-eu/matmulcatalog (catalog.json read as a further
-  comparator; lowest value for the cell 1789).
+  comparator on 2026-10-25; lowest value for the cell then 1789. The maintainer reported on 2026-12-05 that it now
+  lists He 2026 at 1709).
 - The maintainers of this repository, the merged <14,14,15> rank 1716 (TROPHY_CASE.md entry 47),
   https://github.com/elder-plinius/V3R1T4S/blob/main/TROPHY_CASE.md.
 - python-flint (used by the rebuild for exact linear algebra), https://github.com/flintlib/python-flint, and NumPy,
