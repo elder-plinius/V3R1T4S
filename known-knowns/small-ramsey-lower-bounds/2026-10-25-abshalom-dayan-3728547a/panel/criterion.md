@@ -1,4 +1,4 @@
-context: headless claude -p session (claude-opus-5-5, effort high), fresh, started inside a copy of claim/ .
+context: headless claude -p session (claude-opus-5-5, effort high), fresh, started inside a copy of the claim folder (this package's files as they were at the panel).
 
 # CRITERION skeptic verdict: partial win p1, R(3,5,7) >= 252
 
@@ -10,7 +10,7 @@ Verdict: the object meets partial win p1, read clause by clause. The main (two-c
 |---|---|---|
 | "an explicit edge colouring of K_N" | object/R_3_5_7.txt: "circulant 251 3", colour lists of sizes 26 + 42 + 57 = 125 = (251-1)/2 distances; my loader asserts every distance 1..250 gets exactly one colour (no conflict, no gap) | yes, N = 251 |
 | "no monochromatic forbidden clique in each colour" (K3 / K5 / K7) | two independent exact methods of my own, below | yes |
-| "verified exhaustively" | Bron-Kerbosch max-clique with pivoting (work/mycheck.py) and CaDiCaL SAT with a cardinality constraint (work/satcheck.py), both on the neighbourhood of vertex 0 (valid by the circulant's vertex transitivity) | yes |
+| "verified exhaustively" | Bron-Kerbosch max-clique with pivoting (my own script, not shipped) and CaDiCaL SAT with a cardinality constraint (my own script, not shipped), both on the neighbourhood of vertex 0 (valid by the circulant's vertex transitivity) | yes |
 | "N+1 strictly above the best lower bound in DS1" | DS1 revision #18 (April 24, 2026), Table XIb: R(3,5,7) >= 241 (ref 6.2.g). 252 > 241 | yes |
 | "and any newer arXiv paper for that multicolour cell" | my own arXiv API searches (below): no paper gives a lower bound for R(3,5,7) | yes, as far as these searches reach |
 
@@ -19,11 +19,11 @@ Verdict: the object meets partial win p1, read clause by clause. The main (two-c
 ```
 $ shasum -a 256 object/R_3_5_7.txt
 3728547aec5e9b0b5779c21b5bf06cee6dfb90a01230c42389b821fcfa351976  object/R_3_5_7.txt
-$ python3 work/mycheck.py object/R_3_5_7.txt        # own Bron-Kerbosch, max clique through vertex 0
+$ python3 my own script (not shipped) object/R_3_5_7.txt        # own Bron-Kerbosch, max clique through vertex 0
 colour 1 degree 52 clique number 2
 colour 2 degree 84 clique number 4
 colour 3 degree 114 clique number 6
-$ venv python work/satcheck.py object/R_3_5_7.txt   # own SAT (CaDiCaL 1.5.3), "clique of size k through 0"
+$ venv python my own script (not shipped) object/R_3_5_7.txt   # own SAT (CaDiCaL 1.5.3), "clique of size k through 0"
 colour 1 K3-clique through 0 SAT? False
 colour 2 K5-clique through 0 SAT? False
 colour 3 K7-clique through 0 SAT? False
@@ -36,7 +36,7 @@ The clique numbers are 2, 4 and 6, each one below the forbidden size 3, 5 and 7.
 ## DS1 (fetched by me)
 
 - https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS1: HTTP 200, 17621 bytes, fetched Sun Oct 25 09:11:44 UTC 2026, page text "Apr 24, 2026".
-- https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf: HTTP 200, 585821 bytes, fetched Sun Oct 25 09:11:57 UTC 2026, sha256 9519a676ee381f02f03269c22e3f101162b2fdcc9d432e4103cb1192fdff91bc (same as table_record.md). Header: "version #0: August 1, 1994; revision #18: April 24, 2026".
+- https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf: HTTP 200, 585821 bytes, fetched Sun Oct 25 09:11:57 UTC 2026, sha256 9519a676ee381f02f03269c22e3f101162b2fdcc9d432e4103cb1192fdff91bc (same as the-record-we-beat/README.md). Header: "version #0: August 1, 1994; revision #18: April 24, 2026".
 - Table XIb, row k = 5: "89 139 181 241" with references "Ex17 Ex17 Ex17 6.2.g". So R(3,5,7) >= 241. Notes 6.1.2(c)-(h) give no other R(3,5,7) value.
 
 Hidden-quantifier check ("best lower bound in DS1" could include bounds that DS1's general results imply but do not print). I applied DS1 section 6.2 to the current Table Ia/XIb values (R(4,7) >= 49, R(5,6) >= 59, R(5,7) >= 80, R(3,4,4) >= 55, R(3,3,6) >= 61, R(3,7) = 23, R(3,5) = 14):

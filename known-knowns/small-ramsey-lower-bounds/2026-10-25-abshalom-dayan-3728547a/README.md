@@ -3,11 +3,10 @@
 ## What
 The circulant 3-colouring of K_251 in object/R_3_5_7.txt (sha256 3728547a...351976) has, by two independent exact checks, no monochromatic K3 in colour 1, K5 in colour 2 or K7 in colour 3, so R(3,5,7) >= 252, strictly above the bound 241 in DS1 revision #18 (April 24, 2026, Table XIb) and above every lower bound for R(3,5,7) found in arXiv titles and abstracts up to 2026-10-21.
 
-Path note: the panel files and how-we-built-it/PREREG.md refer to the run's folders. There, claim/ is this package's folder, CLAIM.md is README.md, table_record.md is the-record-we-beat/README.md, verify_circ.py is verify-it-yourself/verify_circ.py, RUN/checker/mcheck.py is how-we-built-it/code/mcheck.py, and repo/bank/targets.json is bank/targets.json in this repository. Work files and folders named there (literature_record.md, the author's search record; work/; panel/.work/; RUN/checker/checker_tests.out; the run's REPORT.md and its "Needs you" section) are not shipped; everything REPORT.md says about this claim is in panel/gate.md. "Run 4" and "the scout" are earlier steps of the same weekend runs.
-
 Corrections to the panel text:
 - panel/criterion.md gives the DS1 6.2.r bound as 4(R(3,7)-1) = 88; the correct value of that bound is 169. Neither is near 252, so no conclusion changes.
-- panel/novelty.md writes "R(3,3,6)=61"; DS1 Table XIb gives only the lower bound R(3,3,6) >= 61, which is what the 6.2.g bound 4*61-3 = 241 uses.
+
+Changes after filing (2026-12-05, at the maintainer's request): the transcribed source file under how-we-built-it/source/ was removed (how-we-built-it/README.md says how to re-type it from Kuznetsov's paper and gives its sha256); the path note that stood here was removed; and the panel files and how-we-built-it/PREREG.md were reworded so that they name shipped files by their paths in this package and say in words which files they mention are not shipped (the skeptics' own scripts and work files, the run report, the author's literature search record). In panel/novelty.md, "R(3,3,6)=61" was corrected to "R(3,3,6) >= 61", which is what DS1 Table XIb gives. No number, finding, verdict or timestamp in those files was changed, and the object is byte-identical.
 
 ## Check it yourself
 ```sh
