@@ -1,0 +1,45 @@
+[    0s] random-init energy -25
+params HPK=8 HOPBUDGET=250000 HPWMIN=12 HPWMAX=39 HPQMAX=40000 HPSTALL=1500 HPKSMALL=4 HPREHEAT=5 HPRGBIAS=1 HOPKICK=0 seeded=0
+[    8s] improve energy -39
+[   21s] improve energy -41
+[   63s] progress hops=22 hopfail=12 kicks=0 kickfail=0 accepted=2 rejected=8 reheats=1 qiter=400000 qmoves=21010 sregs=84100 sweeps=190 sweepfired=1000 pivots=3342 cranks=224 curE=-40 basinE=-41 best=-41
+[  123s] progress hops=39 hopfail=20 kicks=0 kickfail=0 accepted=3 rejected=16 reheats=2 qiter=760000 qmoves=38159 sregs=160447 sweeps=361 sweepfired=1609 pivots=6012 cranks=347 curE=-38 basinE=-41 best=-41
+[  185s] progress hops=54 hopfail=26 kicks=0 kickfail=0 accepted=4 rejected=24 reheats=4 qiter=1120000 qmoves=55025 sregs=237492 sweeps=532 sweepfired=2270 pivots=8808 cranks=501 curE=-40 basinE=-41 best=-41
+[  250s] progress hops=75 hopfail=37 kicks=0 kickfail=0 accepted=5 rejected=33 reheats=6 qiter=1520000 qmoves=73324 sregs=319120 sweeps=722 sweepfired=2961 pivots=11899 cranks=621 curE=-41 basinE=-41 best=-41
+[  292s] improve energy -42
+[  312s] progress hops=103 hopfail=55 kicks=0 kickfail=0 accepted=6 rejected=42 reheats=7 qiter=1920000 qmoves=87857 sregs=406352 sweeps=912 sweepfired=3782 pivots=15134 cranks=777 curE=-38 basinE=-42 best=-42
+[  372s] progress hops=127 hopfail=71 kicks=0 kickfail=0 accepted=6 rejected=50 reheats=9 qiter=2240000 qmoves=100963 sregs=473099 sweeps=1064 sweepfired=4348 pivots=17552 cranks=964 curE=-39 basinE=-42 best=-42
+[  438s] progress hops=142 hopfail=78 kicks=0 kickfail=0 accepted=8 rejected=56 reheats=10 qiter=2560000 qmoves=115327 sregs=542227 sweeps=1216 sweepfired=4877 pivots=19967 cranks=1154 curE=-42 basinE=-42 best=-42
+[  502s] progress hops=159 hopfail=86 kicks=0 kickfail=0 accepted=9 rejected=64 reheats=11 qiter=2920000 qmoves=132258 sregs=615043 sweeps=1387 sweepfired=5577 pivots=22735 cranks=1308 curE=-39 basinE=-42 best=-42
+[  567s] progress hops=181 hopfail=100 kicks=0 kickfail=0 accepted=9 rejected=72 reheats=13 qiter=3240000 qmoves=150097 sregs=680250 sweeps=1539 sweepfired=6104 pivots=25129 cranks=1480 curE=-39 basinE=-42 best=-42
+[  627s] progress hops=198 hopfail=109 kicks=0 kickfail=0 accepted=10 rejected=79 reheats=14 qiter=3560000 qmoves=166749 sregs=745460 sweeps=1691 sweepfired=6625 pivots=27464 cranks=1641 curE=-38 basinE=-42 best=-42
+[  693s] progress hops=211 hopfail=113 kicks=0 kickfail=0 accepted=10 rejected=88 reheats=16 qiter=3920000 qmoves=185542 sregs=815931 sweeps=1862 sweepfired=7243 pivots=30213 cranks=1771 curE=-40 basinE=-42 best=-42
+[  754s] progress hops=228 hopfail=120 kicks=0 kickfail=0 accepted=11 rejected=97 reheats=18 qiter=4320000 qmoves=206325 sregs=900802 sweeps=2052 sweepfired=7818 pivots=33159 cranks=1930 curE=-36 basinE=-42 best=-42
+[  819s] progress hops=247 hopfail=130 kicks=0 kickfail=0 accepted=11 rejected=106 reheats=20 qiter=4680000 qmoves=226922 sregs=972572 sweeps=2223 sweepfired=8462 pivots=35936 cranks=2086 curE=-42 basinE=-42 best=-42
+[  879s] progress hops=261 hopfail=135 kicks=0 kickfail=0 accepted=12 rejected=114 reheats=21 qiter=5040000 qmoves=242260 sregs=1048202 sweeps=2394 sweepfired=9090 pivots=38733 cranks=2248 curE=-39 basinE=-42 best=-42
+[  941s] progress hops=287 hopfail=153 kicks=0 kickfail=0 accepted=12 rejected=122 reheats=23 qiter=5360000 qmoves=258909 sregs=1111466 sweeps=2546 sweepfired=9637 pivots=41221 cranks=2328 curE=-39 basinE=-42 best=-42
+[ 1006s] progress hops=310 hopfail=167 kicks=0 kickfail=0 accepted=12 rejected=131 reheats=25 qiter=5720000 qmoves=278233 sregs=1182681 sweeps=2717 sweepfired=10218 pivots=43940 cranks=2431 curE=-42 basinE=-42 best=-42
+[ 1069s] progress hops=336 hopfail=183 kicks=0 kickfail=0 accepted=14 rejected=139 reheats=26 qiter=6120000 qmoves=294869 sregs=1267629 sweeps=2907 sweepfired=10811 pivots=46904 cranks=2566 curE=-40 basinE=-42 best=-42
+[ 1129s] progress hops=358 hopfail=196 kicks=0 kickfail=0 accepted=14 rejected=148 reheats=28 qiter=6480000 qmoves=309174 sregs=1343506 sweeps=3078 sweepfired=11361 pivots=49558 cranks=2724 curE=-40 basinE=-42 best=-42
+[ 1194s] progress hops=380 hopfail=209 kicks=0 kickfail=0 accepted=14 rejected=157 reheats=30 qiter=6840000 qmoves=327032 sregs=1416991 sweeps=3249 sweepfired=12058 pivots=52388 cranks=2937 curE=-40 basinE=-42 best=-42
+[ 1256s] progress hops=407 hopfail=227 kicks=0 kickfail=0 accepted=14 rejected=166 reheats=32 qiter=7200000 qmoves=344629 sregs=1491536 sweeps=3420 sweepfired=12618 pivots=55100 cranks=3078 curE=-42 basinE=-42 best=-42
+[ 1318s] progress hops=428 hopfail=238 kicks=0 kickfail=0 accepted=15 rejected=175 reheats=33 qiter=7600000 qmoves=361416 sregs=1576896 sweeps=3610 sweepfired=13331 pivots=58311 cranks=3200 curE=-39 basinE=-42 best=-42
+[ 1384s] progress hops=445 hopfail=245 kicks=0 kickfail=0 accepted=17 rejected=183 reheats=35 qiter=8000000 qmoves=377782 sregs=1662918 sweeps=3800 sweepfired=14012 pivots=61374 cranks=3334 curE=-39 basinE=-42 best=-42
+[ 1445s] progress hops=465 hopfail=257 kicks=0 kickfail=0 accepted=17 rejected=191 reheats=37 qiter=8320000 qmoves=393455 sregs=1728066 sweeps=3952 sweepfired=14557 pivots=63859 cranks=3393 curE=-42 basinE=-42 best=-42
+[ 1510s] progress hops=496 hopfail=278 kicks=0 kickfail=0 accepted=19 rejected=199 reheats=38 qiter=8720000 qmoves=414188 sregs=1813203 sweeps=4142 sweepfired=15195 pivots=66842 cranks=3526 curE=-39 basinE=-42 best=-42
+[ 1573s] progress hops=521 hopfail=294 kicks=0 kickfail=0 accepted=19 rejected=208 reheats=40 qiter=9080000 qmoves=433662 sregs=1888763 sweeps=4313 sweepfired=15889 pivots=69768 cranks=3677 curE=-37 basinE=-42 best=-42
+[ 1638s] progress hops=533 hopfail=296 kicks=0 kickfail=0 accepted=20 rejected=217 reheats=42 qiter=9480000 qmoves=451760 sregs=1972173 sweeps=4503 sweepfired=16628 pivots=72901 cranks=3869 curE=-38 basinE=-42 best=-42
+[ 1701s] progress hops=552 hopfail=306 kicks=0 kickfail=0 accepted=20 rejected=226 reheats=44 qiter=9840000 qmoves=469027 sregs=2044922 sweeps=4674 sweepfired=17264 pivots=75577 cranks=4028 curE=-42 basinE=-42 best=-42
+[ 1761s] progress hops=568 hopfail=313 kicks=0 kickfail=0 accepted=20 rejected=235 reheats=45 qiter=10200000 qmoves=489881 sregs=2115524 sweeps=4845 sweepfired=18181 pivots=78662 cranks=4190 curE=-37 basinE=-42 best=-42
+[ 1824s] progress hops=585 hopfail=320 kicks=0 kickfail=0 accepted=20 rejected=245 reheats=47 qiter=10600000 qmoves=506835 sregs=2198367 sweeps=5035 sweepfired=19547 pivots=82386 cranks=4426 curE=-39 basinE=-42 best=-42
+[ 1888s] progress hops=597 hopfail=323 kicks=0 kickfail=0 accepted=21 rejected=253 reheats=49 qiter=10960000 qmoves=524281 sregs=2271783 sweeps=5206 sweepfired=20700 pivots=85642 cranks=4667 curE=-39 basinE=-42 best=-42
+[ 1949s] progress hops=617 hopfail=334 kicks=0 kickfail=0 accepted=22 rejected=261 reheats=51 qiter=11320000 qmoves=541093 sregs=2345398 sweeps=5377 sweepfired=21203 pivots=88313 cranks=4735 curE=-42 basinE=-42 best=-42
+[ 2009s] progress hops=631 hopfail=339 kicks=0 kickfail=0 accepted=23 rejected=269 reheats=52 qiter=11680000 qmoves=556575 sregs=2418580 sweeps=5548 sweepfired=21828 pivots=91017 cranks=4858 curE=-39 basinE=-42 best=-42
+[ 2073s] progress hops=652 hopfail=350 kicks=0 kickfail=0 accepted=24 rejected=278 reheats=54 qiter=12080000 qmoves=574138 sregs=2501108 sweeps=5738 sweepfired=22846 pivots=94505 cranks=5008 curE=-37 basinE=-42 best=-42
+[ 2133s] progress hops=668 hopfail=357 kicks=0 kickfail=0 accepted=24 rejected=287 reheats=56 qiter=12440000 qmoves=592696 sregs=2574335 sweeps=5909 sweepfired=23530 pivots=97295 cranks=5130 curE=-42 basinE=-42 best=-42
+[ 2193s] progress hops=679 hopfail=359 kicks=0 kickfail=0 accepted=24 rejected=296 reheats=57 qiter=12800000 qmoves=610058 sregs=2648161 sweeps=6080 sweepfired=24204 pivots=100055 cranks=5323 curE=-40 basinE=-42 best=-42
+[ 2259s] progress hops=702 hopfail=372 kicks=0 kickfail=0 accepted=25 rejected=305 reheats=59 qiter=13200000 qmoves=626690 sregs=2731718 sweeps=6270 sweepfired=24882 pivots=103075 cranks=5492 curE=-39 basinE=-42 best=-42
+[ 2320s] progress hops=733 hopfail=394 kicks=0 kickfail=0 accepted=25 rejected=314 reheats=61 qiter=13560000 qmoves=641749 sregs=2806281 sweeps=6441 sweepfired=25608 pivots=105814 cranks=5746 curE=-40 basinE=-42 best=-42
+[ 2382s] progress hops=749 hopfail=401 kicks=0 kickfail=0 accepted=25 rejected=323 reheats=63 qiter=13920000 qmoves=658560 sregs=2880031 sweeps=6612 sweepfired=26141 pivots=108555 cranks=5833 curE=-41 basinE=-42 best=-42
+[ 2400s] final energy -42
+FINAL hops=754 hopfail=402 kicks=0 accepted=25 rejected=327 reheats=64 qiter=14054758 qmoves=664563 sregs=2909627 pivots=109574 cranks=5910 best=-42
