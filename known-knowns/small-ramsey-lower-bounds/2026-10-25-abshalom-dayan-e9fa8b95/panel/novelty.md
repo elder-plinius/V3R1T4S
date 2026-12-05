@@ -1,17 +1,17 @@
-context: headless claude -p session (claude-sonnet-5-5, effort high), fresh, started inside a copy of claim/ 
+context: headless claude -p session (claude-sonnet-5-5, effort high), fresh, started inside a copy of the claim folder 
 
-# NOVELTY verdict: R(3,4,7) >= 154 (claim/object/R_3_4_7.txt)
+# NOVELTY verdict: R(3,4,7) >= 154 (object/R_3_4_7.txt)
 
 novelty: CONFIRMED (strictly beats everything I could find; margin +2 over DS1)
 
 ## 1. Primary table, fetched once each, honest client (curl, User-Agent "V3R1T4S-novelty-skeptic (read-only check)", no retries)
 - https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS1 : fetched 2026-10-25T11:04:17Z, HTTP 200, 17621 bytes, sha256 f7d0c5a4e36ad24008173d2f9bc9adb11d4b5ea742d6af3a4da1d120bd4a27d7 (differs from the author's page hash with the same byte count; the page header says "DS1: Apr 24", i.e. the April 24, 2026 revision, unchanged).
-- https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf : fetched 2026-10-25T11:04:18Z to 11:04:22Z, HTTP 200, 585821 bytes, sha256 9519a676ee381f02f032... (full hash 9519a676ee381f02f03269c22e3f101162b2fdcc9d432e4103cb1192fdff91bc; identical to the author's table_record.md). pdftotext header: "revision #18: April 24, 2026".
+- https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf : fetched 2026-10-25T11:04:18Z to 11:04:22Z, HTTP 200, 585821 bytes, sha256 9519a676ee381f02f032... (full hash 9519a676ee381f02f03269c22e3f101162b2fdcc9d432e4103cb1192fdff91bc; identical to the author's the-record-we-beat/README.md). pdftotext header: "revision #18: April 24, 2026".
 - Table XIb (6.1.2) as extracted, row k=4: "55 89 117 152 193 242" with references "KrLR Ex17 Ex17 ExT 6.2.g ExT" for m = 4..9. So the cell R(3,4,7) (k=4, m=7) = 152, reference ExT. Value quoted: 152. Claimed 154 > 152.
 - Consistency check of my column reading: R(3,4,8) >= 193 equals 4*R(4,7)-3 with R(4,7) >= 49 (Table Ia), as 6.2.g says.
 
-## 2. Independent check of the object (own code, work/chk.py, standard library)
-- shasum -a 256 of object/R_3_4_7.txt: e9fa8b95605e0f8e8d7b020855f7905ff9c02269c9d49a48abd725e7858d6a40 (matches CLAIM.md).
+## 2. Independent check of the object (own code, not shipped, standard library)
+- shasum -a 256 of object/R_3_4_7.txt: e9fa8b95605e0f8e8d7b020855f7905ff9c02269c9d49a48abd725e7858d6a40 (matches README.md).
 - Output: "distances covered 76 of 76 []"; "colour 1 omega 2 forbidden K3 OK"; "colour 2 omega 3 forbidden K4 OK"; "colour 3 omega 6 forbidden K7 OK" (exact max-clique search from vertex 0, valid by vertex-transitivity). So a 3-colouring of K_153 exists, R(3,4,7) >= 154. (Correctness is the other skeptics' job; this only supports that the thing compared is real.)
 
 ## 3. Literature, last 24 months

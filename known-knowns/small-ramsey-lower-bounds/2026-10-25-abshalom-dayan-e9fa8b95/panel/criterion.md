@@ -1,4 +1,4 @@
-context: headless claude -p session (claude-opus-5-5, effort high), fresh, started inside a copy of claim/ .
+context: headless claude -p session (claude-opus-5-5, effort high), fresh, started inside a copy of the claim folder (this package's files as they were at the panel).
 
 # CRITERION skeptic verdict: claim R(3,4,7) >= 154, partial win p1
 
@@ -11,28 +11,28 @@ p1 (verbatim): "A multicolour classical Ramsey record: an explicit edge colourin
 | clause | finding |
 |---|---|
 | multicolour classical Ramsey cell | R(3,4,7): 3 colours, complete-graph (classical) forbidden cliques K3, K4, K7 |
-| explicit edge colouring of K_N | object/R_3_4_7.txt, a circulant on Z_153 (N = 153). Every distance 1..152 gets exactly one colour (asserted in work/check.py) |
+| explicit edge colouring of K_N | object/R_3_4_7.txt, a circulant on Z_153 (N = 153). Every distance 1..152 gets exactly one colour (asserted in my own script (not shipped)) |
 | no monochromatic forbidden clique in each colour | confirmed by 3 methods, below |
 | verified exhaustively | yes: a full enumeration over all 153 vertices for K3/K4, plus Bron-Kerbosch and a CaDiCaL UNSAT check for K7 |
 | N+1 strictly above DS1 best | 154 > 152 (DS1 rev. #18, April 24, 2026, Table XIb, R(3,4,7) >= 152 [ExT]) |
 | and any newer arXiv paper | none found that gives a bound for R(3,4,7), below |
 
-## Object checks (my own code in work/, written before reading verify_circ.py)
+## Object checks (my own code, not shipped, written before reading verify_circ.py)
 
 shasum -a 256 object/R_3_4_7.txt:
 ```
 e9fa8b95605e0f8e8d7b020855f7905ff9c02269c9d49a48abd725e7858d6a40  object/R_3_4_7.txt
 ```
-This matches the hash in CLAIM.md.
+This matches the hash in README.md.
 
-work/check.py builds the full adjacency on all 153 vertices. It counts triangles in colour 1 and K4s in colour 2 over all vertices, with no symmetry assumption. For colour 3 it finds the maximum clique in N(0) by Bron-Kerbosch with pivoting, which is valid because each colour graph is a Cayley graph of Z_153, so it is vertex-transitive:
+My own script (not shipped) builds the full adjacency on all 153 vertices. It counts triangles in colour 1 and K4s in colour 2 over all vertices, with no symmetry assumption. For colour 3 it finds the maximum clique in N(0) by Bron-Kerbosch with pivoting, which is valid because each colour graph is a Cayley graph of Z_153, so it is vertex-transitive:
 ```
 N 153 colours 3 degrees [36, 42, 74]
 colour1 triangles (all vertices): 0
 colour2 K4 (all vertices): 0
 colour3 max clique in N(0): 5 => max clique through 0: 6
 ```
-work/sat3.py runs CaDiCaL 1.5.3 (pysat). For each colour it asks for a (k-1)-clique in N(0): non-edges are pairwise exclusive, with a sequential-counter at-least-(k-1) constraint:
+My own script (not shipped) runs CaDiCaL 1.5.3 (pysat). For each colour it asks for a (k-1)-clique in N(0): non-edges are pairwise exclusive, with a sequential-counter at-least-(k-1) constraint:
 ```
 colour 1 K2-clique in N(0) (size 36): UNSAT
 colour 2 K3-clique in N(0) (size 42): UNSAT
@@ -49,7 +49,7 @@ Off-by-one: a colouring of K_153 proves R(3,4,7) >= 154. This is correct.
 ## DS1 (my own fetch, one plain request each, User-Agent naming V3R1T4S)
 
 - https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS1: HTTP 200, 17621 bytes, fetched at about 2026-10-25T11:13:06Z.
-- https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf: HTTP 200, 585821 bytes, sha256 9519a676ee381f02f03269c22e3f101162b2fdcc9d432e4103cb1192fdff91bc. This is identical to the hash in table_record.md. The PDF text reads "revision #18: April 24, 2026".
+- https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf: HTTP 200, 585821 bytes, sha256 9519a676ee381f02f03269c22e3f101162b2fdcc9d432e4103cb1192fdff91bc. This is identical to the hash in the-record-we-beat/README.md. The PDF text reads "revision #18: April 24, 2026".
 - The Table XIb row k = 4 (pdftotext -layout) reads "55 89 117 152 193 242" / "KrLR Ex17 Ex17 ExT 6.2.g ExT" for m = 4..9. So R(3,4,7) >= 152 [ExT].
 - Null model (bounds implied by the general constructions in DS1 section 6.2): none reaches 154.
   - 6.2.g: R(3,4,7) >= 4R(4,6)-3 = 4*36-3 = 141.
