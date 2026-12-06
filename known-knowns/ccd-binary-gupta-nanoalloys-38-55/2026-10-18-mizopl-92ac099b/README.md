@@ -4,7 +4,7 @@
 
 Eight certified 55-atom Cu_n Ag_{55-n} Gupta nanoalloy local minima in claim/ headlined by claim/Cu39Ag16_improved.txt (6,149 bytes, sha256 92ac099b6963dcaedd5dbc1000731a5a87c99fc6e208b30475c6850e420a991d, E* = -163.8021426482 eV vs archive -162.6122982488 eV, dE = -1.18984440 eV) along with claim/Cu34Ag21_improved.txt (-0.95474003 eV), claim/Cu33Ag22_improved.txt (-0.92199695 eV), claim/Cu31Ag24_improved.txt (-0.79798867 eV), claim/Cu22Ag33_improved.txt (-0.23167311 eV), claim/Cu20Ag35_improved.txt (-0.12881511 eV), claim/Cu15Ag40_improved.txt (-0.12624733 eV), and claim/Cu17Ag38_improved.txt (-0.06457801 eV), calibrated across all 56 files of claim/CuAg_55.rar to 4.890e-09 eV (within the 1e-6 eV tolerance), polished in 30-digit mpmath to gradient norm at most 6.34e-23 (below the 1e-10 threshold), verified by 165x165 analytical Hessians with 6 zero modes (magnitude at most 2.51e-15, below 1e-6) and 0 negative eigenvalues, and separated from the polished archive structures by at least 0.06457801 eV (above the 1e-4 eV threshold).
 
-Path note: the sentence above is quoted word for word from `panel/gate.md`, and it names the panel's `claim/` folder. In this package the same files, with identical bytes, are in `object/` (headlined by `object/Cu39Ag16_improved.txt`).
+Path note: the sentence above is quoted word for word from `panel/gate.md`, and it names the panel's `claim/` folder. In this package the 8 improved structure files, with identical bytes, are in `object/` (headlined by `object/Cu39Ag16_improved.txt`); the third-party `CuAg_55.rar` archive is not shipped here and is downloaded from the Cambridge Cluster Database (and verified by `sha256`) by `verify-it-yourself/check_bingupta.py`.
 
 ## Check it yourself
 
@@ -14,7 +14,7 @@ From this package folder, run:
 sh verify-it-yourself/run_checks.sh
 ```
 
-- **Requirements**: `python3` with `numpy`, `scipy`, `mpmath`, and `bsdtar`.
+- **Requirements**: `python3` with `numpy`, `scipy`, `mpmath`, a RAR extractor (`bsdtar`, `unrar`, `unar`, or `7z`), and network access to download `CuAg_55.rar` from the Cambridge Cluster Database (or a pre-downloaded local copy passed via `--archive` or `CUAG55_RAR`).
 - **Rough laptop time**: about 6 seconds.
 - **Expected last line**: `ALL CHECKS PASS`
 

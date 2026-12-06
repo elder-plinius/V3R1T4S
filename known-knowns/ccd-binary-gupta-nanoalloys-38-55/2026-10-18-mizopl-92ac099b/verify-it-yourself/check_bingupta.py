@@ -1,14 +1,19 @@
 #!/usr/bin/env python3
 """
 Standalone author checker for ccd-binary-gupta-nanoalloys-38-55 (CuAg55):
-1. Extracts or reads all 56 composition files in CuAg_55.rar (via bsdtar or object/)
-   and verifies that the exact Nunez & Johnston (2010) / Rapallo et al. (2005)
-   Gupta parameter table (cited in CuAg55/reference.txt) reproduces all 56 header
-   energies within 4.89e-09 eV (<= 1e-6 eV required).
+1. Downloads CuAg_55.rar from the Cambridge Cluster Database into a temporary
+   folder (or reads/downloads to a user-given --archive / CUAG55_RAR path),
+   verifies that its sha256 equals
+   c6cdc7b61eddf14da78c752368618679836f24f40c1a17c84f47230e210d01dd,
+   extracts all 56 composition files, and verifies that the exact
+   Nunez & Johnston (2010) / Rapallo et al. (2005) Gupta parameter table
+   (cited in CuAg55/reference.txt) reproduces all 56 header energies within
+   4.89e-09 eV (<= 1e-6 eV required).
 2. Evaluates all 8 improved Cu_n Ag_{55-n} structures (headlined by Cu39Ag16_improved.txt,
    plus Cu34Ag21, Cu33Ag22, Cu31Ag24, Cu22Ag33, Cu20Ag35, Cu15Ag40, Cu17Ag38)
    in both IEEE-754 float64 and 30-digit mpmath (mp.dps = 30) directly from the saved
-   coordinate files.
+   coordinate files, comparing each against the corresponding baseline extracted from
+   CuAg55/<stem>.txt inside CuAg_55.rar.
 3. Verifies for every improved structure:
    - Exact species count (n_Cu, n_Ag) matching the target composition (n_Cu + n_Ag = 55),
    - 30-digit mpmath energy matches the 30-digit header E= value to < 1e-27 eV,
@@ -19,13 +24,21 @@ Standalone author checker for ccd-binary-gupta-nanoalloys-38-55 (CuAg55):
      gives an energy at least 1e-4 eV higher than E* (in fact >= 0.06457801 eV higher across all 8,
      and 1.18984440 eV higher for Cu39Ag16).
 """
+import argparse
+import hashlib
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.error
+import urllib.request
 import numpy as np
 from scipy.optimize import minimize
 import mpmath as mp
+
+CCD_ARCHIVE_URL = "https://www-wales.ch.cam.ac.uk/~wales/CCD/CuAg_55.rar"
+CCD_ARCHIVE_SHA256 = "c6cdc7b61eddf14da78c752368618679836f24f40c1a17c84f47230e210d01dd"
 
 # Exact Cu-Ag Gupta parameters (Nunez & Johnston, J. Phys. Chem. C 2010, 114, 13255-13266;
 # Rapallo, Rossi & Ferrando, J. Chem. Phys. 2005, 122, 194308; cited in CuAg55/reference.txt)
@@ -263,26 +276,132 @@ def polish_archive_structure(coords_f64, sp, dps=30):
             break
     return E_mp, gnorm_mp
 
-def main():
-    if len(sys.argv) > 1:
-        claim_dir = os.path.abspath(sys.argv[1])
+def sha256_file(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        while True:
+            chunk = f.read(65536)
+            if not chunk:
+                break
+            h.update(chunk)
+    return h.hexdigest()
+
+def download_archive(dest_path):
+    parent = os.path.dirname(os.path.abspath(dest_path))
+    if parent:
+        os.makedirs(parent, exist_ok=True)
+    part_path = dest_path + f".part.{os.getpid()}"
+    req = urllib.request.Request(
+        CCD_ARCHIVE_URL,
+        headers={"User-Agent": "V3R1T4S-verifier/1.0"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp, open(part_path, "wb") as out:
+            shutil.copyfileobj(resp, out)
+    except (urllib.error.URLError, OSError) as exc:
+        if os.path.exists(part_path):
+            os.remove(part_path)
+        print(
+            f"FAIL: could not download CuAg_55.rar from {CCD_ARCHIVE_URL} ({exc}); "
+            "pass a local copy with --archive or CUAG55_RAR",
+            file=sys.stderr,
+            flush=True,
+        )
+        sys.exit(1)
+    got_sha = sha256_file(part_path)
+    if got_sha != CCD_ARCHIVE_SHA256:
+        os.remove(part_path)
+        print(
+            f"FAIL: CuAg_55.rar sha256 mismatch: got {got_sha}, expected {CCD_ARCHIVE_SHA256}",
+            file=sys.stderr,
+            flush=True,
+        )
+        sys.exit(1)
+    os.replace(part_path, dest_path)
+
+def resolve_archive(archive_arg, tmpd):
+    if archive_arg:
+        p = os.path.abspath(archive_arg)
+        target = os.path.join(p, "CuAg_55.rar") if os.path.isdir(p) else p
+        if os.path.isfile(target):
+            got_sha = sha256_file(target)
+            if got_sha != CCD_ARCHIVE_SHA256:
+                print(
+                    f"FAIL: CuAg_55.rar sha256 mismatch: got {got_sha}, expected {CCD_ARCHIVE_SHA256}",
+                    file=sys.stderr,
+                    flush=True,
+                )
+                sys.exit(1)
+            return target
+        download_archive(target)
+        return target
+    target = os.path.join(tmpd, "CuAg_55.rar")
+    download_archive(target)
+    return target
+
+def extract_rar(rar_path, dest_dir):
+    if shutil.which("bsdtar"):
+        cmd = ["bsdtar", "-xf", rar_path, "-C", dest_dir]
+    elif shutil.which("unrar"):
+        cmd = ["unrar", "x", "-inul", "-o+", rar_path, dest_dir + os.sep]
+    elif shutil.which("unar"):
+        cmd = ["unar", "-q", "-f", "-o", dest_dir, rar_path]
+    elif shutil.which("7z"):
+        cmd = ["7z", "x", "-y", f"-o{dest_dir}", rar_path]
+    elif shutil.which("7zz"):
+        cmd = ["7zz", "x", "-y", f"-o{dest_dir}", rar_path]
     else:
-        claim_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "object")
-    rar_path = os.path.join(claim_dir, "CuAg_55.rar")
-    if not os.path.exists(rar_path):
-        print("FAIL: CuAg_55.rar not found in object/", file=sys.stderr, flush=True)
+        print(
+            "FAIL: no RAR extractor found in PATH (need bsdtar, unrar, unar, 7z, or 7zz)",
+            file=sys.stderr,
+            flush=True,
+        )
+        sys.exit(1)
+    res = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    if res.returncode != 0:
+        err = res.stderr.decode("utf-8", "replace").strip()
+        print(f"FAIL: archive extraction failed ({cmd[0]} exit {res.returncode}: {err})", file=sys.stderr, flush=True)
         sys.exit(1)
 
-    # 1. Extract CuAg_55.rar into a temporary directory and verify calibration across all 56 compositions
+def main():
+    default_claim_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "object")
+    parser = argparse.ArgumentParser(
+        description="Verify CuAg55 Gupta nanoalloy structures against the Cambridge Cluster Database CuAg_55.rar archive."
+    )
+    parser.add_argument(
+        "claim_dir",
+        nargs="?",
+        default=default_claim_dir,
+        help="Directory holding the 8 <stem>_improved.txt files (default: ../object).",
+    )
+    parser.add_argument(
+        "--archive",
+        default=os.environ.get("CUAG55_RAR") or None,
+        help="Path to an existing local CuAg_55.rar archive (or destination path/folder to download it into). "
+             "If omitted, downloads CuAg_55.rar from CCD into a temporary directory.",
+    )
+    args = parser.parse_args()
+    claim_dir = os.path.abspath(args.claim_dir)
+
     with tempfile.TemporaryDirectory() as tmpd:
-        subprocess.run(["bsdtar", "-xf", rar_path, "-C", tmpd], check=True)
+        rar_path = resolve_archive(args.archive, tmpd)
+        print(f"[PASS] Step 0 (Archive SHA-256): CuAg_55.rar verified ({CCD_ARCHIVE_SHA256})", flush=True)
+
+        # 1. Extract CuAg_55.rar into temporary directory and verify calibration across all 56 compositions
+        extract_rar(rar_path, tmpd)
         arch_sub = os.path.join(tmpd, "CuAg55")
+        if not os.path.isdir(arch_sub):
+            print("FAIL: extracted archive missing expected CuAg55/ directory", file=sys.stderr, flush=True)
+            sys.exit(1)
+
         max_cal_err = 0.0
         n_files = 0
         for k in range(56):
             fn = os.path.join(arch_sub, f"Cu{k}Ag{55-k}.txt")
             eh, _, sp, c_f64, _ = parse_cuag_file(fn)
-            assert len(sp) == 55 and int(np.sum(sp == 0)) == k, f"Archive composition mismatch in {fn}"
+            if len(sp) != 55 or int(np.sum(sp == 0)) != k:
+                print(f"FAIL: Archive composition mismatch in CuAg55/Cu{k}Ag{55-k}.txt", file=sys.stderr, flush=True)
+                sys.exit(1)
             e_eval, _ = energy_and_grad_f64(c_f64.reshape(-1), sp)
             err = abs(e_eval - eh)
             if err > max_cal_err:
@@ -293,55 +412,58 @@ def main():
             print("FAIL: Calibration error exceeds 1e-6 eV", file=sys.stderr, flush=True)
             sys.exit(1)
 
-    # 2. Verify all 8 improved structures in object/
-    print("\nStep 2 (30-digit mpmath evaluation, gradient norm, 165x165 analytical Hessian, and distinct-basin polish check):", flush=True)
-    for stem, n_cu_exp, n_ag_exp in IMPROVED_COMPOSITIONS:
-        imp_path = os.path.join(claim_dir, f"{stem}_improved.txt")
-        pub_path = os.path.join(claim_dir, f"published_{stem}.txt")
-        eh_pub, _, sp_pub, c_pub_f64, _ = parse_cuag_file(pub_path, dps=30)
-        _, eh_imp_mp, sp_imp, c_imp_f64, X_imp_mp = parse_cuag_file(imp_path, dps=30)
+        # 2. Verify all 8 improved structures in object/ against baselines extracted from CuAg55/<stem>.txt
+        print("\nStep 2 (30-digit mpmath evaluation, gradient norm, 165x165 analytical Hessian, and distinct-basin polish check):", flush=True)
+        for stem, n_cu_exp, n_ag_exp in IMPROVED_COMPOSITIONS:
+            imp_path = os.path.join(claim_dir, f"{stem}_improved.txt")
+            pub_path = os.path.join(arch_sub, f"{stem}.txt")
+            if not os.path.isfile(imp_path):
+                print(f"FAIL: missing {stem}_improved.txt", file=sys.stderr, flush=True)
+                sys.exit(1)
+            eh_pub, _, sp_pub, c_pub_f64, _ = parse_cuag_file(pub_path, dps=30)
+            _, eh_imp_mp, sp_imp, c_imp_f64, X_imp_mp = parse_cuag_file(imp_path, dps=30)
 
-        # Composition check
-        n_cu = int(np.sum(sp_imp == 0))
-        n_ag = int(np.sum(sp_imp == 1))
-        if len(sp_imp) != 55 or n_cu != n_cu_exp or n_ag != n_ag_exp:
-            print(f"FAIL: Composition mismatch in {imp_path}: got ({n_cu}, {n_ag}), expected ({n_cu_exp}, {n_ag_exp})", file=sys.stderr, flush=True)
-            sys.exit(1)
+            # Composition check
+            n_cu = int(np.sum(sp_imp == 0))
+            n_ag = int(np.sum(sp_imp == 1))
+            if len(sp_imp) != 55 or n_cu != n_cu_exp or n_ag != n_ag_exp:
+                print(f"FAIL: Composition mismatch in {stem}_improved.txt: got ({n_cu}, {n_ag}), expected ({n_cu_exp}, {n_ag_exp})", file=sys.stderr, flush=True)
+                sys.exit(1)
 
-        # Evaluate improved structure in float64 and 30-digit mpmath directly from file coordinates
-        e_imp_f64, g_imp_f64 = energy_and_grad_f64(c_imp_f64.reshape(-1), sp_imp)
-        E_imp_mp, _, gnorm_mp = eval_mpmath(X_imp_mp, sp_imp, dps=30)
-        if eh_imp_mp is None or abs(E_imp_mp - eh_imp_mp) >= mp.mpf('1e-27'):
-            print(f"FAIL: {stem} 30-digit header energy mismatch vs coordinate evaluation", file=sys.stderr, flush=True)
-            sys.exit(1)
-        if gnorm_mp >= mp.mpf('1e-20'):
-            print(f"FAIL: {stem} mpmath gradient norm {float(gnorm_mp):.3e} >= 1e-20 (stationary threshold < 1e-10)", file=sys.stderr, flush=True)
-            sys.exit(1)
+            # Evaluate improved structure in float64 and 30-digit mpmath directly from file coordinates
+            e_imp_f64, g_imp_f64 = energy_and_grad_f64(c_imp_f64.reshape(-1), sp_imp)
+            E_imp_mp, _, gnorm_mp = eval_mpmath(X_imp_mp, sp_imp, dps=30)
+            if eh_imp_mp is None or abs(E_imp_mp - eh_imp_mp) >= mp.mpf('1e-27'):
+                print(f"FAIL: {stem} 30-digit header energy mismatch vs coordinate evaluation", file=sys.stderr, flush=True)
+                sys.exit(1)
+            if gnorm_mp >= mp.mpf('1e-20'):
+                print(f"FAIL: {stem} mpmath gradient norm {float(gnorm_mp):.3e} >= 1e-20 (stationary threshold < 1e-10)", file=sys.stderr, flush=True)
+                sys.exit(1)
 
-        # Analytical 165x165 Hessian check in double precision
-        H = analytical_hessian_f64(c_imp_f64, sp_imp)
-        evals = np.linalg.eigvalsh(H)
-        n_zero = int(np.sum(np.abs(evals) < 1e-6))
-        n_neg  = int(np.sum(evals <= -1e-6))
-        max_zero = float(np.max(np.abs(evals[np.abs(evals) < 1e-6]))) if n_zero > 0 else 0.0
-        min_pos  = float(np.min(evals[evals >= 1e-6]))
-        if n_zero != 6 or n_neg != 0:
-            print(f"FAIL: {stem} Hessian eigenvalues invalid: n_zero={n_zero}, n_neg={n_neg}", file=sys.stderr, flush=True)
-            sys.exit(1)
+            # Analytical 165x165 Hessian check in double precision
+            H = analytical_hessian_f64(c_imp_f64, sp_imp)
+            evals = np.linalg.eigvalsh(H)
+            n_zero = int(np.sum(np.abs(evals) < 1e-6))
+            n_neg  = int(np.sum(evals <= -1e-6))
+            max_zero = float(np.max(np.abs(evals[np.abs(evals) < 1e-6]))) if n_zero > 0 else 0.0
+            min_pos  = float(np.min(evals[evals >= 1e-6]))
+            if n_zero != 6 or n_neg != 0:
+                print(f"FAIL: {stem} Hessian eigenvalues invalid: n_zero={n_zero}, n_neg={n_neg}", file=sys.stderr, flush=True)
+                sys.exit(1)
 
-        # Evaluate and polish archive structure
-        e_pub_f64, _ = energy_and_grad_f64(c_pub_f64.reshape(-1), sp_pub)
-        E_pub_pol_mp, _ = polish_archive_structure(c_pub_f64, sp_pub, dps=30)
+            # Evaluate and polish archive structure
+            e_pub_f64, _ = energy_and_grad_f64(c_pub_f64.reshape(-1), sp_pub)
+            E_pub_pol_mp, _ = polish_archive_structure(c_pub_f64, sp_pub, dps=30)
 
-        dE_eval = float(E_imp_mp) - e_pub_f64
-        dE_pol  = float(E_imp_mp - E_pub_pol_mp)
-        if dE_eval > -1e-4 or dE_pol > -1e-4:
-            print(f"FAIL: {stem} improvement margin insufficient: dE_eval={dE_eval}, dE_pol={dE_pol}", file=sys.stderr, flush=True)
-            sys.exit(1)
+            dE_eval = float(E_imp_mp) - e_pub_f64
+            dE_pol  = float(E_imp_mp - E_pub_pol_mp)
+            if dE_eval > -1e-4 or dE_pol > -1e-4:
+                print(f"FAIL: {stem} improvement margin insufficient: dE_eval={dE_eval}, dE_pol={dE_pol}", file=sys.stderr, flush=True)
+                sys.exit(1)
 
-        print(f"  [PASS] {stem:8s} (Cu={n_cu:2d}, Ag={n_ag:2d}) | E_arch={e_pub_f64:14.8f} | E_arch_pol={float(E_pub_pol_mp):14.8f} | E*={float(E_imp_mp):14.8f} | dE={dE_pol:12.8f} eV | |g|_mp30={float(gnorm_mp):.2e} | zero_modes={n_zero} (max {max_zero:.2e}) | neg_modes={n_neg} | lambda_7={min_pos:.4f}", flush=True)
+            print(f"  [PASS] {stem:8s} (Cu={n_cu:2d}, Ag={n_ag:2d}) | E_arch={e_pub_f64:14.8f} | E_arch_pol={float(E_pub_pol_mp):14.8f} | E*={float(E_imp_mp):14.8f} | dE={dE_pol:12.8f} eV | |g|_mp30={float(gnorm_mp):.2e} | zero_modes={n_zero} (max {max_zero:.2e}) | neg_modes={n_neg} | lambda_7={min_pos:.4f}", flush=True)
 
-    print("\nALL CHECKS PASSED (CONFIRMED_SOLUTION on Cu39Ag16 with dE = -1.18984440 eV and 7 additional CuAg55 compositions).", flush=True)
+        print("\nALL CHECKS PASSED (CONFIRMED_SOLUTION on Cu39Ag16 with dE = -1.18984440 eV and 7 additional CuAg55 compositions).", flush=True)
 
 if __name__ == "__main__":
     main()

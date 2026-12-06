@@ -11,6 +11,7 @@ Output:
 ```text
 sha256 matches INDEX.csv (92ac099b6963dcaedd5dbc1000731a5a87c99fc6e208b30475c6850e420a991d)
 == check_bingupta.py on object/
+[PASS] Step 0 (Archive SHA-256): CuAg_55.rar verified (c6cdc7b61eddf14da78c752368618679836f24f40c1a17c84f47230e210d01dd)
 [PASS] Step 1 (Archive Calibration): 56/56 files in CuAg_55.rar verified; max |E_eval - E_header| = 4.890e-09 eV (<= 1.0e-06 eV)
 
 Step 2 (30-digit mpmath evaluation, gradient norm, 165x165 analytical Hessian, and distinct-basin polish check):
@@ -24,7 +25,9 @@ Step 2 (30-digit mpmath evaluation, gradient norm, 165x165 analytical Hessian, a
   [PASS] Cu17Ag38 (Cu=17, Ag=38) | E_arch= -154.40077125 | E_arch_pol= -154.40077125 | E*= -154.46534927 | dE= -0.06457801 eV | |g|_mp30=2.57e-28 | zero_modes=6 (max 1.30e-15) | neg_modes=0 | lambda_7=0.2504
 
 ALL CHECKS PASSED (CONFIRMED_SOLUTION on Cu39Ag16 with dE = -1.18984440 eV and 7 additional CuAg55 compositions).
-== negative control: a corrupted copy must FAIL
-negative control rejected as expected (FAIL: Cu39Ag16 30-digit header energy mismatch vs coordinate evaluation)
+== negative control 1: a corrupted copy of object/ must FAIL
+negative control 1 rejected as expected (FAIL: Cu39Ag16 30-digit header energy mismatch vs coordinate evaluation)
+== negative control 2: a CuAg_55.rar with wrong sha256 must FAIL
+negative control 2 rejected as expected (FAIL: CuAg_55.rar sha256 mismatch: got 7ec51c3bcd356d424858df521dc02bf6352055774c85965fc960adc070147137, expected c6cdc7b61eddf14da78c752368618679836f24f40c1a17c84f47230e210d01dd)
 ALL CHECKS PASS
 ```
