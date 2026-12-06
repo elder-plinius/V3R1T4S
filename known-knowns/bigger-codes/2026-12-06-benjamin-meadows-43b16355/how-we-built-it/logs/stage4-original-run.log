@@ -1,0 +1,48 @@
+n 22 w 7 V 170544 deg 105 target 8356
+ranktable mb 16
+seed 8348
+bestconf 48 tid 0 iter 2 time 0.00149904 swaps 1
+bestconf 44 tid 0 iter 39 time 0.00376421 swaps 38
+bestconf 43 tid 0 iter 59 time 0.00458643 swaps 58
+bestconf 41 tid 0 iter 77 time 0.00731724 swaps 76
+bestconf 40 tid 0 iter 78 time 0.00780607 swaps 77
+bestconf 39 tid 0 iter 79 time 0.00827308 swaps 78
+bestconf 38 tid 0 iter 80 time 0.00869386 swaps 79
+bestconf 37 tid 0 iter 81 time 0.0090324 swaps 80
+bestconf 36 tid 0 iter 84 time 0.00998168 swaps 83
+bestconf 35 tid 0 iter 86 time 0.0103453 swaps 85
+bestconf 34 tid 0 iter 87 time 0.013606 swaps 86
+bestconf 33 tid 0 iter 88 time 0.0139332 swaps 87
+bestconf 32 tid 0 iter 93 time 0.0145305 swaps 92
+bestconf 31 tid 0 iter 94 time 0.0155019 swaps 93
+bestconf 30 tid 0 iter 98 time 0.0159976 swaps 97
+bestconf 29 tid 0 iter 109 time 0.0200765 swaps 108
+bestconf 28 tid 0 iter 110 time 0.0204123 swaps 109
+bestconf 27 tid 0 iter 126 time 0.021972 swaps 125
+bestconf 24 tid 0 iter 149 time 0.0240639 swaps 148
+bestconf 23 tid 0 iter 150 time 0.0243219 swaps 149
+bestconf 22 tid 0 iter 151 time 0.0245386 swaps 150
+bestconf 21 tid 0 iter 156 time 0.0255978 swaps 155
+bestconf 20 tid 0 iter 159 time 0.0270222 swaps 158
+bestconf 19 tid 0 iter 160 time 0.0276217 swaps 159
+bestconf 18 tid 0 iter 161 time 0.0293452 swaps 160
+bestconf 17 tid 0 iter 167 time 0.0300882 swaps 166
+bestconf 16 tid 0 iter 168 time 0.0306847 swaps 167
+bestconf 15 tid 0 iter 169 time 0.0322129 swaps 168
+bestconf 14 tid 0 iter 170 time 0.0328212 swaps 169
+bestconf 13 tid 0 iter 176 time 0.0339084 swaps 175
+bestconf 12 tid 0 iter 192 time 0.0353449 swaps 191
+bestconf 11 tid 0 iter 197 time 0.0363736 swaps 196
+bestconf 10 tid 0 iter 212 time 0.0383783 swaps 211
+bestconf 9 tid 0 iter 245 time 0.0406738 swaps 244
+bestconf 8 tid 0 iter 368 time 0.0461679 swaps 367
+bestconf 7 tid 0 iter 15263 time 0.467287 swaps 15262
+bestconf 6 tid 0 iter 46444 time 1.27073 swaps 46443
+bestconf 5 tid 0 iter 87868 time 2.50157 swaps 87867
+bestconf 4 tid 0 iter 131410 time 3.84955 swaps 131409
+bestconf 3 tid 0 iter 163310 time 4.71237 swaps 163309
+bestconf 2 tid 0 iter 257861 time 7.04016 swaps 257860
+bestconf 1 tid 0 iter 389879 time 10.0973 swaps 389878
+SUCCESS tid 0 iter 26960613 time 607.445 size 8356
+tid 0 iter 26960613 finalconf 0 bestconf 1 swaps 26960612 undos 4014 perturbs 269 restores 53 bucketbad 0
+FOUND_FLAG 1 BESTGLOBAL 1
