@@ -1,0 +1,6 @@
+START M 124 dim 19 mode span candidates 98230
+SPACE words 98230 low 3052 cpu 0.2
+EXT round 1 dim 26 candidates 12970593
+EXT round 2 dim 26 candidates 12971187
+EXT round 3 dim 26 candidates 12970593
+RESULT start 124 best 124 dim 19 cand 12970593 cpu 201.8

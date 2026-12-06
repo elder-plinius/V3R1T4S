@@ -1,0 +1,31 @@
+2026-12-06T18:35:59Z decode: OK M=124 reading=plain hex
+2026-12-06T18:39:04Z spanswap: RESULT start 124 best 124 dim 19 cand 12970593 cpu 201.8
+2026-12-06T18:41:10Z cwbst target 125 seed 1002: RESULT NOT_FOUND pen 4 steps 13895680 restarts 0 cpu 120.0
+2026-12-06T18:41:10Z cwbst target 125 seed 1001: RESULT NOT_FOUND pen 2 steps 13469696 restarts 13 cpu 120.0
+2026-12-06T18:42:48Z cwbst target 125 seed 1004: RESULT FOUND pen 0 steps 11123620 restarts 0 cpu 93.9
+2026-12-06T18:42:48Z cwbst target 125 seed 1003: RESULT FOUND pen 0 steps 10361915 restarts 9 cpu 93.6
+2026-12-06T18:42:57Z cwbst target 126 seed 1005: RESULT FOUND pen 0 steps 8522 restarts 0 cpu 2.1
+2026-12-06T18:42:57Z cwbst target 126 seed 1006: RESULT FOUND pen 0 steps 9381 restarts 0 cpu 2.3
+2026-12-06T18:45:01Z cwbst target 127 seed 1007: RESULT FOUND pen 0 steps 1191861 restarts 1 cpu 11.3
+2026-12-06T18:45:01Z cwbst target 127 seed 1008: RESULT NOT_FOUND pen 2 steps 14375936 restarts 0 cpu 120.0
+2026-12-06T18:47:07Z cwbst target 128 seed 1009: RESULT FOUND pen 0 steps 5253515 restarts 5 cpu 46.9
+2026-12-06T18:47:07Z cwbst target 128 seed 1010: RESULT NOT_FOUND pen 4 steps 14113792 restarts 0 cpu 120.0
+2026-12-06T18:49:12Z cwbst target 129 seed 1012: RESULT NOT_FOUND pen 2 steps 11998208 restarts 0 cpu 120.0
+2026-12-06T18:49:12Z cwbst target 129 seed 1011: RESULT NOT_FOUND pen 2 steps 11751424 restarts 11 cpu 120.0
+2026-12-06T18:51:18Z cwbst target 129 seed 1014: RESULT NOT_FOUND pen 4 steps 11921408 restarts 0 cpu 120.0
+2026-12-06T18:51:18Z cwbst target 129 seed 1013: RESULT NOT_FOUND pen 2 steps 11788288 restarts 11 cpu 120.0
+2026-12-06T18:53:23Z cwbst target 129 seed 1015: RESULT FOUND pen 0 steps 1899175 restarts 1 cpu 23.4
+2026-12-06T18:53:23Z cwbst target 129 seed 1016: RESULT NOT_FOUND pen 4 steps 10790912 restarts 0 cpu 120.0
+2026-12-06T18:55:31Z cwbst target 130 seed 1017: RESULT NOT_FOUND pen 4 steps 11732992 restarts 11 cpu 120.0
+2026-12-06T18:55:31Z cwbst target 130 seed 1018: RESULT NOT_FOUND pen 6 steps 12278784 restarts 0 cpu 120.0
+2026-12-06T18:57:39Z cwbst target 130 seed 1020: RESULT NOT_FOUND pen 6 steps 11911168 restarts 0 cpu 120.0
+2026-12-06T18:57:39Z cwbst target 130 seed 1019: RESULT NOT_FOUND pen 4 steps 11557888 restarts 11 cpu 120.0
+2026-12-06T18:59:44Z cwbst target 130 seed 1022: RESULT NOT_FOUND pen 6 steps 12142592 restarts 0 cpu 120.0
+2026-12-06T18:59:44Z cwbst target 130 seed 1021: RESULT NOT_FOUND pen 4 steps 11466752 restarts 10 cpu 120.0
+2026-12-06T19:01:52Z cwbst target 130 seed 1023: RESULT NOT_FOUND pen 4 steps 12088320 restarts 11 cpu 120.0
+2026-12-06T19:01:52Z cwbst target 130 seed 1024: RESULT NOT_FOUND pen 6 steps 12437504 restarts 0 cpu 120.0
+2026-12-06T19:03:59Z cwbst target 130 seed 1026: RESULT NOT_FOUND pen 6 steps 12196864 restarts 0 cpu 120.0
+2026-12-06T19:03:59Z cwbst target 130 seed 1025: RESULT NOT_FOUND pen 4 steps 11720704 restarts 10 cpu 120.0
+2026-12-06T19:06:05Z cwbst target 130 seed 1028: RESULT NOT_FOUND pen 4 steps 12403712 restarts 0 cpu 120.0
+2026-12-06T19:06:05Z cwbst target 130 seed 1027: RESULT NOT_FOUND pen 4 steps 11825152 restarts 10 cpu 120.0
+2026-12-06T19:06:05Z best 129 from 124 (tabu-M129.txt)
