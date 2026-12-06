@@ -1,0 +1,44 @@
+6d5
+< #include <omp.h>
+35,36c34,35
+<  if(argc<7){
+<   cerr<<"usage fixedsize_d4otf n w seedfile outfile target seconds [threads] [seedbase] [initlosspct] [patience] [uphillpct]\n";return 2;
+---
+>  if(argc<13){
+>   cerr<<"usage fixedsize_d4otf_replay n w seedfile outfile target iterations threads seedbase initlosspct patience uphillpct start_time\n";return 2;
+40c39
+<  int target=atoi(argv[5]);double tl=atof(argv[6]);
+---
+>  int target=atoi(argv[5]);uint64_t maxiter=strtoull(argv[6],nullptr,10);long long time0=atoll(argv[12]);
+69d67
+<  omp_set_num_threads(max(1,THREADS));
+72d69
+<  #pragma omp parallel shared(found,bestglobal)
+74,75c71,72
+<   int tid=omp_get_thread_num();
+<   mt19937 rng((unsigned)SEEDBASE+0x9e3779b9u*(tid+1)+(unsigned)time(0));
+---
+>   int tid=0;
+>   mt19937 rng((unsigned)SEEDBASE+0x9e3779b9u*(tid+1)+(unsigned)time0);
+150d146
+<   double t0=omp_get_wtime();
+165c161
+<   while(omp_get_wtime()-t0<tl&&!found){
+---
+>   while(iter<maxiter&&!found){
+168d163
+<     #pragma omp critical
+171c166
+<      cerr<<"SUCCESS tid "<<tid<<" iter "<<iter<<" time "<<(omp_get_wtime()-t0)<<" size "<<cur.size()<<"\n";
+---
+>      cerr<<"SUCCESS tid "<<tid<<" iter "<<iter<<" size "<<cur.size()<<"\n";
+180d174
+<     #pragma omp critical
+183c177
+<      cerr<<"bestconf "<<bestconf<<" tid "<<tid<<" iter "<<iter<<" time "<<(omp_get_wtime()-t0)<<" swaps "<<swaps<<"\n";
+---
+>      cerr<<"bestconf "<<bestconf<<" tid "<<tid<<" iter "<<iter<<" swaps "<<swaps<<"\n";
+221d214
+<      #pragma omp critical
+227d219
+<   #pragma omp critical

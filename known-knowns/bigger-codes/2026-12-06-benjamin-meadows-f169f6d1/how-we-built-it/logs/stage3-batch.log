@@ -1,0 +1,21 @@
+START (20, 4, 7) need 4219 seedwords 4215 extra 4 pid 352 t 0.0
+START (21, 4, 7) need 6169 seedwords 6163 extra 6 pid 353 t 0.0
+START (22, 4, 7) need 8356 seedwords 8348 extra 8 pid 354 t 0.1
+END (22, 4, 7) rc 0 HIT copied 8356 need 8356 elapsed 608.6 total 608.6
+START (24, 6, 10) need 4242 seedwords 4238 extra 4 pid 716 t 608.6
+END (20, 4, 7) rc 1 nohit elapsed 900.9 total 900.9
+START (22, 4, 8) need 16545 seedwords 16529 extra 16 pid 892 t 900.9
+END (21, 4, 7) rc 1 nohit elapsed 900.9 total 900.9
+START (28, 4, 6) need 16001 seedwords 15986 extra 15 pid 893 t 901.1
+END (22, 4, 8) rc 0 HIT copied 16545 need 16545 elapsed 18.4 total 919.3
+START (21, 4, 9) need 17208 seedwords 17190 extra 18 pid 903 t 919.4
+END (24, 6, 10) rc 1 nohit elapsed 903.5 total 1512.1
+START (23, 4, 8) need 23491 seedwords 23468 extra 23 pid 1221 t 1512.2
+END (28, 4, 6) rc 1 nohit elapsed 901.6 total 1802.7
+START (22, 4, 9) need 25929 seedwords 25903 extra 26 pid 1548 t 1802.9
+END (21, 4, 9) rc 1 nohit elapsed 901.5 total 1820.9
+START (26, 4, 7) need 27079 seedwords 27051 extra 28 pid 1559 t 1821.2
+END (23, 4, 8) rc -15 nohit elapsed 459.3 total 1971.5
+START (23, 4, 9) need 41456 seedwords 41415 extra 41 pid 1683 t 1971.8
+END (23, 4, 9) rc 0 HIT copied 41456 need 41456 elapsed 2.4 total 1974.2
+START (25, 4, 8) need 47333 seedwords 47286 extra 47 pid 1685 t 1974.4

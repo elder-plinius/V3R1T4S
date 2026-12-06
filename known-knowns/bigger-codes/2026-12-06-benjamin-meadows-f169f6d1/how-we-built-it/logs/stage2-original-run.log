@@ -1,0 +1,15 @@
+n 22 w 8 V 319770 deg 112 target 16529
+ranktable mb 16
+seed 16527
+bestconf 9 tid 0 iter 74 time 0.00410981 swaps 73
+bestconf 8 tid 0 iter 87 time 0.00487254 swaps 86
+bestconf 7 tid 0 iter 91 time 0.00521712 swaps 90
+bestconf 6 tid 0 iter 107 time 0.00571765 swaps 106
+bestconf 5 tid 0 iter 108 time 0.00584721 swaps 107
+bestconf 4 tid 0 iter 116 time 0.00614004 swaps 115
+bestconf 3 tid 0 iter 122 time 0.00637693 swaps 121
+bestconf 2 tid 0 iter 133 time 0.00669505 swaps 132
+bestconf 1 tid 0 iter 77636 time 6.89709 swaps 77635
+SUCCESS tid 0 iter 84294 time 7.39972 size 16529
+tid 0 iter 84294 finalconf 0 bestconf 1 swaps 84293 undos 24018 perturbs 0 restores 0 bucketbad 0
+FOUND_FLAG 1 BESTGLOBAL 1

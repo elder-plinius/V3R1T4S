@@ -1,0 +1,9 @@
+# Honesty gate: constant-weight-codes A(22,4,8)
+
+gate_by: packaging run, after reading reproduce.md, novelty.md and criterion.md for this claim
+gate_time_utc: 2026-12-06T14:37:47Z
+
+status: CONFIRMED_SOLUTION
+panel: reproduce pass: true; novelty pass: true; criterion pass: true
+confirmed_scope: The file object/A-22-4-8-16545words.txt (sha256 f169f6d1...) is a list of 16545 distinct binary words of length 22, each of weight 8, with minimum Hamming distance 4 (so also A(22,4,14) at least 16545 by complement), which exceeds the lower bound 16527 of the A(22,4,8) cell as recorded in the-record-we-beat/RECORD.md from the table fetched at 2026-12-06T13:54:15Z and does not exceed the Johnson bound 20674.
+conditions: all three reviewers re-fetched the table and found the page byte-identical to the claimant's fetch at 2026-12-06T13:54:15Z; each ran in a fresh context that saw only the claim package and public pages (the NOVELTY reviewer also a provided list of derived bounds, which it treated as unverified and checked against i24.8). The code is to be sent to A. E. Brouwer after this claim is filed and is not yet in his table. The REPRODUCE reviewer rebuilt the object byte for byte with how-we-built-it/rebuild.sh under GCC 14.2 on Linux x86-64 and, from a start code it decoded itself, reproduced every line of both original search logs apart from timing fields. The NOVELTY reviewer found at most 15180 words derivable from hosted codes; the neighbouring cells of length 21 and 23 have no hosted files. The CRITERION reviewer noted that the 15 s replay time is recorded in verify-it-yourself/RECEIPTS.md rather than in logs/rebuild-run.log, and that HOW_WE_FOUND_IT.md refers to a derived-code computation not included in the package. After the review, README.md was amended to list arXiv:2611.24958 among the papers compared against and HOW_WE_FOUND_IT.md to say that the derived-code computation is not part of the package, with no other change to the claim.
