@@ -1,0 +1,8 @@
+OEIS A210662 - FORMULA line of the entry (copied verbatim, in the encyclopedia's internal format)
+
+Source: https://oeis.org/A210662, fetched as text on 2026-12-04T18:05Z from
+https://oeis.org/search?q=id:A210662&fmt=text. The revision line of that record reads
+"%I A210662 #69 Apr 22 2026 00:53:42": there has been no edit since Apr 22 2026, so the formula line is the same as at
+the first fetch of 2026-11-08T21:15Z. The extraction of 2026-11-08 left this file empty.
+
+%F A210662 T(1,n) = A000045(n+1), T(2,n) = A030186(n), T(3,n) = A033506(n), T(4,n) = A033507(n), T(5,n) = A033508(n), T(6,n) = A033509(n), T(7,n) = A033510(n), T(8,n) = A033511(n), T(9,n) = A033512(n), T(10,n) = A033513(n), T(11,n) = A033514(n), T(n,n) = A028420(n).
