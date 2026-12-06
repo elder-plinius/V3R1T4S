@@ -1,0 +1,2 @@
+status: CONFIRMED_PARTIAL
+confirmed_scope: A 4-colouring of the 98 consecutive integers {0,...,97} with no monochromatic homothet {b, b+k, b+3k} (k >= 1) is exhaustively verified (1552 homothets, 0 monochromatic), which proves G_4({0,1,3}) >= 99 and so strictly improves the published lower bound G_4({0,1,3}) >= 94 that arXiv:2606.22155 lists as open; the exact value of G_4({0,1,3}) remains undetermined.
