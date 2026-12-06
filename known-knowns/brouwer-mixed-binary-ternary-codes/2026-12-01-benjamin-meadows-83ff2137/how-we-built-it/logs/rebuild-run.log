@@ -1,0 +1,7 @@
+built coset graph V=1944 E=173016 target=56
+ARW final best=56 moves=488934
+search reached the target size
+search output equals how-we-built-it/cosets.txt, byte for byte
+expanded words: 40824
+expanded cosets equal the object (without its first line), byte for byte
+PASS
