@@ -1,0 +1,2 @@
+instance,family,best_ub,best_ub_literature,record,best_lb,ours,below_by,equals_lb,record_holder,object,object_sha256,instance_url,instance_sha256,method
+CIRC24,CIRC,2958,/,2958,2688,2936,22,no,David Van Bulck,object/CIRC24_2936.xml,684a1fae0bda05037c7a75cf49261be0f3c094cf1088edaaac3c18aeaabbf9a0,https://robinxval.ugent.be/validator/Repository/TravelOptimization/Instances/CIRC24.xml,d92fd5845c1a2ff21e6c64ee20e6de3cc7778df4ad159b1ab9d6eff2228e4a07,"bipartite 3+K6+3 super-cluster construction (p3_6m_bipartite.py, p3_6m_k33.py)"
