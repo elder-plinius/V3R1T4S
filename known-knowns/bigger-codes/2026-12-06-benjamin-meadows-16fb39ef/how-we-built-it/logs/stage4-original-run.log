@@ -1,0 +1,15 @@
+n 24 w 5 d 4 V 42504 deg 95 maxt 1
+ranktable mb 64
+seed 1905 threads 1
+newbest 1906 tid 0 iter 1 time 0.00220198 swaps 0
+newbest 1907 tid 0 iter 5 time 0.0781576 swaps 4
+newbest 1908 tid 0 iter 8 time 0.0820332 swaps 7
+newbest 1909 tid 0 iter 29 time 0.0846812 swaps 28
+newbest 1910 tid 0 iter 49 time 0.0869302 swaps 48
+newbest 1911 tid 0 iter 54 time 0.0887584 swaps 53
+newbest 1912 tid 0 iter 103 time 0.0918258 swaps 102
+newbest 1913 tid 0 iter 122 time 0.0935203 swaps 121
+newbest 1914 tid 0 iter 242 time 0.0955526 swaps 211
+newbest 1915 tid 0 iter 366 time 0.0980194 swaps 306
+tid 0 iter 438390 best 1915 final 1915 tight 44 free 0 swaps 297385 imp 10 perts 4 bad 0
+FINAL 1915

@@ -1,0 +1,42 @@
+2d1
+< #include <omp.h>
+26c25
+<  if(argc<7){cerr<<"usage: walk_d4_guided n w input outprefix seconds [seed] [sample] [force2pct] [force3pct]\n";return 2;}
+---
+>  if(argc<8){cerr<<"usage: walk_d4_guided_replay n w input outprefix iterations seed start_time [sample] [force2pct] [force3pct]\n";return 2;}
+28,32c27,31
+<  int n=atoi(argv[1]),w=atoi(argv[2]);string input=argv[3],prefix=argv[4];double tl=atof(argv[5]);
+<  int seedbase=argc>6?atoi(argv[6]):1;
+<  int SAMPLE=argc>7?atoi(argv[7]):160;
+<  int force2pct=argc>8?atoi(argv[8]):20;
+<  int force3pct=argc>9?atoi(argv[9]):0;
+---
+>  int n=atoi(argv[1]),w=atoi(argv[2]);string input=argv[3],prefix=argv[4];uint64_t maxiter=strtoull(argv[5],nullptr,10);
+>  int seedbase=atoi(argv[6]);long long time0=atoll(argv[7]);
+>  int SAMPLE=argc>8?atoi(argv[8]):160;
+>  int force2pct=argc>9?atoi(argv[9]):20;
+>  int force3pct=argc>10?atoi(argv[10]):0;
+44d42
+<  #pragma omp parallel
+46,47c44,45
+<   int tid=omp_get_thread_num();
+<   mt19937 rng(seedbase+tid*1000003+(unsigned)time(0));
+---
+>   int tid=0;
+>   mt19937 rng(seedbase+tid*1000003+(unsigned)time0);
+123c121
+<   double t0=omp_get_wtime();uint64_t iter=0,sw1=0,force=0,refills=0,mismatch=0;int sincebest=0;
+---
+>   uint64_t iter=0,sw1=0,force=0,refills=0,mismatch=0;int sincebest=0;
+125c123
+<   while(omp_get_wtime()-t0<tl){
+---
+>   while(iter<maxiter){
+137d134
+<     #pragma omp critical
+140c137
+<      cerr<<"NEWBEST "<<cursz<<" tid "<<tid<<" iter "<<iter<<" time "<<(omp_get_wtime()-t0)<<" sw1 "<<sw1<<" force "<<force<<" refills "<<refills<<"\n";
+---
+>      cerr<<"NEWBEST "<<cursz<<" tid "<<tid<<" iter "<<iter<<" sw1 "<<sw1<<" force "<<force<<" refills "<<refills<<"\n";
+194d190
+<   #pragma omp critical
