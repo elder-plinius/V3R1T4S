@@ -1,0 +1,38 @@
+n 24 w 5 V 42504 deg 95 target 1935
+ranktable mb 64
+seed 1915
+clusterfill groups 30 largest 4
+bestconf 56 tid 0 iter 2 time 0.000102365 swaps 1
+bestconf 51 tid 0 iter 3 time 0.00135091 swaps 2
+bestconf 50 tid 0 iter 4 time 0.00242379 swaps 3
+clusterfill groups 119 largest 4
+bestconf 47 tid 0 iter 5 time 0.00363428 swaps 4
+bestconf 45 tid 0 iter 6 time 0.00488152 swaps 5
+clusterfill groups 171 largest 5
+bestconf 43 tid 0 iter 9 time 0.00601787 swaps 8
+bestconf 38 tid 0 iter 10 time 0.0115571 swaps 9
+bestconf 33 tid 0 iter 12 time 0.0144907 swaps 11
+bestconf 30 tid 0 iter 13 time 0.0161456 swaps 12
+bestconf 29 tid 0 iter 17 time 0.0180371 swaps 16
+bestconf 28 tid 0 iter 32 time 0.0887718 swaps 31
+bestconf 27 tid 0 iter 47 time 0.0904357 swaps 46
+bestconf 26 tid 0 iter 88 time 0.0924044 swaps 87
+bestconf 25 tid 0 iter 136 time 0.10128 swaps 135
+bestconf 24 tid 2 iter 2683 time 0.191653 swaps 2682
+bestconf 23 tid 0 iter 3960 time 0.202088 swaps 3959
+bestconf 22 tid 0 iter 3969 time 0.203955 swaps 3968
+bestconf 21 tid 0 iter 5504 time 0.297258 swaps 5503
+bestconf 20 tid 0 iter 11819 time 0.592526 swaps 11818
+bestconf 19 tid 0 iter 12454 time 0.604611 swaps 12453
+bestconf 18 tid 0 iter 45997 time 2.10022 swaps 45996
+bestconf 17 tid 0 iter 46019 time 2.10361 swaps 46018
+bestconf 16 tid 0 iter 51672 time 2.48804 swaps 51671
+bestconf 15 tid 0 iter 51702 time 2.49189 swaps 51701
+bestconf 14 tid 0 iter 52144 time 2.50008 swaps 52143
+bestconf 13 tid 0 iter 57415 time 2.70433 swaps 57414
+bestconf 12 tid 0 iter 166824 time 6.69212 swaps 166823
+bestconf 11 tid 0 iter 171488 time 6.90772 swaps 171487
+bestconf 10 tid 0 iter 212981 time 8.70455 swaps 212980
+bestconf 9 tid 0 iter 220445 time 8.90849 swaps 220444
+bestconf 8 tid 0 iter 220466 time 8.91453 swaps 220465
+bestconf 7 tid 0 iter 300088 time 11.8896 swaps 300087

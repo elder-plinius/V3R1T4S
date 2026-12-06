@@ -1,0 +1,33 @@
+4d3
+< #include <omp.h>
+33c32
+<  if(argc<7){cerr<<"usage mis_otf n w d seedfile outfile seconds [threads] [rng] [sample] [tabu] [patience] [perturb] [maxiter]\n";return 2;}
+---
+>  if(argc<15){cerr<<"usage mis_otf_replay n w d seedfile outfile iterations threads rng sample tabu patience perturb maxiter start_time\n";return 2;}
+36c35
+<  double tl=atof(argv[6]);
+---
+>  uint64_t maxiter=strtoull(argv[6],nullptr,10);long long time0=atoll(argv[14]);
+62,63d60
+<  omp_set_num_threads(max(1,THREADS));
+<  #pragma omp parallel
+65,66c62,63
+<   int tid=omp_get_thread_num();
+<   mt19937 rng(rngbase+tid*1000033u+(unsigned)time(0));
+---
+>   int tid=0;
+>   mt19937 rng(rngbase+tid*1000033u+(unsigned)time0);
+140,141c137,138
+<   double t0=omp_get_wtime();int since=0;
+<   while(omp_get_wtime()-t0<tl&&!badseed&&(!MAXITER||iter<MAXITER)){
+---
+>   int since=0;
+>   while(iter<maxiter&&!badseed&&(!MAXITER||iter<MAXITER)){
+154d150
+<     #pragma omp critical
+157c153
+<      cerr<<"newbest "<<cursz<<" tid "<<tid<<" iter "<<iter<<" time "<<(omp_get_wtime()-t0)<<" swaps "<<swaps<<"\n";
+---
+>      cerr<<"newbest "<<cursz<<" tid "<<tid<<" iter "<<iter<<" swaps "<<swaps<<"\n";
+211d206
+<   #pragma omp critical
