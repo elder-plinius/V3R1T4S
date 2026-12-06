@@ -1,0 +1,3 @@
+At the package root, run `sh verify-it-yourself/run_checks.sh` (Python 3 only). The check accepts the board and rejects the two purposely bad controls; the last line must be `PASS`. All 121 squares and 17 labels are checked, excluding self-attacks. For regenerating the exact construction, follow how-we-built-it/REBUILD.md.
+
+The panel refers to filenames in the original review packet. In this standalone copy, its board is object/board.txt, its original swap is verify-it-yourself/square-swap-control.txt, its comparator is the-record-we-beat/snapshot.md, and its checker and runner are under verify-it-yourself/.
