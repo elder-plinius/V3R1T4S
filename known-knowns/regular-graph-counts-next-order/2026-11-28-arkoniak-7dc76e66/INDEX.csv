@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+regular-graph-counts-next-order,connected quartic count at order 52 (C_4(52); Cheng-Xu Tables 4-5 end at 50),C_4(52)=5196603151293430456260161479548121569691903395186738555,none (table ends at order 50),2026-11-28T02:06:35Z,object/U4_C4.txt,7dc76e667912426b111a77263657aad6ae9a7eef1635afcecff2ed4d38740da9
