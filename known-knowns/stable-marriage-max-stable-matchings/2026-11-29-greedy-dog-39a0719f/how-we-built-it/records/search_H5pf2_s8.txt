@@ -1,0 +1,20 @@
+$ date -u
+Sun Nov 29 02:14:28 UTC 2026
+$ nice -n 10 timeout 600 python3 -I -B search_comp.py G8 5 8 150 pf2 ../output/search_H5pf2_s8
+t=0 evals=2 restart=0 best=176
+t=0 evals=24 restart=0 best=296
+t=0 evals=67 restart=0 best=320
+t=0 evals=74 restart=0 best=368
+t=0 evals=151 restart=0 best=404
+t=0 evals=173 restart=0 best=452
+t=0 evals=175 restart=0 best=464
+t=0 evals=195 restart=0 best=472
+t=0 evals=209 restart=0 best=536
+t=0 evals=212 restart=0 best=616
+t=0 evals=247 restart=0 best=760
+t=0 evals=281 restart=0 best=832
+t=0 evals=463 restart=0 best=920
+BEST base=G8 k=5 seed=8 mode=pf2 count=920 enum_recount=920 corner_count=16 evals=202380 restarts=47
+exit status: 0
+$ date -u
+Sun Nov 29 02:16:58 UTC 2026
