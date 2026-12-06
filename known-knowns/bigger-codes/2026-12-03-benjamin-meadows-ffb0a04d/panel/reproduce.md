@@ -68,7 +68,7 @@ All 13 step counts equal those in how-we-built-it/chain.tsv and in how-we-built-
 Reading of how-we-built-it/:
 
 - rebuild.sh downloads only the start code, checks its sha256 against 8e2143cf..., converts it with seed_to_rows.py with no lengthening or shortening (`seed_to_rows.py FILE 27`), compiles cwbst.cpp and replays the 13 rows of chain.tsv with exactly the seeds and tabu settings listed there (n w d = 27 12 8, cap 3600 CPU s per step). Each step's input is the previous step's output; no other file, network resource or time-dependent value enters the result.
-- cwbst.cpp reads only its arguments and the start file. Its only randomness is `std::mt19937` seeded from the command line, used through `rng() % k`; no implementation-defined distributions are used. The padding word comes from a 2,000,000-word random sample drawn from a second mt19937 seeded from the first (C(27,12) * 3387 exceeds the program's full-enumeration limit of 4e9). unordered_set is used for membership tests only. CPU time (CLOCK_PROCESS_CPUTIME_ID) decides only when a run stops. The result therefore depends only on the start code, the seed and the tabu settings, which agrees with identical step counts on a different machine and compiler.
+- cwbst.cpp reads only its arguments and the start file. Its only randomness is `std::mt19937` seeded from the command line, used through `rng() % k`; no implementation-defined distributions are used. The padding word comes from a random sample of min(2,000,000, 4x10^9 / number of start words) words, i.e. 1,176,816 to 1,180,986 words in these runs, drawn from a second mt19937 seeded from the first (C(27,12) * 3387 exceeds the program's full-enumeration limit of 4e9). unordered_set is used for membership tests only. CPU time (CLOCK_PROCESS_CPUTIME_ID) decides only when a run stops. The result therefore depends only on the start code, the seed and the tabu settings, which agrees with identical step counts on a different machine and compiler.
 - The final comparison is `grep -v '^#' object/A-27-8-12-3400words.txt | cmp -s - "$prev"`: byte for byte against the object without its one `#` line. The object is only read, never copied into the search, so the comparison is honest.
 - how-we-built-it/start-order.txt does not exist, so that check does not apply.
 
@@ -91,10 +91,12 @@ seed_to_rows output equals my expansion in order True
 None that affect the claim. Two notes:
 
 - README.md says the rebuild needs "roughly the original CPU time" (3776 CPU s). This replay took 11397 CPU s in total, about 3 times the original; RUN_IT_YOURSELF.md's own sample replay (13143.7 CPU s) shows the same. The largest single step used 2224.6 of the 3600 CPU s that rebuild.sh allows per step, so a much slower machine could stop at that limit and print FAIL although the object is correct.
-- README.md says the first run adds "1 word of least distance shortfall against them"; the program picks it from the least-penalty words of a 2,000,000-word random sample, not from all weight-12 words. The replay is unaffected.
+- README.md says the first run adds "1 word of least distance shortfall against them"; the program picks it from the least-penalty words of a random sample of min(2,000,000, 4x10^9 / number of start words) words (1,176,816 to 1,180,986 in these runs), not from all weight-12 words. The replay is unaffected.
 
 ## Reasoning
 
 The object is exactly what README.md describes (sha256, size, weight, minimum distance and histogram all reproduced by my own code, and the package's own checks print the expected output), it beats the current table lower bound 3393 and stays under the upper bound 10460, and the replay from the published start code with the recorded seeds and settings rebuilt it byte for byte on a different machine and compiler.
+
+2026-12-06: The two notes above on README.md (rebuild time, choice of the added word) refer to its first version; both were fixed in the 2026-12-05 update of README.md.
 
 pass: true

@@ -81,4 +81,6 @@ Facts checked against the object or the live pages:
 
 The live bank criterion matches the brief exactly. My independent all-pairs check confirms 3400 distinct weight-12 words of length 27 with minimum distance 8. The live table cell (unchanged since the claimant's fetch) shows a lower bound of 3393 and an upper bound of 10460, and the mirror cell is covered by complement. The arXiv papers named in the criterion, and the newer ones I found, give nothing at or above 3400 for this cell. Every package statement I could check is true, the credits are complete, and the scope sentence claims no more than is established. The one inaccuracy (rebuild time) does not concern the result.
 
+2026-12-06: The remark above on README.md (rebuild time) refers to its first version; it was fixed in the 2026-12-05 update of README.md.
+
 pass: true
