@@ -1,0 +1,8 @@
+n 22 w 7 V 170544 deg 105 target 8348
+adjacency built mb 68 time 1.19682
+seed 8347
+bestconf 2 tid 0 iter 3 time 0.000307407 swaps 2
+bestconf 1 tid 0 iter 64 time 0.00254331 swaps 63
+SUCCESS tid 0 iter 9402 time 0.496669 size 8348
+tid 0 iter 9402 finalconf 0 bestconf 1 swaps 9401 undos 0 perturbs 0 restores 0 bucketbad 0
+FOUND_FLAG 1 BESTGLOBAL 1
