@@ -1,0 +1,9 @@
+# Honesty gate: constant-weight-codes A(76,14,8)
+
+gate_by: packaging run, after reading reproduce.md, novelty.md and criterion.md for this claim
+gate_time_utc: 2026-12-07T20:59:49Z
+
+status: CONFIRMED_SOLUTION
+panel: reproduce pass: true; novelty pass: true; criterion pass: true
+confirmed_scope: The file object/A-76-14-8-90words.txt (sha256 402e8f63...) is a list of 90 distinct binary words of length 76, each of weight 8, with minimum Hamming distance 14 (so also A(76,14,68) at least 90 by complement). The A(76,14,8) cell of the table as recorded in RECORD.md from the fetch at 2026-12-07T20:43:34Z shows no lower bound of its own and the upper bound 95; the largest size the table gives for this cell is 89, from the 89-word A(72,14,8) code extended by four zero coordinates. 90 exceeds 89 and does not exceed 95.
+conditions: all three reviewers re-fetched the table and found the A(76,14,8) cell as recorded (no lower bound, upper bound 95; A(72,14,8) listed as 89-90); each ran in a fresh context that saw only the claim package and public pages. The CRITERION reviewer read the success criterion as applying to this upper-bound-only cell with the bar 89, from the table's layout and the monotonicity of A(n,14,8) in n. The REPRODUCE reviewer rebuilt the object byte for byte with how-we-built-it/rebuild.sh under gcc 14.2.0 on Linux x86-64 and confirmed the 89-word AG(2,9) start code with its own construction. The NOVELTY reviewer found at most 89 from padding the table's codes and from AG(2,9), PG(2,8), PG(2,9) and related constructions, and no value for the cell in arXiv:2608.13906, arXiv:2607.19550, newer arXiv papers or the repository (it read the first page of pull requests through the API and covered the rest with the repository's search). The code is to be sent to A. E. Brouwer after this claim is reviewed and is not yet in his table.
