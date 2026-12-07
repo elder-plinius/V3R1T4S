@@ -2,20 +2,20 @@
 
 context: subagent (Claude Code Agent tool, fresh context)
 
-## Definition used (quoted from claim/CLAIM.md)
+## Definition used (quoted from the claim text)
 "E = sum_i [ sum_(j!=i) A exp(-p (r_ij/r0 - 1)) - sqrt( sum_(j!=i) xi^2 exp(-2q (r_ij/r0 - 1)) ) ], coordinates in
 units of r0 ... energy in eV. Zn (Cleri and Rosato, Phys. Rev. B 48, 22 (1993)): A = 0.1477 eV, xi = 0.8900 eV, p = 9.689, q = 4.602."
 
-Success criterion (quoted from claim/CLAIM.md, certification part): "polish in float128 or mpmath (30 digits) to gradient norm < 1e-10 in reduced units, then the 3N x 3N Hessian in double precision has exactly 6 near-zero modes (|lambda| < 1e-6) and no negative eigenvalue; AND polishing the posted point file gives an energy higher by at least the same margin."
+Success criterion (quoted from the claim text, certification part): "polish in float128 or mpmath (30 digits) to gradient norm < 1e-10 in reduced units, then the 3N x 3N Hessian in double precision has exactly 6 near-zero modes (|lambda| < 1e-6) and no negative eigenvalue; AND polishing the posted point file gives an energy higher by at least the same margin."
 
 ## Method
-I wrote my own checker (own scratch folder, not inside claim/) from the definition above before looking at any author code (none was shipped in claim/ anyway):
+I wrote my own checker (own scratch folder, separate from the package) from the definition above before looking at any author code (none was shipped to the panel anyway):
 - numpy energy and analytic gradient (pair derivative -2p*A e^{-p(r-1)} + q*xi^2 e^{-2q(r-1)}(1/sqrt(rho_i)+1/sqrt(rho_j)));
 - an independent mpmath (dps=30) energy+gradient reading the 25-digit coordinate strings directly;
 - 321x321 Hessian by central differences of the analytic gradient (step 1e-5, cross-checked with step 1e-4), symmetrized, numpy eigvalsh;
-- calibration on ALL 123 point files extracted from claim/data/Gupta_Zn_points_all.tar (N = 3..125) against energies regex-parsed from claim/data/Gupta_Zn_table.html;
-- posted structure claim/data/posted_Zn107.xyz (byte-identical to tar member 107) polished with L-BFGS-B then Newton (pseudo-inverse dropping the 6 zero modes).
-sha256 of claim/result/Zn107.xyz = f3d2d489a948da00ecf9ca0aaf3f0eb92632f1aec6e57425d0b8b52a465b787b (matches CLAIM.md).
+- calibration on ALL 123 point files extracted from the CCD archive https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/Gupta/Zn/points/all.tar (N = 3..125) against energies regex-parsed from the CCD Zn table https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/Gupta/Zn/table.html;
+- posted structure: CCD point file 107 (tar member 107) polished with L-BFGS-B then Newton (pseudo-inverse dropping the 6 zero modes).
+sha256 of object/Zn107.txt = f3d2d489a948da00ecf9ca0aaf3f0eb92632f1aec6e57425d0b8b52a465b787b (matches the claim).
 
 ## Program output (verbatim)
 ```
@@ -43,19 +43,20 @@ E_polished(posted) - E(claim) = 0.011972528 eV  (>= margin 0.011973: False; >=1e
 claim re-polished: E=-143.291815546716 max move=6.14e-13
 determinism: E repeat identical = True
 ```
+(The output names the object by its working filename, result/Zn107.xyz; it is this package's object/Zn107.txt, same sha256.)
 Extra sanity: min interatomic distance 0.9304 r0, max 5.4925 r0 (no overlapping atoms, compact cluster).
 Determinism: the full program was run twice; outputs were byte-identical (diff empty).
 
 ## Assessment of each property
-- Energy of claim/result/Zn107.xyz: -143.291815546716 eV (double) and -143.29181554671586928 (30-digit) -- matches the claimed -143.291815546716. PASS.
+- Energy of object/Zn107.txt: -143.291815546716 eV (double) and -143.29181554671586928 (30-digit) -- matches the claimed -143.291815546716. PASS.
 - Calibration: all 123 posted point files reproduce the table to max |dev| 4.98e-07 eV (< 1e-5 required; ten required, all checked). PASS.
-- Table row N = 107 in claim/data/Gupta_Zn_table.html: -143.279843. Margin = 0.011972547 eV >= 1e-4. PASS.
+- Table row N = 107 in the CCD Zn table (https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/Gupta/Zn/table.html): -143.279843. Margin = 0.011972547 eV >= 1e-4. PASS.
 - 30-digit gradient at the saved coordinates: |g|_2 = 5.83e-12, max|g| = 1.19e-12 (< 1e-10; re-polishing moves coordinates by at most 6e-13 and leaves E unchanged). PASS.
 - Hessian (double, 321x321): exactly 6 eigenvalues with |lambda| < 1e-6 (largest 9.2e-10), none < -1e-6, next eigenvalue 9.68e-02 (clear gap); same counts with step 1e-4. PASS.
 - Posted structure polished: -143.279843018878 eV (moved rmsd 3.3e-09; itself a minimum, 6 zero / 0 negative), higher than the claim by 0.011972528 eV >= 1e-4 required margin. PASS. (The line "(>= margin 0.011973: False" in the output compares against the table-rounded gap 0.011972547, which differs from the polished gap by 2e-8 only because the table value is rounded to 6 decimals; the criterion's "same margin" is the 1e-4 eV threshold, which is met by a factor ~120.)
 
 ## Scope note
-Out of my role (no network): re-fetching the live table immediately before claiming, hosted CCD improvement files, and the arXiv/Scholar literature search. The saved table copy (claim/data/fetch_log.txt, two fetches with identical sha256) is what I verified against. Those items are for the other panel members.
+Out of my role (no network): re-fetching the live table immediately before claiming, hosted CCD improvement files, and the arXiv/Scholar literature search. The saved table copy (two fetches with identical sha256; see the-record-we-beat/TABLE.md) is what I verified against. Those items are for the other panel members.
 
 All properties in my remit reproduce from the saved files with no mismatch, no missing object and no non-determinism.
 

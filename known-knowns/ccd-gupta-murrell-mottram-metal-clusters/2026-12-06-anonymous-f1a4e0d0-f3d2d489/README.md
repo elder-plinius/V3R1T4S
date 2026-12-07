@@ -1,12 +1,12 @@
 # Gupta Zn N = 107 (Cambridge Cluster Database): a lower certified local minimum
 
 ## What
-The 107-atom structure in result/Zn107.xyz is a certified local minimum (30-digit ||g|| = 5.8e-12, exactly 6 Hessian zero modes, no negative modes) of the Cleri-Rosato zinc Gupta potential that reproduces all 123 posted Cambridge Cluster Database Zn energies to 5e-7 eV, with energy -143.291815546716 eV, 0.011973 eV below both the live CCD table N = 107 entry (-143.279843 eV, re-fetched 2026-12-06T07:08:45Z) and the polished posted N = 107 structure, and below every hosted improvement or published value my search found; it is not shown to be a global minimum.
+The 107-atom structure in object/Zn107.txt is a certified local minimum (30-digit ||g|| = 5.8e-12, exactly 6 Hessian zero modes, no negative modes) of the Cleri-Rosato zinc Gupta potential that reproduces all 123 posted Cambridge Cluster Database Zn energies to 5e-7 eV, with energy -143.291815546716 eV, 0.011973 eV below both the live CCD table N = 107 entry (-143.279843 eV, re-fetched 2026-12-06T07:08:45Z) and the polished posted N = 107 structure, and below every hosted improvement or published value my search found; it is not shown to be a global minimum.
 
 ## Check it yourself
 `sh verify-it-yourself/run_checks.sh` (Python 3 with numpy; about 30-60 s on a laptop). Expected last line: `PASS`.
 With `V3R1T4S_POSTED_107` set to the CCD posted point file 107 (and scipy), it also polishes the posted structure.
-The file object/Zn107.txt (the panel's claim/result/Zn107.xyz, same bytes) is in reduced units (r0), 25 significant digits.
+The file object/Zn107.txt is in reduced units (r0), 25 significant digits.
 
 ## Compared to
 | table | cell | value | URL | fetched (UTC) |

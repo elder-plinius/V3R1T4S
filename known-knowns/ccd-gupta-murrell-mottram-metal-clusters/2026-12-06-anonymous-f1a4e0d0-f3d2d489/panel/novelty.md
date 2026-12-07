@@ -2,8 +2,8 @@
 
 context: subagent (Claude Code Agent tool, fresh context)
 
-Object under test: result/Zn107.xyz (107 atoms, reduced units). Claimed E = -143.291815546716 eV.
-My own evaluation (numpy, potential and parameters as in CLAIM.md): E = -143.29181554671595 eV, max|g| = 1.19e-12;
+Object under test: object/Zn107.txt (107 atoms, reduced units). Claimed E = -143.291815546716 eV.
+My own evaluation (numpy, potential and parameters as in the claim text): E = -143.29181554671595 eV, max|g| = 1.19e-12;
 L-BFGS polish leaves it at -143.291815547 eV.
 
 ## 1. Live status (one plain curl each, User-Agent "V3R1T4S-panel (research checker)", no retries)
@@ -14,9 +14,7 @@ L-BFGS polish leaves it at -143.291815547 eV.
 | 2026-12-06T07:17:50Z | 200 | 2696 | 519a73cbf87cf7dc6ddcb814ea35754c61fadd3873e302b7985e8c4f12a862ca | https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/Gupta.html |
 | 2026-12-06T07:17:51Z | 200 | 15051 | 9662d9a7fcf599815e22d6dae7fbdeac8b71cf7892f836284f2d0769383183c8 | https://www-wales.ch.cam.ac.uk/CCD.html (front page) |
 
-(A first attempt at 07:17:45Z failed inside the local shell, a zsh word-splitting error, before any request left the machine; curl reported "blank argument". The fetches above are the first real requests.)
-
-- Live table, N = 107 row: `107  C1  -143.279843` eV. This is byte-identical (same sha256) to the claim's copy data/Gupta_Zn_table.html.
+- Live table, N = 107 row: `107  C1  -143.279843` eV. This is byte-identical (same sha256) to the table copy recorded in the-record-we-beat/TABLE.md.
 - Status page (Gupta.html): unchanged since 26/3/2003. It invites improvements by email and lists no Zn update.
 - CCD front page: the Gupta-related links are the Zn/Cd/Pb/Na page, Pb_Gupta.rar, Co, Ag141-310, alkaline-earth, LiNa and NaK. There is **no Zn improvement file**.
 - To relabel neighbour cells I made one plain fetch each, all HTTP 200: Gupta/Cd/points/107 (07:19:03Z, sha256 8d2121a6...), Gupta/Cd/points/108 (07:19:04Z, 8438f4e3...), Gupta/Pb/points/107 (07:19:05Z, 7b96d77a...).

@@ -8,9 +8,10 @@ Success means coordinates for N atoms such that E* under the exact Gupta (or Mur
 - p2: Audit of all posted point files (Zn, Cd, Pb, Na Gupta; Na MM) listing any row whose posted energy is not reproduced to 1e-5 eV (5e-5 eV for the 4-decimal Na MM table), or that polishes lower by > 1e-4 eV.
 
 ## Statistic and checker
-- Energy: attempts/evaluator-first-audit/code/gupta.py, reduced units; parameters Zn/Cd/Pb Cleri-Rosato as in
-  scout.md; Na A 0.0159554019, xi 0.2911347198, p 10.13, q 1.30 (fitted calibration, scout.md). Calibration bar met
-  when >= 10 posted files reproduce to 1e-5 eV (done: all files, scout.md).
+- Energy: the Gupta form of the bank entry, reduced units (same potential as cg.py and gupta.c here); parameters
+  Zn/Cd/Pb Cleri-Rosato (Phys. Rev. B 48, 22 (1993)), as listed in cg.py; Na A 0.0159554019, xi 0.2911347198,
+  p 10.13, q 1.30 (fitted calibration). Calibration bar met when >= 10 posted files reproduce to 1e-5 eV (done: all
+  posted files).
 - Full-solution claim for (metal, N): E_new <= min(live table row, hosted improvement file, published value) - 1e-4 eV;
   certified: polish in mpmath (30 digits) or float128 to gradient norm < 1e-10; double Hessian has exactly 6 modes
   with |lambda| < 1e-6 and no eigenvalue < -1e-6; the polished posted file is higher by >= 1e-4 eV.
