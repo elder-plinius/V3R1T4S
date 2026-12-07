@@ -1,0 +1,10 @@
+2_5-3_9_d7_h2_s2 admissible orbits: 4 (12 points) done: best=3 words=3
+2_5-3_9_d7_h3_s2 admissible orbits: 48 (396 points) done: best=15 words=15
+2_5-3_9_d7_h4_s2 admissible orbits: 15732 (187596 points) done: best=78 words=78
+2_5-3_9_d7_h1_s2 admissible orbits: 15732 (187596 points) done: best=78 words=78
+2_5-3_9_d7_h5_s2 admissible orbits: 3660 (87624 points) done: best=54 words=54
+2_5-3_9_d7_h2_s3 admissible orbits: 4 (12 points) done: best=3 words=3
+2_5-3_9_d7_h3_s3 admissible orbits: 48 (396 points) done: best=15 words=15
+2_5-3_9_d7_h1_s3 admissible orbits: 15732 (187596 points) done: best=78 words=78
+2_5-3_9_d7_h4_s3 admissible orbits: 15732 (187596 points) done: best=78 words=78
+2_5-3_9_d7_h5_s3 admissible orbits: 3660 (87624 points) done: best=54 words=54
