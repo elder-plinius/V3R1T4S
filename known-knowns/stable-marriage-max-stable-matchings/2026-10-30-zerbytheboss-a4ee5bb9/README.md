@@ -33,5 +33,5 @@ Note on Thurber Appendix C compositions and direct sums at n = 17: Because 17 is
 - Edward G. Thurber, "Concerning the maximum number of stable matchings in the stable marriage problem", Discrete Mathematics 248 (2002) 195-219, https://doi.org/10.1016/S0012-365X(01)00194-7 (Appendix C composition bounds and $G_{16}=195,472$, $G_{17}=200,832$)
 - Dan Eilers, OEIS A357269 and A357271 sequences
 - Ryan Ong, Bethany Ang, Abigail Ho, Dan Eilers, Justin Marks, Genti Buzi, IFoRE 2024 / OEIS 2025 (`a357271_1.txt`, including $n=9: 365$, $n=11: 1,690$)
-- Myunglae Jo, "A computer-assisted proof that the maximum number of stable matchings of order seven is 85", Zenodo (2026-10-13), https://doi.org/10.5281/zenodo.23329599 ($n=7: 85$) and order-6 preprint https://doi.org/10.5281/zenodo.22909380 ($n=6: 48$)
+- Myunglae Jo, "A computer-assisted proof that the maximum number of stable matchings of order seven is 85", Zenodo (2026-10-13), https://doi.org/10.5281/zenodo.23329599 ($n=7: 85$; preprint, not peer reviewed) and order-6 preprint https://doi.org/10.5281/zenodo.22909380 ($n=6: 48$; not peer reviewed)
 - V3R1T4S merged packages `known-knowns/stable-marriage-max-stable-matchings/2026-10-15-r-nikhil-30437fed` ($n=13: 9,836$) and `2026-10-15-r-nikhil-ed514711` ($n=15: 30,362$)

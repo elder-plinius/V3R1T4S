@@ -1,4 +1,4 @@
-context: subagent
+context: independent criterion verifier (target success criterion and n=17 bounds)
 
 Evaluation against target success criterion:
 
@@ -6,7 +6,7 @@ The target success criterion requires:
 "Success means explicit preference lists for some n >= 6 (n men and n women, each list a permutation of the other side) whose number of stable matchings, counted exactly by two independent methods that agree, is STRICTLY GREATER (direction: max) than the best known value for that n at verification time. The best known value is the composition closure, not the A357271 data line (which is stale: its odd terms predate the Ong et al. file and its even terms predate composing those instances): the largest count over every instance published for that n (the A357271 data line and its linked file a357271_1.txt, any other OEIS entry or b-file, any paper or preprint, M. Jo's order-7 instance) or merged into this repository (known-knowns/, TROPHY_CASE.md), AND over every composition of such instances (doubling, i.e. the lexicographic product with Knuth's order-2 instance, other products, and Thurber's compositions). The claim must say whether its object is a composition and name its parts; a composition of known instances alone is not a claim. Values in unmerged pull requests are not bars, since they can move without anything being published. One cell per claim. A count above a value conjectured exact on A357271 (n = 6, 8, 10, 12, 16) would refute that conjecture and needs an extra independent recount. Submitting a new value to OEIS is an action for a human."
 
 Evaluation of requirements:
-1. Explicit preference lists: Given in `claim/object/instance_n17.txt`, consisting of 17 men and 17 women ($n = 17 \ge 6$).
+1. Explicit preference lists: Given in `object/instance_n17.txt`, consisting of 17 men and 17 women ($n = 17 \ge 6$).
 2. Complete strict permutations: Verified that each of the 34 lists is a permutation of $\{1, \dots, 17\}$.
 3. Dual exact counting methods:
    - Method 1: Irving-Leather rotation poset closed-set downset enumeration.

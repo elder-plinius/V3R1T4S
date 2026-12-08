@@ -1,4 +1,4 @@
-context: subagent
+context: independent novelty verifier (OEIS A357271/A069156/A069124, Zenodo, and merged repo records)
 
 Novelty evaluation against live status sources, literature, and merged repository records:
 

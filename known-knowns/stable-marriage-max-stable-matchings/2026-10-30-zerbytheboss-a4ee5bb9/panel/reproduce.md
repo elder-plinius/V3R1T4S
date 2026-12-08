@@ -1,8 +1,8 @@
-context: subagent
+context: independent reproduction verifier (Python rotation-lattice and C poset ideal counters)
 
 Independent reproduction and verification of the claimed stable marriage instance of order n = 17:
 
-1. Parsed `claim/object/instance_n17.txt`:
+1. Parsed `object/instance_n17.txt`:
    - Line count: exactly 34 non-empty lines (17 men's preference lists followed by 17 women's preference lists).
    - Strict completeness: each row contains exactly 17 integer entries.
    - Permutation check: sorted row elements equal `[1, 2, ..., 17]` for every single row. All preference lists are strict, complete permutations.
