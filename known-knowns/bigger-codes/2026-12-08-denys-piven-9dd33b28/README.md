@@ -47,6 +47,6 @@ Details, including the page's sha256 and the extracted cell: the-record-we-beat/
 ## Credits
 
 - A. E. Brouwer, table of bounds on binary constant weight codes: https://aeb.win.tue.nl/codes/Andw.html (the cell compared against, and the hosted start code).
-- Lower bound in the table: Cha: Jiang Chang, A new upper bound for A(19,6,8),
+- Lower bound in the table: Jiang Chang (label Cha in Brouwer's reference list), for the 9910 lower bound.
 - D. V. Andrade, M. G. C. Resende, R. F. Werneck, *Fast local search for the maximum independent set problem*, J. Heuristics 18 (2012): the moves of the local search.
 - Denys Piven (@DenysPiven): search, checking and packaging. Tools and a browsable map of the whole table: https://github.com/DenysPiven/constant-weight-codes, https://denyspiven.github.io/constant-weight-codes/
