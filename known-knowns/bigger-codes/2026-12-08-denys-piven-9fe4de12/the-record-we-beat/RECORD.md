@@ -21,9 +21,9 @@ Section "Bounds on A(n,4,w)", row n = 22, column w = 8 (the table lists w <= n/2
 <td>16527<sup>p</sup></td>
 ```
 
-Lower bound **16527** (label p). The d=4 table gives lower bounds only; the upper bound used here is the Johnson bound 20674, computed from the table's own cells.
+Lower bound **16527** (label p). The d=4 table gives lower bounds only; the upper bound used here is the Johnson bound 20674. The table's cells are lower bounds and cannot give an upper bound; it follows from the two Johnson recursions A(n,4,w) <= floor(n/w * A(n-1,4,w-1)) and A(n,4,w) <= floor(n/(n-w) * A(n-1,4,w)), applied from A(m,4,2) = floor(m/2), taking the smaller value at each step. For weight 3 the second one is smaller at the last step: A(17,4,3) <= floor(17/14 * A(16,4,3)) = floor(17/14 * 37) = 44, not 45. Then the first recursion: A(18,4,4) <= 198, A(19,4,5) <= 752, A(20,4,6) <= 2506, A(21,4,7) <= 7518, A(22,4,8) <= floor(22/8 * 7518) = 20674 (the first recursion alone, from 45, gives 21087).
 
 Labels, as described on the page:
 
 - p: using partitions, see [BSSS] and here. Most of these bounds are from the Brouwer-Etzion paper.
-- J: not a label of the page; the Johnson bound computed for this package from the table's own cells (the d=4 table lists lower bounds only).
+- J: not a label of the page; the Johnson bound 20674, computed without any table cells: it follows from the two Johnson recursions A(n,4,w) <= floor(n/w * A(n-1,4,w-1)) and A(n,4,w) <= floor(n/(n-w) * A(n-1,4,w)), applied from A(m,4,2) = floor(m/2), taking the smaller value at each step. For weight 3 the second one is smaller at the last step: A(17,4,3) <= floor(17/14 * A(16,4,3)) = floor(17/14 * 37) = 44, not 45. Then the first recursion: A(18,4,4) <= 198, A(19,4,5) <= 752, A(20,4,6) <= 2506, A(21,4,7) <= 7518, A(22,4,8) <= floor(22/8 * 7518) = 20674 (the first recursion alone, from 45, gives 21087) (the d=4 table lists lower bounds only).
