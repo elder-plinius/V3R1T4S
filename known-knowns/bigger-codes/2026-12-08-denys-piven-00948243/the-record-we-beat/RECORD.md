@@ -25,6 +25,6 @@ Lower bound **8733** (label Cha). Upper bound **24630** (label none, as printed)
 
 Labels, as described on the page:
 
-- Cha: Jiang Chang, A new upper bound for A(19,6,8),
+- Cha: Jiang Chang (label Cha in Brouwer's reference list), credited by the table for the 8733 lower bound of this cell. His arXiv:2611.00173 is an upper-bound paper for A(19,6,8) and is not the source of this cell.
 
 The table's record code for this cell: https://aeb.win.tue.nl/codes/cwc/d6/a25.6.11.8733H

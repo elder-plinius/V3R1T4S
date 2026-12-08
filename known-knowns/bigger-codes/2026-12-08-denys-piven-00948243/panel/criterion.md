@@ -8,7 +8,7 @@ Verbatim (bank/targets.json, id constant-weight-codes, success_criterion): "Succ
 Split for this cell (n=25, d=6, w=11, M=8761): C1 explicit list; C2 distinct; C3 length 25; C4 weight 11; C5 pairwise distance >= 6 (d even); C6 M > live lower bound of A(25,6,11) and of its mirror A(25,6,14); C7 M > any arXiv value for the cell; C8 M <= tabulated upper bound.
 
 ## 2. Own checker output
-Checker: workspace/panel-criterion/chk.c (C, written by me, independent of the package's check_cw.py; compiled `cc -O3`). Reads the object, skips '#' lines, requires length n and alphabet {0,1}, builds a 32-bit integer per word, checks popcount == w, sorts to find duplicates, then popcount(x^y) for ALL 38373180 pairs (no sampling) and prints the histogram. Run: `./chk A-25-6-11-8761words.txt 25 11 6`.
+Checker: a C program written by me for this review (not part of the package; independent of the package's check_cw.py; compiled `cc -O3`). Reads the object, skips '#' lines, requires length n and alphabet {0,1}, builds a 32-bit integer per word, checks popcount == w, sorts to find duplicates, then popcount(x^y) for ALL 38373180 pairs (no sampling) and prints the histogram. Run: `./chk A-25-6-11-8761words.txt 25 11 6`.
 ```
 M=8761 badlines/badweight=0 dups=0 mindist=6 hist: 6:660117 8:2669715 10:8016943 12:12042751 14:9598855 16:4357068 18:923992 20:100730 22:3009
 sha256 00948243a8eb93be79a56ae5cc6af8f705b898e3b3bc6670d21ff63c0e29c588
