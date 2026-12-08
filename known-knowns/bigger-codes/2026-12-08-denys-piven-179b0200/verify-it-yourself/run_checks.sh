@@ -7,7 +7,7 @@ fail() { echo "$1"; echo FAIL; exit 1; }
 got=$($PY -I -c "import hashlib,sys;print(hashlib.sha256(open(sys.argv[1],'rb').read()).hexdigest())" "$OBJ") || fail "cannot read $OBJ"
 echo "sha256 $got"
 [ "$got" = "$SHA" ] || fail "sha256 differs from $SHA"
-# cell A(28,4,6): best value before this package 15985 (see README, Compared to); Johnson bound 16380 (the d=4 part of the table lists lower bounds only; computed from the table's cells by A(n,4,w) <= floor(n/w A(n-1,4,w-1)) and <= floor(n/(n-w) A(n-1,4,w)))
+# cell A(28,4,6): best value before this package 15985 (see README, Compared to); Johnson bound 16380 (the d=4 part of the table lists lower bounds only; computed without table cells by A(n,4,w) <= floor(n/w A(n-1,4,w-1)) and <= floor(n/(n-w) A(n-1,4,w)), from A(m,4,2) = floor(m/2))
 $PY -I verify-it-yourself/check_cw.py "$OBJ" 28 4 6 --lo=15985 --hi=16380 || fail "object rejected"
 $PY -I verify-it-yourself/planted_bugs.py "$OBJ" 28 4 6 || fail "a planted bug was not rejected"
 echo PASS
