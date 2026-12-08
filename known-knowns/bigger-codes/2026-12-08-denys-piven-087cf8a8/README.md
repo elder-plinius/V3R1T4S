@@ -47,6 +47,6 @@ Details, including the page's sha256 and the extracted cell: the-record-we-beat/
 ## Credits
 
 - A. E. Brouwer, table of bounds on binary constant weight codes: https://aeb.win.tue.nl/codes/Andw.html (the cell compared against, and the hosted start code).
-- Lower bound in the table: Mi: Moshe Milshtein, A new binary (17,4,5) constant weight code, Cryptography and Communications 15 (2023) 443–453, shows A(17,4,5) ≥ 444.
+- Lower bound in the table (3649, the start code): Moshe Milshtein's code, label Mi, from his 2026 emails to Brouwer with d=6 codes. The reference entry in full: "Mi: Moshe Milshtein, A new binary (17,4,5) constant weight code, Cryptography and Communications 15 (2023) 443–453, shows A(17,4,5) ≥ 444. Email 2026-10-23, shows A(20,6,8) ≥ 597. Email 2026-10-31, shows A(24,6,12) ≥ 5617, recovering the last "lost code". Email 2026-11-19 with five more codes with d=6, n=21,22. Email 2026-12-02 with four more codes with d=6, n=23,24."
 - D. V. Andrade, M. G. C. Resende, R. F. Werneck, *Fast local search for the maximum independent set problem*, J. Heuristics 18 (2012): the moves of the local search.
 - Denys Piven (@DenysPiven): search, checking and packaging. Tools and a browsable map of the whole table: https://github.com/DenysPiven/constant-weight-codes, https://denyspiven.github.io/constant-weight-codes/

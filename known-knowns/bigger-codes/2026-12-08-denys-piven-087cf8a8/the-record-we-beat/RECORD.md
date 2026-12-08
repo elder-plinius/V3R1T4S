@@ -25,6 +25,6 @@ Lower bound **3649** (label Mi). Upper bound **7953** (label none, as printed).
 
 Labels, as described on the page:
 
-- Mi: Moshe Milshtein, A new binary (17,4,5) constant weight code, Cryptography and Communications 15 (2023) 443–453, shows A(17,4,5) ≥ 444.
+- Mi: the 3649-word start code is Moshe Milshtein's code, from his 2026 emails to Brouwer with d=6 codes (the 2023 paper only gives A(17,4,5) ≥ 444). The reference entry in full: "Mi: Moshe Milshtein, A new binary (17,4,5) constant weight code, Cryptography and Communications 15 (2023) 443–453, shows A(17,4,5) ≥ 444. Email 2026-10-23, shows A(20,6,8) ≥ 597. Email 2026-10-31, shows A(24,6,12) ≥ 5617, recovering the last "lost code". Email 2026-11-19 with five more codes with d=6, n=21,22. Email 2026-12-02 with four more codes with d=6, n=23,24."
 
 The table's record code for this cell: https://aeb.win.tue.nl/codes/cwc/d6/a23.6.11.3649H
