@@ -1,6 +1,6 @@
 # How we found it (contributor text, unverified)
 
-We investigated the stable marriage problem to strictly exceed the composition-closure record at order n = 17. Because 17 is a prime integer, no non-trivial lexicographic composition A[B] of smaller instances exists, leaving Thurber's 2002 G17 construction (the 17x17 submatrix of bitwise XOR i ^ j, yielding 200,832 stable matchings) as the exact composition closure bar.
+We investigated the stable marriage problem at order n = 17 to strictly exceed Thurber's 2002 G17 construction (the 17x17 upper-left submatrix of the power-of-two XOR matrix, yielding 200,832 stable matchings in OEIS A357271 / A069156 / A069124) and the best direct sum of smaller published and merged blocks (195,472 from 16 + 1).
 
 We initialized an adaptive kick-step local hill-climbing search seeded directly from Thurber's G17 profile. Candidate preference modifications were evaluated by computing the Irving-Leather rotation poset and enumerating down-sets via memoized bitset representations. The search explored adjacent swaps in preference rankings, accepting strictly improving and neutral moves, supplemented by 2-transposition kicks upon reaching search plateaus.
 

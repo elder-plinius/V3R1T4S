@@ -12,15 +12,14 @@ Evaluation of requirements:
    - Method 1: Irving-Leather rotation poset closed-set downset enumeration.
    - Method 2: Gusfield stable matching lattice traversal verifying zero blocking pairs for every intermediate matching.
    - Both methods run independently, share no code or memory, and agree exactly on 206,728.
-4. Strictly greater than composition closure:
-   - The cell is $n = 17$, a prime order for which no non-trivial composition of smaller published instances exists.
-   - The composition closure at verification time is identically the OEIS A357271 tabulated bound: 200,832.
-   - 206,728 > 200,832 (direction: max, strictly greater by $+5,896$).
+4. Strictly greater than best known n = 17 bound:
+   - The cell is $n = 17$. The OEIS A357271 / Thurber Appendix C bound is 200,832 ($G_{17}$), and the best direct sum of today's best published and merged blocks ($n=7$: 85, $9$: 365, $11$: 1,690, $13$: 9,836, $15$: 30,362, $16$: 195,472) is 195,472 ($16 \oplus 1$).
+   - 206,728 > 200,832 (direction: max, strictly greater by $+5,896$) and 206,728 > 195,472 ($+11,256$).
 5. Object provenance: The object is not a composition alone; it was found by seeded rotation poset local search and simulated annealing initialized from Thurber's $G_{17}$ matrix.
 6. Target cell: $n = 17$, which is not conjectured exact (conjectured exact are $n \in \{6, 8, 10, 12, 16\}$).
 
 All conditions of the success criterion are met in full.
 
-confirmed_scope: Explicit complete strict preference profile of order n = 17 for 17 men and 17 women admitting exactly 206,728 stable matchings, verified independently by Irving-Leather rotation poset closed-set enumeration and Gusfield stable matching lattice walk, strictly exceeding the composition-closure record and OEIS A357271 bound 200,832 by 5,896.
+confirmed_scope: Explicit complete strict preference profile of order n = 17 for 17 men and 17 women admitting exactly 206,728 stable matchings, verified independently by Irving-Leather rotation poset closed-set enumeration and Gusfield stable matching lattice walk, strictly exceeding the OEIS A357271 / Thurber Appendix C bound 200,832 by 5,896 and the best direct sum 195,472 by 11,256.
 
 pass: true

@@ -1,8 +1,10 @@
 # The record we beat (table snapshot; the page itself is not copied)
-- table: OEIS A357271 "Lower bounds on the maximum number of stable matchings in the stable marriage problem with complete preferences" (Dan Eilers, 2022)
-- URL: https://oeis.org/A357271
-- fetched (UTC): 2026-10-30T06:23:50Z, HTTP status 200, one plain curl request (User-Agent naming V3R1T4S)
-- sha256 of the fetched file: fd27d7c9ede8781f1fac606a633c62938a7bda778fc04f8557f26278a7c95143
-- extracted cell: a(17) = 200832 (Thurber 2002 G17 construction)
-- composition closure: 200832 (since 17 is prime, no non-trivial composition of smaller published instances exists)
-- the panel's NOVELTY skeptic verified the table and composition closure independently (see panel/novelty.md)
+- table: OEIS A357271 "Lower bounds for the maximum number of stable matchings in the stable marriage problem based on composing smaller instances." (Dan Eilers, 2022)
+- URL: https://oeis.org/A357271 (and internal text https://oeis.org/search?q=id:A357271&fmt=text)
+- fetched (UTC): 2026-10-30T06:23:50Z (re-verified 2026-12-08T16:52:56Z), HTTP status 200, one plain curl request (User-Agent naming V3R1T4S)
+- sha256 of the fetched files: `fd27d7c9ede8781f1fac606a633c62938a7bda778fc04f8557f26278a7c95143` (internal text format), `521a82197739702c575f40efec6a20be934c08c09dcb3bcd23c6018bfd343282` (HTML page, 2026-12-08)
+- extracted cell: a(17) = 200832 (Thurber 2002 Appendix C / G17 construction, matching OEIS A069156 and A069124)
+- best n = 17 from Thurber Appendix C compositions and direct sums of today's best published and merged blocks: **200,832** (below 206,728 by 5,896):
+  - Thurber 2002 Appendix C (`doi:10.1016/S0012-365X(01)00194-7`, tabulated in OEIS A357271 / A069156 / A069124): `200,832` ($G_{17}$, equivalent to bordering $G_{16} = 195,472$ by one pair; unequal-block $G_8 \circ Ong_9$ gives `98,211` and doubly-bordered `ed514711` gives `30,788`).
+  - Best direct sum ($\sum n_i = 17$) of today's best published and merged blocks: **`195,472`** from $16 \oplus 1$ ($195,472 \times 1$, using Thurber 2002 $G_{16}$ / OEIS A357271). All smaller-block direct sums are lower: $12 \oplus 5 = 6,472 \times 16 = 103,552$ (A357271 + A357269), $13 \oplus 4 = 9,836 \times 10 = 98,360$ (V3R1T4S `30437fed` + A357269), $9 \oplus 8 = 365 \times 268 = 97,820$ (Ong et al. `a357271_1.txt` + A357271), $10 \oplus 7 = 1,000 \times 85 = 85,000$ (A357271 + M. Jo 2026 `doi:10.5281/zenodo.23329599`), $11 \oplus 6 = 1,690 \times 48 = 81,120$ (Ong et al. `a357271_1.txt` + BCK 1995 / M. Jo `doi:10.5281/zenodo.22909380`), $14 \oplus 3 = 24,992 \times 3 = 74,976$ ($Jo_7[K_2]$ + A357269), $15 \oplus 2 = 30,362 \times 2 = 60,724$ (V3R1T4S `ed514711` + A357269).
+- the panel's NOVELTY skeptic verified the table, merged blocks, and composition/direct-sum bounds independently (see panel/novelty.md)

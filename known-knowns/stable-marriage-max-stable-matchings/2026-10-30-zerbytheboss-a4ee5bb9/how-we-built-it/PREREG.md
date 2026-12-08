@@ -13,7 +13,7 @@ Success means explicit preference lists for some n >= 6 (n men and n women, each
 ## Targeted Cells & Thresholds
 - Primary Target: $n = 17$
   - Literature baseline: OEIS A357271 lists $a(17) = 200,832$.
-  - Composition closure: Since 17 is prime, no non-trivial composition of smaller instances exists. The composition closure at $n=17$ is exactly $200,832$.
+  - Direct-sum and Appendix C bar: Best direct sum of published and merged blocks at $n=17$ is $195,472$ ($16 \oplus 1$); OEIS A357271 / Thurber Appendix C lists $a(17) = 200,832$.
   - Winning threshold: Exact stable matching count $\ge 200,833$.
 
 ## Verification Methods
