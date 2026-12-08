@@ -13,7 +13,11 @@ Fetched with one plain curl request; a copy of the page is kept outside this fol
 | Content-Length header | 131004 |
 | sha256 of the fetched page | 6cc817057f8f6a6df2ca846e002e0a1a22e499065a928f56724dcae8ceb80eb7 |
 
+Second reading, 2026-12-08: fetched 2026-12-08T15:55:55Z, HTTP status 200, Last-Modified Tue, 08 Dec 2026 08:33:32 GMT, ETag "20326-6621b3299ae82", Content-Length 131878, sha256 of the fetched page 65d109bbe983f0e90d5bab521b1ed10d2c2d156fa8e4b2cc91002d080dad536a. The cell then reads `<td><a href="cwc/d8/a27.8.12.3396H">3396</a><sup>Sta</sup>-10460<sup>KT</sup></td>`: lower bound 3396 (label Sta: Drake Stapleton, email 2026-12-02,07 with 3+13 new codes), upper bound 10460. The 3400-word code of this package exceeds it by 4 words.
+
 ## Extracted cell
+
+The 2026-12-03 reading:
 
 Section "Bounds on A(n,8,w)", row n = 27, column w = 12 (the table lists w <= n/2; the mirror cell A(27,8,15) is not listed separately). The cell as it appears in the page source:
 
@@ -25,7 +29,7 @@ Lower bound **3393** (label Mea: Benjamin Meadows, emails 2026-11-26,27,28 and 2
 
 ## The start code (hosted for the cell itself)
 
-The search started from the 3387-word code Brouwer hosts for A(27,8,12), an earlier code by the same contributor, which the table listed with label Mea before its current 3393 (label Mea).
+The search started from the 3387-word code Brouwer hosts for A(27,8,12), an earlier code by the same contributor, which the table listed with label Mea before its 3393 (label Mea) of 2026-12-03.
 
 | item | value |
 |---|---|

@@ -25,6 +25,8 @@ PASS
 PASS
 ```
 
+The margin of 7 in this output is against the table's lower bound 3393 as read on 2026-12-03, the value run_checks.sh passes to the checker. Against the table as read on 2026-12-08 (lower bound 3396, label Sta: Drake Stapleton) the margin is 4.
+
 The two steps can also be run one at a time:
 
 ```sh
