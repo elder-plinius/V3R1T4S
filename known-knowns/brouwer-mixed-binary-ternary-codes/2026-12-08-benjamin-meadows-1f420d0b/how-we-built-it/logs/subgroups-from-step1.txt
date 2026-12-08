@@ -1,0 +1,17 @@
+f3105b/o12 sub0_o6 s2 best=753 target=1519
+f3105b/o12 sub0_o6 s1 best=753 target=1519
+f3105b/o12 sub1_o6 s1 best=756 target=1519
+f3105b/o12 sub1_o6 s2 best=756 target=1519
+f3105b/o12 sub2_o6 s1 best=738 target=1519
+f3105b/o12 sub2_o6 s2 best=738 target=1519
+f3105b/o12 sub3_o4 s1 best=764 target=1519
+f3105b/o12 sub3_o4 s2 best=748 target=1519
+f3105b/o12 sub4_o3 s1 best=753 target=1519
+f3105b/o12 sub4_o3 s2 best=747 target=1519
+f3105b/o12 sub5_o2 s1 best=750 target=1519
+f3105b/o12 sub5_o2 s2 best=745 target=1519
+f3105b/o12 sub6_o2 s1 best=744 target=1519
+f3105b/o12 sub6_o2 s2 best=740 target=1519
+f3105b/o12 sub7_o2 s1 best=742 target=1519
+f3105b/o12 sub7_o2 s2 best=744 target=1519
+f3105b/o18 sub0_o9 s1 best=738 target=1519
