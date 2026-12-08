@@ -1,0 +1,9 @@
+# Honesty gate: brouwer-mixed-binary-ternary-codes N(3,11,7)
+
+gate_by: packaging run, after reading reproduce.md, novelty.md and criterion.md for this claim
+gate_time_utc: 2026-12-08T16:22:04Z
+
+status: CONFIRMED_SOLUTION
+panel: reproduce pass: true; novelty pass: true; criterion pass: true
+confirmed_scope: The file object/N-3-11-7-109words.txt (sha256 177b1d40...) is a list of 109 distinct words, each with 3 binary places followed by 11 ternary places, with minimum Hamming distance 7, which exceeds the lower bound 108 and does not exceed the upper bound 288 of the N(3,11,7) cell as recorded in RECORD.md from the table fetched at 2026-12-08T15:53:28Z.
+conditions: all three reviewers re-fetched the table and found the page byte-identical to the claimant's fetch at 2026-12-08T15:53:28Z (cell 108-288); each ran in a fresh context that saw only the claim package and public pages. The REPRODUCE reviewer checked the object with its own code and rebuilt it byte for byte with how-we-built-it/rebuild.sh on macOS arm64 (Apple clang). The NOVELTY reviewer found no value at or above 109 in the table, its notes, arXiv or the V3R1T4S repository and pull requests. The CRITERION reviewer checked the bank criterion word by word with its own all-pairs check and an arXiv search on the day. A first-round CRITERION verdict failed on the-record-we-beat/RECORD.md saying the d = 7 columns are split over more than one table; that sentence was corrected before the second round. The REPRODUCE and CRITERION verdicts here are from a second round on the final wording of the package; the NOVELTY verdict is from the first round, which judged the same object and the same table cell, and the changes made after it are wording only. The code is to be sent to A. E. Brouwer after this claim is reviewed and is not yet in his table.

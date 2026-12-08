@@ -1,0 +1,9 @@
+ILS_INIT=step1.txt ILS_ALG=3 ILS_STALL=4000 ./orbit_ils spec-step2.txt 1 40000 code.txt 109
+L=14 N=1417176 d=7 maxsize=288 gens=0 seed=1 iters=40000
+orbits: 1417176, of size <= 288: 1417176 (1417176 points)
+admissible orbits: 1417176 (1417176 points)
+candidates=1417176 ball(d-1)=138168 mode=ball
+algorithm=tabu+drop
+init: 108 words read, 0 not in a candidate orbit, start code 108 words in 108 orbits
+target reached at it=4
+done: best=109 words=109

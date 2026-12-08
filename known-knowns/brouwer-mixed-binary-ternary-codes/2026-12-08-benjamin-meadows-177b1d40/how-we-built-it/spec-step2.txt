@@ -1,0 +1,5 @@
+alph 2^3,3^11
+d 7
+maxsize 288
+H 0
+end
