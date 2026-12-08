@@ -9,7 +9,7 @@ sh verify-it-yourself/run_checks.sh
 The last line should be `ALL CHECKS PASS`. The checker alone:
 
 ```sh
-python3 verify-it-yourself/check_stabilizer.py object/new_stabilizer_codes_d5.json 91 73 table-record/cell_91_73_excerpt.txt
+python3 verify-it-yourself/check_stabilizer.py object/new_stabilizer_codes_d5.json 91 73 the-record-we-beat/cell_91_73_excerpt.txt
 ```
 
 Expected last line: `RESULT PASS [[91,73,5]] live [4,6]`. The object file holds ten codes (one per cell of the ten claim folders built from the same file); the checker selects the code with n = 91 and k = 73. It takes under a few seconds.
