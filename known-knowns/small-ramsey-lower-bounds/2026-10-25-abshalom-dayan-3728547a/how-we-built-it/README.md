@@ -1,0 +1,13 @@
+# How the object was built
+
+Python 3 with python-sat (requirements.txt; CaDiCaL inside). From this folder:
+```sh
+python3 code/split_circ.py source/kuz_7_9_251.circ 2 3 5 rebuilt.circ
+python3 ../verify-it-yourself/verify_circ.py rebuilt.circ 3 5 7
+```
+- how-we-built-it/source/kuz_7_9_251.circ is not shipped: it is a transcription of the (7,9) circulant on Z_251 that Eugene Kuznetsov published in "Computational lower limits on small Ramsey numbers", arXiv:1505.07186v5, Table 2 (https://arxiv.org/abs/1505.07186v5). To rebuild, re-type it from that table into how-we-built-it/source/kuz_7_9_251.circ as a plain text file of four lines, each ended by one line feed, numbers separated by single spaces, no trailing spaces: line 1 is the comment `# Kuznetsov arXiv:1505.07186v5 Table 2, (7,9) on 251: colour 1 = printed set S, colour 2 = the other distances`; line 2 is `circulant 251 2`; line 3 is `1: ` followed by the paper's distance set for this row, each distance d written as min(d, 251 - d), in increasing order (57 distances); line 4 is `2: ` followed by every other distance from 1 to 125 in increasing order (68 distances). The sha256 of our transcription is 0bc0ae627abc6c6bad1ab86bc0b866c597b0dba3f73bea71e8ed9c707abd070a; a re-typed file with the same bytes gives the same sha256 (`shasum -a 256 source/kuz_7_9_251.circ`). The rebuild command above needs that re-typed file.
+- code/split_circ.py: splits colour 2 of the source into a K3-free part (new colour 1) and a K5-free part (new colour 2), both circulant: one SAT variable per distance class, complete triangle clauses, lazy clique clauses from an exact search through vertex 0, and an exact final check. Colour 3 of the object is the other source colour, unchanged. code/circ.py: file reader and adjacency output.
+- code/check_fast.py with code/alpha.c (compile: `cc -O3 -o alpha alpha.c`): the run's second exact checker (bitset branch and bound plus CaDiCaL via pysat returning UNSAT for each colour (no DRAT/LRAT certificate); it uses code/mcheck.py, the run's reference checker, for parsing only, and this copy imports it from its own folder instead of the run's checker folder); usage `python3 code/check_fast.py ../object/R_3_5_7.txt 3 5 7`.
+- PREREG.md: the run's preregistration, frozen before the object existed. null_test: not needed (an explicit object judged by deterministic exact checkers against a table value).
+
+On the run's machine (2026-10-25T09:16:37Z) the rebuild printed "RESULT SAT" and gave colour classes identical to those of object/R_3_5_7.txt (python-sat 1.9.dev17). The object file itself is the split output rewritten in a clean format (first line `circulant 251 3`, then one line per colour).
