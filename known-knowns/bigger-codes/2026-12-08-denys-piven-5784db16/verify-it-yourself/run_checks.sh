@@ -1,0 +1,13 @@
+#!/bin/sh
+# Run from the package folder: sh verify-it-yourself/run_checks.sh   (last line: PASS or FAIL)
+OBJ=object/A-24-4-5-1930words.txt
+SHA=5784db16e61ef1d1062e7be376fb43c0dfb416b1893c6029fcb6023f7e3b7d82
+PY=${PYTHON:-python3}
+fail() { echo "$1"; echo FAIL; exit 1; }
+got=$($PY -I -c "import hashlib,sys;print(hashlib.sha256(open(sys.argv[1],'rb').read()).hexdigest())" "$OBJ") || fail "cannot read $OBJ"
+echo "sha256 $got"
+[ "$got" = "$SHA" ] || fail "sha256 differs from $SHA"
+# cell A(24,4,5): best value before this package 1928 (see README, Compared to); Johnson bound 2011 (the d=4 part of the table lists lower bounds only; computed from the table's cells by A(n,4,w) <= floor(n/w A(n-1,4,w-1)) and <= floor(n/(n-w) A(n-1,4,w)))
+$PY -I verify-it-yourself/check_cw.py "$OBJ" 24 4 5 --lo=1928 --hi=2011 || fail "object rejected"
+$PY -I verify-it-yourself/planted_bugs.py "$OBJ" 24 4 5 || fail "a planted bug was not rejected"
+echo PASS
