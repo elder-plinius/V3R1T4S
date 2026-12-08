@@ -21,11 +21,11 @@ Section "Bounds on A(n,4,w)", row n = 25, column w = 6 (the table lists w <= n/2
 <td><a href="cwc/d4/a25.4.6.7800H">7800</a><sup>Ad</sup></td>
 ```
 
-Lower bound **7800** (label Ad). The d=4 table gives lower bounds only; the upper bound used here is the Johnson bound 8379, computed from the table's own cells.
+Lower bound **7800** (label Ad). The d=4 table gives lower bounds only; the upper bound used here is the Johnson bound 8379. The table's cells are lower bounds and cannot give an upper bound; it follows from the recursion A(n,4,w) <= floor(n/w * A(n-1,4,w-1)) from A(m,4,2) = floor(m/2): A(23,4,4) <= 419, A(24,4,5) <= 2011, A(25,4,6) <= 8379.
 
 Labels, as described on the page:
 
 - Ad: Peter Adel, email 2026-11-09 with 13 new codes.
-- J: not a label of the page; the Johnson bound computed for this package from the table's own cells (the d=4 table lists lower bounds only).
+- J: not a label of the page; the Johnson bound 8379, computed without any table cells: it follows from the recursion A(n,4,w) <= floor(n/w * A(n-1,4,w-1)) from A(m,4,2) = floor(m/2): A(23,4,4) <= 419, A(24,4,5) <= 2011, A(25,4,6) <= 8379 (the d=4 table lists lower bounds only).
 
 The table's record code for this cell: https://aeb.win.tue.nl/codes/cwc/d4/a25.4.6.7800H
