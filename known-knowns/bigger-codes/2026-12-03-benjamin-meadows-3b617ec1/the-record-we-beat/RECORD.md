@@ -13,6 +13,8 @@ Fetched with one plain curl request; a copy of the page is kept outside this fol
 | Content-Length header | 131004 |
 | sha256 of the fetched page | 6cc817057f8f6a6df2ca846e002e0a1a22e499065a928f56724dcae8ceb80eb7 |
 
+Second reading, 2026-12-09: fetched 2026-12-09T20:46:54Z, HTTP status 200, Last-Modified Tue, 08 Dec 2026 21:24:43 GMT, ETag "203e2-66225f8902585", Content-Length 132066, sha256 of the fetched page de1fe0c4a61df840f7c41df6d860253e4c6d3a2fefd785ebbdb7bf1f27382973. The cell then reads `<td><a href="cwc/d8/a28.8.10.2168H">2168</a><sup>Fra</sup>-7016<sup>S</sup></td>`: lower bound 2168 (label Fra: Thibaud Francony, email 2026-12-07, with 4 new codes), upper bound 7016. The 2175-word code of this package exceeds it by 7 words.
+
 ## Extracted cell
 
 Section "Bounds on A(n,8,w)", row n = 28, column w = 10 (the table lists w <= n/2; the mirror cell A(28,8,18) is not listed separately). The cell as it appears in the page source:
