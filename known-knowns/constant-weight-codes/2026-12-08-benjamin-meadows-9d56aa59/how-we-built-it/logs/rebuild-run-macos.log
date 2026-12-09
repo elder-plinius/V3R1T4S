@@ -1,0 +1,10 @@
+compiler: Apple clang version 21.0.0 (clang-2100.3.34.2); Python 3.15.2; Darwin arm64
+start code sha256 456c23faff803c5014f0cccf74228494600b598bf04db0d155b7b5961a403b8a (89 words)
+ppsearch n=75 w=8 mode=tabu seed=51 start=start.txt
+start size 89, target 90
+iter 272231: size 90 found, written to best.txt
+final: best size 90 (start 89) in best.txt
+final: least cost (clashing position pairs) at size 90 was 0
+CPU seconds of all steps (user+system): 1.7
+search output equals the object (without its first line), byte for byte
+PASS
