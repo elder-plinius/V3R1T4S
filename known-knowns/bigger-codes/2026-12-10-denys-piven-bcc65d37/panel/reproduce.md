@@ -49,7 +49,7 @@ Intermediate code named in README (github 9c8638a, a40.4.5.17500.txt, hex words,
 ## 4. Method smoke test and log
 Log how-we-built-it/logs/progress-40-4-5.log: 4 slices, 1207 s in total; size chain from the log: 17500 -> 17501 -> 17503 -> 17504 -> 17504. Chain stated in README/COMMANDS.md: 17495 -> 17500 -> 17501 -> 17503 -> 17504. Each slice starts at the previous slice's end size, every gain equals after - before, sizes never decrease, last size = 17504 = M (17504).
 Total seconds per COMMANDS.md: 1207.
-Smoke test (done once, not per package, on the A(36,8,7) package's hunt3.c): built and run for 30 s from the A(36,8,7) start code, 768 -> 770 words, output code valid (min distance 8, all pairs). Details in that package's verdict. This package's hunt3.c was not rebuilt separately.
+Smoke test: this package's hunt3.c (sha256 9a97d6c56d2213f9b35df60d59857cddaacad82916f3fbb58fd2961c335b63f6) was not run on this cell. A byte-identical copy was built and run once for 30 s on a smaller cell, and its output code was valid (all pairs checked).
 
 ## 5. Problems found
 - The log covers only 17500 -> 17504; the first step 17495 -> 17500 is documented in COMMANDS.md as an earlier one-minute test run and is backed by the verified 17500-word intermediate code (not by a log line). Minor, disclosed.
