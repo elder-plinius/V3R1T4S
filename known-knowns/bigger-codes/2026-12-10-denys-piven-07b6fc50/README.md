@@ -39,7 +39,7 @@ Details, including the page's sha256 and the extracted cell: the-record-we-beat/
 
 ## Not claimed
 
-- Not an optimal code: only a code larger than the best value we found, 70242. This list of the table gives no upper bound; the Johnson bound is 72072.
+- Not an optimal code: only a code larger than the table's lower bound 70242 (label Sma, Basma Smart). This list of the table gives no upper bound; the Johnson bound is 72072.
 - Only A(56,4,5) (and its complement cell A(56,4,51)).
 - Not a new construction method: a standard local search for independent sets, started from the code credited below.
 - Not reproducible byte for byte: the search stops on wall-clock time (how-we-built-it/COMMANDS.md).
