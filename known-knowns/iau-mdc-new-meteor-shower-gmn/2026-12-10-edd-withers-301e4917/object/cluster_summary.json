@@ -1,0 +1,83 @@
+{
+  "claim_id": "gmn-october-south-polar-2026",
+  "target_id": "iau-mdc-new-meteor-shower-gmn",
+  "submission_id": "2026-12-10-edd-withers-301e4917",
+  "n_members_2026": 29,
+  "n_members_2026_ge3_stations": 20,
+  "n_members_2026_strict_quality_ge3": 19,
+  "n_unique_stations_2026": 82,
+  "countries_2026": [
+    "AU",
+    "NZ",
+    "ZA"
+  ],
+  "exact_median_orbit_2026": {
+    "sol_deg": 216.7477,
+    "ra_deg_3d_median": 133.3964,
+    "dec_deg_3d_median": -85.5079,
+    "vg_kms": 17.4758,
+    "q_au": 0.97987,
+    "e": 0.63611,
+    "incl_deg": 25.7558,
+    "peri_deg": 344.9688,
+    "node_deg": 36.7489
+  },
+  "exact_mean_orbit_2026": {
+    "sol_deg": 216.544,
+    "ra_deg_3d_mean": 132.3868,
+    "dec_deg_3d_mean": -85.5752,
+    "vg_kms": 17.5538,
+    "q_au": 0.97958,
+    "e": 0.64068,
+    "incl_deg": 25.6191,
+    "peri_deg": 345.0303,
+    "node_deg": 36.546
+  },
+  "nearest_mdc_entry": {
+    "iau_no": "00857",
+    "code": "EVO",
+    "name": "eta-Volantids",
+    "los_deg": 197.9,
+    "ra_deg": 134.6,
+    "dec_deg": -74.3,
+    "vg_kms": 19.9,
+    "q_au": 0.979,
+    "e": 0.661,
+    "incl_deg": 29.8,
+    "peri_deg": 344.3,
+    "node_deg": 17.9,
+    "d_sh_to_median": 0.2592,
+    "d_sh_to_mean": 0.2579
+  },
+  "nearest_mdc_within_5deg_sol": {
+    "iau_no": "00779",
+    "code": "OLV",
+    "name": "October lambda-Velids",
+    "los_deg": 221.0,
+    "ra_deg": 132.8,
+    "dec_deg": -38.1,
+    "radiant_sep_deg": 47.11,
+    "radiant_sep_deg_3d_mean": 47.48,
+    "radiant_sep_deg_scalar_median": 47.11
+  },
+  "recurrence_2024_skeptic2": {
+    "n_on_window_dsh_lt_010": 61,
+    "n_on_window_ge3_stations": 36,
+    "li_ma_sigma_sh_norm": 6.56,
+    "li_ma_sigma_ge3_stations": 5.3,
+    "d_sh_2024_mean_vs_2026_mean": 0.0151
+  },
+  "jpl_closest_neo_context": {
+    "designation": "417634 (2006 XG1)",
+    "d_sh_to_median": 0.1056,
+    "note": "Context only; not claimed as proved parent body without dynamical integration."
+  },
+  "cluster_2026_members_csv_sha256": "301e491784a9deeab676de7d3eb7ac19d2d6ddb723d721e18524a2cedcfc7a4a",
+  "recurrence_2025_quiet_year": {
+    "n_on_window_5deg": 6,
+    "n_on_window_dsh_lt_010": 5,
+    "weather_adjusted_expected": 3.98,
+    "z_sigma": 1.01,
+    "note": "Quiet off-year (no significant excess in 2025, consistent with filamentary/non-uniform annual activity)."
+  }
+}

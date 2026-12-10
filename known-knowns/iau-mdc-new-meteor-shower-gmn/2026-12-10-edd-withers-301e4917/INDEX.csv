@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+iau-mdc-new-meteor-shower-gmn,Oct-Nov South-Polar GMN shower (2026+2024),29 members (min D_SH=0.2592 to MDC),absent (947 MDC showers),2026-12-10T19:09:45Z,object/cluster_2026_members.csv,301e491784a9deeab676de7d3eb7ac19d2d6ddb723d721e18524a2cedcfc7a4a
