@@ -1,0 +1,31 @@
+caykf n=15 k=6 d=5 min distance of D = 5, quotient 3^9 = 19683, seed=1 iters=50000 target=999 tt=5+rnd(10)+1.00*f
+bad cosets (incl. D) = 10137, good = 9546
+init: 8748 words, 12 cosets, f=0
+it=126 cosets 13 = 9477 words written
+it=129 cosets 14 = 10206 words written
+it=2000 K=15 f=3 bestf=2 best=14 cm=5 b0=0 b1=2 b2=9
+it=4000 K=15 f=3 bestf=2 best=14 cm=6 b0=0 b1=3 b2=6
+it=6000 K=15 f=2 bestf=2 best=14 cm=4 b0=0 b1=0 b2=12
+it=8000 K=15 f=2 bestf=2 best=14 cm=4 b0=0 b1=0 b2=8
+it=10000 K=15 f=2 bestf=2 best=14 cm=3 b0=0 b1=0 b2=7
+it=12000 K=15 f=2 bestf=2 best=14 cm=3 b0=0 b1=0 b2=9
+it=14000 K=15 f=3 bestf=2 best=14 cm=6 b0=0 b1=2 b2=10
+it=16000 K=15 f=3 bestf=2 best=14 cm=6 b0=0 b1=3 b2=11
+it=18000 K=15 f=2 bestf=2 best=14 cm=3 b0=0 b1=0 b2=7
+it=20000 K=15 f=3 bestf=2 best=14 cm=6 b0=0 b1=1 b2=15
+it=22000 K=15 f=2 bestf=2 best=14 cm=3 b0=0 b1=0 b2=9
+it=24000 K=15 f=2 bestf=2 best=14 cm=3 b0=0 b1=0 b2=9
+it=26000 K=15 f=3 bestf=2 best=14 cm=6 b0=0 b1=0 b2=18
+it=28000 K=15 f=2 bestf=2 best=14 cm=3 b0=0 b1=0 b2=8
+it=30000 K=15 f=2 bestf=2 best=14 cm=3 b0=0 b1=0 b2=7
+it=32000 K=15 f=3 bestf=2 best=14 cm=6 b0=0 b1=2 b2=9
+it=34000 K=15 f=2 bestf=2 best=14 cm=3 b0=0 b1=0 b2=8
+it=36000 K=15 f=3 bestf=2 best=14 cm=4 b0=0 b1=0 b2=10
+it=38000 K=15 f=3 bestf=2 best=14 cm=5 b0=0 b1=0 b2=9
+it=40000 K=15 f=3 bestf=2 best=14 cm=6 b0=0 b1=2 b2=14
+it=42000 K=15 f=2 bestf=2 best=14 cm=4 b0=0 b1=2 b2=9
+it=44000 K=15 f=4 bestf=2 best=14 cm=7 b0=0 b1=1 b2=13
+it=46000 K=15 f=3 bestf=2 best=14 cm=6 b0=0 b1=1 b2=9
+it=48000 K=15 f=3 bestf=2 best=14 cm=5 b0=0 b1=2 b2=6
+it=50000 K=15 f=2 bestf=2 best=14 cm=3 b0=0 b1=0 b2=11
+done: best=14 cosets words=10206
