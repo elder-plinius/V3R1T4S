@@ -1,0 +1,9 @@
+# Honesty gate: constant-weight-codes A(45,8,8)
+
+gate_by: packaging run, after reading reproduce.md, novelty.md and criterion.md for this claim
+gate_time_utc: 2026-12-10T22:07:10Z
+
+status: CONFIRMED_SOLUTION
+panel: reproduce pass: true; novelty pass: true; criterion pass: true
+confirmed_scope: The file object/A-45-8-8-8271words.txt (sha256 cc06835f...) is a list of 8271 distinct binary words of length 45, each of weight 8, with minimum Hamming distance 8 (so also A(45,8,37) at least 8271 by complement), which exceeds the lower bound 8258 and does not exceed the Johnson bound 21285 of the A(45,8,8) cell as recorded in RECORD.md from the table fetched at 2026-12-10T21:29:22Z.
+conditions: each reviewer ran in a fresh context that saw only the claim package and public pages; the NOVELTY and CRITERION reviewers re-fetched the table and found the cell identical to RECORD.md; the REPRODUCE and CRITERION reviewers each checked all 34,200,585 pairs of the object with their own C checker (minimum distance 8); the REPRODUCE reviewer ran run_checks.sh from a clean copy (PASS, no bytecode cache written) and saw two corrupted copies rejected; the REPRODUCE and CRITERION reviewers each downloaded the hosted start code, ran shorten.py and found its output byte-identical to the object, and recomputed the shortening with their own code (same word set); no search was run for this package; the upper bound is the Johnson bound derived in RECORD.md, not a tabulated value (this list of the table gives lower bounds only); the construction is deterministic given the hosted start file; arXiv coverage as stated in novelty.md and criterion.md (abstracts and HTML text, no PDFs); no independent value at or above M for this cell was found. SHA256SUMS was written after the panel files, over the files in the folder. The code is to be sent to A. E. Brouwer and is not yet in his table.
