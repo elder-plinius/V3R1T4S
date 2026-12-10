@@ -1,0 +1,11 @@
+{
+  "target_id": "graph-design-spectra-possible-exceptions",
+  "cell": "n6=G189; K16",
+  "value": "possible exception",
+  "url": "https://arxiv.org/abs/2004.08963",
+  "fetched_utc": "2026-12-02T13:07:28.364714+00:00",
+  "http_status": 200,
+  "sha256": "fc7e027b23a6bd8568e988fe0f96f9f4e8394d3e76c0f463b26a2a1cfb3ed28f",
+  "source_location": "Forbes-Griggs Table1; Theorem1.1; concluding statement",
+  "fresh_independent_comparison": "See panel/novelty.md, unedited."
+}

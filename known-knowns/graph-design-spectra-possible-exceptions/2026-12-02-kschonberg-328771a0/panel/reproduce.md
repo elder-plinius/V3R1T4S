@@ -1,0 +1,44 @@
+context: subagent (fresh, fork_turns none), assigned only the frozen claim bundle and binding workspace/kit instructions
+role: REPRODUCE
+verdict: SURVIVES
+scope: The literal graph n6/G189 with edges {01,03,04,05,13,14,15,23,24,25} has no edge decomposition of K_16 into twelve injective copies.
+
+PROVED-HERE: I independently reproduced the entire finite exclusion and checked its actual LRAT refutation. This verdict concerns mathematical reproduction only; it does not stand in for the independent novelty or binding-criterion verdicts.
+
+I read only the frozen claim bundle as scientific input. I did not read the main session's notes, other lenses, run reports or other panelists. I first read the binding workspace and pinned kit instructions. Before inspecting any supplied author/search/checker implementation, I wrote and saved my own checker core, `panel/reproduce-code/independent_core.py`, quoting the literal definition:
+
+> edges {01,03,04,05,13,14,15,23,24,25}. Equivalently K3,3 on {0,1,2}|{3,4,5}, plus edge01.
+
+The same definition says that a design consists of twelve injective six-vertex maps covering every host edge once. I subsequently wrote `panel/reproduce-code/verify_independent.py` to decode the saved formats, audit every transition, reconstruct every clause, and check positive-hint LRAT. My programs import no supplied implementation. Supplied code was inspected only after the independent core was saved. The frozen `claim/` was not modified.
+
+My rederivation from the literal graph is as follows.
+
+1. The role degrees are 4,4,3,3,3,3. At each host, 4h+3l=15 permits exactly (h,l)=(3,1) or (0,5). There are twenty-four high-role incidences, hence eight hosts of each type. An exact design's high pairs are distinct host edges, each high host belongs to three of them, and therefore they form a simple cubic graph on eight high hosts.
+2. Choosing a high root and ordering its three neighbors normalizes its neighborhood to {1,2,3}. My increasing-vertex degree recursion tries every possible subset of later available neighbors, with no discretionary branch pruning. Every simple cubic graph has a normalized labeling. Canonicalization over every root, every neighbor ordering and every nonneighbor ordering compares all normalized forms, so checking the canonical classes covers arbitrary relabelings. I regenerated all 553 normalized labeled graphs, with six canonical classes and class counts [24,96,72,288,72,1]. Each supplied representative is cubic, its edge mask is exact, and there is exactly one representative per regenerated class.
+3. For each pair block I independently generated every possible third high A host or no such host, and every B-high subset of size at most three, with all roles distinct. The residual high edges are precisely the cross edges from the pair and possible third A host to that B-high subset. Disallowing another high-pair edge is necessary for edge disjointness. The exact-cover columns demand each pair block once, each high host's low occurrence once, and every remaining high-high edge once. Thus every literal design projects to one of these rows and to an exact cover. No assumption that third A lies among low hosts was made. The row counts by class are [168,195,168,218,302,588].
+4. At every high-tree branch I reconstructed the complete set of rows covering the chosen uncovered column and disjoint from all used columns, checked its exact equality to the saved domain, and checked that every candidate was visited exactly once. An empty domain is a valid contradiction. A full projection was checked against every column and against its complete saved block record. The identities sum y=8-t and sum xy=2t imply t<=2; I verified them at every full projection without using them to prune a branch.
+5. A low host appears in exactly five low roles. I independently tried every five-block subset and all A/B role assignments, including zero-A trials. Each A role contributes precisely that block's B-high neighbors; each B role contributes its high pair plus its possible high third A. The accepted signatures are exactly those whose literal neighborhoods are disjoint and cover all eight high hosts. None has empty A: five B roles would give at least ten high incidences. I reconstructed and compared the complete signature list for every projection, not a sample.
+6. For two low signatures the literal edge multiplicity is |A_i intersect B_j|+|A_j intersect B_i|. Requiring exactly one covers that host pair exactly once and also excludes duplicate signatures. A completed selection has exactly eight hosts, each uncovered A slot filled once, and each B slot filled to 3-|B_H|. These capacities produce injective six-maps in every block and cover all high-high, high-low and low-low edges, so the signature completion model is sufficient as well as necessary. Assigning the low labels in selection order loses no design: any completion has exactly one unselected signature covering a chosen unfilled A slot, and the low labels are freely relabelable.
+7. At every low-tree branch I recomputed all signatures covering its uncovered A slot, avoiding used A slots, fitting every B capacity, and having cross multiplicity one with every selected signature. The saved domain equals this entire set and every candidate is visited exactly once. I checked every dead-state reason: an empty chosen A domain; eight hosts with a capacity mismatch; or too few remaining A slots for the remaining hosts, each of which needs a nonempty A. No other dead-state reason was accepted. A genuine capacity-exact eight-host terminal would fail the exclusion audit.
+8. I then checked every initial CNF clause against these already checked semantics. The variable of a branching state implies the disjunction of all child states; a checked impossible state is false; each full high projection implies the corresponding checked low root. The final clause asserts at least one of the six high roots. A design would induce an exact-cover path and a successful completion path, contradicting the exhausted leaves. Thus unsatisfiability of this particular fully audited state CNF excludes a literal design; this is not an unaudited import of solver UNSAT.
+9. Finally, I parsed the actual CNF and LRAT bytes and independently checked every positive hint as a unit or conflicting clause under the negation of the learned clause. Clause references must exist and precede the new clause; IDs strictly increase; literals are in range; no unverified learned clause is admitted. Every addition reaches contradiction and the checked proof derives the empty clause. Chunk sizes, compressed and uncompressed hashes, concatenated-object hashes, auxiliary member hashes and the checkpoint identities were checked. No external solver or author checker was executed.
+
+Saved exhaustive output: `panel/reproduce-code/work/result.json`. It reports:
+
+- high states opened and closed: 248992; low states opened and closed: 5110;
+- all six high roots and all 386 projection-completion roots exhausted;
+- projection counts: class 2,t=0: 2; class 3,t=0: 2; class 4,t=0: 4; class 5,t=0: 90; class 5,t=1: 144; class 5,t=2: 144;
+- signatures regenerated: 22504; semantic events checked: 977018;
+- checked semantic implication clauses: 254102, followed by the checked root-disjunction clause;
+- actual LRAT additions checked: 254103; final clause ID: 508206; empty clause derived;
+- final output: `INDEPENDENT_EXHAUSTIVE_REPRODUCTION_PASS`, then `PASS`.
+
+Reproduce my independent check from the run directory, with assertions enabled:
+
+    python3 panel/reproduce-code/verify_independent.py claim --work panel/reproduce-code/fresh-work
+
+The actual execution used the workspace's inspected serial bounded runner with a 600-second wall limit, one CPU and a 512-MiB address-space limit. Its completed receipt reported return code 0, elapsed 26.907 seconds and peak child RSS 136980 KiB. No computation ran alongside my allocated block, and I released the slot only after observing process exit. The audit stores complete algorithm state at most forty seconds apart when needed; this run completed within that interval and saved its final semantic and LRAT states. Every enumeration and comparison is deterministic; source inspection found no random choice, external call, time-based branch, approximate test or unexamined branch cutoff. I make no empirical claim from a sample and no claim about other graphs or host orders.
+
+I found no omitted normalization class, missing branch, inconsistent identity, unsound semantic axiom, clause mismatch or invalid LRAT step. The state CNF is an encoding of this exhaustive finite model rather than a direct graph-row-variable SAT encoding; whether that satisfies the literal named partial-win wording belongs to the separate CRITERION skeptic.
+
+pass: true
