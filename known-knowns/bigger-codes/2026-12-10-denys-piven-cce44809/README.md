@@ -39,7 +39,7 @@ Details, including the page's sha256 and the extracted cell: the-record-we-beat/
 
 ## Not claimed
 
-- Not an optimal code: only a code larger than the best value we found, 80980. This list of the table gives no upper bound; the Johnson bound is 83311.
+- Not an optimal code: only a code larger than the table's lower bound 80980 (label Di, Kerem Dilker). This list of the table gives no upper bound; the Johnson bound is 83311.
 - Only A(58,4,5) (and its complement cell A(58,4,53)).
 - Not a new construction method: a standard local search for independent sets, started from the code credited below.
 - Not reproducible byte for byte: the search stops on wall-clock time (how-we-built-it/COMMANDS.md).
