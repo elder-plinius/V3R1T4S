@@ -31,7 +31,7 @@ Claim: A(63,4,5) >= 115336.
 ## 5. Derived codes
 - A(62,4,5) from the page: 107360.
 - Shortening A(64,4,5) = 122078: ceil(122078*59/64) = 112541.
-- A(64,4,6) is not listed on the page for these lists, so that derivation could not be checked.
+- A(64,4,6): not in these lists, but the page text gives A(64,4,6) >= 1171552; taking the words with a one in a fixed coordinate gives only ceil(1171552*6/64) = 109833 here.
 - Largest derived: 112541, below M = 115336 (and below the live bound 115322).
 
 ## Conclusion
