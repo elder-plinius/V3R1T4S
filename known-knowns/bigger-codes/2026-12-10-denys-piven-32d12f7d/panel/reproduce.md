@@ -47,7 +47,7 @@ Start code named in README and how-we-built-it/COMMANDS.md: https://aeb.win.tue.
 ## 4. Method smoke test and log
 Log how-we-built-it/logs/progress-55-4-5.log: 4 slices, 1224 s in total; size chain from the log: 66596 -> 66598 -> 66598 -> 66598 -> 66598. Chain stated in README/COMMANDS.md: 66596 -> 66598. Each slice starts at the previous slice's end size, every gain equals after - before, sizes never decrease, last size = 66598 = M (66598).
 Total seconds per COMMANDS.md: 1224.
-Smoke test (done once, not per package, on the A(36,8,7) package's hunt3.c): built and run for 30 s from the A(36,8,7) start code, 768 -> 770 words, output code valid (min distance 8, all pairs). Details in that package's verdict. This package's hunt3.c was not rebuilt separately.
+Smoke test: this package's hunt3.c (sha256 9a97d6c56d2213f9b35df60d59857cddaacad82916f3fbb58fd2961c335b63f6) was not run on this cell. A byte-identical copy was built and run once for 30 s on a smaller cell, and its output code was valid (all pairs checked).
 
 ## 5. Problems found
 - 3 of 4 logged slices gained nothing (the size chain is flat there); the claim does not depend on them.
