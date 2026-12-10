@@ -38,7 +38,7 @@ Details, including the page's sha256 and the extracted cell: the-record-we-beat/
 
 ## Not claimed
 
-- Not an optimal code: only a code larger than the best value we found, 10134. The upper bound is 13793.
+- Not an optimal code: only a code larger than the table's lower bound 10134 (label Di, Kerem Dilker). The upper bound is 13793.
 - Only A(49,6,6) (and its complement cell A(49,6,43)).
 - Not a new construction method: a standard local search for independent sets, started from the code credited below.
 - Not reproducible byte for byte: the search stops on wall-clock time (how-we-built-it/COMMANDS.md).
