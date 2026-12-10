@@ -1,0 +1,9 @@
+# Honesty gate: constant-weight-codes A(58,4,5)
+
+gate_by: packaging run, after reading reproduce.md, novelty.md and criterion.md for this claim
+gate_time_utc: 2026-12-10T22:32:21Z
+
+status: CONFIRMED_SOLUTION
+panel: reproduce pass: true; novelty pass: true; criterion pass: true
+confirmed_scope: The file object/A-58-4-5-80982words.txt (sha256 97e1c058...) is a list of 80982 distinct binary words of length 58, each of weight 5, with minimum Hamming distance 4 (so also A(58,4,53) at least 80982 by complement), which exceeds the lower bound 80981 and does not exceed the Johnson bound 83311 of the A(58,4,5) cell as recorded in RECORD.md from the table fetched at 2026-12-10T21:29:22Z.
+conditions: each reviewer ran in a fresh context that saw only the claim package and public pages; the NOVELTY and CRITERION reviewers re-fetched the table and found the cell identical to RECORD.md; the REPRODUCE and CRITERION reviewers each checked all 3,279,001,671 pairs of the object with their own C checker (minimum distance 4); the REPRODUCE reviewer ran run_checks.sh from a clean copy (PASS, no bytecode cache written) and saw two corrupted copies rejected; the REPRODUCE reviewer re-derived the shared-word count (80518) against the fetched start code and smoke-tested this package's hunt3.c for 30 s on this cell from the start code (it accepted the start code and did not grow it in 30 s, so it wrote no output); the upper bound is the Johnson bound derived in RECORD.md, not a tabulated value (this list of the table gives lower bounds only); byte-for-byte reproduction is not possible because the search stops on wall-clock time; arXiv coverage as stated in novelty.md and criterion.md (abstracts and HTML text, no PDFs); no independent value at or above M for this cell was found. SHA256SUMS was written after the panel files, over the files in the folder. The code is to be sent to A. E. Brouwer and is not yet in his table.
