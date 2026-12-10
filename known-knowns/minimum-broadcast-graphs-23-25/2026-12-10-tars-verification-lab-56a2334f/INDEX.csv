@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+minimum-broadcast-graphs-23-25,"B(25) upper bound, 5-round broadcast edges",39,40,2026-12-10T11:27:55Z,object/bcast_n25_e39.json,56a2334f6dac5d1db5ea4fc1faf4152784e0d8cf5477f5bd9b2a28d9f061a52c

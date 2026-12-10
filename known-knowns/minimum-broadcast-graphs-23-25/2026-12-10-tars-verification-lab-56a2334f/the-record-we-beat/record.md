@@ -1,0 +1,9 @@
+# Record beaten: B(25) upper bound 40 (5-round minimum broadcast graph on 25 vertices)
+Bank status_source: Fakharan PhD thesis, https://spectrum.library.concordia.ca/id/eprint/996508/1/Fakharan_PhD_F2025.pdf
+- Author fetch 2026-12-10T11:27:55Z, HTTP 200, 675409 bytes, sha256 50049e5c16c5de93455a3330d78621206acaca15ce4188282a6e01366b2033a0 (162 pages; sha256 recomputed by the NOVELTY skeptic). The file is not included here (third-party PDF); re-fetch it from the URL.
+- NOVELTY skeptic live fetch 2026-12-10T13:08:13Z: HTTP 403 (also 403 in the first NOVELTY attempt at 12:21:44Z). Not retried; the 200 copy above was used.
+- Extracted cell (section 1.3, printed pp. 20-21, see published/thesis_excerpt_p20-21.txt): "a broadcast graph on 25 vertices and 40 edges, constructed by Bermond et al. [15], allows us to conclude that B(25) = 38, 39, or 40. From 2014 till now, the values of B(23), B(24) and B(25) are unknown."
+OEIS A007192: https://oeis.org/A007192 author fetch 2026-12-10T12:17:08Z, HTTP 200, sha256 95b8af8d476e06cad7bb026676aaa666a997a1b6dc603782cd173c7dd48efa37; panel fetch of https://oeis.org/search?q=id:A007192&fmt=text 2026-12-10T13:08:33Z, HTTP 200. Quote: "Upper bounds for the next three entries a(23), a(24), a(25) are 34, 36, 40."
+DAM 2014, doi 10.1016/j.dam.2014.05.018 (Crossref API, panel fetch 2026-12-10T13:09:54Z, HTTP 200): B(24) >= 35, B(25) >= 38, B(25) in {38,39,40}.
+arXiv 2611.34167v1 (2026-11-25), panel fetch 2026-12-10T13:09:42Z, HTTP 200: general bound ceil(n floor(log n)/2) = 50 at n = 25, not competitive.
+Barsky MCompSc 2011 (figures of the published graphs), Wayback copy of https://spectrum.library.concordia.ca/7474/1/Barsky_MCompSc_S2011.pdf, HTTP 200 at 13:11:24Z, sha256 32dc7586...4803 (full digest in the panel working files); live URL 403. The 1992 Bermond et al. paper is paywalled and was not read; graphs compared against are reconstructions.
