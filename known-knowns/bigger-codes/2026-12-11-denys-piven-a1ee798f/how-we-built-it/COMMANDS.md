@@ -26,14 +26,20 @@ Build:
 
 ## This cell
 
-Start code: 1366 words, the table's record code (label Car): https://aeb.win.tue.nl/codes/cwc/d8/a31.8.8.1366H
+Seed of the object: the table's A(32,8,8) code (1713 words, label Lin, Qihong Lin): https://aeb.win.tue.nl/codes/cwc/d8/a32.8.8.1713H ,
+shortened on coordinate 27 (the coordinate with the fewest ones): 1325 words of length 31. 1059 of the object's 1374 words
+are words of this shortened code.
+
+The search on this cell started from the table's A(31,8,8) code (1366 words, label Car): https://aeb.win.tue.nl/codes/cwc/d8/a31.8.8.1366H ;
+that code is the bar this claim is measured against, and the object does not descend from it.
 
 Run of 2026-12-10 to 2026-12-11 from that size on: 10 slices on A(31,8,8), 3092 seconds in total; sizes 1366 -> 1371 -> 1374.
 
 The first gain on this cell (1366 -> 1371, the slice with `seed short0` in the log) did not start from the table's A(31,8,8) code but from a shortening of the table's A(32,8,8) code (1713 words, label Lin: https://aeb.win.tue.nl/codes/cwc/d8/a32.8.8.1713H ): the words with a zero in the coordinate with the fewest ones, with that coordinate deleted. The next gain (1371 -> 1374) started from that 1371-word code.
 Log: `logs/progress-31-8-8.log` (one line per slice).
 
-The object shares 0 of its 1374 words with the start code.
+Bit order: here bit i of a hex word is coordinate i, as in all files of this package. With that order the object shares
+no word with the 1366-word Car code; if the leading bit of each hex word is read as coordinate 0 instead, 447 words coincide.
 
 ## Reproducibility
 

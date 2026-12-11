@@ -9,12 +9,14 @@ lower bound 1366, a margin of 8 words. This package contains one object only:
 object/A-31-8-8-1374words.txt (one word per line as 31 characters 0/1, character i = coordinate i, after a one-line description starting
 with `#`).
 
-The construction, in words: the table's record code (label Car) (1366 words,
-https://aeb.win.tue.nl/codes/cwc/d8/a31.8.8.1366H ) was the start code of an iterated local search
+The construction, in words: the object's seed is the table's A(32,8,8) code (1713 words, label Lin, Qihong Lin:
+https://aeb.win.tue.nl/codes/cwc/d8/a32.8.8.1713H ) shortened on coordinate 27, the coordinate with the fewest ones: its 1325 words with a zero there,
+with that coordinate deleted. 1059 of the object's 1374 words are words of that shortened code. An iterated local search
 over the whole space of weight-8 words (moves of Andrade, Resende and Werneck: free insertions, (1,2)-swaps and
-forced insertions of words with few conflicts, with one conflict counter per word of the space). It ran in
-slices of 300 seconds on one laptop; sizes 1366 -> 1371 -> 1374. The first gain started from a code derived from a neighbouring cell instead (HOW_WE_FOUND_IT.md). The object shares 0 of its 1374 words with the start
-code. No symmetry group is claimed.
+forced insertions of words with few conflicts, with one conflict counter per word of the space) grew it in slices of
+300 seconds on one laptop: one slice from the shortened code to 1371 words, a later slice from that code to 1374.
+The table's A(31,8,8) code (1366 words, label Car) is the bar this claim is measured against and was the first start
+code of the search on this cell; the object descends from the shortened A(32,8,8) code, not from it. No symmetry group is claimed.
 
 ## Check it yourself
 
@@ -49,8 +51,8 @@ Details, including the page's sha256 and the extracted cell: the-record-we-beat/
 ## Credits
 
 - A. E. Brouwer, table of bounds on binary constant weight codes: https://aeb.win.tue.nl/codes/Andw.html (the cell compared against, and the hosted start code).
-- Label Car in the table (the cell's lower bound and the start code): Philip Carder, email 2026-12-01, 15 new bounds.
-- Label Lin in the table (the neighbouring code behind the first gain): Qihong Lin, email Oct. 2026, with 7 improved lower bounds for A(n,8,8), 32≤n≤39.
+- Label Car in the table (the cell's lower bound, the bar this claim is measured against, and the first start code of the search on this cell): Philip Carder, email 2026-12-01, 15 new bounds.
+- Label Lin in the table (the object's seed: the A(32,8,8) code of 1713 words, shortened on coordinate 27 to 1325 words, 1059 of which are in the object): Qihong Lin, email Oct. 2026, with 7 improved lower bounds for A(n,8,8), 32≤n≤39.
 - D. V. Andrade, M. G. C. Resende, R. F. Werneck, *Fast local search for the maximum independent set problem*, J. Heuristics 18 (2012): the moves of the local search.
 - Masoud (@masoud-al): the idea of candidate buckets by conflict count, from his `hunt_cached_buckets.c` (V3R1T4S pull requests #1394 to #1397).
 - Denys Piven (@DenysPiven): search, checking and packaging. Tools and a browsable map of the whole table: https://github.com/DenysPiven/constant-weight-codes, https://denyspiven.github.io/constant-weight-codes/
