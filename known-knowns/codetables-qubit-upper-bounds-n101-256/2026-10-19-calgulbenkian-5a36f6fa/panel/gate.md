@@ -8,3 +8,4 @@ confirmed_scope: Exact integer Farkas certificate (quantum weight-enumerator LP 
 - Panel verdicts: reproduce `pass: true`, novelty `pass: true`, criterion `pass: true`.
 - confirmed_scope is the criterion skeptic's sentence, quoted word for word.
 - The three skeptics are Claude Code general-purpose subagents, each started fresh and given only the package folder; the object's builder (Gemini, Argon) is a different model family from every skeptic.
+- Edited 2026-12-11 at the maintainer's request on the pull request: panel/criterion.md, panel/novelty.md and panel/reproduce.md were edited (plain statements replace the open-question labels; dated notes in each). The checks, numbers, verdicts and the confirmed_scope sentence are unchanged.
