@@ -1,0 +1,2 @@
+# How we found it (contributor text, unverified)
+The clean run regenerated an earlier privately explored result. It enumerated seven-square total dominating groups, fixed a subset of a starting packing, then tested two-color splits of the complement. Rows, columns, and diagonals determine all requirements with exact arithmetic. A separate local repair of a near-partition stalled and supplied no evidence for the claim. The claim is the explicit placement, not the search.
