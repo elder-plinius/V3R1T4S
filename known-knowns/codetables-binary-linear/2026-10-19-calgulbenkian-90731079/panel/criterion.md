@@ -1,4 +1,7 @@
 context: Claude Code subagent, fresh context
+
+[Edited 2026-12-11 at the maintainer's request on the pull request: the numbered answers to open questions were replaced by plain sentences. The checks, numbers and verdict are unchanged.]
+
 role: criterion
 cell: [[43,32]] qubit stabilizer code, target codetables-binary-linear, win p1
 
@@ -16,12 +19,12 @@ Clause check (my own program, written without opening the author's verifier or r
 - Not implied by propagation: met as far as I could test. I fetched the live neighbouring cells (n,k+1) and (n-1,k): both show lower bound 3. Nearby live d=4 cells with n-k = 11 are [[36,25]], [[40,29]], [[50,39]], [[64,53]]; the standard rules (add a qubit, lower k) give from them only cells with larger n and smaller k, which is not this cell. I did not run a full-table closure and rely on the triage agent's closure program for the remainder.
 - Bank criterion items (1) to (4) belong to the main win (linear codes over GF(q)) and are not claimed; p1 is the named enumerated partial win. Whether arXiv already has such codes (the newer-claim wording of item 4) is the novelty role's question and cannot be decided from the folder.
 
-Open questions for the panel, criterion-relevant answers:
-1. Yes. p1 asks only for an explicit, exactly checked stabilizer code whose d exceeds the live lower bound for its (n,k). It does not require the cell to stay open; meeting the upper bound is allowed and closes the cell.
-2. p1 is stated per (n,k) cell. This cell has its own live row and its own code, and it does not follow from a live neighbour by the standard rules. I judge a cell-level record. The code shares its method and author with other codes of the same family, so a panel that counts method-level novelty may count one family; this pass is per cell only.
-3. Novelty role's question, not decided here.
-4. My program is a third implementation (own syndrome enumeration for weights 1 to 3, own meet-in-the-middle weight-4 search, own GF(2) rank), independent of the triage program and of the folder's checker; it agrees. Weight 1 to 3 exhaustive plus a weight-4 element of the normalizer outside the stabilizer is a complete proof that d = 4.
-5. I refetched the live cell (above); it is unchanged (lower 3, upper 4).
+Further points:
+- p1 asks only for an explicit, exactly checked stabilizer code whose d exceeds the live lower bound for its (n,k). It does not require the cell to stay open; meeting the upper bound is allowed and closes the cell.
+- p1 is stated per (n,k) cell. This cell has its own live row and its own code, and it does not follow from a live neighbour by the standard rules, so I judge a cell-level record. The code shares its method and author with the other entries of the object file, so a reader who counts methods rather than cells may count one family; this report judges the cell only.
+- Whether earlier work exists is a question for the novelty report and is not decided here.
+- My program is an independent implementation (own syndrome enumeration for weights 1 to 3, own meet-in-the-middle weight-4 search, own GF(2) rank), separate from the checker shipped in this package; the two agree. Weight 1 to 3 exhaustive plus a weight-4 element of the normalizer outside the stabilizer is a complete proof that d = 4.
+- I refetched the live cell (above); it is unchanged (lower 3, upper 4).
 
 Hidden-quantifier hunt: the claim says pure distance 4; the object field certified_pure_distance agrees with my result. No range, exclusion or format clause of p1 is missed. The record-we-beat URL uses form parameter q=4; the page it returns is the qubit [[43,32]] cell. The q=2 form parameter returns "currently not available", so q=4 is the correct route.
 
