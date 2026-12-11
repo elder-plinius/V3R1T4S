@@ -1,6 +1,8 @@
 context: Claude Code subagent, fresh context [claude-sonnet-5-5]
 
 # Novelty report: lpub-q2-n161-k17-d71
+[Edited 2026-12-11 at the maintainer's request on the pull request: the arXiv search is now described as one generic query plus the named work, as the record in this report shows. The checks, numbers and verdict are unchanged.]
+
 [Edited 2026-11-17 at the maintainer's request on the pull request: removed the references to open pull requests and to other cells; retitled the shared-sources heading to Other sources; removed the snapshot of pull requests, the line on the other folder listing with its folder-count clause, three of the arXiv queries and the clause about other cells. The checks, numbers and verdict are unchanged.]
 
 Role: novelty. Cell: upper bound d at most 71 for [161,17] over GF(2) (the claim: no [161,17,72]_2 code), a Delsarte linear-programming certificate.
@@ -31,7 +33,7 @@ So the certificate is valid and excludes distance D = 72; the new upper bound 71
 One step of each rule (shortening U(n-1,k-1), puncturing U(n-1,k)+1, subcode U(n,k-1), padding U(n+1,k)) applied to the fetched neighbour pages gives the bound shown in the closure line above; the claim is strictly below it. The merged codetables-binary-linear pull requests (142, 158, 163) are binary lower bounds at other cells and contain no upper-bound value for this cell, so they lower nothing here.
 
 ## Literature
-Maruta's page of Griesmer-bound results (fetched once, see http://mars39.lomo.jp/opu/griesmer.htm) gives full tables only for q = 3 (k up to 6), q = 4 (k = 4, 5), q = 5 (k = 4, 5), q = 7 and 8 (k = 4), q = 9 (k = 4) and all q for k = 3. This cell (q = 2, k = 17) is outside those tables, so it is neither confirmed nor refuted by that source. unresolved: papers on optimal codes of dimension 17 over GF(2) (and the Daskalov and Daskalov-Metodieva papers the table itself cites) could contain a stronger bound that the table did not pick up; I could not search them within the four-query arXiv allowance, and the four generic arXiv queries found none.
+Maruta's page of Griesmer-bound results (fetched once, see http://mars39.lomo.jp/opu/griesmer.htm) gives full tables only for q = 3 (k up to 6), q = 4 (k = 4, 5), q = 5 (k = 4, 5), q = 7 and 8 (k = 4), q = 9 (k = 4) and all q for k = 3. This cell (q = 2, k = 17) is outside those tables, so it is neither confirmed nor refuted by that source. unresolved: papers on optimal codes of dimension 17 over GF(2) (and the Daskalov and Daskalov-Metodieva papers the table itself cites) could contain a stronger bound that the table did not pick up; I could not search them within the arXiv query allowance, and the one arXiv query kept here found none.
 
 ## Answers to the open questions that concern novelty
 1. A plain Delsarte LP with distance only is a valid certificate; the live reason for the old bound (see the note) is a Griesmer or truncation argument, which is consistent with 'nobody ran the LP' for this cell, but I cannot prove that nobody did.

@@ -30,7 +30,7 @@ The quick check verifies the object's hash against INDEX.csv, evaluates the Dels
 | BKLC neighbour [161,16] | BKLC neighbour [161,16] | lower 66, upper 72 (rule: subcode: [n,k,d] gives [n,k-1,>=d]) | http://www.codetables.de/BKLC/BKLC.php?q=2&n=161&k=16 | 2026-10-19T04:36:58Z (triage); 2026-10-19T05:15:25Z (novelty skeptic) |
 | BKLC neighbour [162,17] | BKLC neighbour [162,17] | lower 64, upper 72 (rule: pad with a zero column: [n,k,d] gives [n+1,k,>=d]) | http://www.codetables.de/BKLC/BKLC.php?q=2&n=162&k=17 | 2026-10-19T04:37:02Z (triage); 2026-10-19T05:15:29Z (novelty skeptic) |
 | V3R1T4S TROPHY_CASE.md and known-knowns folders | this cell | no competing value (see `panel/novelty.md`) | https://github.com/elder-plinius/V3R1T4S | 2026-10-19T05:15:21Z (novelty skeptic) |
-| arXiv, four generic queries plus the named work 2609.37056 | this cell | no newer claim found (queries were generic, not exhaustive; see `panel/novelty.md`) | https://arxiv.org/abs/2609.37056 | 2026-10-19 (novelty skeptic) |
+| arXiv, one generic query plus the named work 2609.37056 | this cell | no newer claim found (queries were generic, not exhaustive; see `panel/novelty.md`) | https://arxiv.org/abs/2609.37056 | 2026-10-19 (novelty skeptic) |
 
 Ours: no [161,17,72]_2 code; upper bound 71, value 71; the table value in `INDEX.csv` is "lower 64 upper 72". Each page was fetched once, with a plain GET and no retry; snapshot metadata (HTTP status, sha256 of the page, the extracted cell) is in `the-record-we-beat/README.md`. The panel's reports are in `panel/`.
 
