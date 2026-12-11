@@ -1,0 +1,188 @@
+{
+ "cap_hitters": [
+  {
+   "program": "+[->-[<]>]",
+   "steps": 6811647,
+   "verdict": "LOOP"
+  },
+  {
+   "program": "+[[+>+<]>]",
+   "steps": 3414015,
+   "verdict": "LOOP"
+  },
+  {
+   "program": "+[[->-<]>]",
+   "steps": 3414015,
+   "verdict": "LOOP"
+  },
+  {
+   "program": "+[[>+<+]>]",
+   "steps": 3414015,
+   "verdict": "LOOP"
+  },
+  {
+   "program": "+[[>-<-]>]",
+   "steps": 3414015,
+   "verdict": "LOOP"
+  },
+  {
+   "program": "-[+>+[<]>]",
+   "steps": 6811647,
+   "verdict": "LOOP"
+  },
+  {
+   "program": "-[[+>+<]>]",
+   "steps": 3414015,
+   "verdict": "LOOP"
+  },
+  {
+   "program": "-[[->-<]>]",
+   "steps": 3414015,
+   "verdict": "LOOP"
+  },
+  {
+   "program": "-[[>+<+]>]",
+   "steps": 3414015,
+   "verdict": "LOOP"
+  },
+  {
+   "program": "-[[>-<-]>]",
+   "steps": 3414015,
+   "verdict": "LOOP"
+  }
+ ],
+ "category": "exhaustive-optimality",
+ "cells": [
+  {
+   "bar": 11,
+   "n": 84,
+   "program": "+[+>+<++]>-"
+  },
+  {
+   "bar": 10,
+   "n": 85,
+   "program": "+[+>+<++]>"
+  },
+  {
+   "bar": 11,
+   "n": 86,
+   "program": "+[+>+<++]>+"
+  },
+  {
+   "bar": 11,
+   "n": 126,
+   "program": "++[+>+<+]>-"
+  },
+  {
+   "bar": 10,
+   "n": 127,
+   "program": "++[+>+<+]>"
+  },
+  {
+   "bar": 11,
+   "n": 128,
+   "program": "++[+>+<+]>+"
+  },
+  {
+   "bar": 10,
+   "n": 129,
+   "program": "++[+>-<+]>"
+  },
+  {
+   "bar": 11,
+   "n": 130,
+   "program": "++[+>-<+]>+"
+  },
+  {
+   "bar": 11,
+   "n": 170,
+   "program": "+[+>++<++]>"
+  },
+  {
+   "bar": 10,
+   "n": 171,
+   "program": "+[+>-<++]>"
+  },
+  {
+   "bar": 11,
+   "n": 172,
+   "program": "+[+>-<++]>+"
+  },
+  {
+   "bar": 11,
+   "n": 245,
+   "program": "-----------"
+  },
+  {
+   "bar": 10,
+   "n": 246,
+   "program": "----------"
+  },
+  {
+   "bar": 9,
+   "n": 247,
+   "program": "---------"
+  },
+  {
+   "bar": 8,
+   "n": 248,
+   "program": "--------"
+  },
+  {
+   "bar": 7,
+   "n": 249,
+   "program": "-------"
+  },
+  {
+   "bar": 6,
+   "n": 250,
+   "program": "------"
+  },
+  {
+   "bar": 5,
+   "n": 251,
+   "program": "-----"
+  },
+  {
+   "bar": 4,
+   "n": 252,
+   "program": "----"
+  },
+  {
+   "bar": 3,
+   "n": 253,
+   "program": "---"
+  },
+  {
+   "bar": 2,
+   "n": 254,
+   "program": "--"
+  },
+  {
+   "bar": 1,
+   "n": 255,
+   "program": "-"
+  }
+ ],
+ "claim": "For the 22 constants with page bars 1 to 11, no canonical wrapping 8-bit Brainfuck program using only +-<>[] with the pointer never left of origin halts with that value at any step count in fewer instructions than the bar, and a program of exactly bar length does.",
+ "class": "canonical (maximal runs, no adjacent inverse pair), wrapping 8-bit cells, no I/O, pointer never left of origin, unbounded right tape",
+ "counts": {
+  "L10_cap": 10,
+  "L10_halts": 815209,
+  "L10_left_illegal": 993764,
+  "L10_left_unavail": 0,
+  "L10_loop_front": 52860,
+  "L10_loop_state": 205758,
+  "L10_maxreal_halt": 10,
+  "L10_programs": 2067601
+ },
+ "page": {
+  "bytes": 136940,
+  "fetched_utc": "2026-12-10T21:13:20Z",
+  "http": 200,
+  "revision": "160357",
+  "sha256": "d78c05da7dbb20b80f70cceea943fdd429372ae6abfbb3fe810cc29471db0dd4",
+  "url": "https://esolangs.org/wiki/Brainfuck_constants"
+ },
+ "target_id": "brainfuck-constants-shorter"
+}
