@@ -48,7 +48,7 @@ New submission. The gate notes name no earlier pull request for this cell.
 
 - **codetables.de** (http://www.codetables.de/), the table compared against, maintained by Markus Grassl as the bank statement for this target names it.
 - **Calderbank, Rains, Shor and Sloane**, arXiv quant-ph/9608006 (https://arxiv.org/abs/quant-ph/9608006), the quaternary MacWilliams identity for quantum codes, named in the bank statement.
-- **Eric Rains**, whose MAGMA linear-programming program gave the table's upper bounds for n up to 100 (as the bank statement for this target says), and the shadow-enumerator method cited there as Rains 1999 and Ashikhmin-Litsyn.
+- **Eric Rains**, whose MAGMA linear-programming program gave most of the table's upper bounds for n <= 100, as the table notes state, and the shadow-enumerator method cited there as Rains 1999 and Ashikhmin-Litsyn.
 - The authors of the 56 merged and open pull requests whose values the propagation closure counts (`the-record-we-beat/pr_claims.csv` lists cell, value, state and pull-request number).
 - **python-flint**, used by the contributor's LP solver (`how-we-built-it/qlp.py`).
 - The object and the search code are by Gemini ("Argon"), an AI search agent working for the contributor. Contributor credit: `calgulbenkian`.
