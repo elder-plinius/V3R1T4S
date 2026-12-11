@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+hp-lattice-folding-benchmark-energies,(seq,lattice)=(S1-10,2D-triangular),-96,-87,2026-11-29T04:44:06Z,object/exhibit_s1_10_v5.txt,54b5267b9c2454cfb2ff67edb9fa5de9dcbe5d7debdaae3a65b00e6f44df469f
