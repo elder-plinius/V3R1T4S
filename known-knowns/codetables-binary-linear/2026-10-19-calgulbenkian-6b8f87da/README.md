@@ -4,7 +4,7 @@
 
 The object file's entry n=39, k=28 is a qubit stabilizer code [[39,28,4]] (11 independent commuting generators, no logical of weight 3 or less, a weight-4 logical), exactly checked here, and 4 is strictly above the live codetables.de QECC lower bound 3 for [[39,28]] (fetched 2026-10-19) and equals its upper bound; this covers only this cell under p1 and says nothing about novelty against the literature or about the other five cells.
 
-The object file object/new_optimal_stabilizer_codes_r11_d4.json (sha256 3e9858a143b751d715399b3dc8248129a522c4d2628dfb3bc074f09c0930b9c0) is one file shared by six packages (cells [[37,26]], [[39,28]], [[43,32]], [[45,34]], [[47,36]], [[49,38]]); this package claims only the entry n = 39, k = 28. Because the six packages share one object file, the submission id of each uses the first 8 hex digits of the sha256 of the text "OBJECTSHA:n:k", where OBJECTSHA is the object file's full sha256 above, and n and k are this cell's values joined by colons: for this package, the text is "3e9858a143b751d715399b3dc8248129a522c4d2628dfb3bc074f09c0930b9c0:39:28", which gives 6b8f87da.
+The object file object/new_optimal_stabilizer_codes_r11_d4.json (sha256 3e9858a143b751d715399b3dc8248129a522c4d2628dfb3bc074f09c0930b9c0) holds six codes; this package claims only the entry n = 39, k = 28, and the other five entries are unclaimed data. The submission id of this package uses the first 8 hex digits of the sha256 of the text "OBJECTSHA:n:k", where OBJECTSHA is the object file's full sha256 above, and n and k are this cell's values joined by colons: here the text is "3e9858a143b751d715399b3dc8248129a522c4d2628dfb3bc074f09c0930b9c0:39:28", which gives 6b8f87da.
 
 ## Check it yourself
 

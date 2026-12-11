@@ -1,5 +1,7 @@
 # reproduce report, cell qecc-n39-k28-d4
 
+[Edited 2026-12-11 at the maintainer's request on the pull request: the open-question references were replaced by plain sentences. The checks, numbers and verdict are unchanged.]
+
 context: Claude Code subagent, fresh context [Claude Sonnet 5.5]
 
 Hash check: The contributor's hash list verified from inside the package folder (all 9 files OK) before copying it to a private workspace.
@@ -33,7 +35,7 @@ Only after this I ran the author's sh verify-it-yourself/run_checks.sh in a priv
 
 Comparison: no disagreement. Both agree on commutation, rank 11, pure distance 4, and a weight-4 logical. Deterministic (no randomness). The author's negative control (one flipped bit) is rejected.
 
-Scope of this role: I did not judge the live-table value or novelty (other skeptics). Reproduction only confirms that the object is a valid [[39,28,4]] stabilizer code. Open question 4 (third implementation): my checker is an independent third implementation (syndrome enumeration over all weights 1 to 3 plus rank-based membership test), so the concern is answered. Open question 5 (refetch of the live cell) is a novelty matter.
+Scope of this role: I did not judge the live-table value or novelty (other skeptics). Reproduction only confirms that the object is a valid [[39,28,4]] stabilizer code. My checker is an independent implementation (syndrome enumeration over all weights 1 to 3 plus rank-based membership test), separate from the checker shipped in this package, and the two agree. The refetch of the live cell is covered in the novelty report.
 
 Mismatches: none.
 
