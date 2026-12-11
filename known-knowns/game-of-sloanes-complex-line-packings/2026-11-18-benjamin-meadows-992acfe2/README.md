@@ -2,7 +2,7 @@
 
 ## What
 
-19 unit vectors in C^7 (object/7x19_bmea.txt) with coherence mu = 0.30883640020136799853 (exact integer arithmetic with a 60-digit square root; mpmath at 40 or more digits), lower than the Game of Sloanes leaderboard Best Coherence 0.30884718 for (d, n) = (7, 19) by 1.08e-05; the row is not marked provably optimal, mu is above the listed lower bound 0.30860670, every coordinate is written with at least 16 significant digits, and no open pull request to the leaderboard repository other than our own pull request 20 has a packing for this cell.
+19 unit vectors in C^7 (object/7x19_bmea.txt) with coherence mu = 0.30883640020136799853 (exact integer arithmetic with a 60-digit square root; mpmath at 40 or more digits), lower than the Game of Sloanes leaderboard Best Coherence 0.30884718 for (d, n) = (7, 19) by 1.08e-05; the row is not marked provably optimal, mu is above the listed lower bound 0.30860670, every coordinate is written with at least 16 significant digits, and no open pull request to the leaderboard repository other than our own pull request 20 had a packing for this cell (open pull requests as read 2026-11-18T00:23:11Z). After our filing, leaderboard pull request 24 (kelvinfkr, opened 2026-12-06, https://github.com/gnikylime/GameofSloanes/pull/24) posted a lower value for this cell: SubmittedPackings/7x19_kfr.txt (sha256 5f1ec70d8f6c3d9d...), coherence 0.30875133013913126192 by our exact recomputation, below mu; the live leaderboard table, re-read 2026-12-11T00:04:41Z, still lists 0.30884718 for (7, 19), which mu beats.
 
 This package contains one object only: object/7x19_bmea.txt, in the leaderboard's file format (2dn numbers, one per line: the real parts of all 19 vectors, vector by vector, then the imaginary parts).
 
