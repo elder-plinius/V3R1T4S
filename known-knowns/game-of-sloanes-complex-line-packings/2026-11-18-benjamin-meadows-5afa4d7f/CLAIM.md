@@ -4,7 +4,7 @@ Object: `object/7x25_bmea.txt` (sha256 5afa4d7ffef566ee89999ca24b1c10dcb1450cbc0
 
 Claimed: n = 25 unit vectors in C^7 whose coherence, after normalising each vector, is lower than the Game of Sloanes leaderboard's Best Coherence for (d, n) = (7, 25). Claimed value about 0.33206832825399; the leaderboard value read 2026-11-18T00:23:25Z is 0.33247138 (creator code hlc). This is claimed as a win.
 
-The object is also lower by at least 1e-7 than every packing for this cell in the open pull requests to the leaderboard repository (read 2026-11-18T00:23:11Z). That is a stricter bar we set ourselves; the bank criterion below compares with the README table only.
+The object was also lower by at least 1e-7 than every packing for this cell in the open pull requests to the leaderboard repository (read 2026-11-18T00:23:11Z). After our filing, leaderboard pull request 24 (kelvinfkr, opened 2026-12-06, https://github.com/gnikylime/GameofSloanes/pull/24) posted a lower value for this cell: SubmittedPackings/7x25_kfr.txt (sha256 99cc23b3e9416eb0...), coherence 0.33174896364271144378 by our exact recomputation, below mu; the live leaderboard table, re-read 2026-12-11T00:04:41Z, still lists 0.33247138 for (7, 25), which mu beats. The 7x25 file is in pull request 24; pull request 21 (opened 2026-12-01) adds only 5x50 and 16x80 files. That is a stricter bar we set ourselves; the bank criterion below compares with the README table only.
 
 Success criterion (V3R1T4S bank target game-of-sloanes-complex-line-packings, quoted verbatim):
 
