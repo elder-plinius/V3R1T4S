@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+frontier-open,"fuchs2024-warp-shell-shift-limit (Class K: R1=10, R2=20, M=10/3, NEC+WEC+SEC)",|beta| <= 0.199641 (< 1/5) and E(R1)^2 > 32/100,no published nonlinear universal upper bound (open future work in arXiv:2405.02709v1 Sec. 5.2),2026-12-06T23:59:09Z,object/chains.json,9b7545d785fdb14558bcf4942f291fd8460010c9c5994c96cd2b63d0b4f516fc
