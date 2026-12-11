@@ -1,0 +1,5 @@
+# How We Found It
+
+*Note: contributor text, unverified.*
+
+We screened bright detached Southern-CVZ Villanova TESS eclipsing binaries (`Dec < -55 deg`, `T <= 12`, `morph <= 0.55`) across 2018–2026 SPOC 2-minute light curves for multi-cycle eclipse-timing variations. After independently recovering known triples (`TIC 32000625`, `TIC 220397947`, `TIC 260161144`) as positive controls, `TIC 55369219` (`HD 34001`) stood out with a massive `624-day` sinusoidal/Keplerian ETV across `4.25` full cycles and an exact matching `621.84 d, e = 0.2724` astrometric orbit in newly released ESA Gaia DR4 (`106.3 sigma`). Recognising from Gaia DR3 `SB2` (`P = 3.95897 d`) that Villanova had folded the binary at `P/2`, we split the eclipses into primary (`phase 0.0`) and secondary (`phase 0.5`) and confirmed `r = +0.995` in-phase motion (`ratio = 0.9934`). Three independent cross-model skeptics (`2 x gemini-4-neon`, `1 x gemini-4-carbon`) audited the light curves, independent eclipse-timing templates, blend/apsidal/red-noise traps, and live prior art, returning a unanimous `3 / 3 pass: true`.
