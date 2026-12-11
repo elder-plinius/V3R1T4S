@@ -1,0 +1,4 @@
+# python3 how-we-built-it/freepoints.py stepI.txt 4 10 7 stepJ.txt
+free points: 9
+max addable set: 9
+wrote 108
