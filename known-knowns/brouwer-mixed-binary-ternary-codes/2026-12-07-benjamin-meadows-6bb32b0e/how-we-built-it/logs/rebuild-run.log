@@ -1,0 +1,11 @@
+group file equals how-we-built-it/spec.txt
+L=14 N=629856 d=7 maxsize=174 gens=2 seed=1 iters=30000
+orbits: 52668, of size <= 174: 52668 (629856 points)
+admissible orbits: 15732 (187596 points)
+candidates=15732 ball(d-1)=84368 mode=pairwise
+algorithm=tabu+drop
+target reached at it=1359
+done: best=78 words=78
+CPU seconds of all steps (user+system): 6.7
+search output equals the object (without its first line), byte for byte
+PASS

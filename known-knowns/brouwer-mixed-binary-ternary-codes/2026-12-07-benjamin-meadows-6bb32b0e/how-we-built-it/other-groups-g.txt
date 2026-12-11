@@ -1,0 +1,10 @@
+g1 B0:cyc3;B1:sym=120
+g2 B0:cyc3;B1:qc3
+g3 B0:cyc3;B1:qc3;B1:sym=120
+g4 B0:cyc5;B1:cyc5
+g5 B0:cyc4;B1:perm=1.2.3.0.5.6.7.4.8
+g6 B0:cyc4;B1:cyc8|B0:sym=10;B1:sym=021
+g7 B0:cyc4;B1:cyc8|B1:sym=120
+g8 B0:cyc3;B1:qc3|B1:sym=120
+g9 B0:cyc4;B1:perm=1.2.3.0.5.6.7.4.8|B1:sym=120
+g10 B0:cyc5;B1:cyc5|B1:sym=120
