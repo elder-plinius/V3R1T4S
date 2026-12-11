@@ -1,0 +1,40 @@
+{
+  "target_id": "chime-frb-cat2-hidden-repeater",
+  "catalog_version": "20251231",
+  "catalog_url": "https://assets.chime-frb.ca/catalogs/catalog2/releases/20251231/data/chimefrbcat2.csv",
+  "catalog_sha256": "5108ada779d279a2547d9f9e73ae25bfdd40d8496d6ba7255ec29c6629057a48",
+  "burst_rows_csv_sha256": "c7ebde8c7660468326b7b1fc759c797df371c61869df13ed949df67c8b292538",
+  "pair": [
+    "FRB20200511C",
+    "FRB20211128E"
+  ],
+  "separation_days": 565.453748,
+  "delta_ra_cos_dec_deg": 0.0031883236637160603,
+  "delta_ra_limit_deg": 0.647488,
+  "delta_dec_deg": 0.0058100170825525765,
+  "delta_dec_limit_deg": 0.648441,
+  "angular_separation_deg": 0.006627345342153565,
+  "angular_separation_arcsec": 23.858,
+  "delta_dm_fitb_pc_cm3": 0.17688324101322905,
+  "delta_dm_limit_pc_cm3": 2.980664,
+  "mean_dm_fitb_pc_cm3": 1834.951953,
+  "dm_exc_ne2001_pc_cm3": [
+    1715.927,
+    1715.796
+  ],
+  "dm_exc_ymw16_pc_cm3": [
+    1706.478,
+    1706.361
+  ],
+  "n_clean_finite_oneoffs": 3187,
+  "n_pairs_tested": 5076891,
+  "log_bayes_factor": 19.1697,
+  "bayes_factor": 211500000.0,
+  "mc_trials_primary": 50000,
+  "mc_fap_bayes_50k": 0.0003,
+  "mc_fap_joint_sep_ddm_50k": 0.0,
+  "mc_fap_rounded_box_50k": 0.00018,
+  "skeptic2_rcc_cat": 5.9916e-07,
+  "skeptic2_known_repeater_recovery_clean": "75/77 (97.4%)",
+  "verdict": "CONFIRMED_SOLUTION"
+}
