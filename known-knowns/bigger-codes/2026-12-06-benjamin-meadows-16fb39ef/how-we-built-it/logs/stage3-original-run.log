@@ -1,0 +1,12 @@
+replace blocker index 223 groupsize 2 add 2 delta 1
+iter 0 size 1900 -> 1901
+replace blocker index 227 groupsize 2 add 2 delta 1
+iter 1 size 1901 -> 1902
+replace blocker index 16 groupsize 2 add 2 delta 1
+iter 2 size 1902 -> 1903
+replace blocker index 171 groupsize 2 add 2 delta 1
+iter 3 size 1903 -> 1904
+replace blocker index 101 groupsize 2 add 2 delta 1
+iter 4 size 1904 -> 1905
+no move at 1905 iter 5 time 4.681944131851196
+wrote /work/seeds_r4/s24_4_5_aug.txt 1905
