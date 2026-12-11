@@ -1,19 +1,38 @@
 #!/usr/bin/env python3
-"""Standalone pure-stdlib verifier for SRBench 2025 black-box Pareto dominance (win + p1 + p2)."""
+"""Standalone pure-stdlib verifier for SRBench 2025 compact <=20-node (p2) records."""
 
 import ast
 import csv
 import gzip
+import hashlib
+import io
 import json
 import math
 import pathlib
+import ssl
 import statistics
 import sys
+import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OBJ_CSV = ROOT / "object" / "srbench2025_verified_splits.csv"
 DATA_DIR = ROOT / "verify-it-yourself" / "data"
 REF_JSON = DATA_DIR / "srbench_reference_splits.json"
+
+PMLB_SOURCES = {
+    "579_fri_c0_250_5": (
+        "https://github.com/EpistasisLab/pmlb/raw/master/datasets/579_fri_c0_250_5/579_fri_c0_250_5.tsv.gz",
+        "d32597bb1043df296ac3be1fff926646b26f268f89185310ea898e59b5fff896",
+    ),
+    "1028_SWD": (
+        "https://github.com/EpistasisLab/pmlb/raw/master/datasets/1028_SWD/1028_SWD.tsv.gz",
+        "b0526495039ad62169c52a9cf34a957f16b1d02cab995746d3098bbdbfa951cc",
+    ),
+    "650_fri_c0_500_50": (
+        "https://github.com/EpistasisLab/pmlb/raw/master/datasets/650_fri_c0_500_50/650_fri_c0_500_50.tsv.gz",
+        "115180248a4dceeccbbf5a0f77e18224a025f838db47911fbec826227555a52f",
+    ),
+}
 
 
 def eval_expr_row(code_obj, var_map):
@@ -110,19 +129,27 @@ def sympy_equiv_complexity_stdlib(expr_str: str) -> int:
     return count_nodes(sym_tree)
 
 
-def load_tsv_gz(path: pathlib.Path):
-    with gzip.open(path, "rt", encoding="utf-8") as f:
-        reader = csv.reader(f, delimiter="\t")
-        raw_header = next(reader)
-        header = [c.strip().replace(".", "_") for c in raw_header]
-        feat_names = [c for c in header if c != "target"]
-        t_idx = header.index("target")
-        f_idxs = [header.index(c) for c in feat_names]
-        X_rows = []
-        y_vals = []
-        for row in reader:
-            X_rows.append([float(row[i]) for i in f_idxs])
-            y_vals.append(float(row[t_idx]))
+def fetch_and_verify_pmlb_tsv_gz(ds_name: str):
+    url, expected_sha = PMLB_SOURCES[ds_name]
+    ctx = ssl.create_default_context()
+    req = urllib.request.Request(url, headers={"User-Agent": "V3R1T4S-verifier/1.0"})
+    with urllib.request.urlopen(req, timeout=60, context=ctx) as resp:
+        raw = resp.read()
+    actual_sha = hashlib.sha256(raw).hexdigest()
+    if actual_sha != expected_sha:
+        raise ValueError(f"SHA-256 mismatch for {ds_name}: got {actual_sha}, expected {expected_sha}")
+    text = gzip.decompress(raw).decode("utf-8")
+    reader = csv.reader(io.StringIO(text), delimiter="\t")
+    raw_header = next(reader)
+    header = [c.strip().replace(".", "_") for c in raw_header]
+    feat_names = [c for c in header if c != "target"]
+    t_idx = header.index("target")
+    f_idxs = [header.index(c) for c in feat_names]
+    X_rows = []
+    y_vals = []
+    for row in reader:
+        X_rows.append([float(row[i]) for i in f_idxs])
+        y_vals.append(float(row[t_idx]))
     return feat_names, X_rows, y_vals
 
 
@@ -140,7 +167,7 @@ def main() -> int:
         return 1
 
     ref = json.loads(REF_JSON.read_text(encoding="utf-8"))
-    expected_rows = ref["expected_rows"]
+    expected_rows = [r for r in ref["expected_rows"] if r["mode"] == "p2_size20"]
 
     try:
         with OBJ_CSV.open("r", encoding="utf-8") as f:
@@ -149,7 +176,7 @@ def main() -> int:
         print("FAIL")
         return 1
 
-    if len(rows) != len(expected_rows):
+    if len(rows) != len(expected_rows) or len(rows) != 90:
         print("FAIL")
         return 1
 
@@ -170,7 +197,8 @@ def main() -> int:
             return 1
 
         if (
-            ds != exp["dataset"]
+            mode != "p2_size20"
+            or ds != exp["dataset"]
             or mode != exp["mode"]
             or seed != exp["random_state"]
             or msz != exp["model_size"]
@@ -181,7 +209,11 @@ def main() -> int:
             return 1
 
         if ds not in tsv_cache:
-            tsv_cache[ds] = load_tsv_gz(DATA_DIR / f"{ds}.tsv.gz")
+            try:
+                tsv_cache[ds] = fetch_and_verify_pmlb_tsv_gz(ds)
+            except Exception:
+                print("FAIL")
+                return 1
         feat_names, X_rows, y_vals = tsv_cache[ds]
         te_indices = ref["datasets"][ds]["test_indices"][str(seed)]
 
@@ -205,27 +237,21 @@ def main() -> int:
 
         grouped.setdefault((ds, mode), []).append((r2_sym, recomp_cplx))
 
-    # Verify target win and p1/p2 criteria
-    # 1. 579_fri_c0_250_5 win_and_p1: median R2 > leader_r2_median AND median size <= leader_model_size_median
-    g_win = grouped.get(("579_fri_c0_250_5", "win_and_p1"), [])
-    ds_579 = ref["datasets"]["579_fri_c0_250_5"]
-    med_r2_win = statistics.median([x[0] for x in g_win])
-    med_sz_win = statistics.median([x[1] for x in g_win])
-    if not (len(g_win) == 30 and med_r2_win > ds_579["leader_r2_median"] and med_sz_win <= ds_579["leader_model_size_median"]):
-        print("FAIL")
-        return 1
-
-    # 2. p2_size20 across all 3 datasets: median size <= 20 AND median R2 > small20_best_r2_median
+    summaries = []
     for ds_name in ("579_fri_c0_250_5", "1028_SWD", "650_fri_c0_500_50"):
         g_p2 = grouped.get((ds_name, "p2_size20"), [])
         ds_info = ref["datasets"][ds_name]
-        med_r2_p2 = statistics.median([x[0] for x in g_p2])
-        med_sz_p2 = statistics.median([x[1] for x in g_p2])
-        if not (len(g_p2) == 30 and med_sz_p2 <= 20.0 and med_r2_p2 > ds_info["small20_best_r2_median"]):
+        if len(g_p2) != 30:
             print("FAIL")
             return 1
+        med_r2_p2 = statistics.median([x[0] for x in g_p2])
+        med_sz_p2 = statistics.median([x[1] for x in g_p2])
+        if not (med_sz_p2 <= 20.0 and med_r2_p2 > ds_info["small20_best_r2_median"]):
+            print("FAIL")
+            return 1
+        summaries.append(f"{ds_name} R2={med_r2_p2:.6f} sz={med_sz_p2:.1f} > {ds_info['small20_best_r2_median']:.6f}")
 
-    print(f"Verified 120 SRBench splits: 579_fri_c0_250_5 median R2={med_r2_win:.6f} > {ds_579['leader_r2_median']:.6f} at size {med_sz_win:.1f} <= {ds_579['leader_model_size_median']:.1f}")
+    print("Verified 90 SRBench p2_size20 splits: " + "; ".join(summaries))
     print("PASS")
     return 0
 

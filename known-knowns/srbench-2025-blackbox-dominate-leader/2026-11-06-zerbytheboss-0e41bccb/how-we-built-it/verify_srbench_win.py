@@ -1,9 +1,14 @@
-"""Self-contained solver and verifier for SRBench 2025 black-box Pareto dominance (win + p1 + p2)."""
+"""Self-contained solver and verifier for SRBench 2025 compact <=20-node (p2) records."""
 
 from __future__ import annotations
+import argparse
+import hashlib
 import pathlib
+import ssl
 import sys
+import tempfile
 import time
+import urllib.request
 import warnings
 import numpy as np
 import pandas as pd
@@ -16,10 +21,46 @@ from sklearn.preprocessing import PolynomialFeatures
 
 warnings.filterwarnings("ignore")
 
-SCRATCH = pathlib.Path("./data")
-sys.path.insert(0, str(SCRATCH))
-from read_file import read_file
-from symbolic_utils import complexity, round_floats
+UPSTREAM_SOURCES = {
+    "results.feather": (
+        "https://github.com/cavalab/srbench/raw/srbench_2025/results/black-box-tuning/results.feather",
+        "5b428264a346f6bbbeabded219f87454b9206afa70c19c012075c672533f342e",
+    ),
+    "read_file.py": (
+        "https://raw.githubusercontent.com/cavalab/srbench/srbench_2025/experiment/read_file.py",
+        "a98cd7bc64d5f64a45dba34a39c2112d5b3b0c16740193f530a67a3af8368b39",
+    ),
+    "symbolic_utils.py": (
+        "https://raw.githubusercontent.com/cavalab/srbench/srbench_2025/experiment/symbolic_utils.py",
+        "c512bc378012e20ad667bea606154fa73b34df09aa86046f6f606a54fdd8d01e",
+    ),
+    "579_fri_c0_250_5.tsv.gz": (
+        "https://github.com/EpistasisLab/pmlb/raw/master/datasets/579_fri_c0_250_5/579_fri_c0_250_5.tsv.gz",
+        "d32597bb1043df296ac3be1fff926646b26f268f89185310ea898e59b5fff896",
+    ),
+    "1028_SWD.tsv.gz": (
+        "https://github.com/EpistasisLab/pmlb/raw/master/datasets/1028_SWD/1028_SWD.tsv.gz",
+        "b0526495039ad62169c52a9cf34a957f16b1d02cab995746d3098bbdbfa951cc",
+    ),
+    "650_fri_c0_500_50.tsv.gz": (
+        "https://github.com/EpistasisLab/pmlb/raw/master/datasets/650_fri_c0_500_50/650_fri_c0_500_50.tsv.gz",
+        "115180248a4dceeccbbf5a0f77e18224a025f838db47911fbec826227555a52f",
+    ),
+}
+
+
+def fetch_verified_file(key: str, dest_dir: pathlib.Path) -> pathlib.Path:
+    url, expected_sha = UPSTREAM_SOURCES[key]
+    ctx = ssl.create_default_context()
+    req = urllib.request.Request(url, headers={"User-Agent": "V3R1T4S-solver/1.0"})
+    with urllib.request.urlopen(req, timeout=60, context=ctx) as resp:
+        data = resp.read()
+    actual_sha = hashlib.sha256(data).hexdigest()
+    if actual_sha != expected_sha:
+        raise ValueError(f"SHA-256 mismatch for {key}: got {actual_sha}, expected {expected_sha}")
+    out_path = dest_dir / key
+    out_path.write_bytes(data)
+    return out_path
 
 
 def r3(val: float) -> float:
@@ -27,14 +68,14 @@ def r3(val: float) -> float:
     return 0.0 if abs(v) < 1e-3 else v
 
 
-def fast_collect_sympy(expr: sp.Expr, syms: list[Symbol]) -> sp.Expr:
+def fast_collect_sympy(expr: sp.Expr, syms: list[Symbol], complexity_fn, round_floats_fn) -> sp.Expr:
     """Deterministic greedy single-pass sp.collect factoring."""
-    best_e = round_floats(expr)
-    best_c = complexity(best_e)
+    best_e = round_floats_fn(expr)
+    best_c = complexity_fn(best_e)
     for s in syms:
         try:
-            col = round_floats(sp.collect(best_e, s))
-            c = complexity(col)
+            col = round_floats_fn(sp.collect(best_e, s))
+            c = complexity_fn(col)
             if c < best_c:
                 best_e, best_c = col, c
         except Exception:
@@ -42,18 +83,20 @@ def fast_collect_sympy(expr: sp.Expr, syms: list[Symbol]) -> sp.Expr:
     return best_e
 
 
-def srbench_parse_and_round(model_str: str, feature_names: list[str]) -> sp.Expr:
+def srbench_parse_and_round(model_str: str, feature_names: list[str], round_floats_fn) -> sp.Expr:
     """Exact replica of symbolic_utils.get_sympy_model without redundant TSV disk reads."""
     s_clean = model_str.replace("pi", "3.1415926535")
     local_dict = {k: Symbol(k) for k in feature_names}
-    return round_floats(parse_expr(s_clean, local_dict=local_dict))
+    return round_floats_fn(parse_expr(s_clean, local_dict=local_dict))
 
 
 def fit_obp_horner_sr(
     X_train: np.ndarray,
     y_train: np.ndarray,
     feature_names: list[str],
-    max_complexity: int = 38,
+    complexity_fn,
+    round_floats_fn,
+    max_complexity: int = 20,
     degree: int = 3,
     top_k_vars: int = 6,
 ) -> tuple[sp.Expr, int, float, callable]:
@@ -177,8 +220,8 @@ def fit_obp_horner_sr(
 
     best_cv_r2 = -1e9
     w0_init = r3(float(np.mean(y_train)))
-    best_sym = round_floats(Float(w0_init if w0_init != 0.0 else 0.001))
-    best_cplx = complexity(best_sym)
+    best_sym = round_floats_fn(Float(w0_init if w0_init != 0.0 else 0.001))
+    best_cplx = complexity_fn(best_sym)
     best_k_sel: list[int] = []
     best_w = np.array([w0_init])
 
@@ -227,11 +270,11 @@ def fit_obp_horner_sr(
         if not terms:
             continue
 
-        cand_sym = round_floats(sp.Add(*terms))
-        cand_cplx = complexity(cand_sym)
+        cand_sym = round_floats_fn(sp.Add(*terms))
+        cand_cplx = complexity_fn(cand_sym)
         if cand_cplx > max_complexity:
-            cand_sym = fast_collect_sympy(cand_sym, active_syms)
-            cand_cplx = complexity(cand_sym)
+            cand_sym = fast_collect_sympy(cand_sym, active_syms, complexity_fn, round_floats_fn)
+            cand_cplx = complexity_fn(cand_sym)
 
         if cand_cplx <= max_complexity:
             best_cv_r2 = best_k_r2
@@ -263,97 +306,115 @@ def fit_obp_horner_sr(
 
 
 def main():
-    res_df = pd.read_feather(SCRATCH / "results.feather")
-    pmlb_dir = SCRATCH / "pmlb"
+    parser = argparse.ArgumentParser(description="Rebuild and verify SRBench 2025 p2_size20 split models.")
+    parser.add_argument("--out", default="", help="Optional output CSV path.")
+    args = parser.parse_args()
 
-    configs = [
-        ("579_fri_c0_250_5", "win_and_p1", 38, 3, 5),
-        ("579_fri_c0_250_5", "p2_size20", 20, 3, 5),
-        ("1028_SWD", "p2_size20", 20, 3, 6),
-        ("650_fri_c0_500_50", "p2_size20", 20, 3, 6),
-    ]
+    pkg_root = pathlib.Path(__file__).resolve().parent.parent
+    obj_csv = pkg_root / "object" / "srbench2025_verified_splits.csv"
 
-    all_rows = []
-    for ds, mode_tag, max_c, deg, top_k in configs:
-        sub = res_df[res_df["dataset"] == ds]
-        seeds = sorted(sub["random_state"].unique())
-        alg_r2 = sub.groupby("algorithm")["r2_test"].median().sort_values(ascending=False)
-        leader_alg = alg_r2.index[0]
-        leader_r2 = float(alg_r2.iloc[0])
-        leader_sz = float(sub[(sub["algorithm"] == leader_alg) & (sub["model_size"] != -1)]["model_size"].median())
+    with tempfile.TemporaryDirectory(prefix="srbench_upstream_") as tmp_dir:
+        tmp_path = pathlib.Path(tmp_dir)
+        feather_path = fetch_verified_file("results.feather", tmp_path)
+        fetch_verified_file("read_file.py", tmp_path)
+        fetch_verified_file("symbolic_utils.py", tmp_path)
+        sys.path.insert(0, str(tmp_path))
+        from read_file import read_file
+        from symbolic_utils import complexity, round_floats
 
-        small_best_r2 = -1e9
-        small_best_alg = ""
-        for alg, g in sub.groupby("algorithm"):
-            vsz = g[g["model_size"] != -1]["model_size"]
-            if len(vsz) > 0 and vsz.median() <= 20:
-                mr2 = float(g["r2_test"].median())
-                if mr2 > small_best_r2:
-                    small_best_r2 = mr2
-                    small_best_alg = alg
+        res_df = pd.read_feather(feather_path)
+        configs = [
+            ("579_fri_c0_250_5", "p2_size20", 20, 3, 5),
+            ("1028_SWD", "p2_size20", 20, 3, 6),
+            ("650_fri_c0_500_50", "p2_size20", 20, 3, 6),
+        ]
 
-        data_file = str(pmlb_dir / f"{ds}.tsv.gz")
-        X_df, y, feature_names = read_file(data_file, use_dataframe=True)
-        feature_list = list(feature_names)
-        syms_in = [Symbol(fn) for fn in feature_list]
+        all_rows = []
+        for ds, mode_tag, max_c, deg, top_k in configs:
+            sub = res_df[res_df["dataset"] == ds]
+            seeds = sorted(sub["random_state"].unique())
 
-        t0 = time.time()
-        r2_direct_list = []
-        r2_sympy_list = []
-        cplx_sympy_list = []
+            small_best_r2 = -1e9
+            small_best_alg = ""
+            for alg, g in sub.groupby("algorithm"):
+                vsz = g[g["model_size"] != -1]["model_size"]
+                if len(vsz) > 0 and vsz.median() <= 20:
+                    mr2 = float(g["r2_test"].median())
+                    if mr2 > small_best_r2:
+                        small_best_r2 = mr2
+                        small_best_alg = alg
 
-        for seed in seeds:
-            X_tr, X_te, y_tr, y_te = train_test_split(
-                X_df.values.astype(np.float64),
-                y.astype(np.float64),
-                train_size=0.75,
-                test_size=0.25,
-                random_state=int(seed),
+            data_file = fetch_verified_file(f"{ds}.tsv.gz", tmp_path)
+            X_df, y, feature_names = read_file(str(data_file), use_dataframe=True)
+            feature_list = list(feature_names)
+            syms_in = [Symbol(fn) for fn in feature_list]
+
+            t0 = time.time()
+            r2_sympy_list = []
+            cplx_sympy_list = []
+
+            for seed in seeds:
+                X_tr, X_te, y_tr, y_te = train_test_split(
+                    X_df.values.astype(np.float64),
+                    y.astype(np.float64),
+                    train_size=0.75,
+                    test_size=0.25,
+                    random_state=int(seed),
+                )
+                sym_expr, _, _, pred_fn = fit_obp_horner_sr(
+                    X_tr,
+                    y_tr,
+                    feature_list,
+                    complexity,
+                    round_floats,
+                    max_complexity=max_c,
+                    degree=deg,
+                    top_k_vars=top_k,
+                )
+                y_pred_direct = pred_fn(X_te)
+                r2_dir = float(r2_score(y_te, y_pred_direct))
+
+                expr_str = str(sym_expr)
+                parsed_sym = srbench_parse_and_round(expr_str, feature_list, round_floats)
+                cplx_parsed = int(complexity(parsed_sym))
+                fn_lamb = sp.lambdify(syms_in, parsed_sym, modules="numpy")
+                y_pred_sym = np.asarray(fn_lamb(*[X_te[:, j] for j in range(X_te.shape[1])]), dtype=np.float64)
+                if y_pred_sym.ndim == 0:
+                    y_pred_sym = np.full(len(y_te), float(y_pred_sym))
+                r2_sym = float(r2_score(y_te, y_pred_sym))
+
+                r2_sympy_list.append(r2_sym)
+                cplx_sympy_list.append(cplx_parsed)
+
+                all_rows.append({
+                    "dataset": ds,
+                    "mode": mode_tag,
+                    "random_state": int(seed),
+                    "r2_test_direct": r2_dir,
+                    "r2_test_sympy": r2_sym,
+                    "model_size": cplx_parsed,
+                    "symbolic_model": expr_str,
+                })
+
+            med_r2_sym = float(np.median(r2_sympy_list))
+            med_cplx = float(np.median(cplx_sympy_list))
+            dt = time.time() - t0
+            p2_flag = "P2_WIN" if (med_cplx <= 20 and med_r2_sym > small_best_r2) else ""
+            print(
+                f"{ds:18s} | {mode_tag:12s} ({dt:4.1f}s) | R2_sympy={med_r2_sym:.6f} "
+                f"(<=20 {small_best_alg}={small_best_r2:.6f}) | sz={med_cplx:4.1f} | {p2_flag}",
+                flush=True,
             )
-            sym_expr, cplx_raw, cv_r2, pred_fn = fit_obp_horner_sr(
-                X_tr, y_tr, feature_list, max_complexity=max_c, degree=deg, top_k_vars=top_k
-            )
-            y_pred_direct = pred_fn(X_te)
-            r2_dir = float(r2_score(y_te, y_pred_direct))
 
-            expr_str = str(sym_expr)
-            parsed_sym = srbench_parse_and_round(expr_str, feature_list)
-            cplx_parsed = int(complexity(parsed_sym))
-            fn_lamb = sp.lambdify(syms_in, parsed_sym, modules="numpy")
-            y_pred_sym = np.asarray(fn_lamb(*[X_te[:, j] for j in range(X_te.shape[1])]), dtype=np.float64)
-            if y_pred_sym.ndim == 0:
-                y_pred_sym = np.full(len(y_te), float(y_pred_sym))
-            r2_sym = float(r2_score(y_te, y_pred_sym))
-
-            r2_direct_list.append(r2_dir)
-            r2_sympy_list.append(r2_sym)
-            cplx_sympy_list.append(cplx_parsed)
-
-            all_rows.append({
-                "dataset": ds,
-                "mode": mode_tag,
-                "random_state": int(seed),
-                "r2_test_direct": r2_dir,
-                "r2_test_sympy": r2_sym,
-                "model_size": cplx_parsed,
-                "symbolic_model": expr_str,
-            })
-
-        med_r2_sym = float(np.median(r2_sympy_list))
-        med_cplx = float(np.median(cplx_sympy_list))
-        dt = time.time() - t0
-        win_flag = "FULL_WIN+P1" if (med_r2_sym > leader_r2 and med_cplx <= leader_sz) else ""
-        p2_flag = "P2_WIN" if (med_cplx <= 20 and med_r2_sym > small_best_r2) else ""
-        print(
-            f"{ds:18s} | {mode_tag:12s} ({dt:4.1f}s) | R2_sympy={med_r2_sym:.6f} "
-            f"(ldr {leader_alg}={leader_r2:.6f}, <=20 {small_best_alg}={small_best_r2:.6f}) | "
-            f"sz={med_cplx:4.1f} (ldr={leader_sz:6.1f}) | {win_flag} {p2_flag}",
-            flush=True,
-        )
-
-    out_df = pd.DataFrame(all_rows)
-    out_df.to_csv(SCRATCH / "srbench2025_verified_splits.csv", index=False)
-    print(f"Saved {len(out_df)} verified split rows to srbench2025_verified_splits.csv")
+        out_df = pd.DataFrame(all_rows)
+        if args.out:
+            out_df.to_csv(args.out, index=False)
+            print(f"Saved {len(out_df)} verified split rows to {args.out}")
+        elif obj_csv.is_file():
+            existing_df = pd.read_csv(obj_csv)
+            assert len(out_df) == len(existing_df), f"Row count mismatch: {len(out_df)} vs {len(existing_df)}"
+            assert (out_df["symbolic_model"].tolist() == existing_df["symbolic_model"].tolist()), "Expression mismatch"
+            print(f"Verified exact reproduction of {len(out_df)} rows in object/srbench2025_verified_splits.csv")
 
 
 if __name__ == "__main__":

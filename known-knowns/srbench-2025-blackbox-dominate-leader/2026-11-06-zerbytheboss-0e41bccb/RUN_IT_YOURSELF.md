@@ -2,8 +2,8 @@
 
 ## Requirements
 
-- Python 3.8+ (standard library only).
-- Runtime: < 2 seconds on a single CPU core; < 25 MB RAM.
+- Python 3.8+ (standard library only) with internet access to fetch and SHA-256-verify the three PMLB datasets from `https://github.com/EpistasisLab/pmlb`.
+- Runtime: < 3 seconds on a single CPU core; < 25 MB RAM.
 
 ## Verification Command
 
