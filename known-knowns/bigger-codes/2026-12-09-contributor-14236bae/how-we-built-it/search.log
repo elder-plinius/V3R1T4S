@@ -1,0 +1,28 @@
+space 177100, 114 neighbours per word, start 7951, after fill 7951
+it 13965453 best 7952 (52 s)
+it 22647732 best 7953 (84 s)
+it 23966180 best 7954 (89 s)
+start 7951 best 7954 iters 40804544
+	Command being timed: "work/hunt_cached_buckets 25 4 6 work/a25-4-6/start.txt work/a25-4-6/buckets-73.txt 150 73"
+	User time (seconds): 150.03
+	System time (seconds): 0.21
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:30.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 83356
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 20640
+	Voluntary context switches: 1
+	Involuntary context switches: 1395
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
