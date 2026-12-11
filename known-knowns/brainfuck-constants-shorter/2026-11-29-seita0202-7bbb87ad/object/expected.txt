@@ -1,0 +1,7 @@
+program: +[->++++++[+<]>--]>
+instruction count: 19
+target constant n: 238
+category: non-wrapping (strict 8-bit: cell values must stay within 0..255 at every step)
+final pointer cell must equal 238 exactly
+pointer must never go below cell 0
+expected: STEPS=906 PTR=4 VALUE=238 MINPTR=0 MAXPTR=4 MINCELL=0 MAXCELL=238 LEN=19 HALTED=1 OK=1
