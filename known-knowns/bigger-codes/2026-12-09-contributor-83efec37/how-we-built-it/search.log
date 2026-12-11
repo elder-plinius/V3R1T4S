@@ -1,0 +1,68 @@
+Building shared cache: 16151520 bytes, 12 workers
+Worker 0 seed 367 output work/a24-4-5/shared-best.txt.worker.0
+Worker 1 seed 368 output work/a24-4-5/shared-best.txt.worker.1
+Worker 2 seed 369 output work/a24-4-5/shared-best.txt.worker.2
+Worker 3 seed 370 output work/a24-4-5/shared-best.txt.worker.3
+Worker 4 seed 371 output work/a24-4-5/shared-best.txt.worker.4
+Worker 5 seed 372 output work/a24-4-5/shared-best.txt.worker.5
+Worker 6 seed 373 output work/a24-4-5/shared-best.txt.worker.6
+Worker 7 seed 374 output work/a24-4-5/shared-best.txt.worker.7
+Worker 8 seed 375 output work/a24-4-5/shared-best.txt.worker.8
+Worker 9 seed 376 output work/a24-4-5/shared-best.txt.worker.9
+Worker 10 seed 377 output work/a24-4-5/shared-best.txt.worker.10
+space 42504, 95 neighbours per word, start 1930, after fill 1930
+space 42504, 95 neighbours per word, start 1930, after fill 1930
+space 42504, 95 neighbours per word, start 1930, after fill 1930
+space 42504, 95 neighbours per word, start 1930, after fill 1930
+Worker 11 seed 378 output work/a24-4-5/shared-best.txt.worker.11
+space 42504, 95 neighbours per word, start 1930, after fill 1930
+space 42504, 95 neighbours per word, start 1930, after fill 1930
+space 42504, 95 neighbours per word, start 1930, after fill 1930
+space 42504, 95 neighbours per word, start 1930, after fill 1930
+space 42504, 95 neighbours per word, start 1930, after fill 1930
+space 42504, 95 neighbours per word, start 1930, after fill 1930
+space 42504, 95 neighbours per word, start 1930, after fill 1930
+space 42504, 95 neighbours per word, start 1930, after fill 1930
+it 1241126 best 1931 (8 s)
+it 6960281 best 1931 (46 s)
+it 9217953 best 1931 (60 s)
+it 10495776 best 1931 (68 s)
+it 15607243 best 1932 (102 s)
+it 21200719 best 1931 (138 s)
+start 1930 best 1930 iters 22345792
+start 1930 best 1930 iters 23133760
+start 1930 best 1930 iters 22717760
+start 1930 best 1930 iters 22213504
+start 1930 best 1930 iters 22597952
+start 1930 best 1930 iters 22886016
+start 1930 best 1930 iters 22617088
+start 1930 best 1931 iters 22290816
+start 1930 best 1931 iters 22380416
+start 1930 best 1931 iters 22365056
+start 1930 best 1932 iters 22224064
+start 1930 best 1931 iters 22367552
+OK: A(24,4,5) >= 1931: 1931 words, length 24, weight 5, minimum distance 4 (1863415 pairs checked)
+OK: A(24,4,5) >= 1932: 1932 words, length 24, weight 5, minimum distance 4 (1865346 pairs checked)
+	Command being timed: "timeout --kill-after=5s 220.0s bash work/run-tools/shared_search.sh 24 4 5 work/a24-4-5/start.txt work/a24-4-5/shared-best.txt 145 367 12"
+	User time (seconds): 1671.49
+	System time (seconds): 0.74
+	Percent of CPU this job got: 1148%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:25.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 44328
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 20876
+	Voluntary context switches: 78
+	Involuntary context switches: 281546
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 552
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
