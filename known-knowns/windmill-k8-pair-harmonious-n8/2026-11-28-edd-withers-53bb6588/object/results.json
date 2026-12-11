@@ -1,0 +1,8 @@
+{
+  "4": {"blades": 120, "has_witness": true, "blades_bruteforce": 120, "pruned_equals_bruteforce": true},
+  "5": {"blades": 1460, "has_witness": false, "blades_bruteforce": 1460, "pruned_equals_bruteforce": true},
+  "6": {"blades": 13608, "has_witness": false, "blades_bruteforce": 13608, "pruned_equals_bruteforce": true},
+  "8": {"blades": 449472, "has_witness": false, "complement_pairs_directed": 0},
+  "n4_witness_verified": true,
+  "corruption_rejected": true
+}
