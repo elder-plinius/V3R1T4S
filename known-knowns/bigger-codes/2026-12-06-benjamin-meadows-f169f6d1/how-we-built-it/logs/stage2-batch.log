@@ -1,0 +1,33 @@
+START 22_8 target 16529 pid 2748 time 0.0
+END 22_8 rc 0 HIT copied 16529 elapsed 9.8 total 9.8
+START 27_6 target 12581 pid 2752 time 9.9
+END 27_6 rc 1 nohit elapsed 303.9 total 313.8
+START 28_6 target 15986 pid 3001 time 313.9
+END 28_6 rc 0 HIT copied 15986 elapsed 201.5 total 515.4
+START 29_6 target 17711 pid 3114 time 515.4
+END 29_6 rc 1 nohit elapsed 301.1 total 816.5
+START 30_6 target 21932 pid 3283 time 816.5
+END 30_6 rc 1 nohit elapsed 301.8 total 1118.3
+START 20_9 target 10049 pid 3595 time 1118.3
+END 20_9 rc 1 nohit elapsed 300.9 total 1419.2
+START 21_10 target 20655 pid 3727 time 1419.2
+END 21_10 rc 1 nohit elapsed 301.0 total 1720.2
+START 24_7 target 15657 pid 3877 time 1720.2
+END 24_7 rc 1 nohit elapsed 301.0 total 2021.2
+START 22_9 target 25904 pid 3999 time 2021.2
+END 22_9 rc 1 nohit elapsed 302.3 total 2323.5
+START 22_10 target 37128 pid 4126 time 2323.5
+END 22_10 rc 1 nohit elapsed 302.9 total 2626.4
+START 25_7 target 21227 pid 4270 time 2626.4
+END 25_7 rc 1 nohit elapsed 301.8 total 2928.2
+START 26_7 target 27052 pid 4387 time 2928.2
+END 26_7 rc 1 nohit elapsed 302.8 total 3231.0
+START 27_7 target 35875 pid 4519 time 3231.0
+END 27_7 rc 1 nohit elapsed 303.9 total 3534.9
+START 28_7 target 44930 pid 4666 time 3534.9
+END 28_7 rc 1 nohit elapsed 301.6 total 3836.5
+START 29_7 target 57944 pid 4809 time 3836.5
+END 29_7 rc 0 HIT copied 57944 elapsed 29.0 total 3865.5
+START 30_7 target 74078 pid 4824 time 3865.5
+END 30_7 rc 1 nohit elapsed 303.7 total 4169.2
+BATCHDONE [('22_8', 0, 'HIT copied 16529'), ('27_6', 1, 'nohit'), ('28_6', 0, 'HIT copied 15986'), ('29_6', 1, 'nohit'), ('30_6', 1, 'nohit'), ('20_9', 1, 'nohit'), ('21_10', 1, 'nohit'), ('24_7', 1, 'nohit'), ('22_9', 1, 'nohit'), ('22_10', 1, 'nohit'), ('25_7', 1, 'nohit'), ('26_7', 1, 'nohit'), ('27_7', 1, 'nohit'), ('28_7', 1, 'nohit'), ('29_7', 0, 'HIT copied 57944'), ('30_7', 1, 'nohit')]
