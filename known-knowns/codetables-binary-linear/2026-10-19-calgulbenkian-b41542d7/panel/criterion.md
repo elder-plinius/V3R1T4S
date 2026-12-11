@@ -1,6 +1,7 @@
 context: Claude Code subagent, fresh context [Sonnet 5.5]
 
 # Criterion skeptic report: lpub-q5-n66-k11-d44
+[Edited 2026-12-11 at the maintainer's request on the pull request: the clause of the confirmed_scope sentence about the target id and merged precedent was replaced by the dated statement that claims over GF(4) and GF(9) are already merged on this target. The checks, numbers and verdict are unchanged; the confirmed_scope sentence changed only in that clause.]
 
 Cell: [66,11] over GF(5), claimed new upper bound 44 (certificate excludes d = 45, the live upper bound). Target id named by README.md: codetables-binary-linear. Win claimed: p2. The contributor's hash list checked from inside the package folder: all files OK.
 
@@ -33,6 +34,6 @@ claim fields: {'d_lo_codetables': 38, 'd_ub_codetables': 45, 'd_ub_ruled_out': 4
 
 Fetch note: I fetched each page below once (curl with the honest user agent, no retry); times are UTC from the machine clock, status 200 for all.
 
-confirmed_scope: Exact-rational Delsarte LP dual certificate (degree 7) that no (unrestricted or linear) code of length 66, size 5^11 and minimum distance at least 45 exists over an alphabet of size 5, so U(5,66,11) is at most 44 against the live table value 45; not implied by one-step propagation from the live neighbours I fetched; the target-scope reading for q = 5 follows the literal GF(q) text of the criterion (the target id and merged precedent are binary).
+confirmed_scope: Exact-rational Delsarte LP dual certificate (degree 7) that no (unrestricted or linear) code of length 66, size 5^11 and minimum distance at least 45 exists over an alphabet of size 5, so U(5,66,11) is at most 44 against the live table value 45; not implied by one-step propagation from the live neighbours I fetched; the target-scope reading for q = 5 follows the literal GF(q) text of the criterion (as of 2026-12-11, claims over GF(4) and GF(9) are already merged under this target).
 
 pass: true

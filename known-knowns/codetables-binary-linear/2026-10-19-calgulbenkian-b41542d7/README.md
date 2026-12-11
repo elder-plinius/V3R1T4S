@@ -2,7 +2,7 @@
 
 ## What
 
-Exact-rational Delsarte LP dual certificate (degree 7) that no (unrestricted or linear) code of length 66, size 5^11 and minimum distance at least 45 exists over an alphabet of size 5, so U(5,66,11) is at most 44 against the live table value 45; not implied by one-step propagation from the live neighbours I fetched; the target-scope reading for q = 5 follows the literal GF(q) text of the criterion (the target id and merged precedent are binary).
+Exact-rational Delsarte LP dual certificate (degree 7) that no (unrestricted or linear) code of length 66, size 5^11 and minimum distance at least 45 exists over an alphabet of size 5, so U(5,66,11) is at most 44 against the live table value 45; not implied by one-step propagation from the live neighbours I fetched; the target-scope reading for q = 5 follows the literal GF(q) text of the criterion (as of 2026-12-11, claims over GF(4) and GF(9) are already merged under this target).
 
 Path note: the sentence above is quoted word for word from `panel/gate.md` (status `CONFIRMED_PARTIAL`). The object is `object/lp_cert_q5_n66_k11_dub45.json` (sha256 b41542d739724fe3b0e96093fb2aee3bee570bc59b5e80212aa97bbd16fc7584); its programs are in `how-we-built-it/`.
 
@@ -36,7 +36,7 @@ Ours: no [66,11,45]_5 code; upper bound 44, value 44; the table value in `INDEX.
 
 ## Not claimed
 
-- Scope question. The bank target codetables-binary-linear is named for binary codes, but its success criterion and partial-win text are written for codes over GF(q), and the live codetables.de table has this cell. No claim over a field other than GF(2) has been merged on this target yet, so whether this cell counts under this target is for the maintainer to rule. The package follows the literal GF(q) text of the criterion.
+- Scope (note of 2026-12-11, at the maintainer's request): the bank target codetables-binary-linear is named for binary codes, but claims over GF(4) and GF(9) are already merged under this target (checked on the main branch on 2026-12-11), so this cell counts under it. The package follows the literal GF(q) text of the criterion.
 - This is a partial win only (the bank's enumerated win p2: an improved upper bound). It gives no code. It does not change the lower bound, and it says nothing about whether a code with distance one less than the new bound exists.
 - The certificate is a Delsarte linear-programming dual certificate in exact rational arithmetic (degree 7). It excludes the distance only at the integer weights, as the check runs over integer weights only, and it covers any code of size q^k, linear or not.
 - The bar is one-step propagation only. The new bound is below the bound implied by one step of each of four rules (shorten, puncture, subcode, pad with a zero column) applied to the four live neighbouring cells the panel fetched. Longer chains of propagation, other families of bounds in the table, and bounds in the literature were not ruled out beyond what the novelty report says.
