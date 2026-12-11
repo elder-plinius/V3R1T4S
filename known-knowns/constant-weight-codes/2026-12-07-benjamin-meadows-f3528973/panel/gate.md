@@ -1,0 +1,9 @@
+# Honesty gate: constant-weight-codes A(28,8,11)
+
+gate_by: packaging run, after reading reproduce.md, novelty.md and criterion.md for this claim
+gate_time_utc: 2026-12-08T03:27:11Z
+
+status: CONFIRMED_SOLUTION
+panel: reproduce pass: true; novelty pass: true; criterion pass: true
+confirmed_scope: The file object/A-28-8-11-3838words.txt (sha256 f3528973...) is a list of 3838 distinct binary words of length 28, each of weight 11, with minimum Hamming distance 8 (so also A(28,8,17) at least 3838 by complement), which exceeds the lower bound 3832 and does not exceed the upper bound 11896 of the A(28,8,11) cell as recorded in RECORD.md from the table fetched at 2026-12-08T02:56:59Z.
+conditions: all three reviewers re-fetched the table and found the page byte-identical to the claimant's fetch at 2026-12-08T02:56:59Z (cell 3832-11896); each ran in a fresh context that saw only the claim package and public pages. The REPRODUCE reviewer rebuilt the object byte for byte with how-we-built-it/rebuild.sh under g++ 14.2.0 on Linux x86-64, and confirmed with its own code the 2688-word start code expanded from i28.11 and its 33348 addable words. The NOVELTY reviewer found at most 3832 in the table, the literature and the repository, 0 addable words for the hosted 3832-word code, at most 2503 from lengthening the hosted n = 27 codes, and at most 3647 from greedy completion of i28.11, and judged 3838 not a trivial consequence of published codes. A first panel round on an earlier wording of the package failed CRITERION check (d) on four sentences that referred to things outside the package; they were reworded (and one source comment in cwlib.hpp shortened, with the rebuild rerun) before this second round, whose three verdicts are the ones here. The code is to be sent to A. E. Brouwer after this claim is reviewed and is not yet in his table.
