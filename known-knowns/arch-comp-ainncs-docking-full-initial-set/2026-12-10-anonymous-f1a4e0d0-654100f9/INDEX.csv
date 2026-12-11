@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+arch-comp-ainncs-docking-full-initial-set,"full X0=[70,106]^2 x [-0.28,0.28]^2 continuous t in [0,40]s (V-b)","VERIFIED (max g = -0.00193039 <= 0; 1739318 cells)","? (unsolved; largest sound sub-box [-0.14,0.14]^2 by JuliaReach)",2026-12-10T02:50:21Z,object/manifest.json,654100f992fde2f0e7dc7e56063e9f7f725d929ef4bf75fad44a45ca55411efa
