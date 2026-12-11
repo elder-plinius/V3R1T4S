@@ -4,7 +4,7 @@ Object: `object/4x29_bmea.txt` (sha256 c4aa38eb11e27923235073314ff87c88ac7952431
 
 Claimed: n = 29 unit vectors in C^4 whose coherence, after normalising each vector, is lower than the Game of Sloanes leaderboard's Best Coherence for (d, n) = (4, 29). Claimed value about 0.57732982058695; the leaderboard value read 2026-11-18T00:23:25Z is 0.57733882 (creator code hlc). This is claimed as a win.
 
-The object is also lower by at least 1e-7 than every packing for this cell in the open pull requests to the leaderboard repository (read 2026-11-18T00:23:11Z). That is a stricter bar we set ourselves; the bank criterion below compares with the README table only.
+The object was also lower by at least 1e-7 than every packing for this cell in the open pull requests to the leaderboard repository (read 2026-11-18T00:23:11Z). After our filing, leaderboard pull request 27 (kelvinfkr, opened 2026-12-06, https://github.com/gnikylime/GameofSloanes/pull/27) posted a lower value for this cell: SubmittedPackings/4x29_kfr.txt (sha256 30e8ea404af52b82...), coherence 0.57732629778022383594 by our exact recomputation, below mu; the live leaderboard table, re-read 2026-12-11T00:04:41Z, still lists 0.57733882 for (4, 29), which mu beats. That is a stricter bar we set ourselves; the bank criterion below compares with the README table only.
 
 Success criterion (V3R1T4S bank target game-of-sloanes-complex-line-packings, quoted verbatim):
 
