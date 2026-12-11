@@ -1,0 +1,9 @@
+BASELINE n<=65: partitions 14320697 (expect 14320697) P 4035765 (expect 4035765) psc 15587 (expect 15586) psc_N 136 (expect 136) oae 7412 oae_in_N 0 eao_bad 0 odd_rank_P 0 meld2 7709 (expect 7709?) stack 2074930 (expect 2074930?) viol_a 0 viol_b 0
+TOTALS 0..75: P 17320629 odd_rank_P 0 psc 36597 psc_N 216 viol_a 0 viol_b 0 oae 18551 oae_in_N 0 eao_bad 0 meld2 23617 meld2_bad 0 stack 8885042 stack_bad 0 stack_we 1369
+CALIB R^1_{3,2} = G([2,2,1]) = 3 expect 3 OK
+CALIB R^3_{5,4} = G([4,4,3,2,1]) = 3 expect 3 OK
+CALIB R^2_{4,3} = G([3,3,2,1]) = 2 expect 2 OK
+CALIB R^4_{6,5} = G([5,5,4,3,2,1]) = 5 expect 5 OK
+CALIB Prop10 (2-part, all a<=75): mismatches 0 OK
+CALIB Thm11 (3-part, l1 in 3..75): mismatches 0 OK
+CALIB-FAILS: 0

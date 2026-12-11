@@ -1,0 +1,15 @@
+{
+ "number": 1095,
+ "state": "open",
+ "draft": true,
+ "title": "[bank] node-kayles, crim & divisor-poset-game: update baselines and negative-run pitfalls",
+ "created_at": "2026-11-16T02:16:58Z",
+ "updated_at": "2026-11-19T19:25:51Z",
+ "html_url": "https://github.com/elder-plinius/V3R1T4S/pull/1095",
+ "user_login": "RainRat",
+ "head_ref": "bank/node-kayles-and-crim-corrections-2026-11-15",
+ "head_sha": "328cdd784d3d55b4e9f8b4a26ec5a0978d03039b",
+ "base_ref": "main",
+ "body_not_copied_note": "per package rules the PR body (author text, 5501 chars, 35 lines) is not copied; its sha256 at fetch time is recorded below",
+ "body_sha256_at_fetch": "42cde9276784586c637277c78fb347cfe8bcd2199ff86093c715b19bdae62584"
+}

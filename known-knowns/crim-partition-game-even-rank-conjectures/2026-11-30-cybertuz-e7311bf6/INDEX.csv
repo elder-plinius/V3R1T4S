@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+crim-partition-game-even-rank-conjectures,conjecture-verification-frontier,n<=75 all four conjectures 0 violations,n<=65 (bank p1; paper n<=50 for C9),2026-11-30T20:25Z,object/results_a_2_75.jsonl,e7311bf6959e072b4c99266b5ddaded996b864a9b3114e734370e7ece39497ad
