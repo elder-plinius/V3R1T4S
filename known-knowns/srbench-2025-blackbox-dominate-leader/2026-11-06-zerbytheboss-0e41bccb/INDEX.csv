@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+srbench-2025-blackbox-dominate-leader,579_fri_c0_250_5 / 1028_SWD / 650_fri_c0_500_50 (p2_size20),"579: r2_test=0.780392 (sz=18.0); 1028: r2_test=0.358744 (sz=18.0); 650: r2_test=0.826157 (sz=18.0)","579 BSR r2_test=0.529910 (sz=18.0); 1028 gplearn r2_test=0.243018 (sz=13.5); 650 PYSR r2_test=0.774987 (sz=14.0)",2026-12-11T00:56:44Z,object/srbench2025_verified_splits.csv,9eb5ca05418bb901062c493f76481631f66760ff249e7f68e3e7f7760b447bcd

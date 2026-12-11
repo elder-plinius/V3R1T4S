@@ -1,0 +1,2 @@
+status: CONFIRMED_PARTIAL
+confirmed_scope: Compact closed-form symbolic regression models (partial win p2, median model_size <= 20) across all 30 official SRBench 2025 splits on PMLB datasets 579_fri_c0_250_5 (median test R2 = 0.780392 at model_size = 18.0 vs BSR = 0.529910 at 18.0), 1028_SWD (median test R2 = 0.358744 at model_size = 18.0 vs gplearn = 0.243018 at 13.5), and 650_fri_c0_500_50 (median test R2 = 0.826157 at model_size = 18.0 vs PYSR = 0.774987 at 14.0).
