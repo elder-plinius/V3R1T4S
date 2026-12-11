@@ -2,7 +2,7 @@
 
 ## What
 
-26 unit vectors in C^7 (object/7x26_bmea.txt) with coherence mu = 0.33307187437531582948 (exact integer arithmetic with a 60-digit square root; mpmath at 40 or more digits), lower than the Game of Sloanes leaderboard Best Coherence 0.33315439 for (d, n) = (7, 26) by 8.25e-05; the row is not marked provably optimal, mu is above the listed lower bound 0.32950179, every coordinate is written with at least 16 significant digits, and mu is also at least 1e-7 below every packing for this cell in the open pull requests to the leaderboard repository other than our own pull request 20 (lowest: 0.3331215137462220 in pull request 14).
+26 unit vectors in C^7 (object/7x26_bmea.txt) with coherence mu = 0.33307187437531582948 (exact integer arithmetic with a 60-digit square root; mpmath at 40 or more digits), lower than the Game of Sloanes leaderboard Best Coherence 0.33315439 for (d, n) = (7, 26) by 8.25e-05; the row is not marked provably optimal, mu is above the listed lower bound 0.32950179, every coordinate is written with at least 16 significant digits, and mu is also at least 1e-7 below every packing for this cell in the open pull requests to the leaderboard repository other than our own pull request 20 (lowest: 0.3331215137462220 in pull request 14; open pull requests as read 2026-11-18T00:23:11Z).
 
 This package contains one object only: object/7x26_bmea.txt, in the leaderboard's file format (2dn numbers, one per line: the real parts of all 26 vectors, vector by vector, then the imaginary parts).
 
