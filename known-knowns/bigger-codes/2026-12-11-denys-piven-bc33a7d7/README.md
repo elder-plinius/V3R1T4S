@@ -34,7 +34,7 @@ RUN_IT_YOURSELF.md.
 | source | cell | lower bound / value | upper bound | URL | fetched (UTC) |
 |---|---|---|---|---|---|
 | Brouwer's table (Last-Modified Fri, 11 Dec 2026 00:39:47 GMT) | A(41,4,5) = A(41,4,36) | 19258 | 20254 (Johnson) | https://aeb.win.tue.nl/codes/Andw.html | 2026-12-11T08:50:00Z |
-| V3R1T4S pull request #1417 (our own earlier package for this cell; superseded by this package and to be closed) | A(41,4,5) | 19568 | | https://github.com/elder-plinius/V3R1T4S/pull/1417 | |
+| V3R1T4S pull request #1417 (the author's earlier package for this cell, 19568 words; closed on 2026-12-11) | A(41,4,5) | 19568 | | https://github.com/elder-plinius/V3R1T4S/pull/1417 | |
 | constant-weight-codes site, Denys Piven (our own; this same code) | A(41,4,5) | 19570 | | https://denyspiven.github.io/constant-weight-codes/ | |
 
 Details, including the page's sha256 and the extracted cell: the-record-we-beat/RECORD.md.
