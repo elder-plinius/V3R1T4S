@@ -33,7 +33,7 @@ Ours: [[23,9,5]] stabilizer code, value 5; the table value in `INDEX.csv` is "lo
 
 ## Not claimed
 
-- This is a partial win only (the bank's enumerated win p1: a quantum-code record). It is a qubit stabilizer code filed under the target of the classical linear-code table; whether the quantum cell is in scope for that target is for the maintainer to rule.
+- This is a partial win only (the bank's enumerated win p1: a quantum-code record). It is a qubit stabilizer code filed under the target codetables-binary-linear. Partial win p1 of that target names the live codetables.de quantum-code table, so the cell is in scope.
 - The distance 5 is exact (exact MacWilliams computation and direct enumeration of all Pauli operators of weight at most 5), and the symplectic self-orthogonality is checked exactly. Nothing in this package is numerical.
 - The bar is the live quantum table's lower bound 4 and the best lower bound implied by three one-step rules from the live neighbouring cells (4). Whether a newer arXiv paper already has this code is not decided here.
 - The upper bound 6 is unchanged, and nothing is claimed about other cells of the quantum table.
