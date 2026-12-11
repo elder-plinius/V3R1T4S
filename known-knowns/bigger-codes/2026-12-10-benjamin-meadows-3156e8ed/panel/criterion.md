@@ -1,6 +1,7 @@
 # CRITERION verdict: constant-weight-codes, cell A(26,6,11)
 context: fresh reviewer (new subagent context started for the CRITERION role only; saw only the claim package and public pages; no access to other reviewers' files)
 verdict_utc: 2026-12-11T00:05:30Z
+note_2026-12-11b: added by the packaging run, not by the reviewer. This verdict's remarks on the full-chain replay refer to the earlier text, which said the replay was running and would be added later. On 2026-12-11 the finished replay was added as how-we-built-it/logs/full-chain-replay.sh and full-chain-replay.log (it ends in PASS; its CPU time was not recorded), and README.md, RUN_IT_YOURSELF.md, HOW_WE_FOUND_IT.md and COMMANDS.md were reworded to describe it. The object, rebuild.sh and the other logs did not change.
 
 ## 1. Bank entry
 

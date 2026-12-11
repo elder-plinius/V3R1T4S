@@ -2,6 +2,7 @@
 context: fresh reviewer (new subagent context started for the REPRODUCE role only; saw only the claim package and public pages; no access to other reviewers' files)
 verdict_utc: 2026-12-10T12:43:48Z
 note_2026-12-11: added by the packaging run, not by the reviewer. This verdict read Brouwer's table on 2026-12-10, when the A(26,6,11) cell read 12504 (Mea) to 42017 (Mo). At the 2026-12-11T00:00:15Z reading the cell reads 12724 (label Ali: Masoud Alipour, email 2026-12-10) to 42017, the size of the open claim #1396 that this verdict already compares against; the object's 12726 words exceed it by 2. README.md, RECORD.md, INDEX.csv, RUN_IT_YOURSELF.md, verify-it-yourself/ and HOW_WE_FOUND_IT.md were updated on that date for the new reading; the object, the programs, the logs and the rebuild did not change.
+note_2026-12-11b: added by the packaging run, not by the reviewer. This verdict's remarks on the full-chain replay refer to the earlier text, which said the replay was running and would be added later. On 2026-12-11 the finished replay was added as how-we-built-it/logs/full-chain-replay.sh and full-chain-replay.log (it ends in PASS; its CPU time was not recorded), and README.md, RUN_IT_YOURSELF.md, HOW_WE_FOUND_IT.md and COMMANDS.md were reworded to describe it. The object, rebuild.sh and the other logs did not change.
 
 ## 1. The object, checked with my own checker
 

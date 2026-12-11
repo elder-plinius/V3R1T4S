@@ -1,6 +1,6 @@
 # Commands
 
-The object was built in three stages from the 12504-word code the table hosts for this cell. `rebuild.sh` replays stage 3 only, from the 12717-word output of stage 2 included as `start-12717words.txt`; stages 1 and 2 are given below with their exact commands and original logs, and are not replayed by `rebuild.sh`.
+The object was built in three stages from the 12504-word code the table hosts for this cell. `rebuild.sh` replays stage 3 only, from the 12717-word output of stage 2 included as `start-12717words.txt`; stages 1 and 2 are given below with their exact commands and original logs, and are not replayed by `rebuild.sh`. The whole chain was replayed once by `logs/full-chain-replay.sh` (last section).
 
 ## Start code
 
@@ -59,4 +59,12 @@ sh how-we-built-it/rebuild.sh
 
 It checks the sha256 of `start-12717words.txt`, compiles `rr.cpp` (with -mpopcnt added on x86-64, which changes only the speed), runs `./rr 26 6 11 in-12717.txt rr2-out.txt --seed 4 --rounds 9751 --iters 20000 --no-fill` on a copy of that file, prints the shell's `times` and compares rr2-out.txt with the object byte for byte. `logs/rebuild-run.log` is the output of one replay on Linux x86-64 (g++ 14.2.0), made on 2026-12-09 and 2026-12-10 at nice 10 by `logs/replay-script.sh`, which runs the same commands as `rebuild.sh` but takes the start file as an argument and does not check its sha256 (it was given a byte-identical copy of `start-12717words.txt`; the file is kept as it was run, and its comment line still gives the name it had then, segB.sh, when it sat in the folder above the package folder). Its `times` line gives 828m39.01s user and 2m31.83s system CPU for the program and the compiler, 49870.8 CPU seconds (about 13.9 hours). Every `IMPROVE` and `round` line of that replay equals the corresponding line of `logs/original-rr-seed4-run.log`.
 
-A replay of the whole chain (download, the four tabu runs, stage 2 with `--rounds 19932`, stage 3) is running and will be added to this package in a later commit when it has finished.
+## One replay of the whole chain
+
+```sh
+sh how-we-built-it/logs/full-chain-replay.sh
+```
+
+Run from the package folder (curl, a C++17 compiler and Python 3; one core). It downloads https://aeb.win.tue.nl/codes/cwc/d6/a26.6.11.12504H and checks its sha256, converts it with `seed_to_rows.py`, compiles `cwbst.cpp` and `rr.cpp` (with -mpopcnt on x86-64), replays the four tabu runs of `chain.tsv` with a 7200 CPU-second limit each (checking each output's sha256), runs stage 2 as `./rr 26 6 11 out-12508.txt rr1-out.txt --seed 2 --rounds 19932 --iters 20000 --no-fill` and checks its output against sha256 771ca80c454f53ed8890ff14c5e5dba50f41676a0788b56ce10a5c703eab29f2 (the bytes of `start-12717words.txt` with `--rounds 20000` in its header line written as `--rounds 19932`), then runs stage 3 from that output as `rebuild.sh` does and compares the result with the object byte for byte. The script is kept as it was run; it was run as `how-we-built-it/rebuild.sh` of a copy of this folder, which its comment lines still say.
+
+`logs/full-chain-replay.log` is its output. Every tabu output matched `chain.tsv`; stage 2 reached 12717 words in round 19932 and its output matched the sha256 above; stage 3 reached 12726 words in round 9751, and the last lines are `second ruin-and-recreate output file equals the object, byte for byte` and `PASS`. Its `IMPROVE` lines equal those of `logs/original-rr-seed2-run.log` up to round 19932 and those of `logs/rebuild-run.log` for stage 3. It ran as one process at nice 10 on a shared Linux x86-64 machine (g++ 14.2.0), launched on 2026-12-09 at about 21:07Z (the time recorded at launch); its output file was last written at 2026-12-11T12:20:40Z (the file's modification time), about 39.2 hours of wall time. Its CPU time was not recorded: the log's "CPU seconds" lines read 0.0 because the script calls the shell's `times` inside a command substitution `$(...)`, which reports the time of that subshell, not of the steps. The tabu runs print their own CPU times in the log (9.6, 768.3, 952.4 and 13.7 seconds).

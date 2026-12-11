@@ -13,4 +13,4 @@ No other runs are reported here.
 - Not optimal: see the table's upper bound in README.md.
 - Whether the code is maximal (no further word can be added) was not checked.
 - Whether more rounds or other seeds give larger codes is not part of this claim.
-- This package's rebuild replays the seed-4 run only, from the included 12717-word code; the replay of the whole chain is to follow.
+- This package's rebuild.sh replays the seed-4 run only, from the included 12717-word code. The whole chain was replayed once from the download (how-we-built-it/logs/full-chain-replay.log); that run's CPU time was not recorded.

@@ -40,7 +40,7 @@ check_cw.py arguments: code file, n, d, w, claimed size, table lower bound, tabl
 sh how-we-built-it/rebuild.sh
 ```
 
-Needs a C++17 compiler and Python 3; one core. It replays stage 3 of how-we-built-it/COMMANDS.md only: it checks the sha256 of how-we-built-it/start-12717words.txt (our own 12717-word code, the output of stage 2), compiles how-we-built-it/rr.cpp, runs `./rr 26 6 11 in-12717.txt rr2-out.txt --seed 4 --rounds 9751 --iters 20000 --no-fill` on a copy of it and compares rr2-out.txt with the object byte for byte (the object is that output file, header line included). Stages 1 and 2 (the download of the hosted 12504-word code, four tabu runs and a ruin-and-recreate run with random seed 2) are not replayed here; their commands and original logs are in how-we-built-it/COMMANDS.md and how-we-built-it/logs/. A replay of the whole chain is running and will be added in a later commit.
+Needs a C++17 compiler and Python 3; one core. It replays stage 3 of how-we-built-it/COMMANDS.md only: it checks the sha256 of how-we-built-it/start-12717words.txt (our own 12717-word code, the output of stage 2), compiles how-we-built-it/rr.cpp, runs `./rr 26 6 11 in-12717.txt rr2-out.txt --seed 4 --rounds 9751 --iters 20000 --no-fill` on a copy of it and compares rr2-out.txt with the object byte for byte (the object is that output file, header line included). Stages 1 and 2 (the download of the hosted 12504-word code, four tabu runs and a ruin-and-recreate run with random seed 2) are not replayed by rebuild.sh; their commands and original logs are in how-we-built-it/COMMANDS.md and how-we-built-it/logs/. To replay the whole chain from the download instead, run `sh how-we-built-it/logs/full-chain-replay.sh` (curl, a C++17 compiler and Python 3; one core). Its one run so far (how-we-built-it/logs/full-chain-replay.log) ended in PASS after about 39.2 hours of wall time on a shared machine; its CPU time was not recorded, and the log's "CPU seconds" lines read 0.0 for the reason given in how-we-built-it/COMMANDS.md.
 
 Output of one replay of the same commands (how-we-built-it/logs/rebuild-run.log, made by how-we-built-it/logs/replay-script.sh as how-we-built-it/COMMANDS.md explains; Linux x86-64, g++ 14.2.0; 828m39.01s user and 2m31.83s system CPU, 49870.8 CPU seconds or about 13.9 hours, compiling included; the progress lines printed every 100 rounds are left out here, they are in the log):
 
@@ -64,4 +64,4 @@ PASS
 
 ## Where it came from
 
-how-we-built-it/COMMANDS.md describes the start code, the programs and the exact commands of all three stages; how-we-built-it/logs/ holds the logs of the original runs and the output of the replay above.
+how-we-built-it/COMMANDS.md describes the start code, the programs and the exact commands of all three stages; how-we-built-it/logs/ holds the logs of the original runs, the output of the replay above and the output of the full-chain replay.
