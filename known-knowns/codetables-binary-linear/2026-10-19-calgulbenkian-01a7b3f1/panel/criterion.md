@@ -1,6 +1,7 @@
 context: Claude Code subagent, fresh context [Sonnet 5.5]
 
 # Criterion skeptic report: lpub-q7-n55-k10-d39
+[Edited 2026-12-11 at the maintainer's request on the pull request: correction: where this report says that the live page's own derivation chain for this cell cites a Griesmer chain, that is wrong. The live cell page (http://www.codetables.de/BKLC/BKLC.php?q=7&n=55&k=10, fetched again on 2026-12-11, HTTP 200, page sha256 b805d923e10bc518778186de0c10abd652734aafc3347baf1422eb19883fbc1b, the same page the package records) gives no Griesmer chain and no derivation at all for the upper bound 40; it shows the construction of the lower bound 34 and a general note on upper bounds. The sentence stays below as written, with this correction. The confirmed_scope sentence also lost the parenthesis about the target id and merged precedent being binary. The checks, numbers and verdict are unchanged.]
 
 Cell: [55,10] over GF(7), claimed new upper bound 39 (certificate excludes d = 40, the live upper bound). Target id named by README.md: codetables-binary-linear. Win claimed: p2. The contributor's hash list checked from inside the package folder: all files OK.
 
@@ -33,6 +34,6 @@ claim fields: {'d_lo_codetables': 34, 'd_ub_codetables': 40, 'd_ub_ruled_out': 4
 
 Fetch note: I fetched each page below once (curl with the honest user agent, no retry); times are UTC from the machine clock, status 200 for all.
 
-confirmed_scope: Exact-rational Delsarte LP dual certificate (degree 7) that no (unrestricted or linear) code of length 55, size 7^10 and minimum distance at least 40 exists over an alphabet of size 7, so U(7,55,10) is at most 39 against the live table value 40; not implied by one-step propagation from the live neighbours I fetched; the target-scope reading for q = 7 follows the literal GF(q) text of the criterion (the target id and merged precedent are binary).
+confirmed_scope: Exact-rational Delsarte LP dual certificate (degree 7) that no (unrestricted or linear) code of length 55, size 7^10 and minimum distance at least 40 exists over an alphabet of size 7, so U(7,55,10) is at most 39 against the live table value 40; not implied by one-step propagation from the live neighbours I fetched; the target-scope reading for q = 7 follows the literal GF(q) text of the criterion.
 
 pass: true
