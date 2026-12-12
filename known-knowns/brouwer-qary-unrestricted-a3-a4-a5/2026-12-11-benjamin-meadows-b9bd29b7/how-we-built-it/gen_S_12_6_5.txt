@@ -1,0 +1,8 @@
+# random extension of gen_D_12_3_5.txt d5 seed504 steps3 syndromes 69730 43653 2389
+# rebuild: randextend gen_D_12_3_5.txt 5 504 3 gen_S_12_6_5.txt
+100211020000
+010112220000
+001210210000
+000202100101
+000011022222
+000001111120
