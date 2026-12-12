@@ -1,0 +1,18 @@
+# every search slice on A(38,6,5) by smart_hunt.py up to the snapshot (local time UTC+2, 2026-12-10 to 2026-12-11): time, cell, seconds,
+# best size held for the cell before the slice -> after it, gain. Lines with `seed X reached N` are from smart_hunt.py:
+# X is the start code of the slice (best = the best code held; ext0 = the code of A(n-1,d,w) with a zero coordinate
+# appended; short0, short1 = shortenings of codes of length n+1) and N the size that slice reached.
+12-10 22:32:16 A(38,6,5) 301s  714 -> 714  gain +0  seed short1 reached 650
+12-10 22:47:58 A(38,6,5) 301s  714 -> 714  gain +0  seed best reached 714
+12-11 00:21:47 A(38,6,5) 301s  714 -> 714  gain +0  seed best reached 714
+12-11 10:02:20 A(38,6,5) 301s  714 -> 714  gain +0  seed best reached 714
+12-11 11:42:58 A(38,6,5) 302s  714 -> 735  gain +21  seed ext0 reached 735
+12-11 12:10:53 A(38,6,5) 301s  735 -> 735  gain +0  seed best reached 735
+12-11 12:17:37 A(38,6,5) 301s  735 -> 736  gain +1  seed best reached 736
+12-11 12:34:06 A(38,6,5) 301s  736 -> 736  gain +0  seed best reached 736
+12-11 13:15:05 A(38,6,5) 301s  736 -> 736  gain +0  seed best reached 736
+12-11 13:25:11 A(38,6,5) 301s  736 -> 736  gain +0  seed best reached 736
+12-11 16:20:06 A(38,6,5) 301s  736 -> 736  gain +0  seed best reached 736
+12-11 17:30:39 A(38,6,5) 910s  736 -> 736  gain +0  seed best reached 736
+12-11 21:19:09 A(38,6,5) 301s  736 -> 736  gain +0  seed best reached 736
+12-11 22:27:02 A(38,6,5) 301s  736 -> 736  gain +0  seed best reached 736
