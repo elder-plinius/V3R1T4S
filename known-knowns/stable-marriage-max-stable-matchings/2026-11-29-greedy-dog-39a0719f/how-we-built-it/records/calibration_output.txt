@@ -1,0 +1,25 @@
+$ date -u
+Sun Nov 29 02:12:10 UTC 2026
+$ python3 -I checker/calibrate.py data/oeis_a357271_1.txt <repo>/known-knowns/stable-marriage-max-stable-matchings checker/calib
+ok   instance file: 5 ranking tables found (5 expected)
+ok   order 7: the MiniZinc arrays of the file agree with its ranking table
+ok   order 7 published 81: enumeration 81, rotation poset 81
+ok   order 9: the MiniZinc arrays of the file agree with its ranking table
+ok   order 9 published 365: enumeration 365, rotation poset 365
+ok   order 11: the MiniZinc arrays of the file agree with its ranking table
+ok   order 11 published 1690: enumeration 1690, rotation poset 1690
+ok   order 13: the MiniZinc arrays of the file agree with its ranking table
+ok   order 13 published 7123: enumeration 7123, rotation poset 7123
+ok   order 15: the MiniZinc arrays of the file agree with its ranking table
+ok   order 15 published 27059: enumeration 27059, rotation poset 27059
+ok   merged 2026-10-14-r-nikhil-ec9b2daf/object/instance_n13.txt, value 7698: enumeration 7698, rotation poset 7698
+ok   merged 2026-10-15-r-nikhil-30437fed/object/object.prefs, value 9836: enumeration 9836, rotation poset 9836
+ok   merged 2026-10-14-r-nikhil-3a7359d3/object/instance_n15.txt, value 27510: enumeration 27510, rotation poset 27510
+ok   merged 2026-10-15-r-nikhil-ed514711/object/instance_n15.txt, value 30362: enumeration 30362, rotation poset 30362
+ok   small cases/pos_knuth_order4.prefs, value 10: enumeration 10, rotation poset 10
+ok   order 2 instance: enumeration 2, rotation poset 2 (2 expected)
+ok   random instances of orders 2..8: 2800 trials, 2000 also against a pass over all n! matchings (orders 2..6), 0 disagreements, largest count seen 9
+CALIBRATION PASS
+exit status: 0
+$ date -u
+Sun Nov 29 02:12:29 UTC 2026
