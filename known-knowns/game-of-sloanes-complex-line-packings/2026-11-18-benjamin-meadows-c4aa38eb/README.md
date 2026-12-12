@@ -12,7 +12,7 @@ This package contains one object only: object/4x29_bmea.txt, in the leaderboard'
 sh verify-it-yourself/run_checks.sh
 ```
 
-Expected last line: `PASS`. Python 3 standard library; under a second on a laptop. It checks the object's sha256, the count of numbers and the digits per coordinate, recomputes the coherence from the definition with exact integers, and compares it with the claimed value, the leaderboard value and the lower bound, and with the lowest coherence among the other open pull requests for this cell. Details: RUN_IT_YOURSELF.md.
+Expected last line: `PASS`. Python 3 standard library; under a second on a laptop. It checks the object's sha256, the count of numbers and the digits per coordinate, recomputes the coherence from the definition with exact integers, and compares it with the claimed value, the leaderboard value and the lower bound, and with the lowest coherence among the other open pull requests for this cell as read on 2026-11-18 (0.57733739938918767426, pull request 18). Leaderboard pull request 27, opened 2026-12-06, now states a lower value (see What), and the script does not compare with it. Details: RUN_IT_YOURSELF.md.
 
 ## Compared to
 

@@ -20,6 +20,8 @@ best pending = 0.57733739938918767426  pending - mu = 7.578802e-06  (need >= 1e-
 PASS
 ```
 
+The "best pending" line is the lowest coherence among the other open pull requests for this cell as read on 2026-11-18 (pull request 18, file 4x29_owhs.txt). Leaderboard pull request 27, opened 2026-12-06, now states a lower value (0.57732629778022383594 by our exact recomputation, see README.md), and the script does not compare with it.
+
 The script runs:
 
 ```sh
