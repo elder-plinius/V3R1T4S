@@ -21,7 +21,7 @@ The cell is in the main table of the section headed "Bounds on A(n,6,w)" (an h1 
 <td><a href="cwc/d6/a26.6.11.12724H">12724</a><sup>Ali</sup>-42017<sup>Mo</sup></td>
 ```
 
-Lower bound **12724** (label Ali). Upper bound **42017**, as printed in the cell (no label).
+Lower bound **12724** (label Ali). Upper bound **42017** (label Mo), as printed in the cell.
 
 Labels, as described on the page:
 
