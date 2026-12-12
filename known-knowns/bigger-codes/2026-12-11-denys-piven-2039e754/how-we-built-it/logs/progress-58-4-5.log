@@ -1,0 +1,33 @@
+# every search slice on A(58,4,5) from the size 80981 on up to the snapshot (local time UTC+2, 2026-12-10 to 2026-12-11): time, cell, seconds,
+# best size held for the cell before the slice -> after it, gain. Lines with `seed X reached N` are from smart_hunt.py:
+# X is the start code of the slice (best = the best code held; ext0 = the code of A(n-1,d,w) with a zero coordinate
+# appended; short0, short1 = shortenings of codes of length n+1) and N the size that slice reached. Lines without it are from long_hunt.py, which always starts from the best code held.
+12-10 04:12:45 A(58,4,5) 303s  80981 -> 80981  gain +0
+12-10 07:04:42 A(58,4,5) 303s  80981 -> 80981  gain +0
+12-10 09:56:41 A(58,4,5) 303s  80981 -> 80981  gain +0
+12-10 12:51:28 A(58,4,5) 304s  80981 -> 80981  gain +0
+12-10 15:47:03 A(58,4,5) 304s  80981 -> 80981  gain +0
+12-10 18:43:52 A(58,4,5) 304s  80981 -> 80981  gain +0
+12-10 22:06:21 A(58,4,5) 306s  80981 -> 80982  gain +1  seed best reached 80982
+12-10 22:20:40 A(58,4,5) 307s  80982 -> 80982  gain +0  seed ext0 reached 80535
+12-10 22:39:50 A(58,4,5) 306s  80982 -> 80982  gain +0  seed best reached 80982
+12-10 23:08:26 A(58,4,5) 307s  80982 -> 80982  gain +0  seed best reached 80982
+12-11 00:10:25 A(58,4,5) 312s  80982 -> 80982  gain +0  seed ext0 reached 80526
+12-11 01:33:55 A(58,4,5) 306s  80982 -> 80982  gain +0  seed best reached 80982
+12-11 01:52:20 A(58,4,5) 306s  80982 -> 80983  gain +1  seed best reached 80983
+12-11 01:59:11 A(58,4,5) 303s  80983 -> 80983  gain +0  seed short0 reached 79866
+12-11 02:39:44 A(58,4,5) 307s  80983 -> 80985  gain +2  seed best reached 80985
+12-11 02:54:31 A(58,4,5) 308s  80985 -> 80986  gain +1  seed best reached 80986
+12-11 02:59:38 A(58,4,5) 307s  80986 -> 80986  gain +0  seed best reached 80986
+12-11 03:12:30 A(58,4,5) 312s  80986 -> 80987  gain +1  seed best reached 80987
+12-11 03:42:17 A(58,4,5) 306s  80987 -> 80987  gain +0  seed best reached 80987
+12-11 04:03:15 A(58,4,5) 306s  80987 -> 80987  gain +0  seed best reached 80987
+12-11 04:18:28 A(58,4,5) 307s  80987 -> 80989  gain +2  seed best reached 80989
+12-11 04:28:28 A(58,4,5) 306s  80989 -> 80989  gain +0  seed best reached 80989
+12-11 05:00:56 A(58,4,5) 306s  80989 -> 80989  gain +0  seed best reached 80989
+12-11 05:29:09 A(58,4,5) 305s  80989 -> 80989  gain +0  seed best reached 80989
+12-11 05:34:15 A(58,4,5) 306s  80989 -> 80989  gain +0  seed best reached 80989
+12-11 06:19:33 A(58,4,5) 306s  80989 -> 80989  gain +0  seed best reached 80989
+12-11 06:57:15 A(58,4,5) 306s  80989 -> 80989  gain +0  seed best reached 80989
+12-11 07:32:48 A(58,4,5) 306s  80989 -> 80989  gain +0  seed best reached 80989
+12-11 09:27:53 A(58,4,5) 305s  80989 -> 80989  gain +0  seed best reached 80989
