@@ -2,7 +2,7 @@
 
 ## What
 
-49 unit vectors in C^3 (object/3x49_bmea.txt) with coherence mu = 0.80140029290783144855 (exact integer arithmetic with a 60-digit square root; mpmath at 40 or more digits), lower than the Game of Sloanes leaderboard Best Coherence 0.80155093 for (d, n) = (3, 49) by 0.000151; the row is not marked provably optimal, mu is above the listed lower bound 0.71428571, every coordinate is written with at least 16 significant digits, and mu is also at least 1e-7 below every packing for this cell in the open pull requests to the leaderboard repository other than our own pull request 20 (lowest: 0.8014372144974355 in pull request 18).
+49 unit vectors in C^3 (object/3x49_bmea.txt) with coherence mu = 0.80140029290783144855 (exact integer arithmetic with a 60-digit square root; mpmath at 40 or more digits), lower than the Game of Sloanes leaderboard Best Coherence 0.80155093 for (d, n) = (3, 49) by 0.000151; the row is not marked provably optimal, mu is above the listed lower bound 0.71428571, every coordinate is written with at least 16 significant digits, and mu is also at least 1e-7 below every packing for this cell in the open pull requests to the leaderboard repository other than our own pull request 20, as read on 2026-11-18 (lowest: 0.8014372144974355 in pull request 18).
 
 This package contains one object only: object/3x49_bmea.txt, in the leaderboard's file format (2dn numbers, one per line: the real parts of all 49 vectors, vector by vector, then the imaginary parts).
 
