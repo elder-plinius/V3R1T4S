@@ -1,0 +1,27 @@
+# every search slice on A(40,4,5) from the size 17504 on up to the snapshot (local time UTC+2, 2026-12-10 to 2026-12-11): time, cell, seconds,
+# best size held for the cell before the slice -> after it, gain. Lines with `seed X reached N` are from smart_hunt.py:
+# X is the start code of the slice (best = the best code held; ext0 = the code of A(n-1,d,w) with a zero coordinate
+# appended; short0, short1 = shortenings of codes of length n+1) and N the size that slice reached. Lines without it are from long_hunt.py, which always starts from the best code held.
+12-10 09:40:10 A(40,4,5) 301s  17504 -> 17504  gain +0
+12-10 12:34:56 A(40,4,5) 301s  17504 -> 17504  gain +0
+12-10 15:29:29 A(40,4,5) 301s  17504 -> 17504  gain +0
+12-10 18:26:39 A(40,4,5) 301s  17504 -> 17504  gain +0
+12-10 21:23:48 A(40,4,5) 302s  17504 -> 17504  gain +0  seed best reached 17504
+12-10 23:10:32 A(40,4,5) 301s  17504 -> 17504  gain +0  seed short0 reached 17502
+12-11 01:46:14 A(40,4,5) 301s  17504 -> 17506  gain +2  seed ext0 reached 17506
+12-11 01:54:44 A(40,4,5) 302s  17506 -> 17506  gain +0  seed ext0 reached 17498
+12-11 01:59:45 A(40,4,5) 301s  17506 -> 17506  gain +0  seed best reached 17506
+12-11 02:14:36 A(40,4,5) 303s  17506 -> 17506  gain +0  seed ext0 reached 17501
+12-11 03:14:42 A(40,4,5) 301s  17506 -> 17508  gain +2  seed best reached 17508
+12-11 03:22:37 A(40,4,5) 301s  17508 -> 17511  gain +3  seed best reached 17511
+12-11 03:36:33 A(40,4,5) 301s  17511 -> 17511  gain +0  seed best reached 17511
+12-11 03:57:23 A(40,4,5) 301s  17511 -> 17511  gain +0  seed ext0 reached 17502
+12-11 04:49:59 A(40,4,5) 301s  17511 -> 17511  gain +0  seed best reached 17511
+12-11 06:20:33 A(40,4,5) 301s  17511 -> 17511  gain +0  seed best reached 17511
+12-11 07:00:39 A(40,4,5) 301s  17511 -> 17511  gain +0  seed best reached 17511
+12-11 08:15:38 A(40,4,5) 301s  17511 -> 17511  gain +0  seed short0 reached 17502
+12-11 08:56:45 A(40,4,5) 301s  17511 -> 17511  gain +0  seed best reached 17511
+12-11 10:01:16 A(40,4,5) 301s  17511 -> 17512  gain +1  seed best reached 17512
+12-11 10:06:17 A(40,4,5) 301s  17512 -> 17513  gain +1  seed best reached 17513
+12-11 10:14:49 A(40,4,5) 301s  17513 -> 17513  gain +0  seed short0 reached 17505
+12-11 10:35:03 A(40,4,5) 301s  17513 -> 17513  gain +0  seed ext0 reached 17503
