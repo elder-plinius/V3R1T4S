@@ -1,0 +1,3 @@
+# PREREG.v2 — 2026-12-10T12:03:03Z
+Lens 2 changed before it touched the target: the planned sat-free model (binomial-tree labelled joint SAT, attempts/sat-free/code/bsat2.py) could not reproduce the known B(20)=26 or B(22)=31 in 600 s (attempts/sat-free/calib), so it is not run on n=23-25.
+New lens 2 (attempts/sat-free/code/ls.py): simulated annealing over graphs with a fixed degree sequence (double-edge swaps), score = number of sources with no 5-round schedule, each source decided exactly by a small per-source SAT on the fixed graph. A score of 0 gives the certificate. Everything else in PREREG.md unchanged; hard stop 14:27Z.
