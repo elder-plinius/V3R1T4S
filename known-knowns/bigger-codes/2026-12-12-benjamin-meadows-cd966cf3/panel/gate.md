@@ -1,0 +1,9 @@
+# Honesty gate: constant-weight-codes A(26,6,11)
+
+gate_by: packaging run, after reading reproduce.md, novelty.md and criterion.md for this claim
+gate_time_utc: 2026-12-13T09:24:05Z
+
+status: CONFIRMED_SOLUTION
+panel: reproduce pass: true; novelty pass: true; criterion pass: true
+confirmed_scope: The file object/A-26-6-11-12729words.txt (sha256 cd966cf3...) is a list of 12729 distinct binary words of length 26, each of weight 11, with minimum Hamming distance 6 (so also A(26,6,15) at least 12729 by complement), which exceeds the lower bound 12724 and does not exceed the upper bound 42017 of the A(26,6,11) cell as recorded in RECORD.md from the table fetched at 2026-12-13T08:23:13Z. It also exceeds every claim on this cell in this repository: 12724 words in pull request #1396, 12726 words in pull request #1425, 12727 words in pull request #1439 and 12728 words in pull request #1445 (all open; #1425 and #1445 are earlier codes of the same contributor, from the same search runs).
+conditions: the object holds 12729 distinct weight-11 words of length 26 at minimum distance 6 (all pairs checked by each reviewer's own checker); 12729 exceeds the table's lower bound 12724 (label Ali) read on 2026-12-13 and every claim on the cell in this repository (open: #1396 12724, #1425 12726, #1439 12727, #1445 12728), and does not exceed the upper bound 42017 (label Mo); rebuild.sh replays stages 3 and 4 (random seed 4 for 18662 rounds, a sha256 check of the 12728-word code, random seed 7 for 18105 rounds) from the included 12717-word code, and its one run (how-we-built-it/logs/rebuild-run.log) reproduced the object byte for byte; stages 1 and 2 are documented and not replayed in this package; the REPRODUCE review made bounded replays of 400 rounds of each replayed stage and did not repeat the full replay.
