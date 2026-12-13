@@ -1,0 +1,36 @@
+# every search slice on A(51,4,5) from the size 47460 on up to the snapshot (local time UTC+2, 2026-12-11): time, cell, seconds,
+# best size held for the cell before the slice -> after it, gain. Lines with `seed X reached N` are from smart_hunt.py:
+# X is the start code of the slice (best = the best code held; ext0 = the code of A(n-1,d,w) with a zero coordinate
+# appended; short0, short1 = shortenings of codes of length n+1) and N the size that slice reached. Lines without it are from long_hunt.py, which always starts from the best code held.
+12-10 01:08:44 A(51,4,5) 302s  47460 -> 47460  gain +0
+12-10 04:03:18 A(51,4,5) 302s  47460 -> 47460  gain +0
+12-10 06:55:07 A(51,4,5) 302s  47460 -> 47460  gain +0
+12-10 09:48:07 A(51,4,5) 302s  47460 -> 47460  gain +0
+12-10 12:43:02 A(51,4,5) 302s  47460 -> 47460  gain +0
+12-10 15:37:01 A(51,4,5) 302s  47460 -> 47460  gain +0
+12-10 18:34:27 A(51,4,5) 302s  47460 -> 47460  gain +0
+12-11 08:51:44 A(51,4,5) 302s  47460 -> 47460  gain +0  seed short0 reached 46672
+12-11 14:46:22 A(51,4,5) 304s  47460 -> 47729  gain +269  seed ext0 reached 47729
+12-11 14:54:00 A(51,4,5) 304s  47729 -> 47771  gain +42  seed best reached 47771
+12-11 15:01:44 A(51,4,5) 303s  47771 -> 47771  gain +0  seed ext0 reached 47761
+12-11 15:17:10 A(51,4,5) 303s  47771 -> 47781  gain +10  seed best reached 47781
+12-11 15:32:41 A(51,4,5) 304s  47781 -> 47784  gain +3  seed best reached 47784
+12-11 15:42:45 A(51,4,5) 303s  47784 -> 47784  gain +0  seed ext0 reached 47784
+12-11 15:52:58 A(51,4,5) 304s  47784 -> 47785  gain +1  seed best reached 47785
+12-11 16:04:16 A(51,4,5) 303s  47785 -> 47785  gain +0  seed best reached 47785
+12-11 16:09:19 A(51,4,5) 303s  47785 -> 47785  gain +0  seed best reached 47785
+12-11 16:19:53 A(51,4,5) 304s  47785 -> 47785  gain +0  seed best reached 47785
+12-11 16:48:09 A(51,4,5) 305s  47785 -> 47786  gain +1  seed best reached 47786
+12-11 17:15:29 A(51,4,5) 758s  47786 -> 47786  gain +0  seed best reached 47786
+12-11 18:18:00 A(51,4,5) 303s  47786 -> 47786  gain +0  seed best reached 47786
+12-11 18:23:03 A(51,4,5) 303s  47786 -> 47786  gain +0  seed best reached 47786
+12-11 18:33:43 A(51,4,5) 304s  47786 -> 47791  gain +5  seed ext0 reached 47791
+12-11 18:44:25 A(51,4,5) 305s  47791 -> 47794  gain +3  seed best reached 47794
+12-11 18:54:04 A(51,4,5) 303s  47794 -> 47794  gain +0  seed ext0 reached 47786
+12-11 19:04:56 A(51,4,5) 302s  47794 -> 47794  gain +0  seed best reached 47794
+12-11 19:19:08 A(51,4,5) 305s  47794 -> 47797  gain +3  seed best reached 47797
+12-11 19:30:06 A(51,4,5) 303s  47797 -> 47797  gain +0  seed ext0 reached 47788
+12-11 19:41:57 A(51,4,5) 303s  47797 -> 47797  gain +0  seed best reached 47797
+12-11 20:02:17 A(51,4,5) 303s  47797 -> 47797  gain +0  seed best reached 47797
+12-11 20:28:45 A(51,4,5) 303s  47797 -> 47797  gain +0  seed ext0 reached 47791
+12-11 20:57:18 A(51,4,5) 303s  47797 -> 47797  gain +0  seed best reached 47797
