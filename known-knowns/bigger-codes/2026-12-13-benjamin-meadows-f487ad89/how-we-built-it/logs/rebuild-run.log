@@ -1,0 +1,9 @@
+started 2026-12-13T04:51:52Z
+start file sha256 ffb0a04d55035376ded02fbfb2ece5c43f272883db8856d0f5864415ebb87d53
+padlib size 8 minpen 2 base 3400
+RESULT FOUND pen 0 steps 42004113 restarts 42 cpu 2033.3
+0m0.000000s 0m0.000000s
+33m54.240000s 0m0.240000s
+finished 2026-12-13T05:25:47Z
+search output equals the object (without its first line), byte for byte
+PASS
