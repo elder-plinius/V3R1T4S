@@ -25,7 +25,7 @@ PASS
 PASS
 ```
 
-The margin of 2 in this output is against the table's lower bound 3399 (label Fra) as read on 2026-12-13, the value run_checks.sh passes to the checker. The open claim #1347 has 3400 words, 1 fewer than the object.
+The margin of 2 in this output is against the table's lower bound 3399 (label Fra) as read on 2026-12-13, the value run_checks.sh passes to the checker. The merged claim #1347, the best value known for this cell, has 3400 words, 1 fewer than the object.
 
 The two steps can also be run one at a time:
 

@@ -2,6 +2,7 @@
 context: fresh reviewer (new subagent context started for the NOVELTY role only; saw only the claim package and public pages; no access to other reviewers' files)
 verdict_utc: 2026-12-13T05:35:01Z
 note_2026-12-13: added by the packaging run, not by the reviewer. This verdict was written on the package text of 2026-12-13 before two changes made that day: README.md now names the Zenodo record of M. Drake Stapleton (3396) and the copy of the 3400-word code in DenysPiven/constant-weight-codes, both reported in this verdict; and a credit to Kerem Dilker's 3374-word code was added to README.md, HOW_WE_FOUND_IT.md, how-we-built-it/COMMANDS.md and the-record-we-beat/RECORD.md; the object, how-we-built-it/start-3400words.txt, cwbst.cpp, rebuild.sh and the logs did not change.
+note_2026-12-13: added by the packaging run, not by the reviewer. After this verdict, pull request #1347 (3400 words) was merged on 2026-12-13T13:32:50Z, and the table was read again at 2026-12-13T17:27:27Z (Last-Modified Sun, 13 Dec 2026 14:23:30 GMT): the cell still reads 3399 (Fra) to 10460 (KT). README.md, RUN_IT_YOURSELF.md, INDEX.csv, how-we-built-it/COMMANDS.md and the-record-we-beat/RECORD.md were updated to that reading and to the merged 3400 as the best value known, which 3401 exceeds by 1; the object, how-we-built-it/start-3400words.txt, cwbst.cpp, rebuild.sh and the logs did not change.
 
 ## Summary
 

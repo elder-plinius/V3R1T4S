@@ -5,13 +5,15 @@ Fetched with one plain curl request. Times are UTC.
 | item | value |
 |---|---|
 | URL | https://aeb.win.tue.nl/codes/Andw.html |
-| fetched (UTC) | 2026-12-13T04:50:04Z |
+| fetched (UTC) | 2026-12-13T17:27:27Z |
 | HTTP status | 200 |
-| Date header | Sun, 13 Dec 2026 04:50:04 GMT |
-| Last-Modified header | Sat, 12 Dec 2026 21:11:27 GMT |
-| ETag header | "20752-66276407d33ac" |
-| Content-Length header | 132946 |
-| sha256 of the fetched page | 5ba1198dcdb518589100468901ef2d3322675a19f36bb7e704495fdf4e1f63b2 |
+| Date header | Sun, 13 Dec 2026 17:27:27 GMT |
+| Last-Modified header | Sun, 13 Dec 2026 14:23:30 GMT |
+| ETag header | "20886-66284ab575c03" |
+| Content-Length header | 133254 |
+| sha256 of the fetched page | 1f16bb0927fb35e38885001b5ba8d3ef767f827117ba8cc58cc5834083bb6876 |
+
+An earlier reading, at 2026-12-13T04:50:04Z (Last-Modified Sat, 12 Dec 2026 21:11:27 GMT, sha256 of the page 5ba1198dcdb518589100468901ef2d3322675a19f36bb7e704495fdf4e1f63b2), showed the same cell.
 
 ## Extracted cell
 
@@ -41,10 +43,10 @@ A code by the same contributor (hexadecimal words), built by the same search fro
 
 ## Other claims on the same cell in this repository
 
-Read through the GitHub API (all pull requests, open and closed) at 2026-12-13T04:50:24Z:
+Read through the GitHub API (all pull requests, open and closed) at 2026-12-13T17:27:55Z:
 
-- Pull request #1347, "[claim] constant-weight-codes: A(27,8,12) >= 3400 (table 3393)", by Benjamin Meadows, opened 2026-12-04T15:06:09Z, open (draft, not merged). 3400 words: the output of run 13 of the same chain, included here as how-we-built-it/start-3400words.txt. The object here has 3401 words, 1 more, and shares 3361 words with it.
+- Pull request #1347, "[claim] constant-weight-codes: A(27,8,12) >= 3400 (table 3393)", by Benjamin Meadows, opened 2026-12-04T15:06:09Z, merged 2026-12-13T13:32:50Z (merge commit 3885b25744c5a72f69606f1dd6b3ec8cdf2a2e94; folder known-knowns/bigger-codes/2026-12-03-benjamin-meadows-ffb0a04d). 3400 words, the best value known for this cell: the output of run 13 of the same chain, included here as how-we-built-it/start-3400words.txt. The object here has 3401 words, 1 more, and shares 3361 words with it.
 - Pull request #1281, "[claim] constant-weight-codes: A(27,8,12) >= 3393 (table 3387)", by Benjamin Meadows, opened 2026-11-28, closed 2026-12-03, not merged.
 - Pull request #1262, "[claim] constant-weight-codes: A(27,8,12) >= 3387 (table 3374)", by Benjamin Meadows, opened 2026-11-27, closed 2026-11-28, not merged.
 
-No other pull request title names this cell, a GitHub search of the repository's pull requests for "A(27,8,12)" and for "A(27,8,15)" returned only these three, and no file under known-knowns/ or in TROPHY_CASE.md on the main branch (commit a28a319302b28b1c828d4eda20c6e20ded08e294) names it.
+No other pull request title names this cell, a GitHub search of the repository's pull requests for "A(27,8,12)" and for "A(27,8,15)" returned only these three, and on the main branch (commit e9776400e4a170d5b4f4770c29825860525dff38) the only files under known-knowns/ or in TROPHY_CASE.md that name the cell are those of the merged folder of #1347.
