@@ -30,7 +30,7 @@ The page says "last modified: 2006-04-07" for the cell text. The qubit table is 
 - This covers only this cell under the partial win p1 of the target codetables-binary-linear (a quantum code above the live codetables.de quantum lower bound). It is not a claim under the target's main success criterion, which concerns linear codes over GF(q), and it says nothing about the other five cells of the same object file.
 - It says nothing about novelty against the literature beyond what the panel searched: the panel's search was weak (arXiv, a few queries, no access to Grassl's private tables or Magma), and an unposted or unindexed earlier code with these parameters cannot be excluded. The live table is the status source.
 - The distance is exactly 4, which equals the cell's upper bound, so the cell closes. The six cells come from one construction (an extension of a [[64,53,4]] code with 11 parity checks); each was judged separately and none follows from another or from a neighbouring live cell, but a reader who counts constructions rather than cells should count one family.
-- The object file credits its base code [[64,53,4]] to "Dastbasteh et al."; the novelty skeptic believes it is the Bierbrauer-Edel quantum twisted code and could not confirm the attribution. No credit is given here for the base code beyond codetables.de.
+- The base code [[64,53,4]] is not claimed here. It is the quantum twisted code that codetables.de lists with "Construction type: Dastbasteh" (https://codetables.de/QECC.php?q=4&n=64&k=53, read on 2026-12-11), and the object file credits it to "Dastbasteh et al."; see Credits.
 - The construction code is not in this package (how-we-built-it/README.md).
 - Not peer reviewed. It was checked by a three-skeptic panel (panel/; the skeptics are Claude Code subagents of a different model family from the object's builder) and by the standalone checker shipped here.
 
@@ -41,6 +41,6 @@ New filing. It is not a refile of an earlier pull request.
 ## Credits
 
 - Markus Grassl and codetables.de (https://codetables.de/): the quantum code table this claim is compared against, and the stored [[64,53,4]]-derived codes at neighbouring lengths.
-- The base code [[64,53,4]]: attribution unconfirmed (see Not claimed); no author is credited.
+- Dastbasteh et al.: the base code [[64,53,4]], a quantum twisted code. The object file credits it to "Dastbasteh et al.", and the codetables.de page of that cell, https://codetables.de/QECC.php?q=4&n=64&k=53 (read on 2026-12-11), gives "Construction type: Dastbasteh" for it.
 - The object's builder: the contributor's AI search agent (Gemini, called Argon), working for the contributor calgulbenkian.
 - Contributor credit: calgulbenkian.
