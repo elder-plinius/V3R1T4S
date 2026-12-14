@@ -1,0 +1,20 @@
+{
+  "target_id": "brainfuck-constants-shorter",
+  "claim_level": "solution_claim",
+  "category": "non-wrapping",
+  "n": 100,
+  "program": "+[>+++++<-[-<]>]>",
+  "length": 17,
+  "cells_used": 5,
+  "final_ptr": 4,
+  "final_tape": [0, 0, 0, 0, 100],
+  "min_cell_value": 0,
+  "max_cell_value": 100,
+  "steps": 442,
+  "left_of_origin": false,
+  "live_table_fetch_utc": "2026-11-29T11:54:08Z",
+  "live_table_http_status": 200,
+  "live_table_sha256": "d78c05da7dbb20b80f70cceea943fdd429372ae6abfbb3fe810cc29471db0dd4",
+  "table_smallest_nonwrap_any": 23,
+  "table_smallest_nonwrap_nonsoft": 23
+}
