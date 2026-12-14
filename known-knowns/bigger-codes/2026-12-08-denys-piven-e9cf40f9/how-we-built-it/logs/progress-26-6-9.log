@@ -1,0 +1,5 @@
+# every search slice on A(26,6,9) from the overnight run (local time UTC+2, 2026-12-08): time, engine, seconds, size before -> after, gain
+00:50:08    A(26,6,9) hunt  121s  5997 -> 5997  gain +0
+02:06:20 ** A(26,6,9) hunt  181s  5997 -> 5998  gain +1
+02:11:21    A(26,6,9) hunt  301s  5998 -> 5998  gain +0
+08:27:24    A(26,6,9) hunt  181s  5998 -> 5998  gain +0
