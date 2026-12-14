@@ -1,0 +1,47 @@
+$ date -u
+Mon Dec 14 22:40:39 UTC 2026
+$ nice -n 10 timeout 600 python3 -I -B search_comp.py cross6 5 2 240 gen ../output/search11/C6xH5_gen_s2
+t=0 evals=2 restart=0 best=56
+t=0 evals=13 restart=0 best=60
+t=0 evals=27 restart=0 best=112
+t=0 evals=59 restart=0 best=113
+t=0 evals=61 restart=0 best=118
+t=0 evals=66 restart=0 best=222
+t=0 evals=70 restart=0 best=230
+t=0 evals=75 restart=0 best=307
+t=0 evals=77 restart=0 best=312
+t=0 evals=141 restart=0 best=319
+t=0 evals=156 restart=0 best=323
+t=0 evals=158 restart=0 best=333
+t=0 evals=208 restart=0 best=336
+t=0 evals=212 restart=0 best=355
+t=0 evals=251 restart=0 best=477
+t=0 evals=272 restart=0 best=479
+t=0 evals=344 restart=0 best=481
+t=0 evals=393 restart=0 best=490
+t=1 evals=466 restart=0 best=493
+t=1 evals=470 restart=0 best=498
+t=1 evals=471 restart=0 best=503
+t=1 evals=622 restart=0 best=510
+t=1 evals=968 restart=0 best=522
+t=1 evals=980 restart=0 best=523
+t=1 evals=1040 restart=0 best=531
+t=1 evals=1077 restart=0 best=545
+t=7 evals=6407 restart=1 best=547
+t=8 evals=6445 restart=1 best=817
+t=8 evals=6481 restart=1 best=828
+t=8 evals=6493 restart=1 best=841
+t=8 evals=6607 restart=1 best=848
+t=9 evals=7446 restart=1 best=853
+t=59 evals=42268 restart=7 best=894
+t=68 evals=47824 restart=8 best=966
+t=68 evals=47890 restart=8 best=971
+t=169 evals=107184 restart=16 best=974
+t=223 evals=137483 restart=20 best=986
+t=223 evals=137547 restart=20 best=992
+t=224 evals=137871 restart=20 best=994
+t=228 evals=140118 restart=20 best=1028
+BEST base=cross6 k=5 seed=2 mode=gen count=1028 enum_recount=1028 corner_count=13 evals=147548 restarts=22
+exit status: 0
+$ date -u
+Mon Dec 14 22:44:39 UTC 2026

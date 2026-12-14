@@ -1,0 +1,9 @@
+$ date -u
+Mon Dec 14 23:03:27 UTC 2026
+$ nice -n 10 timeout 2400 python3 -I -B h1h2_11.py ../output/poster ascent5 DS3 poster5 480 1
+  start 1: local maximum 1151 at H1 ((4, 1, 0, 3, 2), (1, 3, 4, 0, 2)), H2 ((0, 4, 2, 1, 3), (4, 0, 1, 2, 3))
+  start 2: local maximum 1154 at H1 ((2, 1, 4, 0, 3), (1, 4, 2, 3, 0)), H2 ((3, 0, 4, 1, 2), (3, 2, 1, 4, 0))
+DS3 x poster5: alternating scans of H1 and H2 from 4 random starts (18 scans of 14400, seed 1, 480 s cap): largest count 1154 at H1 ((2, 1, 4, 0, 3), (1, 4, 2, 3, 0)), H2 ((3, 0, 4, 1, 2), (3, 2, 1, 4, 0)) (enumeration recount 1154). A search, not a proof.
+exit status: 0
+$ date -u
+Mon Dec 14 23:11:38 UTC 2026

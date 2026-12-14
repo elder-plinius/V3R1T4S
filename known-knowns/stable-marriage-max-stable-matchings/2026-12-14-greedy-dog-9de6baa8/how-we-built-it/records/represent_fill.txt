@@ -1,0 +1,7 @@
+$ date -u
+Mon Dec 14 23:25:41 UTC 2026
+$ python3 -I -B represent_fill.py parts/candidate_n11_1883.prefs
+parts/candidate_n11_1883.prefs: 1883 stable matchings; pseudo-Latin completion keeps 1184 of 1210 list constraints (26 dropped); the completion has 1883 stable matchings; same set of stable matchings: True
+exit status: 0
+$ date -u
+Mon Dec 14 23:25:42 UTC 2026

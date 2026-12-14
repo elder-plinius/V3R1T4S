@@ -1,0 +1,6 @@
+$ date -u
+Mon Dec 14 22:37:44 UTC 2026
+$ nice -n 10 timeout 3000 ./sa2.exe 11 12 40000000 4 0.12 0.004 0.15 0.03 ../output/r11.txt
+exit status: 0
+$ date -u
+Mon Dec 14 22:49:55 UTC 2026

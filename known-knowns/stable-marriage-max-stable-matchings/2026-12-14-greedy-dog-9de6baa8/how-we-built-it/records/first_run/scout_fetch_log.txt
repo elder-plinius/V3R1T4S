@@ -1,0 +1,10 @@
+2026-12-14T22:32:53Z | https://oeis.org/A357271 | http_code=200 size=16967 | oeis_A357271.html | sha256 5a0ea8b46c38e7cd9c07ad9783773cee4f4561bdd4db567e121c0b118be004f9
+2026-12-14T22:33:00Z | https://oeis.org/A357271/b357271.txt | http_code=200 size=297 | oeis_b357271.txt | sha256 0d0e95042f30b2f8be60174047a5a03ea45bf70203d39e40b1665d0085b32b4a
+2026-12-14T22:33:05Z | https://oeis.org/A357271/a357271_1.txt | http_code=200 size=11018 | oeis_a357271_1.txt | sha256 95735e185c5435e7cbe4c6753fe4e4ee120321457279f1f3283523654db5cd47
+2026-12-14T22:33:11Z | https://oeis.org/search?q=id:A069156&fmt=text | http_code=200 size=791 | oeis_A069156_text.txt | sha256 a0b564cfb51317f995f0719e2cbd6feb54bc76e38239c7b2d1427240220f8a61
+2026-12-14T22:33:17Z | https://oeis.org/search?q=id:A065982&fmt=text | http_code=200 size=1067 | oeis_A065982_text.txt | sha256 0d200c3762291061ba6885a8e7b9e082ec537a3acfeae28fa7d86f3afeaa0046
+2026-12-14T22:33:23Z | https://oeis.org/search?q=id:A001791&fmt=text | http_code=200 size=15589 | oeis_A001791_text.txt | sha256 dfc40df61ec0d66e5c042948a9969d59e2344049c5fb6bf4ad6e52f72e6513ef
+2026-12-14T22:33:29Z | https://oeis.org/search?q=id:A371810&fmt=text | http_code=200 size=2217 | oeis_A371810_text.txt | sha256 fb71c17c72ac94a4b56bc61fde7ff1faecb0c275117da713a8e4b0ea60cefa06
+2026-12-14T22:33:35Z | https://api.github.com/search/issues?q=repo:elder-plinius/V3R1T4S+is:pr+is:open+stable-marriage&per_page=100 | http_code=200 size=48356 | github_prs_open.json | sha256 26854878df8d6eedc0b1020f377ef25c5e30a1505f95e611e97a368b65f3c37a
+2026-12-14T22:33:43Z | https://api.github.com/search/issues?q=repo:elder-plinius/V3R1T4S+is:pr+is:closed+stable-marriage&per_page=100 | http_code=200 size=63888 | github_prs_closed.json | sha256 0f213969047f5a170b978e5d815a43e2f34705b6a20d2a3dc026d4d1f1fcddbc
+2026-12-14T22:35:20Z | arxiv api query abs:"stable matchings" AND abs:"maximum number" | http_code=200 size=18907 | arxiv_query.xml | sha256 98e7beb3445fa0a962bdc5af7e5352375012ee9c90d5b5c587da352601cc4def

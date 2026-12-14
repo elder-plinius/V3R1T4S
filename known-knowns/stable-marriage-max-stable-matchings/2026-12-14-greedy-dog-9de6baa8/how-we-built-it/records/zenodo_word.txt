@@ -1,0 +1,13 @@
+$ date -u
+Mon Dec 14 23:23:56 UTC 2026
+$ nice -n 10 timeout 3000 python3 -I -B zenodo_11.py word parts/atashbar_n11_1854_word.txt parts/word.txt
+published word: 52 events, 52 carried out; rebuilt lists equal to the published lists: True; count 1854
+self-test of the builder on the word of the object: 53 events, 53 carried out; rebuilt lists equal to object.prefs: True; count 1883
+replace one exchange by another pair:            2808 words; largest count 1854 (enumeration recount 1854); five largest values: 1854 (x1), 1834 (x54), 1830 (x5), 1828 (x54), 1820 (x6)
+delete one exchange:                               52 words; largest count 1834 (enumeration recount 1834); five largest values: 1834 (x1), 1830 (x1), 1828 (x1), 1820 (x1), 1812 (x1)
+insert one exchange at any position:             2915 words; largest count 1854 (enumeration recount 1854); five largest values: 1854 (x1913), 1799 (x5), 1768 (x1), 1766 (x2), 1762 (x6)
+swap two adjacent events:                          51 words; largest count 1854 (enumeration recount 1854); five largest values: 1854 (x40), 1834 (x1), 1799 (x1), 1774 (x1), 1728 (x1)
+largest value reached by a single-event edit of the published word: 1854 (10 s)
+exit status: 0
+$ date -u
+Mon Dec 14 23:24:06 UTC 2026

@@ -1,0 +1,23 @@
+$ date -u
+Mon Dec 14 22:37:44 UTC 2026
+$ sha256sum result/object.prefs result/matchings.txt
+9de6baa8e3d9252d4577002b91836f671c3f4abe182e7118d00f0379ead0f8f1 *result/object.prefs
+9595172cbd8a0ce5d4eb44ded04a7ac39db4cfdb31bbe428891badeac2cf2091 *result/matchings.txt
+$ python3 -I code/enum_count.py result/object.prefs 1883
+n=11 stable_matchings=1883
+exit status: 0
+$ python3 -I code/rotation_count.py result/object.prefs 1883
+order 11: 53 rotations, 1883 down-sets
+exit status: 0
+$ python3 -I code/blocks_and_lists.py result/object.prefs result/matchings.txt 1883
+list check: 1883 lines, 0 rejected, 1883 distinct stable matchings
+stable pairs: 117; lengths of the men's stable lists: [10, 10, 10, 10, 11, 11, 11, 11, 11, 11, 11]
+B1  direct sum: stable-pair graph is connected -> ruled out
+B2w weak twin test: men without a twin 2, women without a twin 3 -> product with an order-2 instance ruled out
+B2a doubling H[K2] (consistent adjacent couples on both sides): ruled out
+B2b product K2[H] (stable lists split half and half by a 2-colouring, both sides): ruled out
+exit status: 0
+$ python3 -I code/ops2inst.py "$(sed -n 2p result/word.txt)" 11 | tail -n +2 | tr -d "\r" > output/regenerated_data_lines.txt; grep -v "^#" result/object.prefs | tr -d "\r" | cmp - output/regenerated_data_lines.txt && echo IDENTICAL
+IDENTICAL
+$ date -u
+Mon Dec 14 22:37:45 UTC 2026

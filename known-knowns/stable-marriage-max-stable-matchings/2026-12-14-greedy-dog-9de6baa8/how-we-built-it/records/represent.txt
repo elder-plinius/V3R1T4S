@@ -1,0 +1,9 @@
+$ date -u
+Mon Dec 14 23:25:41 UTC 2026
+$ python3 -I -B represent_E.py parts/candidate_n11_1883.prefs
+parts/candidate_n11_1883.prefs: order 11, 1883 stable matchings, 117 stable pairs
+  full lists: NOT representable; a cycle of length 12: (m3,w5) -> (m7,w5) -> (m9,w5) -> (m2,w5) -> (m2,w4) -> (m2,w11) -> (m2,w9) -> (m9,w9) -> (m9,w7) -> (m9,w1) -> (m6,w1) -> (m6,w5)
+  lists restricted to stable pairs: representable
+exit status: 0
+$ date -u
+Mon Dec 14 23:25:41 UTC 2026

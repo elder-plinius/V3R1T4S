@@ -1,0 +1,15 @@
+$ date -u
+Mon Dec 14 23:25:15 UTC 2026
+$ python3 -I -B edits_11.py ../output/poster restrict12
+D^2S(3) (Thurber, Table 3 for n = 12)                (6472): 144 restrictions to order 11; largest count 1080 (enumeration recount 1080)
+DS(3) pf 2                                           (6472): 144 restrictions to order 11; largest count 1080 (enumeration recount 1080)
+6cross pf 2                                          (6472): 144 restrictions to order 11; largest count 1080 (enumeration recount 1080)
+G(8) x G(4) (A069156, n = 12)                        (4360): 144 restrictions to order 11; largest count 1044 (enumeration recount 1044)
+lexicographic product 6cross[K2]                     (6472): 144 restrictions to order 11; largest count 1080 (enumeration recount 1080)
+lexicographic product K2[6cross]                     (5366): 144 restrictions to order 11; largest count 852 (enumeration recount 852)
+lexicographic product DS(3)[K2]                      (6472): 144 restrictions to order 11; largest count 1080 (enumeration recount 1080)
+lexicographic product K2[DS(3)]                      (5366): 144 restrictions to order 11; largest count 852 (enumeration recount 852)
+largest restriction of an order-12 instance to order 11: 1080
+exit status: 0
+$ date -u
+Mon Dec 14 23:25:16 UTC 2026

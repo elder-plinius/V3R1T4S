@@ -1,0 +1,14 @@
+$ date -u
+Mon Dec 14 23:24:46 UTC 2026
+$ python3 -I -B zenodo_11.py compose
+parts read (rotation counter / enumeration): order 9: 420 / 420; order 10: 1008 / 1008; order 11: 1854 / 1854
+the published order-10 instance and the order-10 instance of pull request 1288 have the same lists: False
+H(9) x G(2), Zenodo 420 instance: 900 as the paper reads (H1 = H2 = G(2)); all 16 pairs (H1, H2) of row x column permutations of G(2): largest 958 (enumeration recount 958)
+Theorem 2, n=9, k=2, Zenodo 420 instance and G(2): 900 (formula f(k)(f(n)+1): 842; enumeration recount 900)
+H(10) x G(1), Zenodo 1008 instance: 1086; Theorem 2 layout: 1086 (formula 1009; enumeration recounts 1086, 1086)
+H(10) x G(1), 1008 instance of pull request 1288: 1064; Theorem 2 layout: 1064 (formula 1009; enumeration recounts 1064, 1064)
+direct sums: Zenodo 420 (+) G(2): 840; Zenodo 1008 (+) G(1): 1008
+formula values with the values published today: Theorem 2 with 9 + 2: 2*(420+1) = 842; with 10 + 1: 1*(1008+1) = 1009; direct sums at most 1008
+exit status: 0
+$ date -u
+Mon Dec 14 23:24:46 UTC 2026

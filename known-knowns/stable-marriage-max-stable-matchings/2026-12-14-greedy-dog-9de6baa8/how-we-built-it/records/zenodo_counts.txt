@@ -1,0 +1,35 @@
+$ date -u
+Mon Dec 14 23:23:44 UTC 2026
+$ python3 -I code/convert_zenodo.py <zenodo package>/instances/cert_n9_420.txt result/atashbar_n9_420.prefs result/atashbar_n9_420_word.txt
+cert_n9_420.txt: order 9, 33 events in the word -> atashbar_n9_420.prefs
+$ python3 -I code/enum_count.py result/atashbar_n9_420.prefs
+n=9 stable_matchings=420
+exit status: 0
+$ python3 -I code/rotation_count.py result/atashbar_n9_420.prefs
+order 9: 33 rotations, 420 down-sets
+exit status: 0
+$ python3 -I code/convert_zenodo.py <zenodo package>/instances/cert_n10_1008.txt result/atashbar_n10_1008.prefs result/atashbar_n10_1008_word.txt
+cert_n10_1008.txt: order 10, 43 events in the word -> atashbar_n10_1008.prefs
+$ python3 -I code/enum_count.py result/atashbar_n10_1008.prefs
+n=10 stable_matchings=1008
+exit status: 0
+$ python3 -I code/rotation_count.py result/atashbar_n10_1008.prefs
+order 10: 43 rotations, 1008 down-sets
+exit status: 0
+$ python3 -I code/convert_zenodo.py <zenodo package>/instances/cert_n11_1854.txt result/atashbar_n11_1854.prefs result/atashbar_n11_1854_word.txt
+cert_n11_1854.txt: order 11, 52 events in the word -> atashbar_n11_1854.prefs
+$ python3 -I code/enum_count.py result/atashbar_n11_1854.prefs
+n=11 stable_matchings=1854
+exit status: 0
+$ python3 -I code/rotation_count.py result/atashbar_n11_1854.prefs
+order 11: 52 rotations, 1854 down-sets
+exit status: 0
+$ sha256sum <zenodo package>/instances/*.txt result/atashbar_*.prefs
+2e5a429a79e584965b5582e47b16ae74f2c08fbabb6761a790563a2fbd395578 *cert_n10_1008.txt
+71ed357d0159b496929332477a75be04616079b8670642c100b606a4db810807 *cert_n11_1854.txt
+bcc963537789f73e3efbbe43998a8a012b1b146e19184123ffbf597a1dd85fe0 *cert_n9_420.txt
+d60c3a1edcb85628d56f3b18601d9e3c958bbfef0e6413000d7ce0f007024810 *result/atashbar_n10_1008.prefs
+743d953473687bd1155d0509a531a345bb0dd7944fecbaa738407b5cffe6e033 *result/atashbar_n11_1854.prefs
+8ffc210cb138e7be71012985453150d6149020b1cc14b35ea184917555778791 *result/atashbar_n9_420.prefs
+$ date -u
+Mon Dec 14 23:23:45 UTC 2026
