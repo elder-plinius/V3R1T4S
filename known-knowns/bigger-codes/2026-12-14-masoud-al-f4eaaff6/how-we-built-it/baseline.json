@@ -1,0 +1,15 @@
+{
+  "cell": [
+    27,
+    6,
+    9
+  ],
+  "lower": 8326,
+  "upper": 23673,
+  "seed_source": "https://raw.githubusercontent.com/DenysPiven/constant-weight-codes/08fc7632992ce07ef95f626687fabdbe1cb0e73a/codes/d6/a27.6.9.8326.txt",
+  "seed_sha256": "8e827c7d9deafb0c9e90e5227ca654a0a2c5373c3d803a858a1d9a8a96631b5e",
+  "checked_at": "2026-12-13T13:20:44.935272+00:00",
+  "evidence": "[workspace]/work/hq-batch/bounds-next-5yS9iP",
+  "v3r1t4s_revision": "a28a319302b28b1c828d4eda20c6e20ded08e294",
+  "cwc_revision": "08fc7632992ce07ef95f626687fabdbe1cb0e73a"
+}
