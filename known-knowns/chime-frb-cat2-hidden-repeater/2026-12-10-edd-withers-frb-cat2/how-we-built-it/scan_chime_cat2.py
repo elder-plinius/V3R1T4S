@@ -1,5 +1,19 @@
 #!/usr/bin/env python3
-"""Reproducible CHIME/FRB Catalog 2 pairwise Bayes-factor & 50,000-trial shuffled-sky MC search."""
+"""Reproducible CHIME/FRB Catalog 2 pairwise Bayes-factor & 50,000-trial shuffled-sky MC search.
+
+ANALYST CHOICES (fixed before the headline pair was identified; not tuned per-pair, but choices,
+not "parameter-free" — each is a modelling decision and the sensitivity analysis in CLAIM.md /
+README.md reports how the FAP moves when they change):
+  - DM scatter floor: effective DM sigma = sqrt(dm_err^2 + 1.0) pc/cm^3 (line ~18). Removing it
+    raises the post-trials FAP from ~2.5e-4 to ~1.3e-3 (100k-trial replication).
+  - KDE bandwidths: DM bandwidth 35.0 pc/cm^3; Dec bandwidth 3.0 deg (empirical background
+    densities p(DM) and p_sky(Dec)).
+  - KDE density floor: max(density, 1/(10*N*bw)) — prevents zero densities in sparse tails.
+  - cos(Dec) exposure floor 0.02 (RA-pair prior); criterion (2) allowance +2.0 pc/cm^3.
+  - The rounded box (sep <= 0.01 deg, dDM <= 0.5 pc/cm^3) was chosen POST HOC as a non-tuned
+    sanity statistic and is labelled as such everywhere.
+  - Unweighted chi2 statistic (no KDE weights, no scatter floor) gives ~3.7e-3 post-trials.
+"""
 import csv
 import math
 import sys

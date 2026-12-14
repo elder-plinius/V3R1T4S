@@ -1,0 +1,24 @@
+{
+  "pair": [
+    "FRB20200511C",
+    "FRB20211128E"
+  ],
+  "n_oneoffs": 3258,
+  "n_pairs_total": 5305653,
+  "n_dm_pairs": 19759,
+  "n_trials": 50000,
+  "obs_dra_cos_deg": 0.0031883236637160603,
+  "obs_ddec_deg": 0.0058100170825525765,
+  "obs_ang_sep_deg": 0.006627345342153565,
+  "obs_ddm": 0.17688324101322905,
+  "obs_vol": 3.276623177740362e-06,
+  "obs_chi2": 0.125379562054201,
+  "fap_vol": 0.00108,
+  "hits_vol": 54,
+  "fap_sep_and_ddm": 0.0,
+  "hits_both": 0,
+  "fap_chi2": 0.00156,
+  "hits_chi2": 78,
+  "fap_round_0p01deg_0p5dm": 0.00018,
+  "hits_round": 9
+}

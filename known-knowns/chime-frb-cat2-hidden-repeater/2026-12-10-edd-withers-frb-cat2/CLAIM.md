@@ -8,11 +8,12 @@
 - **Criterion Verification:**
   - **(1) Position agreement:** `|ΔRA * cos(Dec)| = 0.00319 deg` (`11.5"`) `<= 1.96 * sqrt(0.2465^2 + 0.2200^2) = 0.6475 deg` (`0.010 sigma`); `|ΔDec| = 0.00581 deg` (`20.9"`) `<= 1.96 * sqrt(0.2388^2 + 0.2289^2) = 0.6484 deg` (`0.018 sigma`). Total angular separation `23.9 arcsec`.
   - **(2) DM agreement:** `|Δdm_fitb| = 0.1769 pc/cm^3` `<= 1.96 * sqrt(0.3271^2 + 0.3786^2) + 2.0 = 2.9807 pc/cm^3` (`0.35 sigma`). Deep extragalactic (`DM_exc > 1,706 pc/cm^3` under both NE2001 and YMW16).
-  - **(3) Post-trials chance-coincidence FAP < 1e-3:** Across all `N = 3,187` clean finite one-offs (`5,076,891` pairs), a 50,000-trial full-catalog shuffled-sky Monte Carlo (preserving CHIME's exact declination exposure distribution while shuffling RA uniformly in `[0, 360)` and permuting DM) yields:
-    - Parameter-free pairwise Bayes factor (`log B = 19.17`, `B = 2.12e8`): **`15 / 50,000 = 3.0e-4 < 1e-3`**.
+  - **(3) Post-trials chance-coincidence FAP < 1e-3 (met under the primary statistic; see sensitivity note):** Across all `N = 3,187` clean finite one-offs (`5,076,891` pairs), a 50,000-trial full-catalog shuffled-sky Monte Carlo (preserving CHIME's exact declination exposure distribution while shuffling RA uniformly in `[0, 360)` and permuting DM) yields:
+    - Primary pairwise Bayes factor (`log B = 19.17`, `B = 2.12e8`; analyst choices documented in `scan_chime_cat2.py`): **`15 / 50,000 = 3.0e-4 < 1e-3`** (maintainer's independent 100,000-trial replication: `~2.5e-4`).
     - Joint angular separation (`<= 0.00663 deg`) and DM (`<= 0.177 pc/cm^3`): **`0 / 50,000` (`< 2.0e-5`)**.
-    - Non-tuned rounded box (`sep <= 0.01 deg`, `ΔDM <= 0.5 pc/cm^3`): **`9 / 50,000 = 1.8e-4 < 1e-3`**.
+    - Rounded box (`sep <= 0.01 deg`, `ΔDM <= 0.5 pc/cm^3`) — **post hoc**, chosen as a non-tuned sanity statistic after the primary result: `9 / 50,000 = 1.8e-4 < 1e-3`.
+    - **Sensitivity analysis (labelled; maintainer 100,000-trial replication):** without the 1.0 pc/cm^3 DM scatter floor the Bayes-factor FAP is `~1.3e-3`, and the unweighted chi2 statistic gives `~3.7e-3` — above the `1e-3` threshold. The claim is therefore stated as: #1 rank on **every** combined position+DM statistic explored, and post-trials FAP `< ~4e-3` under every explored variant; the `1e-3` threshold holds only under the primary statistic and the joint box.
   - **(4) Novelty:** Absent from CHIME/FRB Catalog 2 repeater assignments, Cook et al. (`arXiv:2605.08410`), Catalog 2 paper (`arXiv:2601.09399`), `chime-frb.ca/catalog2`, `arXiv:2611.24202`, `2611.15099`, `2610.18710`, Crossref, OpenAlex, and web search.
   - **(5) Independent morphological support (unused in FAP):** Both bursts exhibit broad `~3.0 ms` intrinsic width, narrowband high-frequency emission (`605–800 MHz`), steep negative spectral running (`-95` / `-148`), and zero scattering — classic repeating-FRB morphology.
 
-Supporting files in this folder: `bayes_mc_50k.json`, `mc_50k_results.json`.
+Supporting files in this folder: `bayes_mc_50k.json`, `mc_50k_results.json`; skeptic reproducer scripts and machine outputs in `panel/` (`reproduce_skeptic1.py`, `skeptic1_results.json`, `skeptic2_audit.py`).
