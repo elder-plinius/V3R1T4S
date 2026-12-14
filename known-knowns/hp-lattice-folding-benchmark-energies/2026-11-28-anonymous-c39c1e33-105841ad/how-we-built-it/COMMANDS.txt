@@ -1,0 +1,30 @@
+How the exhibit was found (workspace run 2026-11-28-0341, 2026-11-28):
+
+# engine build (from how-we-built-it/hpfold_tri4.c; sha256 01c82fd3a97988a1f41aca639c166823034061765e27aa337a6280ef28eeb950):
+gcc -O2 -o hpfold_tri4 hpfold_tri4.c -lm
+./hpfold_tri4 selftest          # 12 lattice symmetries preserve the neighbour set; occupancy round trip
+
+# the scored run (nice 10, PID recorded, 120 s checkpoints, 2400 s cap via the engine's alarm):
+HPINIT=<seed conformation> ./hpfold_tri4 <seqs/s1_9.txt> 1 2400 v4_s1_9_a
+# -> PID 149243, launched 2026-11-28T04:02:22Z, seeded (HPINIT) from runs/2026-11-27-0354/claim/object/exhibit_s1_9_v3.txt (our own -99 of 2026-11-27)
+# -> log: how-we-built-it/run_log_s1_9.txt
+HPINIT workspace-runs/2026-11-27-0354/claim/object/exhibit_s1_9_v3.txt loaded: energy -99
+[  619s] improve energy -100
+[ 1932s] improve energy -101
+FINAL hops=748 hopfail=447 kicks=0 accepted=49 rejected=252 reheats=48 qiter=12020026 qmoves=1492365 sregs=2338304 pivots=93731 cranks=37463 best=-101
+# verification (deterministic, independent of the engine):
+python3 check_from_def.py <v4_s1_9_a>.best <seqs/s1_9.txt>
+# -> VALID: n=85, lattice=2D-triangular, H-H contacts=101, energy=-101
+
+Engine notes (honest):
+- v4 replaces the v3 random mix (which gave each big regrowth only ~10 descent
+  iterations before the next hop and random-restarted every 4M iterations) by a
+  real perturb->quench loop. Two bugs were caught by the gates before any scored
+  run (an energy recount taken before the pivot coordinates were installed; a
+  typo in the regrowth completion test); see how-we-built-it/PREREG.md.
+- The exhibit's validity is established by the deterministic checker, not by the
+  search path. The run is stochastic: a different RNG stream may or may not
+  reach the same conformation.
+
+Engine source note: how-we-built-it/hpfold_tri4.c differs from the engine that produced the object (sha256 01c82fd3a97988a1f41aca639c166823034061765e27aa337a6280ef28eeb950, kept in the contributors' workspace) in exactly one string on one line: the path of the file dumped when the built-in assertion fails, which was an absolute path in the system temporary directory and is now "./hpfold_tri4_assert_fail.conf" (changed because the kit's leak check rejects temporary-folder paths). The assertion never fired in the scored runs; the search behaviour is identical. Packaged source sha256: aa23106235ab13fad3f2a5981577f85a77e3d7ef72d173ec49640dec1cdf10c8.
+(Log lines quoted above and in run_log_s1_9.txt are verbatim except that the workspace's absolute path is written workspace-runs/.)
