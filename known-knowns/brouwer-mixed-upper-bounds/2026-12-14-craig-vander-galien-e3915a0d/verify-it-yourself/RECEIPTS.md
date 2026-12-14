@@ -1,0 +1,7 @@
+Run on 2026-12-14T05:21:16Z with `sh verify-it-yourself/run_checks.sh`.
+
+```text
+representation N(4,9,3) <= 12847 rows 42 margin 6685169564430083597189198706962636219269251072
+obstruction N(4,9,3) <= 12847 rows 42 margin 6685169564430083597189198706962636219269251072
+PASS
+```
