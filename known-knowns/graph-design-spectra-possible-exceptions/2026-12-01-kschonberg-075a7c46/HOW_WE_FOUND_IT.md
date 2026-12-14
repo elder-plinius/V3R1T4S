@@ -1,0 +1,3 @@
+Contributor text, unverified.
+
+A role-count saturation forced every host vertex into exactly three degree-four K4 cores. Passing to core disjointness yielded a cubic graph on twelve labels; point incidences became triangle decompositions of its complement. After a random construction probe, the complete connected census and independently generated disconnected components gave a finite case list. Unrestricted roof/leaf exact cover found no extension. A row-variable CNF was too large for the local file cap, so an explicit branch-complete extension-state CNF was used instead. Its full semantic coverage and LRAT certificate were checked by independent programs and three fresh skeptics. Only the n10 order-sixteen exclusion is submitted.

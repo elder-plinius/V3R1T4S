@@ -1,0 +1,10 @@
+{
+  "url": "https://arxiv.org/search/math?searchtype=author&query=Forbes,+A+D",
+  "fetched_utc": "2026-12-01T23:23:01.1187949Z",
+  "time_basis": "curl body completion, native UTC command output",
+  "http_status": 200,
+  "sha256": "aa0f84ce2af55681940dc69c26a7c12debc9c52ff9f0133232098408a4d53ef4",
+  "actual_value": "Showing 1-16 of 16 results; the entry for Designs for graphs with six vertices and ten edges -- II is 2004.08963v1, and its abstract retains three possible exceptions. The exact n10/G178 order-16 identity and exception are supplied by Table 1 and Theorem 1.1(i) of that primary paper.",
+  "raw_body_name": "forbes-arxiv.html",
+  "access_method": "One plain curl request after the web tool reported a transport cache miss; no block or challenge, no retries."
+}
