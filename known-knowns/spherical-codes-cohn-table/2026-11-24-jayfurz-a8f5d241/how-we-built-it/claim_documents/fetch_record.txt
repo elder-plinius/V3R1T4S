@@ -1,0 +1,7 @@
+2026-11-24T11:22:12Z https://spherical-codes.org/plain 200 371025 46328e6605129b086ddc2baf72d91cf111e7e9a56a420ec313d0b026d1a77514 plain.txt
+2026-11-24T11:22:13Z https://spherical-codes.org/ 200 2911663 1db1a08625547273127221837de13f722cbbc81584d82a3436b548d0ed399b96 index.html
+2026-11-24T11:22:14Z https://spherical-codes.org/coordinates/3/36 200 2145 694b244efeebb3302357e8a96f020c5a64db74ff5bec6fc328c377eb864641e2 coordinates_3_36.txt
+2026-11-24T11:22:14Z https://spherical-codes.org/code/3/36 200 881 845560d3852e184428f1216fa6a577d729f3c5be230b519a00615271dfdfccef code_3_36.html
+2026-11-24T11:22:14Z https://spherical-codes.org/coordinates/3/19 200 1126 85d431e74781ed82cae83f07bb19d841de082beacf9f6c90441846d1f78d0fb8 coordinates_3_19.txt
+2026-11-24T11:22:15Z https://spherical-codes.org/coordinates/3/25 200 1483 11ce8f317f7a8eb317e02a83fbe26eaec1c852e7336851aff9905e1b3d5998b6 coordinates_3_25.txt
+2026-11-24T11:22:15Z https://spherical-codes.org/coordinates/3/26 200 1538 0a9abf33d8b5789b27548db4d6661b31cafdbe49c30091d0bb92ade9bcf303b8 coordinates_3_26.txt

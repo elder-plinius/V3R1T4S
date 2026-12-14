@@ -1,0 +1,2 @@
+{"d": 3, "N": 36, "backbone_points": 36, "contacts": 72, "equations": 108, "unknowns": 106, "rattlers": [], "double_rank": 106, "rigid_double": true, "double_sv_min": 0.02236434311769017, "double_gap_noncontact": 0.0005665926117410791, "double_worst_contact": 2.220446049250313e-16, "contact_set_stable": true}
+refined claim/data/coordinates_3_36.txt digits 17000 residual_bits 56555.5 rank_ok True c = 0.817248185289253178809460574090 min gap 0.00056659261174175673504 sec 25.6
