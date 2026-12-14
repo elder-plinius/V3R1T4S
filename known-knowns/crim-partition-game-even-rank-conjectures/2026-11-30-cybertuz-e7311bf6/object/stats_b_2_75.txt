@@ -1,0 +1,59 @@
+cal1: G([2,2,1]) expected 3 computed 3 -> PASS
+cal1: G([4,4,3,2,1]) expected 3 computed 3 -> PASS
+cal1: G([3,3,2,1]) expected 2 computed 2 -> PASS
+cal1: G([5,5,4,3,2,1]) expected 5 computed 5 -> PASS
+cal1: G(PS_6=[6,6,5,4,3,2,1]) expected 1 computed 1 -> PASS
+cal1: G(PS_7=[7,7,6,5,4,3,2,1]) expected 3 computed 3 -> PASS
+CRIM solver B (independent rerun) -- summary
+mode: full, N = 75
+representation: ascending parts; ascending-colex enumeration (largest-part-major blocks, recursive capped remainder); perfect-packing rank via Q[s][c]=#partitions of s with parts<=c
+rules: row move removes the i-th part; column move j in 1..l1 decrements every part >= j and drops zeros; G([])=0; normal play
+
+Cumulative 0..65:
+  partitions      = 14320697   (anchor 14320697) -> PASS
+  P               = 4035765   (anchor 4035765) -> PASS
+  psc (incl [])   = 15587
+  psc (excl [])   = 15586   (anchor 15586) -> PASS
+  psc_N           = 136   (anchor 136) -> PASS
+  meld2           = 7709   (anchor 7709) -> PASS
+  stack           = 2074930   (anchor 2074930) -> PASS
+  odd_rank_P      = 0
+  viol_a          = 0
+  viol_b          = 0
+  oae             = 7412
+  oae_in_N        = 0
+  eao_bad         = 0
+  meld2_bad       = 0
+  stack_bad       = 0
+  stack_we        = 1024
+
+Cumulative 0..75:
+  partitions      = 61537395   (expected 61537395) -> PASS
+  P               = 17320629
+  psc (incl [])   = 36597
+  psc (excl [])   = 36596
+  psc_N           = 216
+  meld2           = 23617
+  stack           = 8885042
+  odd_rank_P      = 0
+  viol_a          = 0
+  viol_b          = 0
+  oae             = 18551
+  oae_in_N        = 0
+  eao_bad         = 0
+  meld2_bad       = 0
+  stack_bad       = 0
+  stack_we        = 1369
+
+Calibration 1 (printed Grundy values): PASS
+  [2,2,1]
+  [4,4,3,2,1]
+  [3,3,2,1]
+  [5,5,4,3,2,1]
+  PS_6=[6,6,5,4,3,2,1]
+  PS_7=[7,7,6,5,4,3,2,1]
+Calibration 2 (Prop 10, [a,b] P iff a even, a+b<=75): 0 violations -> PASS
+Calibration 3 (Thm 11 corrected, [a,b,c] a>=3, a+b+c<=75): 0 violations -> PASS
+Calibration 4 (n<=65 baseline from prior independent run): see anchors above
+
+Wall time (DP+stats+calibrations): 33 s

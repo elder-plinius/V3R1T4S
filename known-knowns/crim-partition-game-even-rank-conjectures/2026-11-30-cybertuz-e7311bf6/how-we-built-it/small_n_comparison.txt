@@ -1,0 +1,56 @@
+CRIM solver B small-n validation
+  C solver  : solver_b small (ascending parts, ascending-colex enumeration,
+              Q[s][c] perfect-packing rank; rules verbatim)
+  reference : ref_small.py (descending tuples, dict memo, direct move gen)
+  scope     : n = 0..30
+
+G map comparison (every partition of every size 0..30):
+  partitions in ref: 28629, in C dump: 28629
+  only in ref: 0, only in C: 0, G mismatches: 0
+
+per-n statistics comparison (all fields incl. hash and rank_hist):
+  n=  0: OK
+  n=  1: OK
+  n=  2: OK
+  n=  3: OK
+  n=  4: OK
+  n=  5: OK
+  n=  6: OK
+  n=  7: OK
+  n=  8: OK
+  n=  9: OK
+  n= 10: OK
+  n= 11: OK
+  n= 12: OK
+  n= 13: OK
+  n= 14: OK
+  n= 15: OK
+  n= 16: OK
+  n= 17: OK
+  n= 18: OK
+  n= 19: OK
+  n= 20: OK
+  n= 21: OK
+  n= 22: OK
+  n= 23: OK
+  n= 24: OK
+  n= 25: OK
+  n= 26: OK
+  n= 27: OK
+  n= 28: OK
+  n= 29: OK
+  n= 30: OK
+
+reference self-checks:
+  p(n) = A000041 for all n <= 30: PASS
+  mini Prop-10 scan (a+b <= 30): 0 violations
+  mini Thm-11 scan (a+b+c <= 30, a >= 3): 0 violations
+
+printed Grundy values (calibration 1) under verbatim rules (reference):
+  G([2,2,1]): expected 3, computed 3 -> PASS
+  G([4,4,3,2,1]): expected 3, computed 3 -> PASS
+  G([3,3,2,1]): expected 2, computed 2 -> PASS
+  G([5,5,4,3,2,1]): expected 5, computed 5 -> PASS
+  G(PS_6=[6,6,5,4,3,2,1]): expected 1, computed 1 -> PASS
+
+RESULT: PASS - full G maps and all statistics agree for n = 0..30

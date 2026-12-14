@@ -1,0 +1,5 @@
+Standalone printed-value calibration for solver A (extender), generated 2026-11-30.
+Method: naive memoized mex over reference_py.moves (A's own naive reference), no solver-A code involved.
+G(PS_6=[6,6,5,4,3,2,1]) = 1  expect 1 (Conjecture 5, n>=6 even) -> OK
+G(PS_7=[7,7,6,5,4,3,2,1]) = 3  expect 3 (Conjecture 5, otherwise) -> OK
+positions memoized: 987

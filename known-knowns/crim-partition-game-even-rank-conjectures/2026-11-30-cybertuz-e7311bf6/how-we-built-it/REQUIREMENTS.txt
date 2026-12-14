@@ -1,0 +1,3 @@
+# Requirements to rebuild (how-we-built-it)
+clang >= 15 (any C99 compiler works; recorded: clang 20.1.4 at "C:\Program Files\LLVMin\clang.exe")
+python3 >= 3.8 (standard library only, no pip packages)
