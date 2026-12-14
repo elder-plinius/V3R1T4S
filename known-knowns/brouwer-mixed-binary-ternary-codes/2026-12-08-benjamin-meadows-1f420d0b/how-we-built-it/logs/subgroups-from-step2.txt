@@ -1,0 +1,8 @@
+f3105d k4sub0 s1 best=765 target=1519
+f3105d k4sub0 s2 best=764 target=1519
+f3105d k4sub1 s1 best=765 target=1519
+f3105d k4sub1 s2 best=765 target=1519
+f3105d k4sub2 s1 best=764 target=1519
+f3105d k4sub2 s2 best=764 target=1519
+f3105d triv s1 best=765 target=1519
+f3105d triv s2 best=766 target=1519

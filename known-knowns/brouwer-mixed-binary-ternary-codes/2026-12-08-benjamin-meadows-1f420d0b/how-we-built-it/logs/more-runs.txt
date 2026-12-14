@@ -1,0 +1,15 @@
+f3105f k4 s7 best=756 target=1519
+f3105f k4 s8 best=751 target=1519
+f3105f k4 s9 best=751 target=1519
+f3105f k4 s10 best=756 target=1519
+f3105f k4 s11 best=756 target=1519
+f3105f k4 s12 best=750 target=1519
+f3105f a_from765 s2 best=765 target=1519
+f3105f a_from765 s3 best=765 target=1519
+f3105f a_from765 s4 best=765 target=1519
+f3105f triv_from765 s2 best=765 target=1519
+f3105f triv_from765 s3 best=765 target=1519
+f3105f triv_from765b s1 best=765 target=1519
+f3105f triv_from765b s2 best=766 target=1519
+f3105f k4sub1_from765b s1 best=767 target=1519
+f3105f k4sub1_from765b s2 best=765 target=1519
