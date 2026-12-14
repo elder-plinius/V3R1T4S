@@ -1,0 +1,2 @@
+instance,family,best_ub,best_ub_literature,record,best_lb,ours,below_by,equals_lb,record_holder,object,object_sha256,instance_url,instance_sha256,method
+INCR14,INCR,5528,/,5528,5180,5504,24,no,David Van Bulck,object/INCR14_5504.xml,e8493923caef6af9cecfd6782f9368fea504eba482a223468565c6726559eb77,https://robinxval.ugent.be/validator/Repository/TravelOptimization/Instances/INCR14.xml,82ed30e14d50f8053736323f1ba1d3f8ecd86e0884401724b62030705fcd2322,exact 1-D CVRP(k=3) guided parallel beam search (beam_1d_v2*.cpp)

@@ -1,0 +1,2 @@
+instance,family,best_ub,best_ub_literature,record,best_lb,ours,below_by,equals_lb,record_holder,object,object_sha256,instance_url,instance_sha256,method
+INCR12,INCR,3008,/,3008,2880,2976,32,no,David Van Bulck,object/INCR12_2976.xml,64e560a722d00aa359ef95e33e9c5683b9a6feb646a21b0145ddee3b9ad246a1,https://robinxval.ugent.be/validator/Repository/TravelOptimization/Instances/INCR12.xml,a6dff0a718ab08e41baa0fd35f79ff5e3cf697e7b65b83d58ab53f9b12f1d579,half-season beam LNS (beam_1d_lns.cpp)
