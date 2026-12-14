@@ -1,0 +1,26 @@
+{
+  "id": "brouwer-mixed-upper-bounds",
+  "name": "Upper bounds for unrestricted mixed binary/ternary codes in Brouwer's table",
+  "category": "record-tables",
+  "kind": "harvest",
+  "tractability": 2,
+  "compute_profile": "laptop-hours for small cells. Large semidefinite programs may need a cluster.",
+  "statement": "A. E. Brouwer, H. O. Hämäläinen, P. R. J. Östergård and N. J. A. Sloane, Bounds on Mixed Binary/Ternary Codes, IEEE Transactions on Information Theory 44 (1998), 140–161, study the maximum size N(m,n,d) of a subset of {0,1}^m × {0,1,2}^n with Hamming distance at least d between distinct words. Here m and n are both positive. A. E. Brouwer's maintained table at https://aeb.win.tue.nl/codes/23codes.html is the status source. It incorporates later improvements including Bart Litjens's semidefinite bounds. On 2026-12-14 the interval for N(1,8,3), for example, was 486–666. Can the upper endpoint of an open mixed cell be lowered?",
+  "success_criterion": "For one mixed cell, prove N(m,n,d) ≤ U for an integer U with L ≤ U < H, where [L,H] is the interval in Brouwer's live table and notes rechecked immediately before the claim. Supply a reproducible exact check for unrestricted codes. The step from the computation to the bound must be an exact citation of a published theorem whose hypotheses the computation verifies, or a machine-checked proof in Lean, Rocq or Isabelle. A new written derivation needs peer review first. Check the literature and public results on the day of the claim for equal or stronger established bounds, including consequences of other cells.",
+  "partial_wins": [],
+  "verification_method": "Locate the distance d, row m (binary) and column n (ternary) by their headers. Reconcile the notes and record the URL, UTC fetch time, HTTP status, page SHA-256 and interval. Check L ≤ U < H. For a theorem-based certificate, identify the precise theorem and source, reconstruct its inputs, check every hypothesis and verify the conclusion with exact arithmetic, including rounding. For a formal proof, rebuild with pinned dependencies, audit the assumptions and check the theorem against a direct count of Hamming mismatches on the full product space. Both routes must cover every code, including nonlinear ones, and exclude every size above U.",
+  "primary_sources": [
+    "https://doi.org/10.1109/18.651001",
+    "https://neilsloane.com/doc/Me226.pdf",
+    "https://aeb.win.tue.nl/codes/23codes.html",
+    "https://arxiv.org/abs/1606.06930"
+  ],
+  "status_source": "https://aeb.win.tue.nl/codes/23codes.html",
+  "status_checked": "2026-12-14",
+  "disclosure": "open",
+  "pitfalls": [
+    "An explicit code establishes a lower bound. A search restricted by symmetry or linearity can miss larger codes.",
+    "A floating-point optimum is inconclusive. Even exact arithmetic on a strengthened program leaves the validity of every extra inequality to be established.",
+    "Check propagation from nearby cells by fixing or deleting coordinates and restricting alphabets."
+  ]
+}
