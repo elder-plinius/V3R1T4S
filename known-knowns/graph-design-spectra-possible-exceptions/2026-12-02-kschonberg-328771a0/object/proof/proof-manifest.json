@@ -1,0 +1,523 @@
+{
+  "H_checkpoint_sha256": "597e15e1124c722a73fcf64bcefcfca3638af8f21dc44bc9c178456a4b6edb3b",
+  "LRAT_checked": false,
+  "L_checkpoint_sha256": "06b5e61bb70578322608c762159f622374e24673fd1bc656030c636979e690bc",
+  "artifacts": {
+    "cnf": [
+      {
+        "compressed_bytes": 35,
+        "compressed_sha256": "1f1cb5cf28e690ab77603818775c5667bf6256edd9c94b0e0a6affb081da9d7d",
+        "name": "cnf-00000.gz",
+        "uncompressed_bytes": 20,
+        "uncompressed_sha256": "3d4c15700947fb726fa6bc59c11b5149e5873384b53551301fa12e0a6196c79b"
+      },
+      {
+        "compressed_bytes": 20217,
+        "compressed_sha256": "8632a53b5cb679ed1156cc6fa02cf2ef62c2093b7175e0909b7ad9b07f50a234",
+        "name": "cnf-00001.gz",
+        "uncompressed_bytes": 84168,
+        "uncompressed_sha256": "4dea2cc5e33ecd49f641dbf6ff0f8df53948fae1b16ea90a51d206e87fe85d15"
+      },
+      {
+        "compressed_bytes": 148718,
+        "compressed_sha256": "69f802a368fc752828ba9a995d5480d252003fa2e02a400b067ab32837465668",
+        "name": "cnf-00002.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "7e07ecfbaa3db678b9c637198a960050ddeeb934a2c62bc070125c64b5ae9c06"
+      },
+      {
+        "compressed_bytes": 142362,
+        "compressed_sha256": "d0d00efd531b2c0df05eb1eb2f1efb56ff50e9303b1d26a9f99d81c7dddffe5c",
+        "name": "cnf-00003.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "e0504fb9d79894694dfd36dd6b1680bb1fb3c3e56aff7d4cdbf037ac64143bbc"
+      },
+      {
+        "compressed_bytes": 141685,
+        "compressed_sha256": "b065de618b790c7f7a38ba2100727d8bfda3b5e84d799f85bb87118c71a0332a",
+        "name": "cnf-00004.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "174137fb6b291015097752bca666e176d49539bf62b8e706b57716f2b40c11d4"
+      },
+      {
+        "compressed_bytes": 134327,
+        "compressed_sha256": "b53da1e599f7ab48ee63175a5ca64d021357aa06522d26c26c8ef05225cd8765",
+        "name": "cnf-00005.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "396efacf621f0d7dc779e1635b351c361681226a2cf0c2d3089cba994528e9cf"
+      },
+      {
+        "compressed_bytes": 133132,
+        "compressed_sha256": "3416b34e425a5ad54b8521eb1148df19c65c9dab20de56b5560e213e1637818c",
+        "name": "cnf-00006.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "3cf2a29804861c937091f5baa2aca7dd999129206d880d382e86b66df1ff54de"
+      },
+      {
+        "compressed_bytes": 134305,
+        "compressed_sha256": "fa6da6f67880d271d66dcd2634f94ea687eaa9d762947d9ac934f549f641869a",
+        "name": "cnf-00007.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "205fca4a926ec9f3c5f103ef2d19f081689120d2aa4f2538fa55c607b7f24272"
+      },
+      {
+        "compressed_bytes": 139252,
+        "compressed_sha256": "52833abc2414467dc90c61d171cdd3db302270681650d8b8fb2993a25a083a06",
+        "name": "cnf-00008.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "53ec628364a310d68a2389940b29db44f51a42d4dac9fa5af693839ca3015117"
+      },
+      {
+        "compressed_bytes": 116412,
+        "compressed_sha256": "a5bb8ddece4461c5e916234bdffe290a8960332690a554f7b28fe4a6994fb1bf",
+        "name": "cnf-00009.gz",
+        "uncompressed_bytes": 429358,
+        "uncompressed_sha256": "7fb81ff14f5e9a66c59c28dd375e78a9cfa63e37703585f6011dfcd56e5bf534"
+      }
+    ],
+    "lrat": [
+      {
+        "compressed_bytes": 47484,
+        "compressed_sha256": "4c21087b7db1492f5f91a3fcae735df12ee104ca95c5063ca3d3f84b749dca62",
+        "name": "lrat-00000.gz",
+        "uncompressed_bytes": 154601,
+        "uncompressed_sha256": "7572334eb641676780d7ff2e5c8bb409b8ec99deacbb7b09a2c678d494f96914"
+      },
+      {
+        "compressed_bytes": 167915,
+        "compressed_sha256": "ba97c6886d2b15adb797cd0fff1874d716ec270df9ff6c20b658c62584ae729c",
+        "name": "lrat-00001.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "e10722733a5cd60041d6f4e78ae053b74edb0bf455fe33ed544954e82d35ebaf"
+      },
+      {
+        "compressed_bytes": 163465,
+        "compressed_sha256": "1fa84862a1b3555f260268448d2913f08bacd53391752a504c359743f0a649ce",
+        "name": "lrat-00002.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "904432bb1425f2223ed0039a4eb641d1c7f433b94a7ce0816b5ec23e548621d5"
+      },
+      {
+        "compressed_bytes": 161902,
+        "compressed_sha256": "0f6f1c97f59212f1b5c1b759eae6405cae43e6af650be197903b91a7a5c8f4c6",
+        "name": "lrat-00003.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "bb9be1402fc5397da0ad4552b434578f73222b0025593c60e06788cd9318b229"
+      },
+      {
+        "compressed_bytes": 164097,
+        "compressed_sha256": "e1d6ad90c1c66bc0fd8cf9fd10ca22ca8d9e79ad9c688142c695d81a41a4d0fb",
+        "name": "lrat-00004.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "256e14ec6087457ce9f3a0a9ba5861fb2f5673e9c02d207652809d6e521f954e"
+      },
+      {
+        "compressed_bytes": 163821,
+        "compressed_sha256": "fde9c6f115d819136df93e6a1f94590ae7352807c4ac54fa2b4250b670580e7f",
+        "name": "lrat-00005.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "9504bb4c3757c82f11f980288b96e3f4834c4251a92566bb1927f1e26e639c78"
+      },
+      {
+        "compressed_bytes": 160717,
+        "compressed_sha256": "6490594f8176382c1f7b6065450976323e7db8c46d9d521afe1e8a8a580fcb70",
+        "name": "lrat-00006.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "e2cf9c3c1cef84bddbc98f13352f267a4114ddffcd6bdd66f82225b1f1a2fd84"
+      },
+      {
+        "compressed_bytes": 141860,
+        "compressed_sha256": "de5fdc15f536c305b595f123a3dabdf32cd1a9aa3c56cba674b2a595af365517",
+        "name": "lrat-00007.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "1c749e647d5b477a6b799bd004ba5da0684beb732e25ee0d2ab49061d2e7fe52"
+      },
+      {
+        "compressed_bytes": 142916,
+        "compressed_sha256": "e80b75c6ead3d590c2a98827d1df0371c4368dadaf3290da849ffaf2ea4abdfc",
+        "name": "lrat-00008.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "fa0168f0608cc2bb4fa337c008c7c8056e25d87b44e70272336e273ef9166638"
+      },
+      {
+        "compressed_bytes": 141530,
+        "compressed_sha256": "1616b15ac0930a719ea0b20160d9459d67138361cad78873968e0d053d21f190",
+        "name": "lrat-00009.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "5810481cc691310565f411e0b0c8f980c0e5e51d50790cec3517928e38bae6ea"
+      },
+      {
+        "compressed_bytes": 141574,
+        "compressed_sha256": "d27dbf6716b804d37df3792d9c7945d3c2b5720aad01a939cfea065e11efde62",
+        "name": "lrat-00010.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "2e7608b9b47a6744a24873ee22c901b66a8fec4e8770a9148b3cc371d2733887"
+      },
+      {
+        "compressed_bytes": 140405,
+        "compressed_sha256": "45a7fbe8225a25536e756fa3fef286a4d610c3c7cb095e72f2d44778327e3a88",
+        "name": "lrat-00011.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "03cd7bd7488c5b37fdd431c1fa052522f1e3295c714ae1f884553693c1ce38d7"
+      },
+      {
+        "compressed_bytes": 142194,
+        "compressed_sha256": "dd852e194372bc2528e380272a91021963cb56139455a4c634692023eb0b1e4f",
+        "name": "lrat-00012.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "5cc364fbe251b7e4af77788c140fc73ee04b5b1f390fe6968836619278c21af0"
+      },
+      {
+        "compressed_bytes": 141499,
+        "compressed_sha256": "dab59ae08f834d787892f3171bafb114c89d90704586b82efa2849e6e5aeeefb",
+        "name": "lrat-00013.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "377559c2bd67980800bb7a553925f906ee21104e148161dcf02bcb698224b73d"
+      },
+      {
+        "compressed_bytes": 141413,
+        "compressed_sha256": "2c435dc9422fb811636a04d3d685204426b6b2a417bae4f5b7efb038ee54952b",
+        "name": "lrat-00014.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "250e0048decd2364299fb38ee8c112a7ca1ed4ce2051ef04bccae683f7aab983"
+      },
+      {
+        "compressed_bytes": 141268,
+        "compressed_sha256": "60ee703e9fc0b47dc55c3feb5d086e09d2d13fd318bd918ce28305dfaefb6c87",
+        "name": "lrat-00015.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "5fe3aa023b67223a358e86f0d0aeb5cc0fe244bd28a4ba79003f18edfbd94e7b"
+      },
+      {
+        "compressed_bytes": 91019,
+        "compressed_sha256": "4eeea6fcda3c097f4876256f4aa47ba5717721eac45fbba75d3615d8ce2b58be",
+        "name": "lrat-00016.gz",
+        "uncompressed_bytes": 328573,
+        "uncompressed_sha256": "b9bb59f8220b722281c6e48499de3edf3ad39afee3151c0cf199f029da7c979f"
+      }
+    ],
+    "semantic-tree": [
+      {
+        "compressed_bytes": 88478,
+        "compressed_sha256": "a84bbe52780e00f455f5b313e2869ae37c61ae96565ee93f9ecf4e2f7f9230d9",
+        "name": "semantic-tree-00000.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "e4a4b973d1b1e2d1395b6fb3a275ec48ec8fd60dea5e61afe7ca5c325baa649e"
+      },
+      {
+        "compressed_bytes": 4481,
+        "compressed_sha256": "acbfb465a82a39980a39112d5b875e70c14512e77001e365e0f3c147be2cda67",
+        "name": "semantic-tree-00001.gz",
+        "uncompressed_bytes": 26270,
+        "uncompressed_sha256": "96c4d781d7a2e339c9d6d1aa2011374c9b6992ac648eef75bafda5874f3135ae"
+      },
+      {
+        "compressed_bytes": 129387,
+        "compressed_sha256": "5336d748929c3a1df2e86685a161005dc80d3a2d63a0eb3cc62e730e39f5e4ce",
+        "name": "semantic-tree-00002.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "7879277c5e2a3bfb3d90c7e492a2285aa3207b14f72d5ce38b7e7d72b2965dec"
+      },
+      {
+        "compressed_bytes": 121259,
+        "compressed_sha256": "b2515f41a2d3bab0144f71d47ed40189f09f85a4ad3bdac9dcd88ffda6bc13bb",
+        "name": "semantic-tree-00003.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "5ee5bf2ac40d3b8436d3ec50a8bb3dccd27a94cdacd63e132b351b63d55915cc"
+      },
+      {
+        "compressed_bytes": 117442,
+        "compressed_sha256": "1c9012f7b698e5d9cfaf4141ff298904e84b7d697e848cf2800487d26f53ccd9",
+        "name": "semantic-tree-00004.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "fe3f81be11af4303b628e996d0f00e116af44307ba2568c8375e770e7543d33b"
+      },
+      {
+        "compressed_bytes": 117313,
+        "compressed_sha256": "c2b1e7c53ee43e19f74f805cf8e0b3390da10f61cb8eff095717f4d5b2390d7b",
+        "name": "semantic-tree-00005.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "b63d13d9d6a3178e1123ad5827e815c44b08f213c8264ced9d961bd00083230c"
+      },
+      {
+        "compressed_bytes": 114979,
+        "compressed_sha256": "aba8eae1edbb10890fea208414960c25bc0ed4a6aaa4c6d2134ffbda640fef7c",
+        "name": "semantic-tree-00006.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "5634c4662b7d28bc57256abe635265749c65827d889735044b23b73e3374f074"
+      },
+      {
+        "compressed_bytes": 116594,
+        "compressed_sha256": "79254af5d4abed05b03e6ce356f5954a10f30000ce8ee5002f685a59ca7e8d1f",
+        "name": "semantic-tree-00007.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "71b3eba8e75029a88d92eccc0aaf4f4f7524fcaafa4f2665f89b0ad7060ef121"
+      },
+      {
+        "compressed_bytes": 116738,
+        "compressed_sha256": "a9b304bc36bcd69d3bc3187841f332fca5aed0f0599964160ace8066457f514d",
+        "name": "semantic-tree-00008.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "ce6a6c8c8e4d5f816e1085c93e08aa9da011da6ea53aa17287af078ac9962370"
+      },
+      {
+        "compressed_bytes": 117318,
+        "compressed_sha256": "876627ce0a17333e1a65d2adfe172d396d5c2527b33287696291672a9095d502",
+        "name": "semantic-tree-00009.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "ff9725a5f550b4e9987092d140f1f5b67a06906ff18fc3d5c8ab844774d4edc3"
+      },
+      {
+        "compressed_bytes": 116788,
+        "compressed_sha256": "f9036bfe3adc6a3663166b78da16f2b48abc052e773e73dbc6238d602bc6191b",
+        "name": "semantic-tree-00010.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "830f0c6953089878921c3c5d41e86af76d8ec793194ccaa71ae6a9e4cf5af565"
+      },
+      {
+        "compressed_bytes": 116121,
+        "compressed_sha256": "b8f9bc37b40d384ac7c305568565abe0b09bb820a8723c2055356a85d6e0433d",
+        "name": "semantic-tree-00011.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "ccf757615a977941e65b1d8a40ed40760e4a04b01a61f99616cd96acfb0309f4"
+      },
+      {
+        "compressed_bytes": 113158,
+        "compressed_sha256": "dbf2a4f682dcb003e5582013bc057e361fb693aa0405e35a1ac23aa9d8a8d8b3",
+        "name": "semantic-tree-00012.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "7e6d72f11df37a6e9810285dccaffdc3f751cff4f57abed4d70d9c15c41d6e04"
+      },
+      {
+        "compressed_bytes": 112057,
+        "compressed_sha256": "fd3c7257749b450cf25b254f0994e0e83891439f5b3ed21022de353f996930d3",
+        "name": "semantic-tree-00013.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "0d3ace6352aeb06255adb3b82045432cb58fe36ec563067bd55db151e309d80c"
+      },
+      {
+        "compressed_bytes": 111337,
+        "compressed_sha256": "a099bbce40a3da4d9e7dd4aa6549458f226cd75d9c1c43a07237497cb1058abc",
+        "name": "semantic-tree-00014.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "1e873bb21fba828e71642fecd72e58aeb30f68de304aa4a6b496073dd9c66246"
+      },
+      {
+        "compressed_bytes": 114767,
+        "compressed_sha256": "6cc2bf41c6050f46cb2b197d83eac5c91eb1ec4e314335eeb949b5026b3c7fa7",
+        "name": "semantic-tree-00015.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "f9359879cc2e8a667e10f96021b294c855cc46661bd7def76d3af1e6d0af45dd"
+      },
+      {
+        "compressed_bytes": 115969,
+        "compressed_sha256": "caa274245d846b31182e3bb03c2e6a73633714e94bcafb74bbc2c5ab32613473",
+        "name": "semantic-tree-00016.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "5645bb1066692b31346e04a3488584106a4143f8900516892d1aaaaf60c98fe3"
+      },
+      {
+        "compressed_bytes": 116717,
+        "compressed_sha256": "ce1199859341ca86b9e59fd77f1717a141a4422cd852f6e2cc51b5aeb40b287b",
+        "name": "semantic-tree-00017.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "d728a23fe1c5a9829a8ebef6d0a8b495926ff800add6f1bd410fe98cab2c3866"
+      },
+      {
+        "compressed_bytes": 112244,
+        "compressed_sha256": "e75c197837c4c86654b680499d35e763a2ebb1527d2b42548b87439799e7e396",
+        "name": "semantic-tree-00018.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "d8e3456a6a9643aaaf998e38a5f442073d26875ee0d4fb5b4f2aa17dad019a51"
+      },
+      {
+        "compressed_bytes": 111764,
+        "compressed_sha256": "73db301c80fb62de16fa3a4c491d8cc9bf4c087ec8b6e3f680d10d85e9c24b9a",
+        "name": "semantic-tree-00019.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "a20dc612aa83674295697c71b16ed2069e7735b8966e11ba10924146432d6a77"
+      },
+      {
+        "compressed_bytes": 111232,
+        "compressed_sha256": "6b2e2ea5bb666469cd0c71300bd3172c42ea6956d5af7ef16f8de72f43ceae88",
+        "name": "semantic-tree-00020.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "b870db40fcbb1545163ce7ec16389574850737b48aa12c2e17513457db2718fc"
+      },
+      {
+        "compressed_bytes": 111281,
+        "compressed_sha256": "10a6ec0cf2cf29ae0c3debc6b7e6a4dca405dacd0e0c42420260f1513e7ba7c3",
+        "name": "semantic-tree-00021.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "1e1f1c0ed5f08d69f27d484807e1fd1b4df64e8fc76ee1d5d21d9e8116881965"
+      },
+      {
+        "compressed_bytes": 112452,
+        "compressed_sha256": "55110183141c0fdd727308d8e088d176985848f89c82436656e640f20cf6a349",
+        "name": "semantic-tree-00022.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "14b07cf6f08eab64952576f84b858b921f8a002dfdc2da6249b1341a4daddc49"
+      },
+      {
+        "compressed_bytes": 106115,
+        "compressed_sha256": "3168bc41d319b38b0873d4a2953f45673f5146be42b7cc0998449c4cd2cc41fa",
+        "name": "semantic-tree-00023.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "2ddb8f921105a0bf1d057c26f82df8c61748fd12f499b10e402d0454382fac72"
+      },
+      {
+        "compressed_bytes": 110957,
+        "compressed_sha256": "6a94ccc9dd24aec7fc62b749ec56ad41b248d2d8c818386140503595fab3d853",
+        "name": "semantic-tree-00024.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "22d778c609edfda6939e30e17cfe7bf2fa37b896fdb5bae7fd54af14e27d737e"
+      },
+      {
+        "compressed_bytes": 108877,
+        "compressed_sha256": "0df5a838f7c20f715d03615a67c1ec879a72b89722124120aceddfb0cb722ffe",
+        "name": "semantic-tree-00025.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "c975cfb70042206df546853151454cebcca2ccbf918683a985a578e356f726ba"
+      },
+      {
+        "compressed_bytes": 106774,
+        "compressed_sha256": "fb0ec87cefc114575509363718de168c29e859d58711ce1d1309a620a1078899",
+        "name": "semantic-tree-00026.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "2d48ca259df1d4596e0735456b2f0aa90acd5866b3fff6a55ea684e9f8ad830f"
+      },
+      {
+        "compressed_bytes": 101562,
+        "compressed_sha256": "3635db05ee8e9a02cb9b19857f1b00afa73bf85ee8d6d0528095cf16e3ada650",
+        "name": "semantic-tree-00027.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "bcf5c7bc4d446544d99d8beb7b808cde4fc46fbec882fba2853058b9f64e6a11"
+      },
+      {
+        "compressed_bytes": 109958,
+        "compressed_sha256": "1268cf7f715ab0da1fe785517d5968d8c8c25ef853a546483edd630423cdbb78",
+        "name": "semantic-tree-00028.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "8b4f4d124f41a398aa7f9b2b13dde7eb3a5931ccb2a24efd1bb0a0d5cd42b8ab"
+      },
+      {
+        "compressed_bytes": 109375,
+        "compressed_sha256": "2a011e46ba729aef96755781088c496440e5343af8e5d4f08e226886ae4f3a52",
+        "name": "semantic-tree-00029.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "45621e00552a3afd2883ac7ac7b3ea9ff1574844707fd9f5726b9f2c14c3987e"
+      },
+      {
+        "compressed_bytes": 108021,
+        "compressed_sha256": "face273c1cd25dc9784560943af66158e6420378d6ae32b8f6b86cf8adcb6517",
+        "name": "semantic-tree-00030.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "66bf95ffc142fb9dc4a947378f0b1947a593403725bf391f5b60f621db3f593a"
+      },
+      {
+        "compressed_bytes": 102195,
+        "compressed_sha256": "850ec1fe5407951e35e6c1616c02b21e2dd8984b541f0fe2cbcad45e993d0aa8",
+        "name": "semantic-tree-00031.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "79bfa7ce6f0d2724af53cca9ef9b19430121d5a5439b1c5217072b21acdfe87b"
+      },
+      {
+        "compressed_bytes": 108814,
+        "compressed_sha256": "16005362efa504dd8fa1168a6c1eff423473cbe91d30f510e76e50f9be15400a",
+        "name": "semantic-tree-00032.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "68e28a50005ab414789495dd7002a06ecdd5ab55103c1e8f107936a245592cfb"
+      },
+      {
+        "compressed_bytes": 111820,
+        "compressed_sha256": "496b335a39aec39ced3e38fd2f803fe45aeb15dbdfaea73a8de2e75c8856ba16",
+        "name": "semantic-tree-00033.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "9302d631b069872cc284dd3ac7ebed53b51541fed84b43b0e8c8b042d1724356"
+      },
+      {
+        "compressed_bytes": 110531,
+        "compressed_sha256": "e08f0a16854ca23a092cf87aadac11f9e94f287fd306a41f7cb871bdf3158c8c",
+        "name": "semantic-tree-00034.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "ca388073c120acd9771b669448237602cd4673896133a7b5ed3f440e2ef1ed89"
+      },
+      {
+        "compressed_bytes": 112566,
+        "compressed_sha256": "c3c44c24ce797f325c7b79e4d5874f8ee4a9511775bd340f5b1b3c1dfed8e05e",
+        "name": "semantic-tree-00035.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "690bc85b0f033a1032d115d09e9f6998ac1357231c5c4e9c70db106e7c0732d2"
+      },
+      {
+        "compressed_bytes": 111600,
+        "compressed_sha256": "e7b792967cd7b6eb7c238ca922eebb249a6e2e1492febf56e656f03e99921b56",
+        "name": "semantic-tree-00036.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "79fcbf80567827fbbf42c7bc0c2e72c664462bb3a0a712bfdb7f7edda00d0a39"
+      },
+      {
+        "compressed_bytes": 110735,
+        "compressed_sha256": "35a32b92d8d03d20cd19715e1af100ddfa07d4b15681a624b331dd4cceaed795",
+        "name": "semantic-tree-00037.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "5884af6423058ea587bb44d1d3efc0f8491a209eb81a4a3c4adcd16dd10e7b96"
+      },
+      {
+        "compressed_bytes": 111333,
+        "compressed_sha256": "b2877cca8109829250194ab52d44df817390385ee0809f6ac3ae6f89ecfe80e5",
+        "name": "semantic-tree-00038.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "75c3d3b27f0bd70388f1c305ab0ee61b6193f82766dd5e5ea236013c6c1dbac3"
+      },
+      {
+        "compressed_bytes": 111899,
+        "compressed_sha256": "b8fedba8bae6d9b9747bb98e96ef7d9cbc632f55c73335b92327ccf8c58c3510",
+        "name": "semantic-tree-00039.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "e2af461059bdd7f7b3b8448c219ec6db56bc4a71ea7f1bff216a8d13a222f3a9"
+      },
+      {
+        "compressed_bytes": 111378,
+        "compressed_sha256": "e3914b9518e04431a172e56940ddc497c129108a95dc6bd433b3656096651781",
+        "name": "semantic-tree-00040.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "cc37f5c2344e38ae3a78bff32b6d5352d08aaac13d182c1a24e68ff2cbe1290c"
+      },
+      {
+        "compressed_bytes": 112154,
+        "compressed_sha256": "8bb7d32c8fe58e47569929a5d98edd63ba8665d9f17969841680be2ec6a55769",
+        "name": "semantic-tree-00041.gz",
+        "uncompressed_bytes": 512000,
+        "uncompressed_sha256": "77ebf47be28bc0db5b74d36b2964834b2c139c216d74f0fd331ab8f95e2acd60"
+      },
+      {
+        "compressed_bytes": 93632,
+        "compressed_sha256": "045752b0cb2c5b03555daf286e010a07801c7e6fe97d2eff35a10797ddca3bc6",
+        "name": "semantic-tree-00042.gz",
+        "uncompressed_bytes": 438586,
+        "uncompressed_sha256": "81eb54f5d488db1f72b76fa134329cb6780804f88236fc69a85eb384a7479ba4"
+      }
+    ]
+  },
+  "complete": true,
+  "format": "n6-extension-state-proof-v1",
+  "initial_clauses": 254103,
+  "logical_objects": {
+    "cnf": {
+      "bytes": 4097546,
+      "sha256": "3268c36c9e2291042a43f0cfd75b8af586e6e818e18dba77e0211f21d6edb652"
+    },
+    "lrat": {
+      "bytes": 8163174,
+      "sha256": "2b3ba7cfd38d3e7980dd2ed3392baac56345628006cb9ec704190aef20d78e65"
+    },
+    "semantic-tree": {
+      "bytes": 21456856,
+      "sha256": "c2fa080dc17e938b627dafa4a48b3085cc0ca0b75f1a8ad190a36a95643e6f1a"
+    }
+  },
+  "script_sha256": "fcbc0745cb9d623e0746fa5e6e82fdd3149b80af492da6ec8962a5a4eb255fc7",
+  "semantic_axioms_require_independent_literal_graph_audit": true,
+  "variables": 254102
+}

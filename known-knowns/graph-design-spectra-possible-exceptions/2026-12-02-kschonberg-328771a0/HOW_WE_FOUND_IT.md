@@ -1,0 +1,3 @@
+contributor text, unverified
+
+The degree equation gives eight high-role and eight low-role hosts. The high-pair edges form a cubic graph. Enumerating every high projection, including third-A high hosts, leaves386 skeletons. Representing each low host by its five block roles gives a complete small signature model; every completion tree closes. The semantic state implications compile to an LRAT-refuted CNF. Separate code regenerates every domain/branch and every clause from the literal graph. Earlier L-only wedge models were incomplete; no such restriction is made here. Independent construction searches are not evidence for this exclusion.
