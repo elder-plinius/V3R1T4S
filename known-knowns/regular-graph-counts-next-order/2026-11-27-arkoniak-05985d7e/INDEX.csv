@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+regular-graph-counts-next-order,A014377(13) (connected 7-regular graphs on 26 vertices; b014377 ends at n=12),A014377(13)=48422701495843457540080530417143369763,none (b-file ends at n=12),2026-11-27T01:58:56Z,object/U7_C7.txt,05985d7eda96023bb647173b962b37a2cf18c335ab6ab4c43fd15b893bce4802
