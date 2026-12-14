@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+spherical-codes-cohn-table,"p3: d=3,N=33","integer polynomial of degree 97 (no proper factor over Q; numerical agreement with the cosine to 7000 decimals)","0.806397613648, no polynomial listed",2026-11-25T11:24:21Z,object/polynomial.txt,302d38379ec9c2222e3164996875a41ce0f5cfb42f99b5a42744531a4888d921
