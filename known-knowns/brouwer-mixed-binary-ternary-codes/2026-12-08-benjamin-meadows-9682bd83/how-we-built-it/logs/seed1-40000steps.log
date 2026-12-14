@@ -1,0 +1,9 @@
+ILS_ALG=3 ILS_STALL=4000 ./orbit_ils spec.txt 1 40000 code-s1.txt 73
+L=13 N=209952 d=7 maxsize=1000000 gens=1 seed=1 iters=40000
+orbits: 53136, of size <= 1000000: 53136 (209952 points)
+admissible orbits: 5184 (19584 points)
+candidates=5184 ball(d-1)=46128 mode=pairwise
+algorithm=tabu+drop
+it=20000 cur=28 best=40 (at 1730) restarts=4
+it=40000 cur=28 best=40 (at 1730) restarts=8
+done: best=40 words=40
