@@ -1,0 +1,22 @@
+ILS_ALG=3 ILS_STALL=20000 ./orbit_ils spec_b3-3_t3_u1111111010.txt 13 300000 code_b3-3_t3_u1111111010_s13.txt 250
+L=14 N=82944 d=5 maxsize=390 gens=2 seed=13 iters=300000
+orbits: 14016, of size <= 390: 14016 (82944 points)
+admissible orbits: 8352 (48960 points)
+candidates=8352 ball(d-1)=3506 mode=pairwise
+algorithm=tabu+drop
+it=20000 cur=212 best=244 (at 10659) restarts=0
+it=40000 cur=236 best=244 (at 10659) restarts=1
+it=60000 cur=154 best=244 (at 10659) restarts=2
+it=80000 cur=208 best=244 (at 10659) restarts=2
+it=100000 cur=214 best=244 (at 10659) restarts=3
+it=120000 cur=220 best=244 (at 10659) restarts=3
+it=140000 cur=206 best=244 (at 10659) restarts=4
+it=160000 cur=222 best=244 (at 10659) restarts=5
+it=180000 cur=210 best=244 (at 10659) restarts=6
+it=200000 cur=242 best=244 (at 10659) restarts=6
+it=220000 cur=220 best=244 (at 10659) restarts=7
+it=240000 cur=214 best=244 (at 10659) restarts=8
+it=260000 cur=228 best=244 (at 10659) restarts=8
+it=280000 cur=188 best=244 (at 10659) restarts=9
+it=300000 cur=218 best=244 (at 10659) restarts=10
+done: best=244 words=244

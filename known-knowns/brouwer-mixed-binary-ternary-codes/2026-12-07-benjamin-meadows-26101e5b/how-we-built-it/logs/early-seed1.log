@@ -1,0 +1,7 @@
+ILS_ALG=3 ILS_STALL=4000 ./orbit_ils spec_b3-3_t3_u1111111010.txt 1 8000 code_b3-3_t3_u1111111010_s1.txt 236
+L=14 N=82944 d=5 maxsize=390 gens=2 seed=1 iters=8000
+orbits: 14016, of size <= 390: 14016 (82944 points)
+admissible orbits: 8352 (48960 points)
+candidates=8352 ball(d-1)=3506 mode=pairwise
+algorithm=tabu+drop
+done: best=224 words=224
