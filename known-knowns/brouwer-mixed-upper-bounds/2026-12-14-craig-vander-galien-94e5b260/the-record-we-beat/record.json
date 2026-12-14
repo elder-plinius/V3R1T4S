@@ -1,0 +1,17 @@
+{
+  "url": "https://aeb.win.tue.nl/codes/23codes.html",
+  "fetched_utc": "2026-12-14T19:00:32Z",
+  "http_status": 200,
+  "headers": {
+    "date": "Mon, 14 Dec 2026 19:00:32 GMT",
+    "content-type": "text/html",
+    "last-modified": "Tue, 08 Dec 2026 13:14:42 GMT",
+    "etag": "\"cb61-6621f2015b144\""
+  },
+  "sha256": "846761159fcca6e798ad80433cdccf757497382644f0513c2a53f4538e6af8e7",
+  "d": 3,
+  "row_m_binary": 1,
+  "column_n_ternary": 8,
+  "cell": "486-666",
+  "notes": "The second table under d=3 starts at column 8. No note changes this interval. Fixing the bit gives at most twice the upper endpoint 333 in row 0 of the same column."
+}
