@@ -1,0 +1,96 @@
+Building shared 32-bit cache: 106297191000 bytes, 12 workers
+Worker 0 seed 2161 output work/a27-6-9/best.txt.worker.0
+Worker 1 seed 2162 output work/a27-6-9/best.txt.worker.1
+space 4686825, 5670 neighbours per word, start 8325, after fill 8325
+worker 0 initial minimum candidate conflicts 1
+worker 0 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 2 seed 2163 output work/a27-6-9/best.txt.worker.2
+space 4686825, 5670 neighbours per word, start 8325, after fill 8325
+worker 1 initial minimum candidate conflicts 1
+worker 1 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 3 seed 2164 output work/a27-6-9/best.txt.worker.3
+space 4686825, 5670 neighbours per word, start 8325, after fill 8325
+worker 2 initial minimum candidate conflicts 1
+worker 2 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 4 seed 2165 output work/a27-6-9/best.txt.worker.4
+Worker 5 seed 2166 output work/a27-6-9/best.txt.worker.5
+space 4686825, 5670 neighbours per word, start 8325, after fill 8325
+worker 3 initial minimum candidate conflicts 1
+worker 3 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+space 4686825, 5670 neighbours per word, start 8325, after fill 8325
+worker 4 initial minimum candidate conflicts 1
+worker 4 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 6 seed 2167 output work/a27-6-9/best.txt.worker.6
+space 4686825, 5670 neighbours per word, start 8325, after fill 8325
+worker 5 initial minimum candidate conflicts 1
+worker 5 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 7 seed 2168 output work/a27-6-9/best.txt.worker.7
+space 4686825, 5670 neighbours per word, start 8325, after fill 8325
+worker 6 initial minimum candidate conflicts 1
+worker 6 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 8 seed 2169 output work/a27-6-9/best.txt.worker.8
+space 4686825, 5670 neighbours per word, start 8325, after fill 8325
+worker 7 initial minimum candidate conflicts 1
+worker 7 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 9 seed 2170 output work/a27-6-9/best.txt.worker.9
+Worker 10 seed 2171 output work/a27-6-9/best.txt.worker.10
+space 4686825, 5670 neighbours per word, start 8325, after fill 8325
+worker 8 initial minimum candidate conflicts 1
+worker 8 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+space 4686825, 5670 neighbours per word, start 8325, after fill 8325
+worker 9 initial minimum candidate conflicts 1
+worker 9 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 11 seed 2172 output work/a27-6-9/best.txt.worker.11
+space 4686825, 5670 neighbours per word, start 8325, after fill 8325
+worker 10 initial minimum candidate conflicts 1
+worker 10 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+space 4686825, 5670 neighbours per word, start 8325, after fill 8325
+worker 11 initial minimum candidate conflicts 1
+worker 11 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+start 8325 best 8325 iters 3858624 forced_moves 3858624 snapshots 77
+start 8325 best 8325 iters 3428672 forced_moves 3428672 snapshots 200
+start 8325 best 8325 iters 3440704 forced_moves 3440704 snapshots 200
+start 8325 best 8325 iters 2809920 forced_moves 2809920 snapshots 323
+start 8325 best 8325 iters 3842304 forced_moves 3842304 snapshots 90
+start 8325 best 8325 iters 3866688 forced_moves 3866688 snapshots 86
+start 8325 best 8325 iters 2834496 forced_moves 2834496 snapshots 324
+start 8325 best 8325 iters 3449600 forced_moves 3449600 snapshots 199
+start 8325 best 8325 iters 3868352 forced_moves 3868352 snapshots 86
+start 8325 best 8325 iters 2834496 forced_moves 2834496 snapshots 331
+start 8325 best 8325 iters 3392576 forced_moves 3392576 snapshots 198
+start 8325 best 8325 iters 2827904 forced_moves 2827904 snapshots 315
+2429 snapshots, 2429 distinct, 771 total alternatives, 771 selected alternatives, 892 movable seed words.
+OPTIMAL in 70.90s; repair bound 892
+Initially frozen 7433 of 8325 seed words.
+Released 36 more seed words, 928 total mutable, packing 959 of 959 alternatives.
+FEASIBLE in 90.01s; repair bound 1006
+Released 90 more seed words, 982 total mutable, packing 1019 of 1019 alternatives.
+FEASIBLE in 90.06s; repair bound 1053
+Released 180 more seed words, 1072 total mutable, packing 1239 of 1239 alternatives.
+FEASIBLE in 90.02s; repair bound 1149
+Released 360 more seed words, 1252 total mutable, packing 2468 of 2468 alternatives.
+FEASIBLE in 90.03s; repair bound 1338
+OK: A(27,6,9) >= 8326: 8326 words, length 27, weight 9, minimum distance 6 (34656975 pairs checked)
+	Command being timed: "timeout --kill-after=5s 9000.0s bash work/run-tools/snapshot_dense_session.sh 27 6 9 work/a27-6-9/start.txt work/a27-6-9/best.txt 2161 12 7200"
+	User time (seconds): 80248.60
+	System time (seconds): 146.22
+	Percent of CPU this job got: 1043%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:08:23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 103937428
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 27550685
+	Voluntary context switches: 17787
+	Involuntary context switches: 15471408
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 369584
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
