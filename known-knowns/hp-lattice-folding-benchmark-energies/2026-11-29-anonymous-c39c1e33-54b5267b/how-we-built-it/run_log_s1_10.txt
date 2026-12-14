@@ -1,0 +1,22 @@
+[    0s] seeded energy -94
+params HPK=8 HOPBUDGET=250000 HPWMIN=12 HPWMAX=39 HPQMAX=40000 HPSTALL=1500 HPPLAT=300 HPKICKARM=30 HPKSMALL=4 HPREHEAT=5 HPRGBIAS=1 HOPKICK=30 seeded=1
+engine hpfold_tri5 (v5: HPPLAT stall-on-accepted rule; short-arm kicks)
+[   60s] progress hops=158 hopfail=86 kicks=69 kickfail=0 accepted=7 rejected=134 reheats=26 qiter=564382 qmoves=85081 sregs=121777 sweeps=204 sweepfired=4937 pivots=8371 cranks=1150 curE=-82 basinE=-94 best=-94
+[  120s] progress hops=316 hopfail=167 kicks=144 kickfail=2 accepted=11 rejected=282 reheats=55 qiter=1122807 qmoves=169984 sregs=242183 sweeps=408 sweepfired=9933 pivots=16630 cranks=2281 curE=-84 basinE=-94 best=-94
+[  180s] progress hops=445 hopfail=243 kicks=204 kickfail=3 accepted=14 rejected=392 reheats=77 qiter=1551653 qmoves=235285 sregs=335401 sweeps=564 sweepfired=13784 pivots=22945 cranks=3260 curE=-79 basinE=-94 best=-94
+[  240s] progress hops=585 hopfail=315 kicks=247 kickfail=3 accepted=17 rejected=500 reheats=99 qiter=1971616 qmoves=299484 sregs=425602 sweeps=714 sweepfired=17086 pivots=28729 cranks=4155 curE=-91 basinE=-94 best=-94
+[  266s] improve energy -95
+[  300s] progress hops=711 hopfail=370 kicks=296 kickfail=3 accepted=20 rejected=617 reheats=122 qiter=2408739 qmoves=365983 sregs=519907 sweeps=870 sweepfired=20723 pivots=34881 cranks=5034 curE=-91 basinE=-95 best=-95
+[  360s] progress hops=831 hopfail=436 kicks=342 kickfail=5 accepted=23 rejected=714 reheats=141 qiter=2815866 qmoves=427665 sregs=607148 sweeps=1020 sweepfired=24612 pivots=41113 cranks=5915 curE=-81 basinE=-95 best=-95
+[  420s] progress hops=947 hopfail=505 kicks=406 kickfail=5 accepted=26 rejected=822 reheats=163 qiter=3227372 qmoves=490413 sregs=695257 sweeps=1165 sweepfired=28555 pivots=47644 cranks=6744 curE=-86 basinE=-95 best=-95
+[  480s] progress hops=1095 hopfail=586 kicks=456 kickfail=6 accepted=28 rejected=937 reheats=186 qiter=3649485 qmoves=556045 sregs=786524 sweeps=1314 sweepfired=32467 pivots=54057 cranks=7740 curE=-84 basinE=-95 best=-95
+[  540s] progress hops=1227 hopfail=666 kicks=517 kickfail=8 accepted=35 rejected=1043 reheats=207 qiter=4063743 qmoves=618771 sregs=875961 sweeps=1465 sweepfired=36079 pivots=60022 cranks=8607 curE=-91 basinE=-95 best=-95
+[  598s] improve energy -96
+[  600s] progress hops=1362 hopfail=740 kicks=575 kickfail=8 accepted=38 rejected=1159 reheats=230 qiter=4533241 qmoves=690698 sregs=975955 sweeps=1634 sweepfired=40576 pivots=67160 cranks=9744 curE=-84 basinE=-96 best=-96
+[  660s] progress hops=1514 hopfail=816 kicks=641 kickfail=8 accepted=41 rejected=1298 reheats=258 qiter=5090218 qmoves=774176 sregs=1096527 sweeps=1835 sweepfired=45026 pivots=74860 cranks=10987 curE=-82 basinE=-96 best=-96
+[  720s] progress hops=1683 hopfail=904 kicks=698 kickfail=9 accepted=44 rejected=1433 reheats=285 qiter=5640439 qmoves=858015 sregs=1214970 sweeps=2035 sweepfired=49888 pivots=82788 cranks=12303 curE=-85 basinE=-96 best=-96
+[  780s] progress hops=1828 hopfail=973 kicks=764 kickfail=9 accepted=46 rejected=1573 reheats=313 qiter=6209088 qmoves=943351 sregs=1337411 sweeps=2250 sweepfired=55614 pivots=91616 cranks=13682 curE=-93 basinE=-96 best=-96
+[  840s] progress hops=1959 hopfail=1028 kicks=827 kickfail=11 accepted=49 rejected=1709 reheats=340 qiter=6778402 qmoves=1030502 sregs=1459136 sweeps=2464 sweepfired=60862 pivots=100064 cranks=15010 curE=-85 basinE=-96 best=-96
+[  900s] progress hops=2065 hopfail=1078 kicks=880 kickfail=11 accepted=51 rejected=1816 reheats=362 qiter=7204338 qmoves=1095362 sregs=1550120 sweeps=2619 sweepfired=64695 pivots=106254 cranks=15945 curE=-96 basinE=-96 best=-96
+[  960s] progress hops=2207 hopfail=1151 kicks=939 kickfail=12 accepted=58 rejected=1937 reheats=386 qiter=7686567 qmoves=1168371 sregs=1654306 sweeps=2791 sweepfired=68828 pivots=113253 cranks=17010 curE=-96 basinE=-96 best=-96
+[ 1020s] progress hops=2362 hopfail=1227 kicks=1001 kickfail=13 accepted=65 rejected=2071 reheats=412 qiter=8256395 qmoves=1253270 sregs=1776409 sweeps=3006 sweepfired=73802 pivots=121605 cranks=18312 curE=-83 basinE=-96 best=-96
