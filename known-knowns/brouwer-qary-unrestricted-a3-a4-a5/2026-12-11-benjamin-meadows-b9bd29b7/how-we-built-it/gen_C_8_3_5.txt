@@ -1,0 +1,5 @@
+# systematic ternary generator [I|A], n=8 k=3 minimum_weight=5
+# produced by: linhill n=8 k=3 dmin=5 seed=404 steps=300000 objective=powpen noise=20 stopped_step=6
+10021102
+01011222
+00121021

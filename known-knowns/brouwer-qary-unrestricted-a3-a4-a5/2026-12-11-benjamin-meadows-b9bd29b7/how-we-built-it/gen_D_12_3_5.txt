@@ -1,0 +1,5 @@
+# gen_C_8_3_5.txt padded with 4 zero coordinates
+# rebuild: python3 padzeros.py gen_C_8_3_5.txt gen_D_12_3_5.txt 4
+100211020000
+010112220000
+001210210000
