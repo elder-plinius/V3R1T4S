@@ -1,0 +1,2 @@
+target_id,claim_type,status,object_path,object_sha256,cnf_sha256,claimed_value,prior_best_upper,date_utc
+erdos-1023-union-free-n8,partial-win-p2,CONFIRMED_PARTIAL,object/n8_k89.cnf.gz,96bb5e59d4d4c89a4774b0b56011261230a6f1505604f346f09009a95fc370ac,0584813f7baeb9c367517219dfb0f114e71ed68a519b5c44b79402e2d3b9083c,a(8) <= 88,a(8) <= 89 (Loo 2015 recursion + Blair a(7)=44),2026-12-14

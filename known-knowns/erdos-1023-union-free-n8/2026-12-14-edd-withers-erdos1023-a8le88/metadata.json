@@ -1,0 +1,20 @@
+{
+  "target_id": "erdos-1023-union-free-n8",
+  "claim_type": "partial-win-p2",
+  "title": "OEIS A347025 / Erdos #1023: no union-free family of 89 subsets of {1..8} — a(8) <= 88",
+  "author": "Edd Withers (with AI research assistance)",
+  "date_utc": "2026-12-14",
+  "object_file": "object/n8_k89.cnf.gz",
+  "object_sha256": "96bb5e59d4d4c89a4774b0b56011261230a6f1505604f346f09009a95fc370ac",
+  "cnf_uncompressed_sha256": "0584813f7baeb9c367517219dfb0f114e71ed68a519b5c44b79402e2d3b9083c",
+  "n": 8, "k": 89,
+  "verdict": "UNSAT (CaDiCaL 3.0.1, exit 20)",
+  "claimed_value": "a(8) <= 88",
+  "prior_best_upper": "a(8) <= 89 (Loo 2015 recursion, arXiv:1511.00170 Theorem 8.1, evaluated with Blair's a(7) = 44, June 2026)",
+  "exact_interval": "[80, 88]",
+  "drat_proof_sha256": "983cdf5edbfca6ddfbeb30595936276bcd40e0132033ddcb89cc3b9f41de4ec3",
+  "drat_trim_verdict": "s VERIFIED",
+  "certificate_form": "DRAT/drat-trim (not LRAT; disclosed, LRAT re-issue planned)",
+  "panel": {"skeptic1": "pass: true", "skeptic2": "pass: true", "skeptic3": "pass: true", "model": "z-ai/glm-5.3 via nous (all three; same model family as author run, disclosed)"},
+  "status": "CONFIRMED_PARTIAL"
+}
