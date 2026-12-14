@@ -1,0 +1,2 @@
+instance,family,best_ub,best_ub_literature,record,best_lb,ours,below_by,equals_lb,record_holder,object,object_sha256,instance_url,instance_sha256,method
+GAL40,GAL,240063,/,240063,227134,239345,718,no,David Van Bulck,object/GAL40_239345.xml,4ed0249be0504042b139653776abed63670645cfde2c4fca7da2b0bbbd46a4e6,https://robinxval.ugent.be/validator/Repository/TravelOptimization/Instances/GAL40.xml,84d2270e9d254bcc5ac5ffc575e93e86b89c229df66a6c78a528a6104c73cca6,staggered P3 construction (staggered_p3.py)
