@@ -1,0 +1,18 @@
+[
+  {
+    "source": "gallian",
+    "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS6/pdf/",
+    "fetched_utc": "2026-11-28T11:06:57.913527Z",
+    "http_status": 200,
+    "bytes": 3937293,
+    "sha256": "b6e03a8e1d618d5c5679a36868b1bd8f65e854e8ffe33dc86bade98f97f20471"
+  },
+  {
+    "source": "graham-sloane",
+    "url": "https://neilsloane.com/doc/RLG/073.pdf",
+    "fetched_utc": "2026-11-28T11:07:02.446254Z",
+    "http_status": 200,
+    "bytes": 1155753,
+    "sha256": "109e4ea21bb10a1a1b89c12e8b0df46ac2c496846c3ed0ae64edb3385263afe6"
+  }
+]

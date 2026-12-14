@@ -1,0 +1,7 @@
+{
+  "combinations_tested": 202927725,
+  "valid_blades": 449472,
+  "seconds": 2.24711,
+  "full_table_equal": true,
+  "expected_combinations": 202927725
+}

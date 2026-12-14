@@ -1,0 +1,5 @@
+# Review history
+
+Only gate.md is the current operator status decision. Everything in history/ is superseded historical evidence and may contain explicitly corrected mistakes. Reviewer source text is preserved, not silently corrected. The historical reproduce consolidation incorrectly calls the unpruned n=8 check infeasible and gives2025; REPRODUCE-FINAL-RESIDUAL.md supersedes those statements with actual2026 execution. That residual incorrectly claims the old consolidation date was patched: the release preserves the earlier text unchanged. Its execution receipt, not that patch statement, is accepted. Named source-code files absent from this package are reviewer-session evidence, not reproduction dependencies. The one-command checker uses only packaged files.
+
+All reviewer-authored reports in panel/ as well as history/ are preserved historical reports, except the current operator gate decision. Their embedded source hashes describe bytes at their review time, not necessarily current packaged sources; consult SOURCE-PROVENANCE.json. In particular, REPRODUCE-FINAL-RESIDUAL.md inspected the older unpruned source, before its argument guard was added.

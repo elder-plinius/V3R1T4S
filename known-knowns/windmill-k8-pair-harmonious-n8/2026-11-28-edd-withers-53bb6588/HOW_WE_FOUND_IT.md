@@ -1,0 +1,3 @@
+# contributor text, unverified
+
+A two-set complement search reduced the finite harmonious-labelling question to compatible half-windmills. Subsequent operator checks, initially fresh AI reviewer sessions, and a frontier auditor executed different implementations; a complete unpruned combination walk independently reproduced the same table. Model nature and independence limitations appear in PROVENANCE.md. This narrative is not a reviewer verdict. Exact source retrieval records are in the-record-we-beat/FRESH-RECEIPTS.json; historical claims of missing receipts are superseded. The applicable complement-search preregistration is preserved in how-we-built-it/COMPLEMENT_PREREG.md. No publication priority is asserted.
