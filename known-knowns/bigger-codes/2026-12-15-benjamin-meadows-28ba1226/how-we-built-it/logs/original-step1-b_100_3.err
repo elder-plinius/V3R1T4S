@@ -1,0 +1,5 @@
+n 25 w 6 V 177100 deg 114 seed 7891 rounds 12 batch 100000
+round 1 IMPROVE 7947 overlap 7573
+round 2 IMPROVE 7949 overlap 7719
+round 10 size 7949 overlap 7717 best 7949
+RESULT best 7949 final 7949 rounds 12

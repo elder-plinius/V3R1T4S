@@ -1,0 +1,35 @@
+started 2026-12-15T01:28:16Z
+table code downloaded from https://aeb.win.tue.nl/codes/cwc/d4/a25.4.6.7954H (sha256 82ca0052cc8ec3c40e0c336989dbbafce120b6ae2a202621f8414d5f4000563f)
+start code, table (a25.4.6.7954H decoded): sha256 3a07b4c81e3e41a58d729533b6bdf4942b7b693186a7bad7407e7dad33572f4f (equals the original run's file)
+start code, ours (pull request #1348): sha256 644da944af289434e1e2a098e24dfbd72dc00356af1b3f9d527e02f543ce340d (equals the original run's file)
+0m0.000000s 0m0.000000s
+0m1.910000s 0m0.200000s
+== step 1: chained independent-set search from our 7891-word code, random seed 52, 12 rounds of 100000 iterations, drop 100 words every round, accept a loss of up to 3 (01:28:19Z)
+n 25 w 6 V 177100 deg 114 seed 7891 rounds 12 batch 100000
+round 1 IMPROVE 7947 overlap 7573
+round 2 IMPROVE 7949 overlap 7719
+round 10 size 7949 overlap 7717 best 7949
+RESULT best 7949 final 7949 rounds 12
+0m0.000000s 0m0.000000s
+0m12.280000s 0m0.360000s
+step 1 output (best code, 7949 words): sha256 of the words dcd8bf3d1741d3e97d67bfa40d19ba36a87c0277fc4c0bbfa42366ae9a16eec0 (equals the original run's)
+== step 2: exact merge of the table's 7954-word code with the 7949-word code of step 1 (01:28:30Z)
+core 6496 Aex 1458 Bex 1453 edges 5979 matching 1452 alpha 7955 gainA 1 gainB 6
+cover 1452 chosenEx 1459 chosenL 1159 chosenR 300
+step 2 output (7955 words): sha256 f05104c62d83a64f5681c5a239f864277f6d3c9579aecc4f6574c2bacb4ab94f (equals the original run's file)
+== step 3: chained independent-set search from the table's 7954-word code, random seed 33, 10 rounds of 100000 iterations, drop 100 words every round (01:28:30Z)
+n 25 w 6 V 177100 deg 114 seed 7954 rounds 10 batch 100000
+round 1 size 7954 overlap 7732 best 7954
+round 10 size 7954 overlap 7747 best 7954
+RESULT best 7954 final 7954 rounds 10
+0m0.000000s 0m0.000000s
+0m19.950000s 0m0.540000s
+step 3 output (final code, 7954 words): sha256 of the words 8c764615c2b5480d7e0130d77f85b5ab5b2b20e5ad421da6674ba1d4646f3683 (equals the original run's)
+== step 4: exact merge of the 7955-word code of step 2 with the 7954-word code of step 3 (01:28:38Z)
+core 7468 Aex 487 Bex 486 edges 1683 matching 485 alpha 7956 gainA 1 gainB 2
+cover 485 chosenEx 488 chosenL 329 chosenR 159
+0m0.000000s 0m0.000000s
+0m20.030000s 0m0.550000s
+finished 2026-12-15T01:28:38Z
+step 4 output equals the object, byte for byte (sha256 28ba1226dbeabe688aef7e60aa2afb060c4fb9d2c7effb0d18c7052f059f2b2b)
+PASS
