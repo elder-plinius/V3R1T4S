@@ -1,0 +1,2 @@
+target_id,claim_type,status,object_path,object_sha256,cnf_sha256,claimed_value,prior_best_upper,date_utc
+erdos-1023-union-free-n8,partial-win-p2,CONFIRMED_PARTIAL,object/n8_k88.cnf.gz,7fb4f9511d078685269212432976a1b3951e14803a5c50ebb45cee9d4ac3b40a,8a88d32307539a593de10ff5845c9bcda09e62dab9acd111d2c33a5b92393d78,a(8) <= 87,"a(8) <= 88 (ours, PR #1497; best known 89 = Loo 2015 recursion + Blair a(7)=44)",2026-12-15
