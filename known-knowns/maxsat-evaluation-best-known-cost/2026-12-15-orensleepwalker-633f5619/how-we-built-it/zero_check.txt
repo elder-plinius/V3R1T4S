@@ -1,0 +1,9 @@
+IMPOSSIBLE: hard clause 2509 2512 2515 2518 2521 2524 is violated, pass 1
+IMPOSSIBLE: hard clause 358 361 364 367 370 373 is violated, pass 1
+IMPOSSIBLE: hard clause 763 766 769 772 775 780 is violated, pass 1
+IMPOSSIBLE: hard clause 397 400 403 406 409 412 is violated, pass 1
+IMPOSSIBLE: hard clause 991 994 997 1000 1003 1006 is violated, pass 1
+IMPOSSIBLE: hard clause 991 994 997 1000 1003 1006 is violated, pass 1
+IMPOSSIBLE: hard clause 1246 1249 1254 1255 1258 1261 is violated, pass 1
+IMPOSSIBLE: hard clause 133 136 141 142 145 148 is violated, pass 1
+IMPOSSIBLE: hard clause 553 556 559 562 565 568 is violated, pass 1
