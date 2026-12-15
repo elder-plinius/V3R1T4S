@@ -33,10 +33,10 @@ The same check on how-we-built-it/start-12734words.txt gave sha256 5c0e18014fedf
   - #1364: DenysPiven, 12544, opened 2026-12-07, closed 2026-12-10, draft, not merged.
   - #1384: DenysPiven, 12723, opened 2026-12-08, closed 2026-12-10.
   - #1396: masoud-al, 12724, opened 2026-12-09, open (draft).
-  - #1425: TheBenMeadows, 12726, opened 2026-12-11, open.
-  - #1439: DenysPiven, 12727, opened 2026-12-12, open.
+  - #1425: TheBenMeadows, 12726, opened 2026-12-11, merged 2026-12-14T13:41:56Z (the previous best for this cell in the repository; the object exceeds it by 15 words).
+  - #1439: DenysPiven, 12727, opened 2026-12-12, open as of 2026-12-15T15:20:18Z.
   - #1445: TheBenMeadows, 12728, opened 2026-12-12, closed 2026-12-13T17:26:56Z.
-  - #1448: TheBenMeadows, 12729, opened 2026-12-13, open.
+  - #1448: TheBenMeadows, 12729, opened 2026-12-13, closed without merging on 2026-12-14T05:19:06Z (as of 2026-12-15T15:20:18Z).
 - The closing comments read "Superseded by #1396 (a larger code for the same cell)." on #1364 and #1384, and "Superseded by #1448 (12729 words)." on #1445.
 - A search of the repository's pull requests for "A(26,6,11)" returned 9. The largest is 12729, and 12741 exceeds it.
 

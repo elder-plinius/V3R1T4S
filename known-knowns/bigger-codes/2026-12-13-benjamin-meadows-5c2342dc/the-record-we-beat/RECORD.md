@@ -21,7 +21,7 @@ Section "Bounds on A(n,6,w)", row n = 26, column w = 11 (the table lists w <= n/
 <td><a href="cwc/d6/a26.6.11.12724H">12724</a><sup>Ali</sup>-42017<sup>Mo</sup></td>
 ```
 
-Lower bound **12724** (label Ali; the page's entry for that label reads "Ali: Masoud Alipour, email 2026-12-10 with 4 new codes."), upper bound **42017** (label Mo: B. Mounits, T. Etzion and S. Litsyn, Advances of Math. in Communications 1 (2007) 173-195). The 12741-word code of this package exceeds the lower bound by 17 words.
+Lower bound **12724** (label Ali; the page's entry for that label reads "Ali: Masoud Alipour, email 2026-12-10 with 4 new codes."), upper bound **42017** (label Mo: B. Mounits, T. Etzion and S. Litsyn, Advances of Math. in Communications 1 (2007) 173-195). The 12741-word code of this package exceeds the lower bound by 17 words, and the 12726-word code of pull request #1425, merged on 2026-12-14 and the previous best for this cell in the repository, by 15 words.
 
 The hosted code https://aeb.win.tue.nl/codes/cwc/d6/a26.6.11.12724H (fetched 2026-12-12T14:22:42Z, HTTP status 200, Last-Modified Thu, 10 Dec 2026 15:34:08 GMT, Content-Length 101801, sha256 b83cad4c7b8a7cdad209ec93268bd359405c6dbec39a5f38fed4718fde0ad59b) has 12724 words of length 26 and weight 11; the object shares 9051 of its words with it (after the same hexadecimal-to-row conversion as how-we-built-it/seed_to_rows.py). It is not copied into this package.
 
@@ -45,12 +45,12 @@ That 12504-word code was built (pull request #1316) from the 8733-word A(25,6,11
 
 ## Other claims on the same cell in this repository
 
-Read through the GitHub API at 2026-12-14T04:46:18Z:
+Read through the GitHub API at 2026-12-14T04:46:18Z; states as of 2026-12-15T15:20:18Z:
 
-- Pull request #1448, "[claim] constant-weight-codes: A(26,6,11) >= 12729 (table 12724)", by Benjamin Meadows, opened 2026-12-13T17:26:43Z, open (draft, not merged). 12729 words: the output of the stage-4 run at round 18105, the start of stage 5 here. The object has 12741 words, 12 more, and shares 12160 words with it.
+- Pull request #1448, "[claim] constant-weight-codes: A(26,6,11) >= 12729 (table 12724)", by Benjamin Meadows, opened 2026-12-13T17:26:43Z, closed on 2026-12-14T05:19:06Z, not merged, with the comment "Superseded by #1460 (12741 words).". 12729 words: the output of the stage-4 run at round 18105, the start of stage 5 here. The object has 12741 words, 12 more, and shares 12160 words with it.
 - Pull request #1445, "[claim] constant-weight-codes: A(26,6,11) >= 12728 (table 12724)", by Benjamin Meadows, opened 2026-12-12T22:18:58Z, closed on 2026-12-13T17:26:56Z, not merged, with the comment "Superseded by #1448 (12729 words).". 12728 words: the output of the stage-3 run at round 18662, the start of stage 4. The object has 13 more words and shares 12044 words with it.
-- Pull request #1439, "[claim] constant-weight-codes: A(26,6,11) >= 12727 (table 12724)", by Denys Piven, opened 2026-12-12T11:11:56Z, open (draft, not merged). 12727 words. The object has 14 more words and shares 9002 words with it (after writing both in the same coordinate order; 26 as the two files are written).
-- Pull request #1425, "[claim] constant-weight-codes: A(26,6,11) >= 12726 (table 12724)", by Benjamin Meadows, opened 2026-12-11T00:09:24Z, open (draft, not merged). 12726 words: the output of the stage-3 run at round 9751. The object has 15 more words and shares 12021 words with it.
+- Pull request #1439, "[claim] constant-weight-codes: A(26,6,11) >= 12727 (table 12724)", by Denys Piven, opened 2026-12-12T11:11:56Z, open (draft, not merged) as of 2026-12-15T15:20:18Z. 12727 words. The object has 14 more words and shares 9002 words with it (after writing both in the same coordinate order; 26 as the two files are written).
+- Pull request #1425, "[claim] constant-weight-codes: A(26,6,11) >= 12726 (table 12724)", by Benjamin Meadows, opened 2026-12-11T00:09:24Z, merged on 2026-12-14T13:41:56Z; the previous best for this cell in the repository. 12726 words: the output of the stage-3 run at round 9751. The object has 15 more words and shares 12021 words with it.
 - Pull request #1396, "[claim] constant-weight-codes: A(26,6,11) >= 12724", by masoud-al, opened 2026-12-09T09:13:53Z, open (draft, not merged). 12724 words, the same words as the table's hosted 12724-word code. The object has 17 more words and shares 9051 words with it.
 - The 12734-word code that is the start of stage 6 here (how-we-built-it/start-12734words.txt) was not claimed in this repository. The object has 7 more words and shares 12311 words with it.
 - Pull requests #1364 (12544 words) and #1384 (12723 words), by Denys Piven, were closed on 2026-12-10 with the comment "Superseded by #1396 (a larger code for the same cell)."

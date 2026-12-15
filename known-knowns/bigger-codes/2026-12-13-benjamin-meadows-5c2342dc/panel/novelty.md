@@ -44,14 +44,14 @@ verdict_utc: 2026-12-14T04:57:14Z
 
 - Main branch: TROPHY_CASE.md has A(26,6,11) ≥ 12222 only. known-knowns/bigger-codes/INDEX.csv lists 12222 (codes/A26_6_11_12222.txt). known-knowns/constant-weight-codes/ has no folder for this cell (the full main tree was not truncated).
 - Pull requests found by searching "A(26,6,11)" and "A(26,6,15)" (9 results each, the same set): #1276 (12335, closed), #1316 (12504, closed), #1364, #1384, #1396, #1425, #1439, #1445 and #1448.
-- States and authors from the pulls API:
+- States and authors from the pulls API (states as of 2026-12-15T15:20:18Z):
   - #1364: Denys Piven, opened 2026-12-07, closed 2026-12-10, 12544.
   - #1384: Denys Piven, opened 2026-12-08, closed 2026-12-10, 12723.
   - #1396: masoud-al, opened 2026-12-09, open (draft), 12724.
-  - #1425: Benjamin Meadows, opened 2026-12-11, open (draft), 12726.
-  - #1439: Denys Piven, opened 2026-12-12, open (draft), 12727.
+  - #1425: Benjamin Meadows, opened 2026-12-11, merged 2026-12-14T13:41:56Z, 12726. It is the previous best for this cell in the repository; the object exceeds it by 15 words and the table by 17.
+  - #1439: Denys Piven, opened 2026-12-12, open (draft) as of 2026-12-15T15:20:18Z, 12727.
   - #1445: Benjamin Meadows, opened 2026-12-12, closed 2026-12-13T17:26:56Z, 12728.
-  - #1448: Benjamin Meadows, opened 2026-12-13, open (draft), 12729.
+  - #1448: Benjamin Meadows, opened 2026-12-13, closed without merging on 2026-12-14T05:19:06Z (as of 2026-12-15T15:20:18Z), 12729.
 - I downloaded each object once, from the head commit of its pull request. Each checked valid with my checker, at the claimed size. The last column is the number of words shared with the object:
   - #1396: sha256 `6416315…`, 12724 words, shares 9051. Same word set as the table's 12724H.
   - #1425: sha256 `3156e8ed…`, 12726 words, shares 12021.
@@ -101,10 +101,10 @@ verdict_utc: 2026-12-14T04:57:14Z
 ## Reasoning
 
 - M = 12741. It is strictly greater than every value I found or derived for A(26,6,11) and its mirror A(26,6,15):
-  - the table: 12724;
+  - the table: 12724 (a margin of 17 words);
   - Echols, Lysenstoen and the newer arXiv papers: no value for this cell;
   - other public sources: at most 12727;
-  - every claim in the repository: at most 12729;
+  - every claim in the repository: at most 12729; the previous best merged in the repository is #1425, 12726 (a margin of 15 words);
   - the reference lists: at most 12729;
   - lengthening, shortening and union derivations: at most 12729.
 - 12741 is also not above the upper bound 42017.
