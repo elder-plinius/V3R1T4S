@@ -1,0 +1,32 @@
+{
+  "tree": 7,
+  "edges_at_most": 33,
+  "cube": [
+    [
+      2,
+      3,
+      false
+    ]
+  ],
+  "busy_and_lemmas": true,
+  "distinct": true,
+  "degree2_schedule": true,
+  "degree_structure": true,
+  "root_neighborhood": true,
+  "origins": null,
+  "symmetry": true,
+  "low_round4": true,
+  "tight_edges": true,
+  "more_cuts": true,
+  "canonical_root": false,
+  "root_max": null,
+  "no_low_to_three": false,
+  "sha256_cnf": "2b7e34c14ab133847dbd82cbd6b9c458652a55ede4b9020f9c2158d6c580e374",
+  "variables": 211633,
+  "clauses": 755019,
+  "solver_exit": 10,
+  "solver_seconds": 69.882,
+  "status": "SAT_VERIFIED",
+  "edge_count": 33,
+  "proof_bytes": 80976663
+}
