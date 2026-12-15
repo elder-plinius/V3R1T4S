@@ -1,0 +1,16 @@
+hash,best_public_cost,source
+26cbedb22db28755ff285c4cc3e95627,1547430962711202,MSE results (meta.db best_known_cost)
+2d655dead8d472a826a3d0beaca771f9,822716631543200,github.com/Abrar2652/RELAY commit dd40426: dataset/full/relay_bench_runs.csv:cost:spb_c:300:2021:wms
+3e7323d788387d9c137d2922120cf28e,1072641029828876,github.com/jmhmaxsat/HistLS/Results/HistLS-NoDist.zip:HistLS-NoDist/WPMS_2021_HistLS-NoDist/WPMS_2021_scSequencing_Mehrabadi_simNo_10-s_5-m_100-n_500-fp_0.01-fn_0.05.wcnf.txt
+4a7a9159c65f3e5798472f6e15567fc4,4572868207305600,MSE results (meta.db best_known_cost)
+525bb7b659d7ef92fb2012c3efa8e401,247150113275636,github.com/jmhmaxsat/DeepDist/Results/DeepDist.zip:DeepDist/WPMS_2021_DeepDist/WPMS_2021_scSequencing_Mehrabadi_simNo_10-s_5-m_100-n_100-fp_0.01-fn_0.20.wcnf.txt
+52abf84a0cc41563dc7cd2ae48e9124e,1617717848907654,github.com/jmhmaxsat/DeepDist/Results/SPB-MaxSAT-c-Band.zip:SPB-MaxSAT-c-Band/WPMS_2020_SPB-MaxSAT-c-Band/WPMS_2020_scSequencing_simNo_9-s_15-m_300-n_300-fp_0.0001-fn_0.20.wcnf.txt
+719f76d24ff414271f36cfcc56b018a0,940603203580178,github.com/jmhmaxsat/DeepDist/Results/SPB-MaxSAT-c-FPS.zip:SPB-MaxSAT-c-FPS/WPMS_2021_SPB-MaxSAT-c-FPS/WPMS_2021_scSequencing_Mehrabadi_simNo_1-s_15-m_100-n_500-fp_0.01-fn_0.20.wcnf.txt
+8fb439367ee96571e2dace1b9de4a0d6,2047186186893526,github.com/Abrar2652/RELAY commit dd40426: results/repro/baselines_300s/spb_results_raw.json:/300/2020/wms
+a14e900d278fcaa890b78d190b9c8fa4,383767157932528,github.com/jmhmaxsat/DeepDist/Results/USW-LS.zip:USW-LS/WPMS_2021_USW-LS/WPMS_2021_scSequencing_Mehrabadi_simNo_4-s_5-m_100-n_500-fp_0.0001-fn_0.05.wcnf.txt
+af8c165964391d43eb9ba6517d2094aa,1497973685335542,MSE results (meta.db best_known_cost)
+b136c5b771c43aa64507cd269a3ff803,3144137760578690,github.com/Abrar2652/RELAY commit dd40426: dataset/full/relay_bench_runs.csv:cost:spb:300:2021:wms
+b772801028f42047186a2873ac961b81,1144513018168104,MSE results (meta.db best_known_cost)
+df6db306efdafd2a85863f3c3dbe2e92,3164173709717367,MSE results (meta.db best_known_cost)
+ebbfbaaa3291afffe5551c8ad158f2d6,652388698602009,github.com/Abrar2652/RELAY commit dd40426: dataset/full/relay_bench_runs.csv:cost:nuwls:300:2020:wms
+fcb898bbb6c0c223a643f50bdd55b1d0,942400513568016,github.com/Abrar2652/RELAY commit dd40426: results/repro/baselines_new4_300s/nuwls_c_results_raw.json:/300/2020/wms
