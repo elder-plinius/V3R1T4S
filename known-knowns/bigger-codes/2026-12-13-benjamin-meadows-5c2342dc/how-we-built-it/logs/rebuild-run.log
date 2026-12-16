@@ -1,0 +1,127 @@
+started 2026-12-14T00:56:56Z
+start file sha256 5c0e18014fedfee5d2c773b6bca3d9e78abeedcd1c146ad14d69a95533470476, the 12734-word code
+== stage 6: random seed 13, 11082 rounds
+start M 12734 ball 5941 blocker hash
+round 100 M 12734 R 918 K 8983 best 12734 ball
+round 200 M 12734 R 571 K 1027 best 12734 pattern
+round 300 M 12734 R 1043 K 6521 best 12734 pattern
+round 400 M 12734 R 481 K 733 best 12734 pattern
+round 500 M 12734 R 904 K 9379 best 12734 ball
+round 600 M 12734 R 788 K 1939 best 12734 pattern
+round 700 M 12734 R 801 K 9586 best 12734 ball
+round 800 M 12734 R 843 K 2009 best 12734 pattern
+round 900 M 12734 R 824 K 1893 best 12734 pattern
+round 1000 M 12734 R 1378 K 6125 best 12734 pattern
+round 1100 M 12734 R 924 K 9115 best 12734 ball
+round 1200 M 12734 R 917 K 8912 best 12734 ball
+round 1300 M 12734 R 912 K 8986 best 12734 ball
+round 1400 M 12734 R 804 K 9769 best 12734 ball
+round 1500 M 12734 R 914 K 9047 best 12734 ball
+round 1600 M 12734 R 581 K 658 best 12734 pattern
+round 1700 M 12734 R 924 K 8974 best 12734 ball
+round 1800 M 12734 R 466 K 772 best 12734 pattern
+round 1900 M 12734 R 1025 K 5615 best 12734 pattern
+round 2000 M 12734 R 563 K 1045 best 12734 pattern
+round 2100 M 12734 R 950 K 9251 best 12734 ball
+round 2200 M 12734 R 935 K 9160 best 12734 ball
+round 2300 M 12734 R 820 K 2171 best 12734 pattern
+round 2400 M 12734 R 901 K 9645 best 12734 ball
+round 2500 M 12734 R 792 K 9480 best 12734 ball
+round 2600 M 12734 R 898 K 9038 best 12734 ball
+round 2700 M 12734 R 941 K 9227 best 12734 ball
+round 2800 M 12734 R 909 K 8894 best 12734 ball
+round 2900 M 12734 R 796 K 9459 best 12734 ball
+round 3000 M 12734 R 816 K 1936 best 12734 pattern
+round 3100 M 12734 R 873 K 8740 best 12734 ball
+round 3200 M 12734 R 829 K 2008 best 12734 pattern
+round 3300 M 12734 R 810 K 9713 best 12734 ball
+round 3400 M 12734 R 897 K 9409 best 12734 ball
+round 3500 M 12734 R 1039 K 3263 best 12734 pattern
+round 3600 M 12734 R 793 K 9513 best 12734 ball
+round 3700 M 12734 R 566 K 1069 best 12734 pattern
+IMPROVE round 3736 M 12735
+round 3800 M 12735 R 1065 K 3223 best 12735 pattern
+round 3900 M 12735 R 474 K 766 best 12735 pattern
+round 4000 M 12735 R 581 K 997 best 12735 pattern
+round 4100 M 12735 R 865 K 8732 best 12735 ball
+round 4200 M 12735 R 1372 K 6263 best 12735 pattern
+round 4300 M 12735 R 539 K 928 best 12735 pattern
+round 4400 M 12735 R 921 K 9086 best 12735 ball
+round 4500 M 12735 R 484 K 832 best 12735 pattern
+round 4600 M 12735 R 895 K 9481 best 12735 ball
+round 4700 M 12735 R 880 K 9216 best 12735 ball
+round 4800 M 12735 R 923 K 9097 best 12735 ball
+round 4900 M 12735 R 576 K 1005 best 12735 pattern
+round 5000 M 12735 R 918 K 8966 best 12735 ball
+round 5100 M 12735 R 528 K 933 best 12735 pattern
+round 5200 M 12735 R 923 K 8877 best 12735 ball
+round 5300 M 12735 R 734 K 12303 best 12735 ball
+round 5400 M 12735 R 816 K 2024 best 12735 pattern
+round 5500 M 12735 R 774 K 9589 best 12735 ball
+round 5600 M 12735 R 868 K 8920 best 12735 ball
+IMPROVE round 5611 M 12736
+IMPROVE round 5689 M 12737
+round 5700 M 12737 R 547 K 903 best 12737 pattern
+round 5800 M 12737 R 802 K 2076 best 12737 pattern
+round 5900 M 12737 R 1365 K 6070 best 12737 pattern
+round 6000 M 12737 R 484 K 782 best 12737 pattern
+round 6100 M 12737 R 1075 K 3298 best 12737 pattern
+round 6200 M 12737 R 839 K 1966 best 12737 pattern
+IMPROVE round 6263 M 12738
+round 6300 M 12738 R 570 K 1082 best 12738 pattern
+round 6400 M 12738 R 1384 K 2772 best 12738 pattern
+round 6500 M 12738 R 888 K 9206 best 12738 ball
+round 6600 M 12738 R 935 K 9263 best 12738 ball
+IMPROVE round 6601 M 12739
+round 6700 M 12739 R 904 K 8977 best 12739 ball
+round 6800 M 12739 R 1014 K 3328 best 12739 pattern
+round 6900 M 12739 R 814 K 1937 best 12739 pattern
+round 7000 M 12739 R 542 K 919 best 12739 pattern
+round 7100 M 12739 R 1031 K 3311 best 12739 pattern
+round 7200 M 12739 R 804 K 9523 best 12739 ball
+round 7300 M 12739 R 489 K 765 best 12739 pattern
+round 7400 M 12739 R 466 K 722 best 12739 pattern
+round 7500 M 12739 R 497 K 795 best 12739 pattern
+round 7600 M 12739 R 573 K 691 best 12739 pattern
+round 7700 M 12739 R 926 K 9175 best 12739 ball
+round 7800 M 12739 R 793 K 9613 best 12739 ball
+round 7900 M 12739 R 837 K 1872 best 12739 pattern
+round 8000 M 12739 R 809 K 9639 best 12739 ball
+round 8100 M 12739 R 1375 K 6331 best 12739 pattern
+round 8200 M 12739 R 546 K 962 best 12739 pattern
+round 8300 M 12739 R 957 K 9326 best 12739 ball
+round 8400 M 12739 R 912 K 9031 best 12739 ball
+round 8500 M 12739 R 649 K 856 best 12739 pattern
+round 8600 M 12739 R 1067 K 3253 best 12739 pattern
+round 8700 M 12739 R 557 K 1037 best 12739 pattern
+round 8800 M 12739 R 916 K 9102 best 12739 ball
+round 8900 M 12739 R 1033 K 3219 best 12739 pattern
+round 9000 M 12739 R 1366 K 6119 best 12739 pattern
+round 9100 M 12739 R 910 K 9542 best 12739 ball
+round 9200 M 12739 R 930 K 9131 best 12739 ball
+round 9300 M 12739 R 876 K 8849 best 12739 ball
+round 9400 M 12739 R 1046 K 6058 best 12739 pattern
+round 9500 M 12739 R 787 K 9791 best 12739 ball
+round 9600 M 12739 R 926 K 9154 best 12739 ball
+round 9700 M 12739 R 850 K 8596 best 12739 ball
+round 9800 M 12739 R 792 K 9306 best 12739 ball
+round 9900 M 12739 R 928 K 9092 best 12739 ball
+round 10000 M 12739 R 899 K 8728 best 12739 ball
+round 10100 M 12739 R 929 K 9258 best 12739 ball
+round 10200 M 12739 R 951 K 9241 best 12739 ball
+round 10300 M 12739 R 494 K 803 best 12739 pattern
+round 10400 M 12739 R 923 K 9243 best 12739 ball
+round 10500 M 12739 R 791 K 9777 best 12739 ball
+round 10600 M 12739 R 826 K 2012 best 12739 pattern
+round 10700 M 12739 R 913 K 8943 best 12739 ball
+round 10800 M 12739 R 928 K 9107 best 12739 ball
+round 10900 M 12739 R 1340 K 6384 best 12739 pattern
+IMPROVE round 10933 M 12740
+round 11000 M 12740 R 1366 K 6083 best 12740 pattern
+IMPROVE round 11082 M 12741
+RESULT start 12734 best 12741 rounds 11082
+after stage 6, 2026-12-14T04:42:17Z; times:
+0m0.004s 0m0.008s
+221m9.788s 0m11.448s
+equals the object, byte for byte
+PASS
