@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+knight-covering-large-boards,35x35 knight covering,181,182,2026-12-16T00:17:49Z,object/knights_35x35_181.txt,ae10af1ee775989dccb570a4dd3299057873a1188f0969eb6350e5de8ef3dad5
