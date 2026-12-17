@@ -1,0 +1,2 @@
+target_id,claim_type,status,object_path,object_sha256,claimed_value,prior_oeis_value,prior_lit_value,date_utc
+erdos-1023-union-free-n8,partial-win-p1,CONFIRMED_PARTIAL,object/union_free_n10_284.txt,07100a5e98aff8335453cf6e7bdbd6b82cbc4fbeb2f2b9f548f03082451d44bf,284,270,276,2026-12-11
