@@ -1,0 +1,29 @@
+caykf n=16 k=7 d=5 min distance of D = 5, quotient 3^9 = 19683, seed=1 iters=50000 target=11 tt=5+rnd(10)+1.00*f
+bad cosets (incl. D) = 10905, good = 8778
+it=2 cosets 2 = 4374 words written
+it=3 cosets 3 = 6561 words written
+it=4 cosets 4 = 8748 words written
+it=5 cosets 5 = 10935 words written
+it=6 cosets 6 = 13122 words written
+it=7 cosets 7 = 15309 words written
+it=10 cosets 8 = 17496 words written
+it=13 cosets 9 = 19683 words written
+it=2000 K=10 f=1 bestf=1 best=9 cm=2 b0=0 b1=6 b2=46
+it=4000 K=10 f=1 bestf=1 best=9 cm=2 b0=0 b1=3 b2=50
+it=6000 K=10 f=1 bestf=1 best=9 cm=2 b0=0 b1=3 b2=51
+it=8000 K=10 f=1 bestf=1 best=9 cm=2 b0=0 b1=5 b2=65
+it=10000 K=10 f=1 bestf=1 best=9 cm=2 b0=0 b1=11 b2=61
+it=12000 K=10 f=1 bestf=1 best=9 cm=2 b0=0 b1=12 b2=99
+it=14000 K=10 f=1 bestf=1 best=9 cm=2 b0=0 b1=6 b2=68
+it=16000 K=10 f=1 bestf=1 best=9 cm=2 b0=0 b1=9 b2=68
+it=18000 K=10 f=2 bestf=1 best=9 cm=3 b0=0 b1=1 b2=45
+it=20000 K=10 f=1 bestf=1 best=9 cm=2 b0=0 b1=5 b2=61
+it=22000 K=10 f=1 bestf=1 best=9 cm=2 b0=0 b1=6 b2=47
+it=24000 K=10 f=1 bestf=1 best=9 cm=2 b0=0 b1=3 b2=58
+it=26000 K=10 f=2 bestf=1 best=9 cm=4 b0=0 b1=1 b2=60
+it=28000 K=10 f=1 bestf=1 best=9 cm=2 b0=0 b1=6 b2=60
+it=30000 K=10 f=1 bestf=1 best=9 cm=2 b0=0 b1=3 b2=45
+it=32000 K=10 f=1 bestf=1 best=9 cm=2 b0=0 b1=4 b2=73
+it=32690 cosets 10 = 21870 words written
+it=32697 cosets 11 = 24057 words written
+done: best=11 cosets words=24057

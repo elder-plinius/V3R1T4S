@@ -1,0 +1,26 @@
+== step 1: the linear [14,8,5] code A
+code ok, iters 17050 weights {0: 1, 5: 140, 6: 280, 7: 508, 8: 1120, 9: 1344, 10: 1540, 11: 868, 12: 616, 13: 112, 14: 32}
+generator equals how-we-built-it/gen_A_14_8_5.txt
+== step 2: the linear [16,8,5] code 00A (two zero places in front of A)
+8 rows padded to length 16
+generator equals how-we-built-it/gen_A16_16_8_5.txt
+== step 3: the 3280 subcodes of dimension 7 of 00A; number 8 is H8
+3280 hyperplane subcodes written
+generator number 8 equals how-we-built-it/gen_H8_16_7_5.txt
+== step 4: tabu search over the cosets of H8, started from H8 alone
+step 4 log equals how-we-built-it/logs/step4-earlier-replay.log, line for line
+caykf n=16 k=7 d=5 min distance of D = 5, quotient 3^9 = 19683, seed=1 iters=50000 target=11 tt=5+rnd(10)+1.00*f
+bad cosets (incl. D) = 10905, good = 8778
+...
+it=32690 cosets 10 = 21870 words written
+it=32697 cosets 11 = 24057 words written
+done: best=11 cosets words=24057
+step 4 code: 24057 words, sha256 80ce9290d567fe3edf4c42bcbcd7d49132766283ea627dc2acc32c7e5bb9011a
+CPU seconds of all steps (user+system): 44.3
+step 4 output equals the object (without its first line), byte for byte
+== the same code from its coset representatives, without search
+11 cosets of 2187 words -> reps.txt
+coset representatives equal how-we-built-it/coset_reps.txt
+24057 words -> expanded.txt
+code from coset representatives equals the object (without its first line)
+PASS
