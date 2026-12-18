@@ -1,0 +1,136 @@
+Building shared 32-bit cache: 106297191000 bytes, 20 workers
+Worker 0 seed 3131 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.0
+Worker 1 seed 3132 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.1
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 0 initial minimum candidate conflicts 1
+worker 0 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 2 seed 3133 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.2
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 1 initial minimum candidate conflicts 1
+worker 1 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 3 seed 3134 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.3
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 2 initial minimum candidate conflicts 1
+worker 2 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 4 seed 3135 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.4
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 3 initial minimum candidate conflicts 1
+worker 3 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 5 seed 3136 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.5
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 4 initial minimum candidate conflicts 1
+worker 4 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 5 initial minimum candidate conflicts 1
+worker 5 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 6 seed 3137 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.6
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 6 initial minimum candidate conflicts 1
+worker 6 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 7 seed 3138 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.7
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 7 initial minimum candidate conflicts 1
+worker 7 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 8 seed 3139 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.8
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 8 initial minimum candidate conflicts 1
+worker 8 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 9 seed 3140 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.9
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 9 initial minimum candidate conflicts 1
+worker 9 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 10 seed 3141 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.10
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 10 initial minimum candidate conflicts 1
+worker 10 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 11 seed 3142 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.11
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 11 initial minimum candidate conflicts 1
+worker 11 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 12 seed 3143 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.12
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 12 initial minimum candidate conflicts 1
+worker 12 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 13 seed 3144 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.13
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 13 initial minimum candidate conflicts 1
+worker 13 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 14 seed 3145 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.14
+Worker 15 seed 3146 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.15
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 14 initial minimum candidate conflicts 1
+worker 14 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 16 seed 3147 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.16
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 15 initial minimum candidate conflicts 1
+worker 15 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 17 seed 3148 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.17
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 16 initial minimum candidate conflicts 1
+worker 16 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 18 seed 3149 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.18
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 17 initial minimum candidate conflicts 1
+worker 17 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 19 seed 3150 output work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt.worker.19
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 18 initial minimum candidate conflicts 1
+worker 18 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+space 4686825, 5670 neighbours per word, start 8326, after fill 8326
+worker 19 initial minimum candidate conflicts 1
+worker 19 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+start 8326 best 8326 iters 11610624 forced_moves 11610624 snapshots 261
+start 8326 best 8326 iters 9310080 forced_moves 9310080 snapshots 540
+start 8326 best 8326 iters 8144384 forced_moves 8144384 snapshots 926
+start 8326 best 8326 iters 9093760 forced_moves 9093760 snapshots 198
+start 8326 best 8326 iters 9981056 forced_moves 9981056 snapshots 571
+start 8326 best 8326 iters 6575424 forced_moves 6575424 snapshots 756
+start 8326 best 8326 iters 10968704 forced_moves 10968704 snapshots 242
+start 8326 best 8326 iters 11838592 forced_moves 11838592 snapshots 676
+start 8326 best 8326 iters 8757312 forced_moves 8757312 snapshots 999
+start 8326 best 8326 iters 12864896 forced_moves 12864896 snapshots 295
+start 8326 best 8326 iters 9888320 forced_moves 9888320 snapshots 575
+start 8326 best 8326 iters 7342976 forced_moves 7342976 snapshots 832
+start 8326 best 8326 iters 11866112 forced_moves 11866112 snapshots 249
+start 8326 best 8326 iters 8699968 forced_moves 8699968 snapshots 505
+start 8326 best 8326 iters 7495744 forced_moves 7495744 snapshots 858
+start 8326 best 8326 iters 12513920 forced_moves 12513920 snapshots 256
+start 8326 best 8326 iters 8199808 forced_moves 8199808 snapshots 483
+start 8326 best 8326 iters 9540096 forced_moves 9540096 snapshots 1103
+start 8326 best 8326 iters 9392448 forced_moves 9392448 snapshots 208
+start 8326 best 8326 iters 8140608 forced_moves 8140608 snapshots 471
+11004 snapshots, 11004 distinct, 1076 total alternatives, 1076 selected alternatives, 1603 movable seed words.
+FEASIBLE in 120.04s; repair bound 1608
+Initially frozen 6723 of 8326 seed words.
+Released 36 more seed words, 1639 total mutable, packing 1263 of 1263 alternatives.
+FEASIBLE in 180.03s; repair bound 1699
+Released 90 more seed words, 1693 total mutable, packing 1391 of 1391 alternatives.
+FEASIBLE in 180.05s; repair bound 1753
+Released 180 more seed words, 1783 total mutable, packing 1873 of 1873 alternatives.
+FEASIBLE in 180.04s; repair bound 1840
+Released 360 more seed words, 1963 total mutable, packing 4196 of 4196 alternatives.
+FEASIBLE in 180.28s; repair bound 2028
+OK: A(27,6,9) >= 8328: 8328 words, length 27, weight 9, minimum distance 6 (34673628 pairs checked)
+	Command being timed: "timeout --kill-after=5s 27000.0s bash work/run-tools/snapshot_dense_session.sh 27 6 9 work/hq-batch/batch-20261213-YHyKb1/27-6-9/start.txt work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt 3131 20 21600"
+	User time (seconds): 448833.73
+	System time (seconds): 189.57
+	Percent of CPU this job got: 1987%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:16:28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 103939528
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 29944872
+	Voluntary context switches: 66419
+	Involuntary context switches: 447924
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 1673008
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
