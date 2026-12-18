@@ -1,0 +1,47 @@
+VERBATIM EXTRACTS from arXiv:2606.22155v2, "Lower bounds for the Hales-Jewett numbers
+via symmetric and one-weight colorings" (Y. Mouhib). Full paper: https://arxiv.org/pdf/2606.22155
+Full-text sha256: e9d631874a5fa8b71acef4ee0998ca24165496ec45b4526e7a63fc359400c056
+PDF sha256: 7dba2765eff11411babb797235870afa271f9ed71f93d8cd752266f09bd0d1db
+Extract made with sed from the full text; line numbers of the full text in [brackets].
+
+=== TABLE 3 (three colours) [lines 855-866] ===
+77
+Kissat, 389.6 s; independently CryptoMiniSat, 320.9 s
+{0, 1, 6}
+⩾82
+open
+{0, 1, 7}
+⩾87
+open
+{0, 2, 7}
+⩾87
+open
+Table 4: Two colors, four-point sets: exact values G2(S), one representative per reflection
+
+=== TABLE 3 CAPTION [lines 838-841] ===
+names the solver and wall time of the UNSAT proof at N = G3(S) (single core); the flag-
+ship G3({0, 2, 5}) was confirmed by two independent solvers. Sets related by the reflection
+S 7→max(S) −S share the same number. The last three rows are certified avoidance
+colorings (Appendix D); their refutations lie beyond the present compute budget.
+
+=== REMARK 30 [lines 967-969] ===
+Remark 30 (Open ends). The run leaves five gaps, added to Question 67 below:
+G3({0, 1, 6}) ⩾82, G3({0, 1, 7}) ⩾87 and G3({0, 2, 7}) ⩾87 (certified colorings, no refu-
+tation yet); the exact value of R4(z + 2x = 3y) ⩾59; and the standing G4({0, 1, 3}) ⩾94,
+
+=== APPENDIX D, THREE COLOURS [lines 1886-1900] ===
+G3({0, 1, 5}) ⩾70: no monochromatic homothet on 69 cells:
+00011122202102021012101110022122011001022
+1101221021020012210212100202
+G3({0, 1, 6}) ⩾82: no monochromatic homothet on 81 cells:
+01011201020222210110110012202120001222100
+0012211201221002120100120120201022212011
+G3({0, 1, 7}) ⩾87: no monochromatic homothet on 86 cells:
+01210000122221020111002002222110100220011
+21021022101120221010212110021201210212120
+1010
+G3({0, 2, 7}) ⩾87: no monochromatic homothet on 86 cells:
+01211212012010002111100222201210020020212
+21101120100202222100110220201110120220101
+1211
+the electronic journal of combinatorics 30 (2023), #P00
