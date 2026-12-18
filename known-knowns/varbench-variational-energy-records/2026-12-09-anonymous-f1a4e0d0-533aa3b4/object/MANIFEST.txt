@@ -1,0 +1,12 @@
+file: CLEAN_M800.tar
+size_bytes: 359139328
+sha256: 533aa3b44d6f4e59b1c88b5aa7e75f3013472363884176b0eda93de835a1fc28
+format: plain tar (no compression) of the folder mps/ holding the block2 0.5.4 MPS files of tag CLEAN_M800 (SU(2) symmetry, 144 spin-1/2 sites, total spin 0, bond dimension 800 multiplets); MPS position k holds lattice site perm[k] of object/perm_diag.json
+cell: Heisenberg/triangular_144_O
+energy: -298.56125011189005
+n_sites: 144
+two_S: 0
+literature_value: -298.0692
+literature_sigma: 0.054
+literature_source: arXiv:2505.20406v3 Fig. 14(a) (RNN, U_tri, open L = 12; E/N = -0.51748122 spin-1/2, read from the vector SVG; sigma estimated from Fig. 14(b) and 10^4 samples, not stated by the paper)
+archive_url: https://doi.org/10.5281/zenodo.25028932 (file: https://zenodo.org/records/25028932/files/CLEAN_M800.tar?download=1)

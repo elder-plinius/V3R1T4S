@@ -1,0 +1,14 @@
+{"order": "col", "M": 300, "sweeps": 4, "e_sweep": -292.22377862799715, "E_A": -292.22361574124335, "clean_tag": "CLEAN_M300", "seconds": 142.9, "utc": "2026-12-09T07:22:03Z"}
+{"order": "col", "M": 500, "sweeps": 6, "e_sweep": -294.4124824844965, "E_A": -294.40766244160113, "clean_tag": "CLEAN_M500", "seconds": 770.5, "utc": "2026-12-09T07:34:54Z"}
+{"order": "diag", "M": 300, "sweeps": 4, "e_sweep": -294.38640100893394, "E_A": -294.3863928986279, "clean_tag": "CLEAN_M300", "seconds": 192.9, "utc": "2026-12-09T07:22:53Z"}
+{"order": "diag", "M": 500, "sweeps": 6, "e_sweep": -296.66442909689346, "E_A": -296.664428723295, "clean_tag": "CLEAN_M500", "seconds": 820.1, "utc": "2026-12-09T07:36:34Z"}
+{"order": "snake", "M": 300, "sweeps": 4, "e_sweep": -292.7471466929656, "E_A": -292.7432105433618, "clean_tag": "CLEAN_M300", "seconds": 147.5, "utc": "2026-12-09T07:22:08Z"}
+{"order": "snake", "M": 500, "sweeps": 6, "e_sweep": -295.3446471555633, "E_A": -295.34188301920955, "clean_tag": "CLEAN_M500", "seconds": 813.1, "utc": "2026-12-09T07:35:41Z"}
+{"order": "col", "M": 300, "sweeps": 4, "e_sweep": -292.22377862799715, "E_A": -292.22361574124335, "clean_tag": "CLEAN_M300", "seconds": 142.9, "utc": "2026-12-09T07:22:03Z"}
+{"order": "col", "M": 500, "sweeps": 6, "e_sweep": -294.4124824844965, "E_A": -294.40766244160113, "clean_tag": "CLEAN_M500", "seconds": 770.5, "utc": "2026-12-09T07:34:54Z"}
+{"order": "diag", "M": 300, "sweeps": 4, "e_sweep": -294.38640100893394, "E_A": -294.3863928986279, "clean_tag": "CLEAN_M300", "seconds": 192.9, "utc": "2026-12-09T07:22:53Z"}
+{"order": "diag", "M": 500, "sweeps": 6, "e_sweep": -296.66442909689346, "E_A": -296.664428723295, "clean_tag": "CLEAN_M500", "seconds": 820.1, "utc": "2026-12-09T07:36:34Z"}
+{"order": "snake", "M": 300, "sweeps": 4, "e_sweep": -292.7471466929656, "E_A": -292.7432105433618, "clean_tag": "CLEAN_M300", "seconds": 147.5, "utc": "2026-12-09T07:22:08Z"}
+{"order": "snake", "M": 500, "sweeps": 6, "e_sweep": -295.3446471555633, "E_A": -295.34188301920955, "clean_tag": "CLEAN_M500", "seconds": 813.1, "utc": "2026-12-09T07:35:41Z"}
+{"order": "diag", "M": 700, "sweeps": 5, "e_sweep": -298.0675327604558, "E_A": -298.0675324926495, "clean_tag": "CLEAN_M700", "seconds": 774.2, "utc": "2026-12-09T07:52:43Z"}
+{"order": "diag", "M": 800, "sweeps": 4, "e_sweep": -298.5621455314111, "E_A": -298.56125011189005, "clean_tag": "CLEAN_M800", "seconds": 760.7, "utc": "2026-12-09T08:16:09Z"}
