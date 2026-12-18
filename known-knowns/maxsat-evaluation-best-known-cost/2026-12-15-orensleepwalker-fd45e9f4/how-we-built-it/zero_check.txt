@@ -1,0 +1,15 @@
+26cbedb22db28755ff285c4cc3e95627.wcnf.xz IMPOSSIBLE: hard clause -90001 -90002 -90003 is violated, pass 3
+2d655dead8d472a826a3d0beaca771f9.wcnf.xz IMPOSSIBLE: hard clause -50001 -50002 -50003 is violated, pass 3
+3e7323d788387d9c137d2922120cf28e.wcnf.xz IMPOSSIBLE: hard clause -50001 -50002 -50003 is violated, pass 3
+4a7a9159c65f3e5798472f6e15567fc4.wcnf.xz IMPOSSIBLE: hard clause -90001 -90002 -90003 is violated, pass 3
+525bb7b659d7ef92fb2012c3efa8e401.wcnf.xz IMPOSSIBLE: hard clause -10001 -10002 -10003 is violated, pass 3
+52abf84a0cc41563dc7cd2ae48e9124e.wcnf.xz IMPOSSIBLE: hard clause -90001 -90002 -90003 is violated, pass 3
+719f76d24ff414271f36cfcc56b018a0.wcnf.xz IMPOSSIBLE: hard clause -50001 -50002 -50003 is violated, pass 3
+8fb439367ee96571e2dace1b9de4a0d6.wcnf.xz IMPOSSIBLE: hard clause -90001 -90002 -90003 is violated, pass 3
+a14e900d278fcaa890b78d190b9c8fa4.wcnf.xz IMPOSSIBLE: hard clause -50001 -50002 -50003 is violated, pass 3
+af8c165964391d43eb9ba6517d2094aa.wcnf.xz IMPOSSIBLE: hard clause -50001 -50002 -50003 is violated, pass 3
+b136c5b771c43aa64507cd269a3ff803.wcnf.xz IMPOSSIBLE: hard clause -90001 -90002 -90003 is violated, pass 3
+b772801028f42047186a2873ac961b81.wcnf.xz IMPOSSIBLE: hard clause -50001 -50002 -50003 is violated, pass 3
+df6db306efdafd2a85863f3c3dbe2e92.wcnf.xz IMPOSSIBLE: hard clause -90001 -90002 -90003 is violated, pass 3
+ebbfbaaa3291afffe5551c8ad158f2d6.wcnf.xz IMPOSSIBLE: hard clause -50001 -50002 -50003 is violated, pass 3
+fcb898bbb6c0c223a643f50bdd55b1d0.wcnf.xz IMPOSSIBLE: hard clause -50001 -50002 -50003 is violated, pass 3
