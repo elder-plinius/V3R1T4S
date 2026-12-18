@@ -1,0 +1,9 @@
+$ date -u
+Mon Dec 14 23:24:47 UTC 2026
+$ nice -n 10 timeout 3000 python3 -I -B zenodo_11.py lists
+the 1854 instance (1854): 1210 single transpositions inside one list; largest count 1854 (enumeration recount 1854); 14 keep 1854, 0 exceed it: True
+two moves (each of the 14 equal-valued transpositions, then every single transposition): 16940 edits; largest count 1854 (enumeration recount 1854) (21 s)
+largest value reached by an edit of the lists of the 1854 instance: 1854
+exit status: 0
+$ date -u
+Mon Dec 14 23:25:08 UTC 2026

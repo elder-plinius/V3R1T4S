@@ -1,0 +1,67 @@
+$ date -u
+Mon Dec 14 23:25:13 UTC 2026
+$ python3 -I -B fixed_constructions_11.py ../output/poster
+parts read: poster order 5: 16, order 7: 81, order 9: 388; Jo order 7: 85; Ong order 7: 81, order 9: 365; order-10 instance of draft pull request 1288: 1008
+== (a) Thurber's own parts
+6cross x H(5)                      | 6cross (48), H(5) (16), H1 = cols 1,3 swapped: Table 3, h(11)  | 1231 (best over all row / all column permutations of H1: 1253, cols [4, 1, 0, 3, 2])
+DS(3) x H(5)                       | DS(3) (48), H(5) (16), H1 = cols 1,3 swapped                   | 1064 (best over all row / all column permutations of H1: 1189, cols [1, 2, 0, 3, 4])
+10cross x G(1)                     | 10cross (1000), G(1)                                           | 1042 
+DS(5) x G(1)                       | DS(5) (1000), G(1)                                             | 1042 
+H(9) x G(2)                        | H(5)xG(4) (330), G(2)                                          | 672 (best over all row / all column permutations of H1: 672, rows [0, 1])
+G(8) x S(3)                        | G(8) (268), S(3), H1 per App. B                                | 994 (best over all row / all column permutations of H1: 994, rows [0, 2, 1])
+H(7) x G(4)                        | Thurber H(7) (71), G(4)                                        | 767 (best over all row / all column permutations of H1: 780, rows [0, 2, 1, 3])
+H5pf2 x G(1)                       | H(5) puffed by G(2) (920), G(1)                                | 984 
+(G(8) x G(2)) x G(1)               | G(8)xG(2) (656), G(1)                                          | 666 
+(6cross x G(4)) x G(1)             | 6cross x G(4) (798), G(1)                                      | 802 
+== Theorem 2 constructions (Fig. 6), Thurber's best part of each order
+Theorem 2, n=10, k=1               | Thurber parts 1000 and 1                                       | 1042 (formula f(k)(f(n)+1) with these parts: 1001)
+Theorem 2, n=9, k=2                | Thurber parts 330 and 2                                        | 672 (formula f(k)(f(n)+1) with these parts: 662)
+Theorem 2, n=8, k=3                | Thurber parts 268 and 3                                        | 894 (formula f(k)(f(n)+1) with these parts: 807)
+Theorem 2, n=7, k=4                | Thurber parts 71 and 10                                        | 767 (formula f(k)(f(n)+1) with these parts: 720)
+Theorem 2, n=6, k=5                | Thurber parts 48 and 16                                        | 1052 (formula f(k)(f(n)+1) with these parts: 784)
+Theorem 2, n=10, k=1               | DS(5) (1000) and G(1)                                          | 1042 (formula f(k)(f(n)+1) with these parts: 1001)
+== (b) today's parts
+H(7) x G(4)                        | Jo 85 (general), G(4)                                          | 994 (best over all row / all column permutations of H1: 1020, rows [0, 3, 1, 2])
+H(7) x G(4)                        | Ong 81 (general), G(4)                                         | 1044 (best over all row / all column permutations of H1: 1202, cols [3, 0, 2, 1])
+H(7) x G(4)                        | poster 81 (general), G(4)                                      | 895 (best over all row / all column permutations of H1: 908, rows [1, 2, 3, 0])
+H(9) x G(2)                        | Ong 365 (general), G(2)                                        | 746 (best over all row / all column permutations of H1: 746, rows [0, 1])
+H(9) x G(2)                        | poster 388 (general), G(2)                                     | 814 (best over all row / all column permutations of H1: 814, rows [0, 1])
+6cross x H(5)                      | 6cross, poster order-5 instance (16, general), H1 = that instance | 1026 (best over all row / all column permutations of H1: 1131, rows [2, 1, 3, 4, 0])
+DS(3) x H(5)                       | DS(3), poster order-5 instance (16, general), H1 = that instance | 1047 (best over all row / all column permutations of H1: 1113, cols [0, 1, 4, 2, 3])
+H(10) x G(1)                       | order-10 instance of draft PR 1288 (1008, general; unmerged), G(1) | 1064 
+== Theorem 2 constructions with today's instances
+Theorem 2, n=10, k=1               | today's parts 1008 and 1                                       | 1064 (formula f(k)(f(n)+1) with these parts: 1009)
+Theorem 2, n=9, k=2                | today's parts 388 and 2                                        | 814 (formula f(k)(f(n)+1) with these parts: 778)
+Theorem 2, n=9, k=2                | today's parts 365 and 2                                        | 746 (formula f(k)(f(n)+1) with these parts: 732)
+Theorem 2, n=8, k=3                | today's parts 268 and 3                                        | 894 (formula f(k)(f(n)+1) with these parts: 807)
+Theorem 2, n=7, k=4                | today's parts 85 and 10                                        | 994 (formula f(k)(f(n)+1) with these parts: 860)
+Theorem 2, n=7, k=4                | today's parts 81 and 10                                        | 1044 (formula f(k)(f(n)+1) with these parts: 820)
+Theorem 2, n=7, k=4                | today's parts 81 and 10                                        | 895 (formula f(k)(f(n)+1) with these parts: 820)
+Theorem 2, n=6, k=5                | today's parts 48 and 16                                        | 1026 (formula f(k)(f(n)+1) with these parts: 784)
+Theorem 2, n=6, k=5                | today's parts 48 and 16                                        | 1034 (formula f(k)(f(n)+1) with these parts: 784)
+== direct sums (exact counts of the instances; equal to the products)
+direct sum 10cross (+) G(1)        | 1000 * 1                                                       | 1000 
+direct sum PR 1288 instance (+) G(1) | 1008 * 1                                                       | 1008 
+direct sum poster 388 (+) G(2)     | 388 * 2                                                        | 776 
+direct sum G(8) (+) S(3)           | 268 * 3                                                        | 804 
+direct sum Jo 85 (+) G(4)          | 85 * 10                                                        | 850 
+direct sum 6cross (+) H(5)         | 48 * 16                                                        | 768 
+== formula values with today's best published values (not counts of instances)
+Theorem 2 formula n=10, k=1        | f(k)(f(n)+1) = 1*(1000+1)                                      | 1001 
+Theorem 2 formula n=9, k=2         | f(k)(f(n)+1) = 2*(388+1)                                       | 778 
+Theorem 2 formula n=8, k=3         | f(k)(f(n)+1) = 3*(268+1)                                       | 807 
+Theorem 2 formula n=7, k=4         | f(k)(f(n)+1) = 10*(85+1)                                       | 860 
+Theorem 2 formula n=6, k=5         | f(k)(f(n)+1) = 16*(48+1)                                       | 784 
+Theorem 2 formula n=10, k=1        | with the unmerged 1008: 1*(1008+1)                             | 1009 
+Hwang direct sums                  | max over splits of f(a)f(b), published values                  | 1000 
+Hwang direct sums                  | same with the unmerged 1008 for order 10                       | 1008 
+largest exact count among the constructions above: 1253
+enumeration recount of the five largest:
+  6cross x H(5) [best H1 permutation]      rotation counter 1253, enumeration 1253
+  6cross x H(5)                            rotation counter 1231, enumeration 1231
+  H(7) x G(4) [best H1 permutation]        rotation counter 1202, enumeration 1202
+  DS(3) x H(5) [best H1 permutation]       rotation counter 1189, enumeration 1189
+  6cross x H(5) [best H1 permutation]      rotation counter 1131, enumeration 1131
+exit status: 0
+$ date -u
+Mon Dec 14 23:25:15 UTC 2026

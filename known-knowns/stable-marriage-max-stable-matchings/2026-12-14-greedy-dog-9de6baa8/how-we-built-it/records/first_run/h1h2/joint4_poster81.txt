@@ -1,0 +1,7 @@
+$ date -u
+Mon Dec 14 23:03:27 UTC 2026
+$ nice -n 10 timeout 2400 python3 -I -B h1h2_11.py ../output/poster joint4 poster81
+poster81 x G(4): all 331776 pairs (H1, H2) of row x column permutations of G(4): largest count 919 at H1 ((0, 1, 2, 3), (0, 2, 3, 1)), H2 ((0, 2, 3, 1), (2, 3, 0, 1)) (enumeration recount 919; 515 s)
+exit status: 0
+$ date -u
+Mon Dec 14 23:12:02 UTC 2026

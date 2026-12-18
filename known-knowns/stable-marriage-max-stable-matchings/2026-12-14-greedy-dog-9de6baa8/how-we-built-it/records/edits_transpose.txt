@@ -1,0 +1,10 @@
+$ date -u
+Mon Dec 14 23:25:16 UTC 2026
+$ python3 -I -B edits_11.py ../output/poster transpose
+poster order-11 instance                 (1790): 1210 single transpositions inside one list; largest count 1790 (enumeration recount 1790); 0 of them above 1790
+Ong et al. order-11 instance             (1690): 1210 single transpositions inside one list; largest count 1690 (enumeration recount 1690); 0 of them above 1690
+6cross x H(5) (Thurber, h(11))           (1231): 1210 single transpositions inside one list; largest count 1231 (enumeration recount 1231); 0 of them above 1231
+largest single transposition of a published order-11 instance: 1790
+exit status: 0
+$ date -u
+Mon Dec 14 23:25:22 UTC 2026

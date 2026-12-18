@@ -1,0 +1,55 @@
+$ date -u
+Mon Dec 14 22:40:39 UTC 2026
+$ nice -n 10 timeout 600 python3 -I -B search_comp.py G4 7 1 240 base ../output/search11/X7xG4_s1
+t=0 evals=2 restart=0 best=78
+t=0 evals=5 restart=0 best=87
+t=0 evals=7 restart=0 best=88
+t=0 evals=9 restart=0 best=119
+t=0 evals=14 restart=0 best=128
+t=0 evals=18 restart=0 best=134
+t=0 evals=24 restart=0 best=160
+t=0 evals=26 restart=0 best=182
+t=0 evals=33 restart=0 best=186
+t=0 evals=35 restart=0 best=196
+t=0 evals=79 restart=0 best=204
+t=0 evals=83 restart=0 best=228
+t=0 evals=91 restart=0 best=233
+t=0 evals=105 restart=0 best=243
+t=0 evals=124 restart=0 best=252
+t=0 evals=135 restart=0 best=282
+t=0 evals=157 restart=0 best=291
+t=0 evals=195 restart=0 best=301
+t=0 evals=253 restart=0 best=331
+t=0 evals=291 restart=0 best=341
+t=0 evals=297 restart=0 best=361
+t=0 evals=398 restart=0 best=371
+t=0 evals=432 restart=0 best=391
+t=1 evals=530 restart=0 best=401
+t=1 evals=560 restart=0 best=481
+t=1 evals=579 restart=0 best=488
+t=1 evals=673 restart=0 best=547
+t=1 evals=689 restart=0 best=552
+t=1 evals=788 restart=0 best=582
+t=1 evals=1080 restart=0 best=586
+t=1 evals=1156 restart=0 best=616
+t=1 evals=1182 restart=0 best=620
+t=1 evals=1196 restart=0 best=690
+t=2 evals=1776 restart=0 best=696
+t=2 evals=1845 restart=0 best=706
+t=2 evals=1858 restart=0 best=716
+t=2 evals=1866 restart=0 best=732
+t=3 evals=2807 restart=0 best=772
+t=3 evals=2930 restart=0 best=802
+t=9 evals=7618 restart=1 best=869
+t=9 evals=7636 restart=1 best=919
+t=9 evals=7833 restart=1 best=979
+t=9 evals=7979 restart=1 best=999
+t=9 evals=7986 restart=1 best=1043
+t=9 evals=8036 restart=1 best=1059
+t=25 evals=17470 restart=3 best=1066
+t=131 evals=87256 restart=9 best=1199
+t=140 evals=91678 restart=10 best=1205
+BEST base=G4 k=7 seed=1 mode=base count=1205 enum_recount=1205 corner_count=70 evals=143291 restarts=15
+exit status: 0
+$ date -u
+Mon Dec 14 22:44:39 UTC 2026

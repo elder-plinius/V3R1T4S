@@ -1,0 +1,13 @@
+$ date -u
+Mon Dec 14 23:25:22 UTC 2026
+$ python3 -I -B edits_11.py ../output/poster restrict13
+merged 9836                                          (9836): 6084 restrictions to order 11; largest count 1232 (enumeration recount 1232)
+poster 8048                                          (8048): 6084 restrictions to order 11; largest count 996 (enumeration recount 996)
+merged 7698                                          (7698): 6084 restrictions to order 11; largest count 1010 (enumeration recount 1010)
+Ong 7123                                             (7123): 6084 restrictions to order 11; largest count 1067 (enumeration recount 1067)
+D^2S(3) x G(1) (Thurber, Table 3 for n = 13)         (6720): 6084 restrictions to order 11; largest count 1080 (enumeration recount 1080)
+G(8) x H(5) (A069156, n = 13)                        (5560): 6084 restrictions to order 11; largest count 974 (enumeration recount 974)
+largest restriction of an order-13 instance to order 11: 1232
+exit status: 0
+$ date -u
+Mon Dec 14 23:25:41 UTC 2026

@@ -1,0 +1,74 @@
+$ date -u
+Mon Dec 14 22:40:39 UTC 2026
+$ nice -n 10 timeout 600 python3 -I -B search_comp.py S3 8 1 240 base ../output/search11/X8xS3_s1
+t=0 evals=2 restart=0 best=19
+t=0 evals=4 restart=0 best=24
+t=0 evals=5 restart=0 best=30
+t=0 evals=6 restart=0 best=34
+t=0 evals=7 restart=0 best=37
+t=0 evals=54 restart=0 best=41
+t=0 evals=55 restart=0 best=47
+t=0 evals=87 restart=0 best=50
+t=0 evals=90 restart=0 best=53
+t=0 evals=146 restart=0 best=59
+t=0 evals=151 restart=0 best=67
+t=0 evals=157 restart=0 best=76
+t=0 evals=161 restart=0 best=84
+t=0 evals=177 restart=0 best=90
+t=0 evals=259 restart=0 best=93
+t=0 evals=312 restart=0 best=99
+t=0 evals=323 restart=0 best=108
+t=0 evals=326 restart=0 best=111
+t=0 evals=332 restart=0 best=123
+t=0 evals=335 restart=0 best=126
+t=0 evals=338 restart=0 best=132
+t=0 evals=346 restart=0 best=135
+t=0 evals=371 restart=0 best=143
+t=0 evals=384 restart=0 best=152
+t=0 evals=392 restart=0 best=167
+t=0 evals=405 restart=0 best=176
+t=0 evals=418 restart=0 best=206
+t=0 evals=440 restart=0 best=209
+t=0 evals=473 restart=0 best=245
+t=0 evals=518 restart=0 best=287
+t=0 evals=591 restart=0 best=293
+t=1 evals=792 restart=0 best=296
+t=1 evals=859 restart=0 best=299
+t=1 evals=906 restart=0 best=317
+t=1 evals=955 restart=0 best=319
+t=1 evals=977 restart=0 best=322
+t=1 evals=1033 restart=0 best=325
+t=1 evals=1116 restart=0 best=334
+t=1 evals=1178 restart=0 best=337
+t=1 evals=1190 restart=0 best=340
+t=1 evals=1221 restart=0 best=343
+t=1 evals=1376 restart=0 best=352
+t=1 evals=1420 restart=0 best=361
+t=1 evals=1423 restart=0 best=372
+t=1 evals=1668 restart=0 best=390
+t=1 evals=1688 restart=0 best=399
+t=2 evals=2126 restart=0 best=411
+t=2 evals=2765 restart=0 best=432
+t=3 evals=3152 restart=0 best=438
+t=3 evals=3489 restart=0 best=464
+t=3 evals=3761 restart=0 best=490
+t=4 evals=4300 restart=0 best=500
+t=4 evals=4409 restart=0 best=519
+t=8 evals=7426 restart=0 best=521
+t=12 evals=10119 restart=0 best=530
+t=64 evals=51197 restart=4 best=537
+t=69 evals=53919 restart=4 best=543
+t=69 evals=53927 restart=4 best=546
+t=69 evals=54101 restart=4 best=567
+t=102 evals=77871 restart=6 best=570
+t=137 evals=101455 restart=8 best=571
+t=141 evals=103943 restart=8 best=572
+t=142 evals=104250 restart=8 best=584
+t=182 evals=130526 restart=11 best=586
+t=184 evals=131409 restart=11 best=592
+t=186 evals=132758 restart=11 best=601
+t=235 evals=164991 restart=14 best=607
+BEST base=S3 k=8 seed=1 mode=base count=607 enum_recount=607 corner_count=159 evals=168582 restarts=15
+exit status: 0
+$ date -u
+Mon Dec 14 22:44:39 UTC 2026

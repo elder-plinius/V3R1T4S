@@ -1,0 +1,8 @@
+$ date -u
+Mon Dec 14 22:37:55 UTC 2026
+$ nice -n 10 timeout 7200 python3 -I code/naive_all_perms.py result/object.prefs output/naive_list.txt
+order 11: 39916800 perfect matchings visited, 1883 of them stable
+list written: 1883 lines
+exit status: 0
+$ date -u
+Mon Dec 14 22:38:35 UTC 2026

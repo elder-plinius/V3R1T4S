@@ -1,0 +1,16 @@
+$ date -u
+Mon Dec 14 22:50:15 UTC 2026
+$ sh code/compare_words.sh output/r11.txt result/word.txt output
+count=1838
+count=1838
+count=1854
+count=1883
+GLOBAL n=11 best=1883
+SAME WORD
+exit status: 0
+$ wc -c output/replayed_word.txt output/stored_word_line.txt
+327 output/replayed_word.txt
+327 output/stored_word_line.txt
+654 total
+$ date -u
+Mon Dec 14 22:50:15 UTC 2026

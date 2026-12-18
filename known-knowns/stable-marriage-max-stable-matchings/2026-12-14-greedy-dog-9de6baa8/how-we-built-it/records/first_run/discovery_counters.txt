@@ -1,0 +1,15 @@
+$ date -u
+Mon Dec 14 22:42:36 UTC 2026
+$ python3 -I verify-it-yourself/count_by_enumeration.py object/object.prefs 1883   (the counters of the session that found the object; run in the staged package folder)
+n = 11  stable matchings = 1883  (enumeration from the definition)
+PASS
+exit status: 0
+$ python3 -I verify-it-yourself/count_by_rotations.py object/object.prefs 1883   (the counters of the session that found the object; run in the staged package folder)
+n = 11  rotations = 53  stable matchings = 1883  (down-sets of the rotation poset)
+PASS
+exit status: 0
+$ python3 -I verify-it-yourself/check_list.py object/object.prefs verify-it-yourself/matchings.txt   (the counters of the session that found the object; run in the staged package folder)
+n = 11: 1883 distinct stable matchings verified
+exit status: 0
+$ date -u
+Mon Dec 14 22:42:36 UTC 2026

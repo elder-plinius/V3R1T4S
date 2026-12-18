@@ -1,0 +1,44 @@
+$ date -u
+Mon Dec 14 22:40:39 UTC 2026
+$ nice -n 10 timeout 600 python3 -I -B search_comp.py cross6 5 1 240 pl ../output/search11/C6xH5_pl_s1
+t=0 evals=2 restart=0 best=123
+t=0 evals=5 restart=0 best=127
+t=0 evals=8 restart=0 best=284
+t=0 evals=9 restart=0 best=286
+t=0 evals=11 restart=0 best=401
+t=0 evals=24 restart=0 best=442
+t=0 evals=29 restart=0 best=465
+t=0 evals=36 restart=0 best=471
+t=0 evals=38 restart=0 best=485
+t=0 evals=55 restart=0 best=495
+t=0 evals=64 restart=0 best=520
+t=0 evals=68 restart=0 best=537
+t=0 evals=73 restart=0 best=558
+t=0 evals=80 restart=0 best=718
+t=0 evals=82 restart=0 best=744
+t=0 evals=94 restart=0 best=863
+t=0 evals=126 restart=0 best=936
+t=0 evals=132 restart=0 best=938
+t=0 evals=144 restart=0 best=1019
+t=0 evals=150 restart=0 best=1023
+t=0 evals=214 restart=0 best=1028
+t=0 evals=223 restart=0 best=1104
+t=0 evals=230 restart=0 best=1107
+t=1 evals=340 restart=0 best=1111
+t=1 evals=367 restart=0 best=1163
+t=1 evals=437 restart=0 best=1175
+t=1 evals=464 restart=0 best=1203
+t=2 evals=1119 restart=0 best=1220
+t=10 evals=5941 restart=1 best=1246
+t=10 evals=5969 restart=1 best=1247
+t=10 evals=6091 restart=1 best=1250
+t=48 evals=27259 restart=5 best=1259
+t=49 evals=27590 restart=5 best=1265
+t=50 evals=28129 restart=5 best=1283
+t=50 evals=28432 restart=5 best=1288
+t=98 evals=52915 restart=9 best=1294
+t=218 evals=112064 restart=18 best=1297
+BEST base=cross6 k=5 seed=1 mode=pl count=1297 enum_recount=1297 corner_count=16 evals=122821 restarts=20
+exit status: 0
+$ date -u
+Mon Dec 14 22:44:39 UTC 2026

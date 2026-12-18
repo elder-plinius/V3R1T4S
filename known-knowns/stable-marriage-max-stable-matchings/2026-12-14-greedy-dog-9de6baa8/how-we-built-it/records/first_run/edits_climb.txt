@@ -1,0 +1,13 @@
+$ date -u
+Mon Dec 14 22:40:23 UTC 2026
+$ nice -n 10 timeout 3000 python3 -I -B edits_11.py ../output/poster climb 1200
+climb from the poster's order-11 instance: start 1790
+  no single transposition improves 1790: local maximum after 0 steps
+climb from the poster's order-11 instance: end 1790 (enumeration recount 1790), 0 steps
+climb from the order-11 instance of Ong et al.: start 1690
+  no single transposition improves 1690: local maximum after 0 steps
+climb from the order-11 instance of Ong et al.: end 1690 (enumeration recount 1690), 0 steps
+largest value reached by a climb from a published order-11 instance: 1790
+exit status: 0
+$ date -u
+Mon Dec 14 22:40:28 UTC 2026
