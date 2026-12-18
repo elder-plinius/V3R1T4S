@@ -1,0 +1,14 @@
+URL: https://raw.githubusercontent.com/gnikylime/GameofSloanes/main/README.md
+FETCH_UTC: 2026-12-01T20:08:52Z
+HTTP_STATUS: 200
+content-type: text/plain; charset=utf-8
+etag: "b9321dfa9e4462fe5abf2a811a1689caa9c40fb08a3d8c6fc4edcc8a09646b4c"
+date: Tue, 01 Dec 2026 20:08:52 GMT
+content-length: 57122
+README_SHA256: 699dbe7157363e568d11e019a0ea98178ec9f52f8834e900587c162801b0502d
+TABLE_HEAD_COMMIT: e43ad02ab7830cb7d0352d9e415c99f7f2014077 (2026-04-28T17:04:24Z)
+
+Extracted row (README line 265, verbatim):
+<tr><td>5</td><td>38</td><td>0.49998890</td><td>0.48199920</td><td>jrr</td><td><a href="CurrentBestPackings/5x38_jrr.txt">File</a></td><td></td></tr>
+
+d=5 n=38 best_coherence=0.49998890 lower_bound=0.48199920 creator=jrr notes=(empty: not marked provably or conjecturally optimal)
