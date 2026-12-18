@@ -1,0 +1,5 @@
+# every search slice on A(52,6,6) up to the snapshot (local time UTC+2, 2026-12-10): time, cell, seconds, size before -> after, gain
+12-10 02:24:20 A(52,6,6) 332s  12712 -> 12712  gain +0
+12-10 05:19:42 A(52,6,6) 329s  12712 -> 12712  gain +0
+12-10 08:11:38 A(52,6,6) 329s  12712 -> 12712  gain +0
+12-10 11:04:05 A(52,6,6) 340s  12712 -> 12713  gain +1
