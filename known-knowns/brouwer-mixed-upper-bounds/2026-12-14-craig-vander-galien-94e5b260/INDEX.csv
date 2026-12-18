@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+brouwer-mixed-upper-bounds,"N(1,8,3)",656,666,2026-12-14T19:00:32Z,object/MixedBound.lean,94e5b2601d1d1b06f5683fabdfbfcf5e3324472c35d32bc922c6dc1df3ec1337
