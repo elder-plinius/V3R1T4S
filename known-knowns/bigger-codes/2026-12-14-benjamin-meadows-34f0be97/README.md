@@ -1,0 +1,52 @@
+# constant-weight-codes: A(27,8,12) >= 3425
+
+## What
+
+The file object/A-27-8-12-3425words.txt (sha256 34f0be97...) is a list of 3425 distinct binary words of length 27, each of weight 12, with minimum Hamming distance 8 (so also A(27,8,15) at least 3425 by complement), which exceeds the lower bound 3399 and does not exceed the upper bound 10460 of the A(27,8,12) cell as recorded in RECORD.md from the table fetched at 2026-12-15T01:16:25Z. It also exceeds every claim on this cell in this repository, including the best value known for it: 3401 words in pull request #1449 (merged on 2026-12-14 as known-knowns/bigger-codes/2026-12-13-benjamin-meadows-f487ad89; an earlier code of the same contributor and an ancestor of this one), 3400 words in pull request #1347 (merged on 2026-12-13; also an ancestor), and 3387 and 3393 words in pull requests #1262 and #1281 (closed; earlier codes of the same contributor).
+
+In numbers: 3425 binary words of length 27 and weight 12 with minimum Hamming distance 8, against the table's lower bound 3399 (label Fra: Thibaud Francony), a margin of 26 words, and against the 3401 words of the merged pull request #1449, the best value known for this cell, a margin of 24 words; the upper bound is 10460 (label KT: Hyun Kwang Kim and Phan Thanh Toan, arXiv:1212.3467). This package contains one object: object/A-27-8-12-3425words.txt (one word per line as 27 characters 0/1, after a one-line `#` description written by the search program). It also contains, as the input of its rebuild, our own 3424-word code how-we-built-it/start-3424words.txt (sha256 6fd6d1f3...), an unclaimed intermediate code of the same search; it is not claimed separately here.
+
+The construction, in words: a seeded search for large independent sets in the conflict graph of a code and its low-conflict neighbours. Its ancestry starts from our 3401-word code of pull request #1449 (itself built from our 3400-word code of #1347, our 3387-word code hosted at https://aeb.win.tue.nl/codes/cwc/d8/a27.8.12.3387H, and before that Kerem Dilker's 3374-word code https://aeb.win.tue.nl/codes/cwc/d8/a27.8.12.3374H). Many rounds of the same kind followed, each from the best or a recombined code of the rounds before. One stage, from 3403 to 3405 words, also took the words of the table's 3399-word code by Thibaud Francony (https://aeb.win.tue.nl/codes/cwc/d8/a27.8.12.3399H) and of our 3400- and 3401-word codes as candidate words. Each round does two things. First, an exact scan lists every weight-12 word of length 27 outside the current code that is at distance below 8 from at most 4 of its words, with those words. Then an iterated local search for a maximum independent set runs in the graph on the code's words and these candidates, where two words are joined when their distance is below 8. Exact maximum independent sets in the union of several equally large codes recombined the results of parallel rounds. The last round, the one this package replays, starts from the 3424-word code in how-we-built-it/start-3424words.txt (an exact union recombination of six 3424-word codes from earlier rounds). Its scan keeps 64973 candidate words. In its search, run as 3 lanes with random seeds 12800, 12801 and 12802, the lane with seed 12801 reached 3425 words at its iteration 101618. The object shares 3297 of its 3425 words with the 3424-word start code, 2810 with the 3401-word code of #1449, 2726 with the hosted 3387-word code, 2417 with Kerem Dilker's 3374-word code and 6 with Thibaud Francony's 3399-word code. No symmetry group is claimed.
+
+What the rebuild replays: how-we-built-it/rebuild.sh replays the last round. It starts from the 3424-word code in how-we-built-it/start-3424words.txt (pinned by sha256). It rebuilds the round's candidate file with the scan (how-we-built-it/plowscan.cpp) and checks that file's sha256 against the original. It runs the search (how-we-built-it/poolmisfhymt10.cpp) with the original command line and waits until the lane with seed 12801 writes its 3425-word file, then compares that file with the object byte for byte, its first line (the command line, the lane seed and the iteration) included. The log of one such run is how-we-built-it/logs/rebuild-run.log. The rounds before the last one are not replayed by this package. how-we-built-it/logs/lineage.tsv lists the last round's start code and the earlier files it descends from, as far as the search folder still held them (185 rows: codes and candidate files, each with its sha256, its number of lines and the command line its program wrote into it; COMMANDS.md explains how the table was made, its one ambiguous name, and the input lists it reconstructs for two rows whose programs did not record them). The only files in it that come from outside the search are the three start codes named above: Thibaud Francony's 3399-word code, byte for byte the hosted file, and our 3400- and 3401-word codes, byte for byte the objects of pull requests #1347 and #1449. Some earlier rounds used a solver with a time limit (the union recombinations) and are not claimed to be reproducible; COMMANDS.md says which.
+
+## Check it yourself
+
+```sh
+sh verify-it-yourself/run_checks.sh
+```
+
+Expected last line: `PASS`. Python 3 standard library; one run took 1.02 seconds of wall time on a laptop (verify-it-yourself/RECEIPTS.md). It checks the object's sha256, the word length, the alphabet, the weight of every word, distinctness and the Hamming distance of all 5863600 pairs, and compares the size with the table's bounds; then it runs three planted-bug copies (a pair moved to distance 6, a word of the wrong weight, a duplicated word), each of which must be rejected. To rebuild the object from the 3424-word code: `sh how-we-built-it/rebuild.sh` (g++ with C++17 and threads, and Python 3; about 1 GB of memory; the run in how-we-built-it/logs/rebuild-run.log took 1m9.44s user and 0m1.83s system CPU, 71.3 CPU seconds, compiling included, and 42 seconds of wall time). Details: RUN_IT_YOURSELF.md.
+
+## Compared to
+
+| source | cell | lower bound / value | upper bound | URL | read (UTC) |
+|---|---|---|---|---|---|
+| Brouwer's table (Last-Modified Sun, 13 Dec 2026 21:22:48 GMT) | A(27,8,12) = A(27,8,15) | 3399 | 10460 | https://aeb.win.tue.nl/codes/Andw.html | 2026-12-15T01:16:25Z |
+| merged claim, pull request #1449 (Benjamin Meadows, opened 2026-12-13, merged 2026-12-14) | A(27,8,12) | 3401 | | https://github.com/elder-plinius/V3R1T4S/pull/1449 | 2026-12-15T01:16:34Z |
+| merged claim, pull request #1347 (Benjamin Meadows, opened 2026-12-04, merged 2026-12-13) | A(27,8,12) | 3400 | | https://github.com/elder-plinius/V3R1T4S/pull/1347 | 2026-12-15T01:16:34Z |
+
+The table's lower bound 3399 carries label Fra ("Fra: Thibaud Francony, email 2026-12-07, with 4 new codes."); its hosted code https://aeb.win.tue.nl/codes/cwc/d8/a27.8.12.3399H shares 6 words with the object as the two files are written. Pull requests #1262 (3387 words) and #1281 (3393 words), earlier claims of the same contributor on this cell, are closed. Echols (arXiv:2608.13906) lists 3337 for this cell. Lysenstøen (arXiv:2607.19550) lists no value for it. Zenodo record https://zenodo.org/records/24890726 (M. Drake Stapleton, version 1.0.1) gives A(27,8,12) >= 3396. The repository https://github.com/DenysPiven/constant-weight-codes holds, in codes/d8/, the table's 3399-word code and a copy of the 3400-word code of pull request #1347 (read 2026-12-15). Details, including the page's sha256 and the extracted cell: the-record-we-beat/RECORD.md.
+
+## Not claimed
+
+- Not an optimal code: only a code larger than the table's lower bound and the claims above. The upper bound is 10460.
+- Only A(27,8,12) (and its complement cell A(27,8,15)).
+- Not a new construction from scratch: the code descends from the contributor's own codes of pull requests #1449 and #1347 and the hosted 3387-word code, which in turn came from Kerem Dilker's 3374-word code; at one stage the words of Thibaud Francony's 3399-word code were also candidates. All are credited below. 2417 of the object's 3425 words are words of the 3374-word code, 6 are words of the 3399-word code.
+- Only the last round is replayed here; the rounds before it are documented (how-we-built-it/COMMANDS.md, how-we-built-it/logs/lineage.tsv) but not replayed.
+- Maximality of the code (whether a further word can be added) was not checked here.
+- The code was not in Brouwer's table at the fetch above.
+
+## Credits
+
+- A. E. Brouwer, table of bounds on binary constant-weight codes: https://aeb.win.tue.nl/codes/Andw.html (the cell compared against, and the hosted codes named here).
+- Thibaud Francony: the 3399-word code the table lists for A(27,8,12) (https://aeb.win.tue.nl/codes/cwc/d8/a27.8.12.3399H, label Fra), compared against; its words were among the candidate words of one stage of the search (3403 to 3405 words); the object shares 6 of its words with it.
+- Kerem Dilker: the 3374-word code for A(27,8,12) (https://aeb.win.tue.nl/codes/cwc/d8/a27.8.12.3374H; table label "Di: Kerem Dilker, email 2026-11-26 with 31 new bounds."), from which the 3387-word code was built (pull request #1262); the object shares 2417 of its words with it.
+- Benjamin Meadows: the 3387-word code for A(27,8,12) (built from Kerem Dilker's 3374-word code, hosted on Brouwer's site), the 3400-word code of pull request #1347 and the 3401-word code of pull request #1449, the ancestors of this code.
+- Christopher D. Rosin, arXiv:2603.00174 and https://github.com/Constructive-Codes/CWBC (MIT licence): the bit-swap tabu search by which the ancestor codes of 3387, 3400 and 3401 words were built (not used in the rounds of this package).
+- William Echols, arXiv:2608.13906: the seeded variant of that tabu search used for the ancestor codes; compared against for this cell.
+- Diogo V. Andrade, Mauricio G. C. Resende and Renato F. Werneck, "Fast local search for the maximum independent set problem", Journal of Heuristics 18 (2012): the iterated local search scheme ((1,2)-swaps, forced insertion of an old vertex as perturbation) that the search program's local search follows.
+- The HiGHS solver (Qi Huangfu and J. A. Julian Hall), through SciPy's milp: the exact maximum independent sets of the union recombinations in earlier rounds.
+- Christian Lysenstøen, arXiv:2607.19550: compared against for this cell.
+- Hyun Kwang Kim and Phan Thanh Toan, arXiv:1212.3467: the upper bound 10460 (label KT).
+- Benjamin Meadows (search, checking and packaging).

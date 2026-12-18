@@ -1,0 +1,58 @@
+ROUND 1 scan data/s7/union27-a3pop.txt seedbase 12800 lanes 3
+reusing existing scan data/s7/ch27s3-r1.low
+poolmisfhymt10 base 3424 pool 64973 vertices 68397 hist c0=0 c1=1131 c2=5804 c3=17358 c4=40680
+GRAPH V 68397 E 25378201 avgdeg 742.085 maxdeg 2830
+adjbits 557.8 MiB
+lane 12801 START sol 3424 base 3424
+lane 12800 START sol 3424 base 3424
+lane 12802 START sol 3424 base 3424
+lane 12800 progress it 25000 cur 3424 best 3424 gain +0 log 0 hy 6.73 bp -1.98/0
+lane 12801 progress it 25000 cur 3424 best 3424 gain +0 log 0 hy 6.32 bp -2.26/0
+lane 12802 progress it 25000 cur 3424 best 3424 gain +0 log 0 hy 6.75 bp -1.99/0
+lane 12800 progress it 50000 cur 3424 best 3424 gain +0 log 0 hy 6.71 bp -1.98/0
+lane 12801 progress it 50000 cur 3424 best 3424 gain +0 log 0 hy 6.31 bp -2.26/0
+lane 12802 progress it 50000 cur 3424 best 3424 gain +0 log 0 hy 6.71 bp -1.98/0
+lane 12800 progress it 75000 cur 3424 best 3424 gain +0 log 0 hy 6.71 bp -1.98/0
+lane 12802 progress it 75000 cur 3424 best 3424 gain +0 log 0 hy 6.71 bp -1.98/0
+lane 12801 progress it 75000 cur 3423 best 3424 gain +0 log 29 hy 6.31 bp -2.28/0
+lane 12800 progress it 100000 cur 3424 best 3424 gain +0 log 0 hy 6.70 bp -1.97/0
+lane 12802 progress it 100000 cur 3424 best 3424 gain +0 log 0 hy 6.72 bp -1.98/0
+lane 12801 progress it 100000 cur 3424 best 3424 gain +0 log 0 hy 6.33 bp -2.28/0
+lane 12801 BEST iteration 101618 size 3425 gain +1
+lane 12800 progress it 125000 cur 3424 best 3424 gain +0 log 0 hy 6.69 bp -1.97/0
+lane 12802 progress it 125000 cur 3424 best 3424 gain +0 log 0 hy 6.72 bp -1.98/0
+lane 12801 progress it 125000 cur 3425 best 3425 gain +1 log 0 hy 6.34 bp -2.28/0
+lane 12800 progress it 150000 cur 3424 best 3424 gain +0 log 0 hy 6.69 bp -1.97/0
+lane 12802 progress it 150000 cur 3424 best 3424 gain +0 log 0 hy 6.71 bp -1.97/0
+lane 12801 progress it 150000 cur 3425 best 3425 gain +1 log 0 hy 6.33 bp -2.28/0
+lane 12802 progress it 175000 cur 3424 best 3424 gain +0 log 0 hy 6.71 bp -1.97/0
+lane 12800 progress it 175000 cur 3423 best 3424 gain +0 log 93 hy 6.68 bp -1.97/0
+lane 12801 progress it 175000 cur 3425 best 3425 gain +1 log 0 hy 6.34 bp -2.28/0
+lane 12802 progress it 200000 cur 3424 best 3424 gain +0 log 0 hy 6.72 bp -1.98/0
+lane 12800 progress it 200000 cur 3424 best 3424 gain +0 log 0 hy 6.69 bp -1.97/0
+lane 12801 progress it 200000 cur 3425 best 3425 gain +1 log 0 hy 6.34 bp -2.28/0
+lane 12800 progress it 225000 cur 3424 best 3424 gain +0 log 0 hy 6.69 bp -1.97/0
+lane 12802 progress it 225000 cur 3424 best 3424 gain +0 log 0 hy 6.72 bp -1.98/0
+lane 12801 progress it 225000 cur 3425 best 3425 gain +1 log 0 hy 6.34 bp -2.28/0
+lane 12800 progress it 250000 cur 3424 best 3424 gain +0 log 0 hy 6.69 bp -1.97/0
+lane 12802 progress it 250000 cur 3424 best 3424 gain +0 log 0 hy 6.71 bp -1.98/0
+lane 12801 progress it 250000 cur 3425 best 3425 gain +1 log 0 hy 6.34 bp -2.28/0
+lane 12800 progress it 275000 cur 3423 best 3424 gain +0 log 33 hy 6.69 bp -1.97/0
+lane 12802 progress it 275000 cur 3424 best 3424 gain +0 log 0 hy 6.71 bp -1.98/0
+lane 12801 progress it 275000 cur 3425 best 3425 gain +1 log 0 hy 6.33 bp -2.28/0
+lane 12800 progress it 300000 cur 3424 best 3424 gain +0 log 0 hy 6.69 bp -1.97/0
+lane 12802 progress it 300000 cur 3423 best 3424 gain +0 log 21 hy 6.71 bp -1.98/0
+lane 12801 progress it 300000 cur 3425 best 3425 gain +1 log 0 hy 6.33 bp -2.28/0
+lane 12800 progress it 325000 cur 3424 best 3424 gain +0 log 0 hy 6.69 bp -1.97/0
+lane 12802 progress it 325000 cur 3424 best 3424 gain +0 log 0 hy 6.71 bp -1.97/0
+lane 12801 progress it 325000 cur 3425 best 3425 gain +1 log 0 hy 6.33 bp -2.28/0
+lane 12800 progress it 350000 cur 3424 best 3424 gain +0 log 0 hy 6.70 bp -1.97/0
+lane 12802 progress it 350000 cur 3424 best 3424 gain +0 log 0 hy 6.71 bp -1.97/0
+lane 12801 progress it 350000 cur 3425 best 3425 gain +1 log 0 hy 6.33 bp -2.28/0
+lane 12800 progress it 375000 cur 3424 best 3424 gain +0 log 0 hy 6.70 bp -1.97/0
+lane 12802 progress it 375000 cur 3424 best 3424 gain +0 log 0 hy 6.71 bp -1.98/0
+lane 12801 progress it 375000 cur 3425 best 3425 gain +1 log 0 hy 6.33 bp -2.28/0
+lane 12800 progress it 400000 cur 3424 best 3424 gain +0 log 0 hy 6.70 bp -1.97/0
+lane 12800 RESULT base 3424 best 3424 gain +0 improved 0 iterations 400000 hy 6.70 bp -1.97/0
+lane 12802 progress it 400000 cur 3424 best 3424 gain +0 log 0 hy 6.71 bp -1.98/0
+lane 12802 RESULT base 3424 best 3424 gain +0 improved 0 iterations 400000 hy 6.71 bp -1.98/0
