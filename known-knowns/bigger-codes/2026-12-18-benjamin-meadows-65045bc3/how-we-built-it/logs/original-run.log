@@ -1,0 +1,23 @@
+ROUND 7 cur data/pd2812/pd-mosaic-r6.txt seed 14018 best 4964
+
+$ src/plowscan 28 8 12 data/pd2812/pd-mosaic-r6.txt data/pd2812/pd-r7.low 8 3
+scanned 30421755 codeM 4964 kept 4150 hist 0 5460 1490 172 35 50 94 395 1418 30412641
+rc 0
+c1verts 1116 -> 1122
+
+$ src/poolmisfhymt10 28 8 12 data/pd2812/pd-mosaic-r6.txt data/pd2812/pd-r7.low data/pd2812/pd-r7 14018 3 30000 8 25000 0 6 700000 20 50 1 8
+poolmisfhymt10 base 4964 pool 4150 vertices 9114 hist c0=0 c1=496 c2=1490 c3=172 c4=35 c5=50 c6=94 c7=395 c8=1418
+GRAPH V 9114 E 98851 avgdeg 21.692 maxdeg 338
+adjbits 9.9 MiB
+lane 14018 START sol 4964 base 4964
+lane 14019 START sol 4964 base 4964
+lane 14020 START sol 4964 base 4964
+lane 14020 BEST iteration 8175 size 4965 gain +1
+lane 14019 progress it 25000 cur 4964 best 4964 gain +0 log 0 hy 6.33 bp -3.36/0
+lane 14018 progress it 25000 cur 4964 best 4964 gain +0 log 0 hy 7.78 bp -4.29/0
+lane 14020 progress it 25000 cur 4965 best 4965 gain +1 log 0 hy 7.66 bp -4.27/0
+lane 14019 RESULT base 4964 best 4964 gain +0 improved 0 iterations 48000 hy 6.33 bp -3.36/0
+lane 14018 RESULT base 4964 best 4964 gain +0 improved 0 iterations 48000 hy 7.79 bp -4.32/0
+lane 14020 RESULT base 4964 best 4965 gain +1 improved 1 iterations 48000 hy 7.70 bp -4.30/0
+RESULT winner lane 2 seed 14020 best 4965 gain +1 wrote data/pd2812/pd-r7.txt
+rc 0
