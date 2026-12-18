@@ -1,0 +1,9 @@
+# Honesty gate: constant-weight-codes A(25,4,6)
+
+gate_by: packaging run, after reading reproduce.md, novelty.md and criterion.md for this claim
+gate_time_utc: 2026-12-15T03:35:26Z
+
+status: CONFIRMED_SOLUTION
+panel: reproduce pass: true; novelty pass: true; criterion pass: true
+confirmed_scope: The file object/A-25-4-6-7956words.txt (sha256 28ba1226...) is a list of 7956 distinct binary words of length 25, each of weight 6, with minimum Hamming distance 4 (so also A(25,4,19) at least 7956 by complement), which exceeds the lower bound 7954 of the A(25,4,6) cell as recorded in RECORD.md from the table fetched at 2026-12-15T01:24:07Z and does not exceed the Johnson bound 8379 (the d = 4 section of the table prints no upper bound for this cell). It also exceeds every claim on this cell in this repository: 7954 words in pull request #1394 (open; the same 7954 words as the table's code), 7951 words in pull request #1375 (closed) and 7891 words in pull request #1348 (merged; an earlier code of the same contributor, one of the two start codes here).
+conditions: the object holds 7956 distinct weight-6 words of length 25 at minimum distance 4 (all pairs checked by each reviewer's own checker); 7956 exceeds the table's lower bound 7954 (label Ali) read at 2026-12-15T01:24:07Z and again, unchanged (same Last-Modified, ETag and sha256), at 2026-12-15T03:35:13Z, and every claim on the cell in this repository (#1394 7954, open; #1375 7951, closed; #1348 7891, merged), and does not exceed the Johnson bound 8379 (the table prints no upper bound for this cell); rebuild.sh replays all four steps from the downloaded table code and the included 7891-word code (the object of #1348), and the REPRODUCE review's own full replay reproduced every pinned intermediate sha256 and the object byte for byte; the NOVELTY review found no public code or value of 7955 or more for A(25,4,6) or A(25,4,19).
