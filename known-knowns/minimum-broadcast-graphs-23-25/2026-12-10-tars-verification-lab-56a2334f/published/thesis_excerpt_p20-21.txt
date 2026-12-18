@@ -1,0 +1,6 @@
+1284-involves rigorous analysis and computational efforts. Therefore, B(24) = 35 or 36. Using
+1285-the same method and program, it was demonstrated that B(25) ≥ 38. Additionally, a
+1286:broadcast graph on 25 vertices and 40 edges, constructed by Bermond et al. [15], allows us
+1287-to conclude that B(25) = 38, 39, or 40. From 2014 till now, the values of B(23), B(24)
+1288-and B(25) are unknown.
+1289-
