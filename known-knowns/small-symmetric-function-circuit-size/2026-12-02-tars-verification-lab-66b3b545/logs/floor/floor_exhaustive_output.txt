@@ -1,0 +1,7 @@
+maj13_size46.ckt     m=13 combinations tried (exhaustive)     1, correct MAJ_13 circuits found     1, best 46
+maj15_size48.ckt     m=15 combinations tried (exhaustive)   420, correct MAJ_13 circuits found   210, best 42
+sort13_size62.ckt    m=13 combinations tried (exhaustive)     1, correct MAJ_13 circuits found     1, best 46
+sort14_size68.ckt    m=14 combinations tried (exhaustive)    28, correct MAJ_13 circuits found    28, best 43
+sort15_size73.ckt    m=15 combinations tried (exhaustive)   420, correct MAJ_13 circuits found   420, best 42
+sort16_size83.ckt    m=16 combinations tried (exhaustive)  4480, correct MAJ_13 circuits found  4480, best 42
+FLOOR 42

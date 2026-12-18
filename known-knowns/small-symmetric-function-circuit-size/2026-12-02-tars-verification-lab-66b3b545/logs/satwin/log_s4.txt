@@ -1,0 +1,5 @@
+it 128: 42 -> 41 (window 6 in 3)
+BEST 41
+it 46: 41 -> 40 (window 4 in 4)
+BEST 40
+END 40 40

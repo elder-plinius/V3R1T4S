@@ -1,0 +1,2 @@
+it 131: 42 -> 41 (window 7 in 6)
+BEST 41

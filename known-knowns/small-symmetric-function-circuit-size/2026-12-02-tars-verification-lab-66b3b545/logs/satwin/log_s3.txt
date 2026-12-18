@@ -1,0 +1,2 @@
+it 15: 42 -> 41 (window 4 in 5)
+BEST 41

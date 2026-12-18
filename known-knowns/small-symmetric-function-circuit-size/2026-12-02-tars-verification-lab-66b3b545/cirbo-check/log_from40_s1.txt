@@ -1,0 +1,54 @@
+cirbo <venv>/site-packages/cirbo/__init__.py (absolute path removed for the package) start size 40
+bench file is read
+Start enumeration
+Finish enumeration
+it 1 {'max_subcircuit_size': 7, 'cut_size': 6, 'cut_limit': 10, 'solver_time_limit_sec': 15} size 40 correct True sec 26
+bench file is read
+Start enumeration
+Finish enumeration
+it 2 {'max_subcircuit_size': 6, 'cut_size': 5, 'cut_limit': 25, 'solver_time_limit_sec': 15} size 40 correct True sec 18
+bench file is read
+Start enumeration
+Finish enumeration
+it 3 {'max_subcircuit_size': 9, 'cut_size': 4, 'cut_limit': 10, 'solver_time_limit_sec': 15} size 40 correct True sec 15
+bench file is read
+Start enumeration
+Finish enumeration
+it 4 {'max_subcircuit_size': 6, 'cut_size': 5, 'cut_limit': 25, 'solver_time_limit_sec': 30} size 40 correct True sec 19
+bench file is read
+Start enumeration
+Finish enumeration
+it 5 {'max_subcircuit_size': 6, 'cut_size': 6, 'cut_limit': 25, 'solver_time_limit_sec': 15} size 40 correct True sec 18
+bench file is read
+Start enumeration
+Finish enumeration
+it 6 {'max_subcircuit_size': 7, 'cut_size': 6, 'cut_limit': 10, 'solver_time_limit_sec': 15} size 40 correct True sec 25
+bench file is read
+Start enumeration
+Finish enumeration
+it 7 {'max_subcircuit_size': 6, 'cut_size': 4, 'cut_limit': 10, 'solver_time_limit_sec': 30} size 40 correct True sec 14
+bench file is read
+Start enumeration
+Finish enumeration
+it 8 {'max_subcircuit_size': 10, 'cut_size': 4, 'cut_limit': 25, 'solver_time_limit_sec': 30} size 40 correct True sec 15
+bench file is read
+Start enumeration
+Finish enumeration
+it 9 {'max_subcircuit_size': 7, 'cut_size': 5, 'cut_limit': 50, 'solver_time_limit_sec': 5} error KeyError(6)
+bench file is read
+Start enumeration
+Finish enumeration
+it 10 {'max_subcircuit_size': 10, 'cut_size': 4, 'cut_limit': 25, 'solver_time_limit_sec': 15} size 40 correct True sec 15
+bench file is read
+Start enumeration
+Finish enumeration
+it 11 {'max_subcircuit_size': 10, 'cut_size': 4, 'cut_limit': 25, 'solver_time_limit_sec': 5} size 40 correct True sec 15
+bench file is read
+Start enumeration
+Finish enumeration
+it 12 {'max_subcircuit_size': 7, 'cut_size': 5, 'cut_limit': 25, 'solver_time_limit_sec': 5} size 40 correct True sec 29
+bench file is read
+Start enumeration
+Finish enumeration
+free(): invalid pointer
+NOTE: process stopped by hand (kill) at the 25-minute wall-time limit, 21:52 Europe/Zurich; it was inside one minimize_subcircuits call

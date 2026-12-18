@@ -1,0 +1,13 @@
+maj13_size46 (as is) 46
+maj15_size48 fix 0,1 42
+sort13_size62 output select 46
+sort14_size68 fix 0 zeros 43
+sort14_size68 fix 1 zeros 47
+sort15_size73 fix 0 zeros 47
+sort15_size73 fix 1 zeros 42
+sort15_size73 fix 2 zeros 49
+sort16_size83 fix 0 zeros 52
+sort16_size83 fix 1 zeros 43
+sort16_size83 fix 2 zeros 43
+sort16_size83 fix 3 zeros 47
+FLOOR 42
