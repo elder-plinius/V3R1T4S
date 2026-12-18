@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+binary-polynomial-multiplication-gates,"M(18) two-input AND/XOR gates",433,438,2026-11-29T10:37:37Z,object/binpolymult_n18_433.slp,589efe187f4d1537978fc11c235b3fed1da23936aa4c8502bf5b41d77d66e4d1
