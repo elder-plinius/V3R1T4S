@@ -1,0 +1,15 @@
+{
+  "cell": [
+    26,
+    6,
+    12
+  ],
+  "lower": 15129,
+  "upper": 50169,
+  "seed_source": "work/hq-batch/batch-20261211/26-6-12/run-10-best.txt",
+  "seed_sha256": "f89b05991aa412273cb2eb3129c695d90d770b3c5069d42acda01cbc1e5779b6",
+  "checked_at": "2026-12-13T13:20:43.906828+00:00",
+  "evidence": "[workspace]/work/hq-batch/bounds-next-5yS9iP",
+  "v3r1t4s_revision": "a28a319302b28b1c828d4eda20c6e20ded08e294",
+  "cwc_revision": "08fc7632992ce07ef95f626687fabdbe1cb0e73a"
+}
