@@ -1,0 +1,43 @@
+mosaicflex V 4214 E 7190 start 3139 lanes 3
+lane 2 startF 12852 bestF 12856 bestit 1193187 acc 206122 neut 179526 down 13228 impr 13368 M 3139
+lane 1 startF 12853 bestF 12856 bestit 1192903 acc 179957 neut 160085 down 9883 impr 9989 M 3139
+lane 0 startF 12856 bestF 12857 bestit 1199873 acc 162417 neut 147192 down 7558 impr 7667 M 3139
+RESULT wrote data/c8pop/r4-mosaic.txt M 3139 c1ownerscore 12857
+
+$ src/mosaicflexown 26 8 12 data/c8pop/r4-mosaic.txt cells/cw-26-8-12.txt 1200000 9106 3 20 data/c8chain/r1-s8100.txt data/c8chain/r1-s8101.txt data/c8chain/r1-s8102.txt data/c8chain/mos1.txt data/c8chain/mos1a-s8402.txt data/pd2612/pd-r8-s5021.txt data/pd2612/pd-r8-s5022.txt data/pd2612/pd-r8-s5023.txt data/pd2612/pd-r9-s5024.txt data/pd2612/pd-r9-s5025.txt data/pd2612/pd-r9-s5026.txt data/pd2612/pd-r10-s5027.txt data/pd2612/pd-r10-s5028.txt data/pd2612/pd-r10-s5029.txt data/pd2612/allmosaic0.txt data/pd2612/pd-mosaic-r10.txt
+rc 0
+scanned 9657700 codeM 3139 kept 58582 hist 0 7306 2318 3523 3539 6432 6979 11853 19771 9595979
+
+$ src/plowscan 26 8 12 data/c8pop/r4-mosaic.txt data/c8pop/r4.low 8 3
+rc 0
+poolmisfhymt10 base 3139 pool 58582 vertices 61721 hist c0=0 c1=4167 c2=2318 c3=3523 c4=3539 c5=6432 c6=6979 c7=11853 c8=19771
+mosaicflex V 4558 E 12180 start 3139 lanes 3
+lane 2 startF 17241 bestF 17245 bestit 1194794 acc 202610 neut 182924 down 9837 impr 9849 M 3139
+lane 1 startF 17207 bestF 17208 bestit 1197796 acc 150459 neut 135876 down 7274 impr 7309 M 3139
+lane 0 startF 17245 bestF 17248 bestit 1191680 acc 119575 neut 109156 down 5217 impr 5202 M 3139
+RESULT wrote data/c8pop/r4-mosaic.txt M 3139 c1ownerscore 17248
+
+$ src/mosaicflexown 26 8 12 data/c8pop/r4-mosaic.txt data/c8pop/r3-mosaic.txt 1200000 9106 3 20 data/c8chain/r1-s8100.txt data/c8chain/r1-s8101.txt data/c8chain/r1-s8102.txt data/c8chain/mos1.txt data/c8chain/mos1a-s8402.txt data/pd2612/pd-r8-s5021.txt data/pd2612/pd-r8-s5022.txt data/pd2612/pd-r8-s5023.txt data/pd2612/pd-r9-s5024.txt data/pd2612/pd-r9-s5025.txt data/pd2612/pd-r9-s5026.txt data/pd2612/pd-r10-s5027.txt data/pd2612/pd-r10-s5028.txt data/pd2612/pd-r10-s5029.txt data/pd2612/allmosaic0.txt data/pd2612/pd-mosaic-r10.txt data/c8pop/r3-a-s9003.txt data/c8pop/r2-a-s9000.txt data/c8pop/r3-a-s9005.txt data/c8pop/r3-a-s9004.txt data/c8pop/r2-a-s9001.txt data/c8pop/r2-a-s9002.txt data/c8pop/r3-mosaic.txt data/c8pop/r4-mosaic.txt data/c8pop/r2-mosaic.txt data/c8pop/r3-a.txt data/c8pop/r2-a.txt
+rc 0
+scanned 9657700 codeM 3139 kept 59532 hist 0 7292 2166 3467 3233 6498 7317 12251 20447 9595029
+
+$ src/plowscan 26 8 12 data/c8pop/r4-mosaic.txt data/c8pop/r4.low 8 3
+rc 0
+poolmisfhymt10 base 3139 pool 59532 vertices 62671 hist c0=0 c1=4153 c2=2166 c3=3467 c4=3233 c5=6498 c6=7317 c7=12251 c8=20447
+GRAPH V 62671 E 49486297 avgdeg 1579.241 maxdeg 3848
+adjbits 468.6 MiB
+lane 9008 START sol 3139 base 3139
+lane 9006 START sol 3139 base 3139
+lane 9007 START sol 3139 base 3139
+lane 9008 BEST iteration 5137 size 3140 gain +1
+lane 9008 progress it 10000 cur 3140 best 3140 gain +1 log 0 hy 9.18 bp -7.08/0
+lane 9006 progress it 10000 cur 3139 best 3139 gain +0 log 0 hy 8.83 bp -6.85/0
+lane 9007 progress it 10000 cur 3139 best 3139 gain +0 log 0 hy 7.88 bp -6.68/0
+lane 9006 BEST iteration 11933 size 3140 gain +1
+lane 9008 RESULT base 3139 best 3140 gain +1 improved 1 iterations 16000 hy 9.11 bp -7.03/0
+lane 9006 RESULT base 3139 best 3140 gain +1 improved 1 iterations 16000 hy 8.84 bp -6.85/0
+lane 9007 RESULT base 3139 best 3139 gain +0 improved 0 iterations 16000 hy 7.82 bp -6.59/0
+RESULT winner lane 2 seed 9008 best 3140 gain +1 wrote data/c8pop/r4-a.txt
+
+$ src/poolmisfhymt10 26 8 12 data/c8pop/r4-mosaic.txt data/c8pop/r4.low data/c8pop/r4-a 9006 3 10000 8 10000 0 6 700000 20 50 1 8
+rc 0
