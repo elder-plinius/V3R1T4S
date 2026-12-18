@@ -1,0 +1,10 @@
+2026-12-14T06:25:10Z
+Replication of a pre-existing witness for A_4(9,4;4). The following applies to this check only.
+An explicit set of M k-dimensional subspaces of F_q^n (each given by a k x n generator matrix of rank k over F_q; q a prime power <= 9, n <= 19, d < 2k, and (q,n,d,k) neither (2,7,4,3) nor (2,7,4,4)) whose pairwise intersections all have dimension <= k - d/2, with M STRICTLY GREATER (direction: max) than the larger of: the lower bound shown for that cell (equivalently its dual cell k -> n-k) on subspacecodes.uni-bayreuth.de at verification time (if the live site is unreachable, the newest web.archive.org snapshot of that cell's table page, with its date recorded in the claim), and every value for that cell in arXiv 2112.11766, 2502.12518, 2507.07842, 2508.01258, 2508.03196, 2510.27071, 2609.24239 or any newer paper. M must not exceed the tabulated upper bound (that would mean a bug).
+
+p1 An improvement in one of the named small cells, which are the most studied: A_2(8,4;3) >= 1332, A_2(8,4;4) >= 4803, A_2(9,4;3) >= 5987 or A_3(6,4;3) >= 755, in each case also strictly above any newer value for that cell, checked as in the full criterion.
+p2 An exact rational certificate (LP or SDP dual, verified in rational arithmetic) proving A_q(n,d;k) <= U with U strictly below the tabulated upper bound for some cell in the scope of the full criterion.
+
+Bring each generator matrix to reduced row echelon form over F_q (q prime: integers mod q; q = 4, 8, 9: an explicit field table), assert rank k and distinctness, and for every pair compute dim(U cap W) = 2k - rank([U;W]) <= k - d/2. Use bitsets for q = 2; check all pairs, no sampling. Re-read the Bayreuth cell and the cited papers' tables on the day.
+Require exactly 1080048961 distinct generators of rank 4. Cover every pair by projection and intersection classes. Reject any common subspace of dimension 3, rank failure, prior equal or larger result, or mismatch to the supplied object.
+null_test: not needed because this is a deterministic existence claim for one fixed object. No statistical or search-performance claim.
