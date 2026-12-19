@@ -1,0 +1,37 @@
+{
+  "cell": [
+    26,
+    6,
+    12
+  ],
+  "lower": 15131,
+  "table_lower": 15128,
+  "upper": 50169,
+  "seed_url": "https://github.com/elder-plinius/V3R1T4S/pull/1495",
+  "seed_sha256": "7ac49d5d095f5c386ccf573be4b27d281de7e0e6bc5a144eb8c89d2ce37a1f14",
+  "bounds_checked_at": "2026-12-18T14:05:59Z",
+  "cwc_revision": "d416d4f576d3f66db18a1bc594f7deb111294f45",
+  "v3r1t4s_revision": "f74d96a764569e8c1b6c59984784c593bca07cc4",
+  "search": {
+    "lane": "cpu",
+    "n": "26",
+    "d": "6",
+    "w": "12",
+    "words": "15131",
+    "seed": "7101",
+    "repair_seed": "0",
+    "priority": "1",
+    "workers": "20",
+    "ramgib": "208",
+    "seconds": "21600",
+    "previous_prefix": "work/hq-batch/batch-20261218-runs-6AeFGD/26-6-12/run-46-best.txt",
+    "wait_for_gpu": "-"
+  },
+  "snapshots_present_at_submission": 1948,
+  "snapshot_continuation": {
+    "previous_prefix": "work/hq-batch/batch-20261218-runs-6AeFGD/26-6-12/run-46-best.txt",
+    "snapshot_files_present_at_submission": 1985,
+    "producer_job_id": 46,
+    "producer_state_at_submission": "RUNNING"
+  }
+}
