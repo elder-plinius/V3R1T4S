@@ -1,0 +1,58 @@
+$ date -u
+Sun Nov 29 02:14:28 UTC 2026
+$ nice -n 10 timeout 3000 python3 -I -B validate_B.py
+Fig. 11 (H(5) x G(4)) rebuilt entry for entry: True
+Fig. 8 (G(16) x H(5)): rows 1, 12, 17, 21 and column 17 rebuilt entry for entry: True
+6cross rule of section 7 equals the 6cross matrix printed in Appendix B: True
+H7_H1 main diagonal (Appendix B permutation (1,4,2,7,5,3,6), old line i to position p_i, applied to rows): [1, 1, 1, 1, 1, 1, 1]
+  same permutation read as a new column order: G(8) x H(7) has 24926
+H5_H1 main diagonal (columns 1 and 3 permuted): [1, 1, 1, 1, 1]
+G(4) of the paper: True
+h( 1) G(1)             Thurber         1  mine         1  reproduced  (0.0s)
+h( 2) G(2)             Thurber         2  mine         2  reproduced  (0.0s)
+h( 3) S(3)             Thurber         3  mine         3  reproduced  (0.0s)
+h( 4) G(4)             Thurber        10  mine        10  reproduced  (0.0s)
+h( 5) H(5)             Thurber        16  mine        16  reproduced  (0.0s)
+h( 6) 6cross           Thurber        48  mine        48  reproduced  (0.0s)
+h( 7) H(7)             Thurber        71  mine        71  reproduced  (0.0s)
+h( 8) G(8)             Thurber       268  mine       268  reproduced  (0.0s)
+h( 9) H(5) x G(4)      Thurber       330  mine       330  reproduced  (0.0s)
+h(10) 10cross          Thurber      1000  mine      1000  reproduced  (0.0s)
+h(11) 6cross x H(5)    Thurber      1231  mine      1231  reproduced  (0.0s)
+h(12) G(8) x H(4)      Thurber      4360  mine      4360  reproduced  (0.0s)
+h(13) G(8) x H(5)      Thurber      5560  mine      5560  reproduced  (0.0s)
+h(14) G(8) x H(6)      Thurber     19724  mine     19724  reproduced  (0.0s)
+h(15) G(8) x H(7)      Thurber     25011  mine     25011  reproduced  (0.0s)
+h(16) G(16)            Thurber    195472  mine    195472  reproduced  (0.0s)
+h(17) G(16) x H(1)     Thurber    200832  mine    200832  reproduced  (0.0s)
+h(18) G(16) x H(2)     Thurber    423104  mine    423104  reproduced  (0.0s)
+h(19) G(16) x H(3)     Thurber    637336  mine    637336  reproduced  (0.0s)
+h(20) G(16) x H(4)     Thurber   2404960  mine   2404960  reproduced  (0.0s)
+h(21) G(16) x H(5)     Thurber   3468448  mine   3468448  reproduced  (0.0s)
+h(22) G(16) x H(6)     Thurber  11221136  mine  11221136  reproduced  (0.0s)
+h(23) G(16) x H(7)     Thurber  15481956  mine  15481956  reproduced  (0.0s)
+10cross read as DS(5) (section 10 DS method): 1000 stable matchings
+6cross vs DS(3): counts 48 and 48
+D^2 S(3)                                                       Thurber      6472  mine      6472  reproduced  (0.0s)
+D^2 S(3) x G(1)                                                Thurber      6720  mine      6720  reproduced  (0.0s)
+H7pf2                                                          Thurber     20176  mine     20176  reproduced  (0.0s)
+10cross x G(8)                                                 Thurber    456300  mine    456300  reproduced  (0.0s)
+10cross(DS(5)) x G(8)                                          Thurber    456300  mine    290402  NOT REPRODUCED  (0.0s)
+H5pf4                                                          Thurber   3419680  mine   3419680  reproduced  (0.0s)
+H5pf4 x G(1)                                                   Thurber   3506880  mine   3506880  reproduced  (0.0s)
+H7pf2 equals the lexicographic product H(7)[G(2)] as an instance: True
+I( 2) DS(1)  Thurber       2  mine       2  reproduced
+I( 4) DS(2)  Thurber      10  mine      10  reproduced
+I( 6) DS(3)  Thurber      48  mine      48  reproduced
+I( 8) DS(4)  Thurber     222  mine     222  reproduced
+I(10) DS(5)  Thurber    1000  mine    1000  reproduced
+I(12) DS(6)  Thurber    4420  mine    4420  reproduced
+I(14) DS(7)  Thurber   19264  mine   19264  reproduced
+I(16) DS(8)  Thurber   83062  mine   83062  reproduced
+Theorem 6 bound for 15 = 8 + 7 with h(7) = 71: 24069
+section 9 formula h(2^m + 7) = 71 g(2^m) + 5983 prod: m = 3 -> 25011, m = 4 -> 15481956
+compose_keys reproduces compose_pl on all 11 compositions above: True
+h values reproduced: 23 of 23
+exit status: 0
+$ date -u
+Sun Nov 29 02:14:28 UTC 2026

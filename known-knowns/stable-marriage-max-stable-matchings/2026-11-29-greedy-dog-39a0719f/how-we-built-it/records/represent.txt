@@ -1,0 +1,15 @@
+$ date -u
+Sun Nov 29 02:14:28 UTC 2026
+$ nice -n 10 timeout 600 python3 -I -B represent_E.py parts/candidate_n10_1008.prefs parts/jo_n7_85.prefs parts/ong_n9_365.prefs
+parts/candidate_n10_1008.prefs: order 10, 1008 stable matchings, 96 stable pairs
+  full lists: NOT representable; a cycle of length 12: (m4,w5) -> (m4,w8) -> (m4,w7) -> (m9,w7) -> (m10,w7) -> (m10,w3) -> (m9,w3) -> (m9,w5) -> (m5,w5) -> (m7,w5) -> (m7,w3) -> (m4,w3)
+  lists restricted to stable pairs: representable
+parts/jo_n7_85.prefs: order 7, 85 stable matchings, 47 stable pairs
+  full lists: NOT representable; a cycle of length 8: (m4,w2) -> (m4,w1) -> (m4,w5) -> (m3,w5) -> (m2,w5) -> (m2,w7) -> (m7,w7) -> (m7,w2)
+  lists restricted to stable pairs: representable
+parts/ong_n9_365.prefs: order 9, 365 stable matchings, 73 stable pairs
+  full lists: NOT representable; a cycle of length 4: (m6,w8) -> (m6,w5) -> (m4,w5) -> (m4,w8)
+  lists restricted to stable pairs: representable
+exit status: 0
+$ date -u
+Sun Nov 29 02:14:28 UTC 2026

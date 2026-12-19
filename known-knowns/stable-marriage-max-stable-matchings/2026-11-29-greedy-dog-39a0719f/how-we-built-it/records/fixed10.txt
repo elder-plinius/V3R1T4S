@@ -1,0 +1,45 @@
+$ date -u
+Sun Nov 29 02:14:28 UTC 2026
+$ nice -n 10 timeout 3000 python3 -I -B fixed_constructions.py 10
+== (a) Thurber's own parts
+10cross                            | cross pattern (section 7 rule) of order 10                 | 1000 
+DS(5)                              | DS method, m = 5                                           | 1000 
+G(8) x G(2)                        | G(8), G(2)                                                 | 656 (best over all row / all column permutations of H1: 656, rows [0, 1])
+6cross x G(4)                      | 6cross (48), G(4)                                          | 798 (best over all row / all column permutations of H1: 804, rows [1, 2, 3, 0])
+DS(3) x G(4)                       | DS(3) (48), G(4)                                           | 548 (best over all row / all column permutations of H1: 585, rows [0, 1, 3, 2])
+H(7) x S(3)                        | Thurber H(7) (71), S(3), H1 per App. B                     | 231 (best over all row / all column permutations of H1: 231, rows [0, 2, 1])
+H(9) x G(1)                        | H(5)xG(4) (330), G(1)                                      | 334 
+G(8) x G(1) x G(1)                 | (G(8)xG(1)) x G(1)                                         | 308 
+H5pf2                              | H(5) (16) puffed by G(2)                                   | 920 
+H(5) x H(5) (k = N, outside the rule k < N) | H(5), H(5), H1 cols 1,3                                    | 616 
+== Theorem 2 constructions (Fig. 6), Thurber's parts
+Theorem 2, n=9, k=1                | Thurber parts 330 and 1                                    | 334 (formula f(k)(f(n)+1) with these parts: 331)
+Theorem 2, n=8, k=2                | Thurber parts 268 and 2                                    | 656 (formula f(k)(f(n)+1) with these parts: 538)
+Theorem 2, n=7, k=3                | Thurber parts 71 and 3                                     | 219 (formula f(k)(f(n)+1) with these parts: 216)
+Theorem 2, n=6, k=4                | Thurber parts 48 and 10                                    | 798 (formula f(k)(f(n)+1) with these parts: 490)
+Theorem 2, n=5, k=5                | Thurber parts 16 and 16                                    | 525 (formula f(k)(f(n)+1) with these parts: 272)
+== (b) today's parts
+H(7) x S(3)                        | Jo 85 (general), S(3)                                      | 293 (best over all row / all column permutations of H1: 297, rows [0, 1, 2])
+H(7) x S(3)                        | Ong 81 (general), S(3)                                     | 262 (best over all row / all column permutations of H1: 291, rows [0, 1, 2])
+H(9) x G(1)                        | Ong 365 (general), G(1)                                    | 378 
+Jo pf 2                            | Jo 85 [G(2)] (general instance; order 14, listed for reference only) | 24992 
+== Theorem 2 constructions with today's available instances
+Theorem 2, n=9, k=1                | today's available parts 365 and 1                          | 378 (formula f(k)(f(n)+1) with these parts: 366)
+Theorem 2, n=8, k=2                | today's available parts 268 and 2                          | 656 (formula f(k)(f(n)+1) with these parts: 538)
+Theorem 2, n=7, k=3                | today's available parts 85 and 3                           | 297 (formula f(k)(f(n)+1) with these parts: 258)
+Theorem 2, n=6, k=4                | today's available parts 48 and 10                          | 798 (formula f(k)(f(n)+1) with these parts: 490)
+Theorem 2, n=5, k=5                | today's available parts 16 and 16                          | 525 (formula f(k)(f(n)+1) with these parts: 272)
+== formula values with today's best published values
+Theorem 2 formula n=9, k=1         | f(k)(f(n)+1) = 1*(388+1)                                   | 389 
+Theorem 2 formula n=8, k=2         | f(k)(f(n)+1) = 2*(268+1)                                   | 538 
+Theorem 2 formula n=7, k=3         | f(k)(f(n)+1) = 3*(85+1)                                    | 258 
+Theorem 2 formula n=6, k=4         | f(k)(f(n)+1) = 10*(48+1)                                   | 490 
+Theorem 2 formula n=5, k=5         | f(k)(f(n)+1) = 16*(16+1)                                   | 272 
+Theorem 9 (10 = 8 + 2)             | g(8)g(2) + (g(4) - g(2)^2) ghat(6)                         | 656 
+section 11 bound H5pf2             | h(5) g(2)^5                                                | 512 
+Hwang direct sums                  | max over splits of f(a)f(b)                                | 536 
+D S(3)pf2 check (order 12, conjecture of section 11) | DS(3) puffed by G(2)                                       | 6472 
+largest exact count among the constructions above: 1000
+exit status: 0
+$ date -u
+Sun Nov 29 02:14:28 UTC 2026

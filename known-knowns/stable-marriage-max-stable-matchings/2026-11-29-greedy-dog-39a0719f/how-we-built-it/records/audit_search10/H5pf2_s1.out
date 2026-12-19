@@ -1,0 +1,13 @@
+t=0 evals=2 restart=0 best=80
+t=0 evals=3 restart=0 best=112
+t=0 evals=5 restart=0 best=144
+t=0 evals=8 restart=0 best=180
+t=0 evals=11 restart=0 best=192
+t=0 evals=17 restart=0 best=248
+t=0 evals=28 restart=0 best=280
+t=0 evals=30 restart=0 best=368
+t=0 evals=51 restart=0 best=560
+t=0 evals=60 restart=0 best=728
+t=0 evals=64 restart=0 best=800
+t=0 evals=225 restart=0 best=920
+BEST base=none k=5 seed=1 mode=pf2 count=920 enum_recount=920 corner_count=16 evals=246660 restarts=57
