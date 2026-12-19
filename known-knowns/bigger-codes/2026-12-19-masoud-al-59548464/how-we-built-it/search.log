@@ -1,0 +1,136 @@
+Building shared 24-bit cache: 178879919400 bytes, 20 workers
+Worker 0 seed 7101 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.0
+Worker 1 seed 7102 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.1
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 0 initial minimum candidate conflicts 1
+worker 0 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 2 seed 7103 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.2
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 1 initial minimum candidate conflicts 1
+worker 1 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 3 seed 7104 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.3
+Worker 4 seed 7105 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.4
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 2 initial minimum candidate conflicts 1
+worker 2 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 5 seed 7106 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.5
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 3 initial minimum candidate conflicts 1
+worker 3 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 4 initial minimum candidate conflicts 1
+worker 4 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 6 seed 7107 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.6
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 5 initial minimum candidate conflicts 1
+worker 5 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 7 seed 7108 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.7
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 6 initial minimum candidate conflicts 1
+worker 6 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 8 seed 7109 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.8
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 7 initial minimum candidate conflicts 1
+worker 7 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 9 seed 7110 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.9
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 8 initial minimum candidate conflicts 1
+worker 8 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 10 seed 7111 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.10
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 9 initial minimum candidate conflicts 1
+worker 9 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 11 seed 7112 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.11
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 10 initial minimum candidate conflicts 1
+worker 10 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 12 seed 7113 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.12
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 11 initial minimum candidate conflicts 1
+worker 11 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 13 seed 7114 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.13
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 12 initial minimum candidate conflicts 1
+worker 12 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 14 seed 7115 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.14
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 13 initial minimum candidate conflicts 1
+worker 13 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 15 seed 7116 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.15
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 14 initial minimum candidate conflicts 1
+worker 14 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 16 seed 7117 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.16
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 15 initial minimum candidate conflicts 1
+worker 15 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 17 seed 7118 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.17
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 16 initial minimum candidate conflicts 1
+worker 16 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 18 seed 7119 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.18
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 17 initial minimum candidate conflicts 1
+worker 17 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 19 seed 7120 output work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt.worker.19
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 18 initial minimum candidate conflicts 1
+worker 18 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+space 9657700, 6174 neighbours per word, start 15131, after fill 15131
+worker 19 initial minimum candidate conflicts 1
+worker 19 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+start 15131 best 15131 iters 7804864 forced_moves 7804864 snapshots 156
+start 15131 best 15131 iters 4478080 forced_moves 4478080 snapshots 383
+start 15131 best 15131 iters 8348480 forced_moves 8348480 snapshots 162
+start 15131 best 15131 iters 5816064 forced_moves 5816064 snapshots 309
+start 15131 best 15131 iters 6209600 forced_moves 6209600 snapshots 317
+start 15131 best 15131 iters 9079552 forced_moves 9079552 snapshots 183
+start 15131 best 15131 iters 5234752 forced_moves 5234752 snapshots 456
+start 15131 best 15131 iters 6646912 forced_moves 6646912 snapshots 340
+start 15131 best 15131 iters 5496896 forced_moves 5496896 snapshots 495
+start 15131 best 15131 iters 9695616 forced_moves 9695616 snapshots 191
+start 15131 best 15131 iters 7982528 forced_moves 7982528 snapshots 417
+start 15131 best 15131 iters 5505088 forced_moves 5505088 snapshots 492
+start 15131 best 15131 iters 10317184 forced_moves 10317184 snapshots 212
+start 15131 best 15131 iters 6972032 forced_moves 6972032 snapshots 372
+start 15131 best 15131 iters 5167424 forced_moves 5167424 snapshots 456
+start 15131 best 15131 iters 7259328 forced_moves 7259328 snapshots 148
+start 15131 best 15131 iters 6981568 forced_moves 6981568 snapshots 372
+start 15131 best 15131 iters 6074176 forced_moves 6074176 snapshots 545
+start 15131 best 15131 iters 7274560 forced_moves 7274560 snapshots 389
+start 15131 best 15131 iters 7176256 forced_moves 7176256 snapshots 137
+13029 snapshots, 13029 distinct, 5429 total alternatives, 3500 selected alternatives, 4364 movable seed words.
+OPTIMAL in 0.14s; repair bound 4364
+Initially frozen 8236 of 15131 seed words.
+Released 36 more seed words, 6931 total mutable, packing 4000 of 50252 alternatives.
+OPTIMAL in 0.18s; repair bound 6931
+Released 90 more seed words, 6985 total mutable, packing 8000 of 58214 alternatives.
+OPTIMAL in 25.72s; repair bound 6986
+Released 180 more seed words, 7075 total mutable, packing 16000 of 73149 alternatives.
+FEASIBLE in 180.22s; repair bound 7698
+Released 360 more seed words, 7255 total mutable, packing 24000 of 107763 alternatives.
+FEASIBLE in 180.94s; repair bound 9588
+OK: A(26,6,12) >= 15132: 15132 words, length 26, weight 12, minimum distance 6 (114481146 pairs checked)
+	Command being timed: "timeout --kill-after=5s 27000.0s bash work/run-tools/snapshot_dense_session.sh 26 6 12 work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/start.txt work/hq-batch/batch-20261218-queued-a7vPIk/26-6-12/run-50-best.txt 7101 20 21600"
+	User time (seconds): 439727.70
+	System time (seconds): 303.40
+	Percent of CPU this job got: 1976%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:11:01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 174964588
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 52668625
+	Voluntary context switches: 21316
+	Involuntary context switches: 361499
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1777352
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
