@@ -1,0 +1,3 @@
+IMPOSSIBLE: hard clause 1 4 2 6 is violated, pass 1
+IMPOSSIBLE: hard clause 1 4 6 5 7 9 is violated, pass 1
+IMPOSSIBLE: hard clause 1 3 2 6 8 11 is violated, pass 1

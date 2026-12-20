@@ -1,0 +1,4 @@
+hash,best_public_cost,source
+38a78b87e53c46614f478b00dd29f205,80130,github.com/Abrar2652/RELAY commit dd40426: results/repro/baselines_300s/spb_results_raw.json:/300/2020/ms
+55c6173815781ffbb5a668ae3d5d5ae2,48829,github.com/FurongYe/AAAI25-MaxSAT/processed/best-found/best-found-MSE22-uw.csv
+c11072a5d2c67cb65c5c3abade10277f,52467,github.com/jmhmaxsat/DeepDist/Results/DeepDist-alt3.zip:DeepDist-alt3/PMS_2021_DeepDist-alt3/PMS_2021_large-graph-commmunity-detection_jabbour_DBLP.wcnf.txt
