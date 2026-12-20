@@ -1,0 +1,9 @@
+positions 2047 G(real) 0.012957
+D2 Delta = CE(lagfull) - CE(full) = 0.005905  95% CI [-0.005244, 0.015936]  (lag missing at 86 positions)
+D2 info: CE(self) - CE(lagfull) = 0.007052
+D3 clicks-only: CE self 0.827032 full 0.827054  G -0.000022  95% CI [-0.001872, 0.001848]
+D4 most influential REC carries 30.6% of the summed gain (488 positions); G without it 0.011805  CI [-0.002027, 0.026101]
+D4 RECs with positive / negative summed gain: 53 / 68
+D5 overlapping responses: n 837  G 0.013710  95% CI [-0.000480, 0.036161]
+D5 non-overlapping responses: n 1210  G 0.012436  95% CI [-0.006165, 0.025219]
+EXPLORATORY echo rate: B repeats A's adjacent token 0.289, B repeats its own last token 0.665, B matches a random other-whale token of the same REC 0.240
