@@ -128,7 +128,7 @@ For sector 12 the file object/cert_he_55_converged_sector12.txt (reassembled fro
 35070 rows "orbit_id canonical_mask x_u (T*x)_u". The checker recomputes (XYx)_u from the definition and compares
 every ratio by cross multiplication (u v' > u' v in integers), so no floating point enters the decision. The
 maximum is attained at orbit 53: 68004910275217693829986 / 10405826313374, whose logarithm divided by 50 is
-0.4520095976 (rounded outward to six decimals: 0.452010). Sectors 0..11 give at most 0.4492950875 with the vectors in
+0.4520095976 (rounded outward to six decimals: 0.452010). Sectors 0..11 give at most 0.4492950876 with the vectors in
 verify-it-yourself/sectors. The final bound is the maximum over the 13 sectors.
 
 He's iterated formula (label `prop: iterated CW`, Prop. 3.3) and corollary (label `cor: CW corollary`, Cor. 3.4),

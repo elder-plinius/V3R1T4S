@@ -6,8 +6,12 @@ Steps (each prints PASS or FAIL):
   2 trace identity tr(T^l) = number of perfect matchings (brute force) on small quotients
   3 property C on the full matrices for (3,3)
   4 sector 12: rebuild the layer from the definition and recompute the exact ratio for the shipped vector
-  5 sectors 0..11: same, for the builder-generated vectors in sectors/ (opt-in: CW_SMALL=1; default run checks sector 12 only)
-  6 the maximum over the 13 sectors, rounded outward, against the claimed 0.452010
+  5 sectors 0..11: same, for the builder-generated vectors in sectors/ (only with CW_SMALL=1; otherwise this
+    program checks sector 12 only)
+  6 the maximum over the 13 sectors, rounded outward, against the claimed 0.452010 (needs step 5)
+Last line and exit status: ALL CHECKS PASS and 0 only when all 13 sectors were checked and every check passed;
+SOME CHECK FAILED and 1 when a check failed; INCOMPLETE and 3 when no check that ran failed but sectors 0..11
+were not checked here (run_checks.sh then covers them with the C program, or runs this program with CW_SMALL=1).
 Environment: CW_PROCS = worker processes (default: number of CPUs).
 """
 import os, sys, hashlib, tempfile, time
@@ -21,6 +25,7 @@ obj = os.path.join(claim, 'object')
 procs = int(os.environ.get('CW_PROCS', os.cpu_count() or 1))
 skip_small = os.environ.get('CW_SMALL') != '1'
 ok_all = True
+full = False  # True only when all 13 sectors gave a bound and step 6 ran
 
 
 def report(name, ok, extra=''):
@@ -76,11 +81,20 @@ try:
         c6 = cw.ceil6(mx)
         report('maximum over 13 sectors %.10f, rounded up %s, claimed 0.452010; margin to He 0.452130 is %.7f'
                % (mx, c6, 0.452130 - float(mx)), c6 <= Decimal('0.452010') and bounds[12] == mx)
+        full = True
+    elif skip_small:
+        print('NOTE sectors 0..11 were NOT checked by this program (CW_SMALL is not 1); sector 12 alone gives %.10f' % bounds.get(12, 0))
     else:
-        print('NOTE default run: sectors 0..11 NOT checked in Python (set CW_SMALL=1, or use the C program, see REPRODUCE.md); sector 12 alone gives %.10f' % bounds.get(12, 0))
+        report('all 13 sectors gave a bound (%d of 13 did)' % len(bounds), False)
 finally:
     for f in os.listdir(tmp):
         os.remove(os.path.join(tmp, f))
     os.rmdir(tmp)
-print('ALL CHECKS PASS' if ok_all else 'SOME CHECK FAILED')
-sys.exit(0 if ok_all else 1)
+if not ok_all:
+    print('SOME CHECK FAILED')
+    sys.exit(1)
+if full:
+    print('ALL CHECKS PASS')
+    sys.exit(0)
+print('INCOMPLETE: no check that ran found an error, but only sector 12 of the 13 sectors was checked by this program')
+sys.exit(3)
