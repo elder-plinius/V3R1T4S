@@ -1,0 +1,18 @@
+entry = b-file: 22 (22, 4464)
+0 revisions ['36', '35', '34', '33', '32', '31', '30', '29', '28', '27']
+10 revisions ['26', '25', '24', '23', '22', '21', '20', '19', '18', '17']
+20 revisions ['16', '15', '14', '13', '12', '11', '10', '9', '8', '7']
+30 revisions ['6', '5', '4', '3', '2', '1']
+unique revisions 36 DATA in [2]
+object23.txt support 673 mass 4194304 tail (3570, 1)
+object26.txt support 1316 mass 33554432 tail (10400, 2)
+../../claim/object/A389690_27.txt support 1590 mass 67108864 tail (10400, 1)
+(2, 3, 5, 7, 9, 10, 13, 14, 16, 18, 20, 21, 22, 23) onset,period (1012, 3570) with 27 (92, 130) first common-prefix mismatch 27
+(2, 5, 7, 8, 9, 11, 13, 15, 17, 20, 21, 24, 26) onset,period (79, 10400) with 27 (108, 10400) first common-prefix mismatch 38
+cycle rotation offset or -1 if inequivalent -1
+(2, 3, 5, 8, 9, 13, 15, 17, 19, 20, 21, 23, 24, 25, 26) onset,period (308, 10400) with 27 (84, 40) first common-prefix mismatch 43
+(26,) onset,period (0, 52) with 27 (0, 53) first common-prefix mismatch 52
+(1, 26) onset,period (0, 27) with 27 (0, 52) first common-prefix mismatch 27
+(1, 2, 26) onset,period (0, 3) with 27 (0, 28) first common-prefix mismatch 27
+new periods 347 removed 73 changed shared counts 1197
+23 and 26 object checks versus claim inputs True True
