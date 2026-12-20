@@ -1,0 +1,2 @@
+known_positive: positions 1819  G 0.5244  CI [0.4675, 0.5776]  best of 20 controls 0.0280  beats all True
+known_negative: positions 1837  G -0.0004  CI [-0.0007, -0.0001]  best of 20 controls 0.0345  beats all False

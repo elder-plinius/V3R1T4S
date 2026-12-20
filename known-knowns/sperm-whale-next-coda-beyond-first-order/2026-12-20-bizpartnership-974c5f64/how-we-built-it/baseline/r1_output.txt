@@ -1,0 +1,7 @@
+fold 0 edges ['0.474067', '0.842815', '1.126333', '1.275475'] alpha 0.3 positions 514 bits/coda 2.871543
+fold 1 edges ['0.423318', '0.880583', '1.173585', '1.289622'] alpha 0.3 positions 1305 bits/coda 3.043835
+fold 2 edges ['0.451879', '0.846153', '1.109170', '1.269017'] alpha 0.3 positions 508 bits/coda 2.920165
+fold 3 edges ['0.398031', '0.819296', '1.071408', '1.258922'] alpha 0.3 positions 692 bits/coda 2.370032
+fold 4 edges ['0.468125', '0.835904', '1.091501', '1.261667'] alpha 0.3 positions 399 bits/coda 2.340263
+scored positions 3418
+R1 pooled bits/coda 2.780997
