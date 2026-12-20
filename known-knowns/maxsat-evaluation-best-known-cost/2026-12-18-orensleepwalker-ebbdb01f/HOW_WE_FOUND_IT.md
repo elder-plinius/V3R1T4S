@@ -1,0 +1,2 @@
+# How we found it (contributor text, unverified)
+Each file is a minimum independent dominating set problem on a large sparse graph (about 260,000 to 270,000 vertices). General MaxSAT local-search solvers do well here. A longer SPB-MaxSAT run and a CP-SAT run each went below the best public cost on one graph. On DBLP, reading the graph back out of the file, shrinking it, and combining exact solving of small parts with local search on the large part gave a further gain. The margins are 136 to 657 below the best public cost; later runs may go lower.

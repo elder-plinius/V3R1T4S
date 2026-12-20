@@ -1,0 +1,4 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+maxsat-evaluation-best-known-cost,38a78b87e53c46614f478b00dd29f205,79608,81439,2026-12-14T20:00:58Z,object/38a78b87e53c46614f478b00dd29f205.sol.xz,e401e4188a7a5ffa52c42b9f0d14982007872448f3cc00593fe997d140c303b0
+maxsat-evaluation-best-known-cost,55c6173815781ffbb5a668ae3d5d5ae2,48172,49131,2026-12-14T20:00:58Z,object/55c6173815781ffbb5a668ae3d5d5ae2.sol.xz,979e8dfac51f8cbf4da084d2e6bd91ff850434d8d637073deb0679758ae9dd2b
+maxsat-evaluation-best-known-cost,c11072a5d2c67cb65c5c3abade10277f,52331,53010,2026-12-14T20:00:58Z,object/c11072a5d2c67cb65c5c3abade10277f.sol.xz,d722f7e091ade44c8ee6e33aed77f457303c500163ad8cc66184ba5070fb918a
