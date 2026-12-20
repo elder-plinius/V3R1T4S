@@ -1,0 +1,14 @@
+23 2026-12-19T21:49:52+00:00 3ed08eead6e5ea1301ec09aaa499b0baeac472b4c423dcf0f56ea398ef220ee4
+26 2026-12-19T21:49:48+00:00 c9a57c49c8a27fedf78fdd716bd28730b3034e6245e0dc97464f8a707c4af488
+open-only [(1515, 'open')]
+closed-only [(781, 'closed'), (859, 'closed'), (699, 'closed')]
+pr-oeis [(1515, 'open'), (781, 'closed'), (859, 'closed'), (699, 'closed')]
+pr-tag [(1515, 'open'), (781, 'closed'), (699, 'closed'), (859, 'closed')]
+pr-common [(1515, 'open'), (699, 'closed'), (781, 'closed'), (859, 'closed')]
+pr-mentions [(1515, 'open'), (699, 'closed'), (781, 'closed'), (859, 'closed')]
+tree f74d96a764569e8c1b6c59984784c593bca07cc4 12548 11284 ['A389690_23.txt']
+draft c926058dbf5b82d794611c9d7b9e79006a18a0ba 12582 11318 ['A389690_23.txt', 'A389690_26.txt']
+25 other repos 12 releases 34 assets 14 inspected 24136889 uncompressed bytes screened
+directives in stored readme scans []
+unavailable GitHub reads ['https://raw.githubusercontent.com/ZacharyHenderson111/Nim-visualizer/main/README.md']
+other trees 12
