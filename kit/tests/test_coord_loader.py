@@ -348,5 +348,40 @@ class BehaviourTests(unittest.TestCase):
         self.assertEqual(len(results), 58)  # + 12 anomaly-attribute cases in PackTests = 70
 
 
+class XyzLine2NonFiniteTests(unittest.TestCase):
+    """A coordinate-shaped XYZ line 2 with NaN/Inf must raise non_finite on line 2, not be skipped as a comment."""
+
+    def setUp(self):
+        self.tmpdir = tempfile.TemporaryDirectory()
+
+    def tearDown(self):
+        self.tmpdir.cleanup()
+
+    def _path(self, text):
+        p = os.path.join(self.tmpdir.name, "c.xyz")
+        with open(p, "w") as f:
+            f.write(text)
+        return p
+
+    def test_line2_nonfinite_raises(self):
+        for line2 in ("Ar 0 NaN 1", "Ar 0 Inf 1", "Ar 0 -inf 1", "Ar 0 +Infinity 1", "Ar 0 -nan 1", "0 NaN 1"):
+            with self.subTest(line2=line2):
+                with self.assertRaises(CoordAnomaly) as cm:
+                    load_coords(self._path("1\n%s\nAr 0.25 0.5 0.75\n" % line2), 3)
+                self.assertEqual(cm.exception.kind, "non_finite")
+                self.assertEqual(cm.exception.lines, [2])
+
+    def test_line2_comments_still_skipped(self):
+        for comment in ("", "run 1", "run 42", "step 7", "run 12 of 40", "comment with NaN word"):
+            with self.subTest(comment=comment):
+                rows = load_coords(self._path("1\n%s\nAr 0.25 0.5 0.75\n" % comment), 3)
+                self.assertEqual(rows, [[D("0.25"), D("0.5"), D("0.75")]])
+
+    def test_line2_short_labelled_row_is_not_eaten(self):
+        with self.assertRaises(CoordAnomaly) as cm:
+            load_coords(self._path("1\nAr 0 1\nAr 0.25 0.5 0.75\n"), 3)
+        self.assertEqual(cm.exception.kind, "dimension_mismatch")
+
+
 if __name__ == "__main__":
     unittest.main()

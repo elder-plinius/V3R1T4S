@@ -94,14 +94,18 @@ def _fmt_lines(lines, cap=8):
 
 
 def _looks_like_data_row(line):
-    """True if `line` would parse as a numeric data row (all tokens numeric after at most one leading label)."""
+    """True if XYZ line 2 is coordinate-shaped, so it must not be skipped as the comment line.
+
+    Coordinate-shaped: every token is numeric or NaN/Inf after at most one leading label, and a labelled line has at
+    least two such tokens. 'Ar 0 NaN 1', '0 NaN 1' and '0.1 0.2 0.3' are rows; 'run 1', 'step 7' and prose are not.
+    """
     toks = line.split()
     if not toks or toks[0].startswith("#"):
         return False
-    isnum = [bool(_NUM.match(t)) for t in toks]
-    if not isnum[0]:
-        isnum = isnum[1:]
-    return bool(isnum) and all(isnum)
+    vals = [bool(_NUM.match(t) or _NONFINITE.match(t)) for t in toks]
+    if vals[0]:
+        return all(vals)
+    return len(vals) >= 3 and all(vals[1:])
 
 
 def load_coords(path, dim, allow_index=True, trailing_radius=False):
@@ -131,6 +135,8 @@ def load_coords(path, dim, allow_index=True, trailing_radius=False):
     # XYZ 2-line header. Line 1 is exactly one non-negative integer token, and line 2 is the comment line:
     # blank, or anything that does not parse as a numeric data row. If line 2 looks like data, line 1 is NOT a
     # count line (it stays a data row and is judged by the width rules), so no data row is ever eaten as a comment.
+    # NaN/Inf tokens count as numbers here, so a coordinate-shaped line 2 like 'Ar 0 NaN 1' is scanned and raises
+    # non_finite; a labelled line needs two or more values, so 'run 1' stays a comment.
     # Not applied for dim == 1 (a single integer is a legitimate 1-D row) or with trailing_radius.
     declared_count = None
     start = 0

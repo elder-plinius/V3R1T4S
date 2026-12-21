@@ -47,7 +47,9 @@ python3 kit/coord_loader.py FILE --dim D [--no-index] [--trailing-radius]   # ex
 
 XYZ: a line 1 holding a single non-negative integer is a count line only when line 2 is blank or does not parse as a
 data row. Then both lines are skipped and the parsed row count must equal that integer. If line 2 looks like data,
-line 1 stays an ordinary row (and a width-1 row raises), so a real data row is never eaten as a comment.
+line 1 stays an ordinary row (and a width-1 row raises), so a real data row is never eaten as a comment. For this
+test NaN/Inf count as values and a labelled line needs at least two values: `Ar 0 NaN 1` is a row (it raises
+`non_finite` on line 2), while `run 1` is a comment.
 
 Packomania scu/ssp layout (opt-in): `trailing_radius=True` expects the first data line to be the radius R alone and
 every row to end in a radius column equal to R; both are stripped, then the rules above apply. A missing radius line,
