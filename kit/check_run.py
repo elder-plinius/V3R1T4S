@@ -110,6 +110,17 @@ def is_text(path):
         return False
 
 
+def has_nul(path, n=4096):
+    """Is there a NUL byte in the first n bytes? Reads only that prefix, because rbytes(path)[:n] would
+    load the whole file into memory before slicing it, and an object/ file can be large.
+    An unreadable file answers True, so it is treated as binary and left alone."""
+    try:
+        with open(path, "rb") as f:
+            return b"\0" in f.read(n)
+    except OSError:
+        return True
+
+
 def walk(root, skip_dirs=()):
     for d, dirs, files in os.walk(root):
         dirs[:] = sorted(x for x in dirs if x not in skip_dirs and not x.startswith(".git"))
@@ -490,10 +501,16 @@ def run_own_checker(c, pkg, label, timeout):
         # corrupt one digit of the first object file and expect a FAIL
         bad = os.path.join(tmp, "bad")
         shutil.copytree(pkg, bad)
-        # pick by content, not by extension: this step only needs an ASCII digit to flip, and objects are often
-        # domain formats (.xyz, .fasta, .pdb, .vcf) that are plain text but not in TEXT_EXT
-        objs = [p for p in walk(os.path.join(bad, "object"))
-                if is_text(p) or b"\0" not in rbytes(p)[:4096]]
+        # Pick by content, not by extension: this step only needs an ASCII digit to flip, and objects are
+        # often domain formats (.xyz, .fasta, .pdb, .vcf) that are plain text but not in TEXT_EXT.
+        #
+        # Recognized text files are tried FIRST, and only then other NUL-free candidates, so that widening
+        # the net can never move the test off the file it already used. walk() yields sorted names, so for a
+        # package holding object/a.toy and object/b.txt a single merged list would flip a digit in a.toy and
+        # never touch b.txt - and a checker that validates only a.toy would then pass while corruption of the
+        # real object in b.txt went untested. The fallback may only add files that were skipped entirely.
+        cand = list(walk(os.path.join(bad, "object")))
+        objs = [p for p in cand if is_text(p)] + [p for p in cand if not is_text(p) and not has_nul(p)]
         changed = False
         for p in objs:
             t = rbytes(p)
