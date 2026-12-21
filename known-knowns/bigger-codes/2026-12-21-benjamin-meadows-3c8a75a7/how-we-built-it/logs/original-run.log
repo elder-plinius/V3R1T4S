@@ -1,0 +1,49 @@
+
+CMD src/plowscanfast 28 8 12 data/br2812/c3/r3-b0.txt data/br2812/c3/r4-b0.low 8 1
+
+CMD src/plowscanfast 28 8 12 data/br2812/c3/r3-b1.txt data/br2812/c3/r4-b1.low 8 1
+
+CMD src/plowscanfast 28 8 12 data/br2812/c3/r3-b2.txt data/br2812/c3/r4-b2.low 8 1
+scanned 30421755 codeM 4967 kept 3883 hist 0 5415 1517 189 32 27 78 340 1252 30412905
+RC 0
+scanned 30421755 codeM 4967 kept 4120 hist 0 5412 1521 191 35 38 107 389 1394 30412668
+RC 0
+scanned 30421755 codeM 4967 kept 4348 hist 0 5408 1529 192 40 58 105 414 1569 30412440
+RC 0
+
+CMD src/poolmisfhymt18 28 8 12 data/br2812/c3/r3-b0.txt data/br2812/c3/r4-b0.low data/br2812/c3/r4-b0 970340 1 60000 8 25000 0 6 700000 20 50 1 4 data/br2812/c3/r4-curunion.words 5 0
+
+CMD src/poolmisfhymt18 28 8 12 data/br2812/c3/r3-b1.txt data/br2812/c3/r4-b1.low data/br2812/c3/r4-b1 970341 1 60000 8 25000 0 6 700000 20 50 1 4 data/br2812/c3/r4-curunion.words 5 1
+
+CMD src/poolmisfhymt18 28 8 12 data/br2812/c3/r3-b2.txt data/br2812/c3/r4-b2.low data/br2812/c3/r4-b2 970342 1 60000 8 25000 0 6 700000 20 50 1 4 data/br2812/c3/r4-curunion.words 5 2
+hubids 1928 cumweight 1281267.6
+poolmisfhymt18 base 4967 pool 4120 vertices 9087 hist c0=0 c1=445 c2=1521 c3=191 c4=35 c5=38 c6=107 c7=389 c8=1394
+hubids 2146 cumweight 1394926.5
+poolmisfhymt18 base 4967 pool 4348 vertices 9315 hist c0=0 c1=441 c2=1529 c3=192 c4=40 c5=58 c6=105 c7=414 c8=1569
+hubids 1697 cumweight 1391956.9
+poolmisfhymt18 base 4967 pool 3883 vertices 8850 hist c0=0 c1=448 c2=1517 c3=189 c4=32 c5=27 c6=78 c7=340 c8=1252
+GRAPH V 9087 E 97891 avgdeg 21.545 maxdeg 292
+adjbits 9.8 MiB
+lane 970341 START sol 4967 base 4967
+GRAPH V 9315 E 132113 avgdeg 28.366 maxdeg 330
+adjbits 10.4 MiB
+lane 970342 START sol 4967 base 4967
+GRAPH V 8850 E 77031 avgdeg 17.408 maxdeg 300
+adjbits 9.4 MiB
+lane 970340 START sol 4967 base 4967
+lane 970342 BEST iteration 3714 size 4968 gain +1
+lane 970341 progress it 25000 cur 4966 best 4967 gain +0 log 17 hy 3.34 bp -0.79/0
+lane 970340 progress it 25000 cur 4967 best 4967 gain +0 log 0 hy 1.28 bp -0.23/0
+lane 970341 progress it 50000 cur 4966 best 4967 gain +0 log 15 hy 3.35 bp -0.80/0
+lane 970340 progress it 50000 cur 4967 best 4967 gain +0 log 0 hy 1.30 bp -0.27/0
+lane 970341 RESULT base 4967 best 4967 gain +0 improved 0 iterations 60000 hy 3.35 bp -0.80/0
+RESULT winner lane 0 seed 970341 best 4967 gain +0 wrote data/br2812/c3/r4-b1.txt
+lane 970340 RESULT base 4967 best 4967 gain +0 improved 0 iterations 60000 hy 1.30 bp -0.28/0
+RESULT winner lane 0 seed 970340 best 4967 gain +0 wrote data/br2812/c3/r4-b0.txt
+RC 1
+RC 1
+lane 970342 progress it 25000 cur 4968 best 4968 gain +1 log 0 hy 6.08 bp -5.39/-1
+lane 970342 progress it 50000 cur 4968 best 4968 gain +1 log 0 hy 6.06 bp -5.38/-1
+lane 970342 RESULT base 4967 best 4968 gain +1 improved 1 iterations 60000 hy 6.06 bp -5.38/-1
+RESULT winner lane 0 seed 970342 best 4968 gain +1 wrote data/br2812/c3/r4-b2.txt
+RC 0
