@@ -393,6 +393,22 @@ class CheckRunErrataMode(Base):
         self.assertIn("WARN", out)
         self.assertIn("dated observation", out)
 
+    def test_repro_verdict_requires_exact_pass(self):
+        for name, repro, want in (
+                ("exit 0, NOT PASS", "print('NOT PASS')\n", 1),
+                ("exit 0, PASS with errors", "print('PASS with errors')\n", 1),
+                ("exit 1, PASS", "print('PASS')\nraise SystemExit(1)\n", 1),
+                ("exit 0, no output", "pass\n", 1),
+                ("exit 0, clean PASS", "print('checking N=7')\nprint('PASS')\n", 0)):
+            with self.subTest(name):
+                lean(self.P, repro=repro)
+                rc, out = self.cr("--package", self.P, "--errata")
+                self.assertEqual(rc, want, out)
+                if want:
+                    self.assertIn("its repro did not pass", out)
+                else:
+                    self.assertIn("prints PASS from a clean copy", out)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=1)

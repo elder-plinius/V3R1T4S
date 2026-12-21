@@ -102,8 +102,9 @@ corrupted-object checks are skipped (errata are not panel-gated). It runs:
 4. `SOURCES.csv` or `the-record-we-beat/` carries source URLs, sha256 and dates;
 5. `HOW_WE_FOUND_IT.md`, if present, is marked "contributor text, unverified" (a WARN if it says only "contributor text");
 6. the usual `check_run.py` leak scan (tokens, paths, emails, never-publish list, workspace path, placeholders);
-7. unless `--no-exec`, `run_checks.sh` from a clean copy: last line `PASS` is ok, `REPLACED UPSTREAM` is a WARN
-   (a dated observation: the original files are no longer served), anything else is a FAIL.
+7. unless `--no-exec`, `run_checks.sh` from a clean copy: exit 0 and a last line of exactly `PASS` is ok,
+   `REPLACED UPSTREAM` is a WARN (a dated observation: the original files are no longer served), anything else
+   is a FAIL.
 
 It prints `CHECK_RUN: PASS` or `CHECK_RUN: FAIL (<n> problems)` like every other mode, with no "expected FAIL". Don't
 paste check_run output into an upstream PR. Upstream comments only answer the maintainer.
