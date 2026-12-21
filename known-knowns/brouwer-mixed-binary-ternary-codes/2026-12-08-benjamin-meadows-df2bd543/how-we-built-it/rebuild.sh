@@ -1,0 +1,28 @@
+#!/bin/sh
+# Rebuild the object from the group file and the seeded search. Run from the package folder:
+#   sh how-we-built-it/rebuild.sh
+# Needs a C compiler and Python 3. Compiles the search program, writes the group file again and compares it with
+# the one in how-we-built-it/, reruns the recorded search and compares the code it writes with the object byte for
+# byte. Last line: PASS or FAIL.
+set -u
+H=how-we-built-it
+T=$(mktemp -d)
+trap 'rm -rf "$T"' EXIT
+CC=${CC:-cc}
+$CC -O2 -o "$T/orbit_ils" $H/orbit_ils.c || { echo "compile failed"; echo FAIL; exit 1; }
+ok=1
+python3 $H/mk_pslq.py 3 12 8 75 40 2 "$T/specs" 0 2 1 > "$T/specs.lst"
+cp "$T/specs/spec_pgl11_o6_6-6_bs_12.txt" "$T/spec.txt"
+if cmp -s "$T/spec.txt" $H/spec.txt; then echo "group file equals how-we-built-it/spec.txt"; else echo "group file differs from how-we-built-it/spec.txt"; ok=0; fi
+echo "== search"
+ILS_ALG=3 ILS_STALL=4000 "$T/orbit_ils" $H/spec.txt 1 8000 "$T/code.txt" 76 > "$T/log1.txt" 2>&1
+cat "$T/log1.txt"
+times > "$T/times.txt"
+set -- $(tail -n 1 "$T/times.txt" | tr 'ms' '  ')
+echo "CPU seconds of all steps (user+system): $(echo "$1 $2 $3 $4" | awk '{printf "%.1f", $1*60+$2+$3*60+$4}')"
+if grep -v '^#' object/N-2-12-8-76words.txt | cmp -s - "$T/code.txt"; then
+  echo "search output equals the object (without its first line), byte for byte"
+else
+  echo "search output differs from the object"; ok=0
+fi
+if [ "$ok" = 1 ]; then echo PASS; else echo FAIL; exit 1; fi
