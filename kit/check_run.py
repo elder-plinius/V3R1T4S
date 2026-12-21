@@ -249,21 +249,32 @@ def check_null(c, path, label):
 
 
 CODE_SPAN_RE = re.compile(r"`[^`\n]+`")
+# A quoted field ends at its own quote, so a string quote bounds the word exactly as whitespace does; see
+# quoted_path_word() for why anything less makes the answer depend on formatting.
+WORD_EDGE = "\"'"
 
 
 def quoted_path_word(t, a, b, m):
     """Is the placeholder m inside the code span t[a:b], as part of a word that carries a path separator?
 
-    The word is the run of non-whitespace characters around the placeholder, cut off at the span's own edges, so the
-    separator has to be in the placeholder's own token rather than anywhere in the span. The backticks bound it: in
-    `<name>`/body only <name> is quoted, and <name> on its own is not a path.
+    The word is the run around the placeholder bounded by the span's own edges, whitespace, and string quotes, so the
+    separator has to be in the placeholder's own token rather than anywhere in the span.
+
+    Whitespace alone is not enough, because then the answer depends on formatting. In
+    `{"path":"logs/run","owner":"<name>"}` nothing separates the two JSON values, so a whitespace-only scan reads the
+    whole object as one word, finds the slash that belongs to the path and exempts the unfilled owner field; adding a
+    space after the comma reports it. A quote ends the value it opened, so each field is weighed on its own and both
+    spellings agree. `{"path":"runs/<date>/report.md"}` still carries its separator inside the quoted value and is
+    still exempt. Single quotes count too, or the same hole reopens in a Python dict.
+
+    The backticks bound it as well: in `<name>`/body only <name> is quoted, and <name> on its own is not a path.
     """
     if not (a <= m.start() and m.end() <= b):
         return False
     i, j = m.start(), m.end()
-    while i > a and not t[i - 1].isspace():
+    while i > a and not (t[i - 1].isspace() or t[i - 1] in WORD_EDGE):
         i -= 1
-    while j < b and not t[j].isspace():
+    while j < b and not (t[j].isspace() or t[j] in WORD_EDGE):
         j += 1
     return "/" in t[i:j]
 

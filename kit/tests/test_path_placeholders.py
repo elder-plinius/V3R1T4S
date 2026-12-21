@@ -48,6 +48,16 @@ class QuotedPathTemplates(SourcePlaceholders):
         self.doc("Invoked as `format=a/b owner=<name>`.")
         self.assertFail("unfilled placeholder <name>", self.W)
 
+    def test_unfilled_json_field_beside_a_path_field_still_fails(self):
+        """The slash is in a different JSON value, so the owner field is still unfilled."""
+        self.doc('Request body: `{"path":"logs/run","owner":"<name>"}`.')
+        self.assertFail("unfilled placeholder <name>", self.W)
+
+    def test_the_same_json_spaced_out_still_fails(self):
+        """The same document with one more space must give the same verdict, or the check is a formatting lottery."""
+        self.doc('Request body: `{"path": "logs/run", "owner": "<name>"}`.')
+        self.assertFail("unfilled placeholder <name>", self.W)
+
 
 class Unit(unittest.TestCase):
     """unfilled_placeholder() alone, so a regression is localised without building a workspace."""
@@ -65,7 +75,12 @@ class Unit(unittest.TestCase):
                   "`runs/2026-10-12-0300/report-<tag>.md`",
                   "`--out <lens>/report.md`",
                   # a path template beside an option that has nothing left unfilled
-                  "`check --strict runs/<date>/report.md`"):
+                  "`check --strict runs/<date>/report.md`",
+                  # a documented path inside a quoted field keeps its separator, both spellings
+                  '`{"path":"runs/<date>/report.md"}`',
+                  '`{"path": "runs/<date>/report.md"}`',
+                  "`{'path': 'runs/<date>/report.md'}`",
+                  "`cp 'runs/<date>/a' .`"):
             self.assertIsNone(self.hit(t), t)
 
     def test_still_reported(self):
@@ -80,8 +95,20 @@ class Unit(unittest.TestCase):
                         ("`format=a/b owner=<name>`", "<name>"),
                         # the backticks bound the word, so the path outside them does not exempt it
                         ("`<name>`/body", "<name>"),
-                        ("panel_work/`<name>`", "<name>")):
+                        ("panel_work/`<name>`", "<name>"),
+                        # the slash is in a neighbouring quoted value, and the verdict must not turn on spacing
+                        ('`{"path":"logs/run","owner":"<name>"}`', "<name>"),
+                        ('`{"path": "logs/run", "owner": "<name>"}`', "<name>"),
+                        ("`{'path':'logs/run','owner':'<name>'}`", "<name>"),
+                        ('`--path "logs/run" --credit "<credit>"`', "<credit>")):
             self.assertEqual(self.hit(t), want, t)
+
+    def test_a_quoted_field_gives_the_same_verdict_however_it_is_spaced(self):
+        """The bug this guards: whitespace-only word edges made `{"a":"x/y","b":"<name>"}` pass and the spaced
+        spelling fail, so whether a leak was reported depended on how the author had formatted the JSON."""
+        for tight, spaced in (('`{"path":"logs/run","owner":"<name>"}`', '`{"path": "logs/run", "owner": "<name>"}`'),
+                              ('`{"path":"runs/<date>/report.md"}`', '`{"path": "runs/<date>/report.md"}`')):
+            self.assertEqual(self.hit(tight), self.hit(spaced), tight)
 
     def test_the_first_unfilled_field_is_the_one_reported(self):
         """A quoted path template earlier in the line must not shadow a real field after it."""
