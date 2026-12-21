@@ -13,8 +13,8 @@ sh verify-it-yourself/run_checks.sh
 ```
 
 - **Requirements**: python3 3.8 or later, standard library only. No network.
-- **Time**: about 6 minutes (about 5 minutes alone and 11 min 5 s on a loaded machine, as measured by the contributor; CW_QUICK=1 skips the all-sector iteration and takes about 40 seconds).
-- **Expected last line**: `ALL CHECKS PASS`.
+- **Time**: about 6 minutes (about 5 minutes alone and 11 min 5 s on a loaded machine, as measured by the contributor; CW_QUICK=1 skips the all-sector iteration, takes about 40 seconds and ends `INCOMPLETE` with exit status 3).
+- **Expected last line**: `ALL CHECKS PASS`, printed only when every step ran and held, the comparison of all ten sectors included.
 
 ## Compared to
 

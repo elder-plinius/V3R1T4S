@@ -192,7 +192,10 @@ def sector_blocks(L, i):
     return X, Y
 
 
-def cmd_iter(dims, P):
+def cmd_iter(dims, P, per=None):
+    """Iterates p = 0..P from the all-ones vector in every sector; returns, for each p, the largest bound over the
+    sectors.  If per is a list, one tuple (sector, bound, numerator, denominator) at p = P is appended to it for
+    every sector that was iterated."""
     L = Layer(dims)
     N = L.N
     t0 = time.time()
@@ -208,6 +211,8 @@ def cmd_iter(dims, P):
             b = bound_from_ratio(z[u], v[u], 2 * N)
             if best[p] is None or b > best[p][0]:
                 best[p] = (b, i, z[u], v[u])
+            if p == P and per is not None:
+                per.append((i, b, z[u], v[u]))
             v = z
         print("  sector %d: %d orbits (%.1fs)" % (i, a, time.time() - t0), flush=True)
     for p in range(P + 1):
