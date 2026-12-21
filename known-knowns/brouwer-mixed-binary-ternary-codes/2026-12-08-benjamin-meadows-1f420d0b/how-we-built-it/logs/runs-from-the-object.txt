@@ -1,0 +1,6 @@
+f3105h b_from767 s2 best=767 target=1519
+f3105h triv_from767 s1 best=767 target=1519
+f3105h triv_from767 s2 best=767 target=1519
+f3105h b_from767 s3 best=767 target=1519
+f3105h b_from767 s4 best=767 target=1519
+f3105h triv_from767 s3 best=767 target=1519
