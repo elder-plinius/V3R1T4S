@@ -24,10 +24,30 @@ if python3 verify-it-yourself/verify_code.py object/p1_record_76.json 10 5 1; th
 echo "== 3. independent_check.py"
 python3 verify-it-yourself/independent_check.py || ok=0
 
-echo "== 4. negative control (a corrupted copy must be rejected)"
-neg=0
-cp object/p1_record_76.json "$T/p1_record_76.json"
-python3 - "$T/p1_record_76.json" <<'PY'
+echo "== 4. negative control (a corrupted copy must be rejected by both checkers for a mathematical reason)"
+# Tightened after review: every copy and the mutation are checked, the temporary checkers and the
+# corrupted object must exist, and each checker must exit 1 AND print its specific mathematical
+# rejection of the broken equidistant condition. A failed copy, a missing temporary checker, a failed
+# mutation, or any other non-zero exit (for example Python exit 2 for a missing file) fails this step.
+N="$T/neg"
+negfail=0
+negwhy=""
+nfail() { negfail=1; negwhy="$negwhy
+  - $1"; }
+
+if ! mkdir -p "$N"; then nfail "could not create the temporary folder"; fi
+if [ $negfail -eq 0 ]; then
+  if cp -R object how-we-built-it verify-it-yourself "$N/"; then :; else nfail "recursive copy into the temporary folder failed"; fi
+  for f in "object/p1_record_76.json" "verify-it-yourself/verify_code.py" "verify-it-yourself/independent_check.py"; do
+    if [ -f "$N/$f" ]; then :; else nfail "copied file $f is missing from the temporary folder"; fi
+  done
+fi
+
+if [ $negfail -eq 0 ]; then
+  if cp "$N/object/p1_record_76.json" "$N/p1_record_76.before.json"; then :; else nfail "could not save the object before the mutation"; fi
+fi
+if [ $negfail -eq 0 ]; then
+  if python3 - "$N/object/p1_record_76.json" <<'PY'
 import json, sys
 p = sys.argv[1]; d = json.load(open(p))
 # flip one entry of the first row of the second codeword
@@ -35,11 +55,49 @@ row = d["codewords"][1][0]
 row[-1] ^= 1
 json.dump(d, open(p, "w"))
 PY
-if python3 verify-it-yourself/verify_code.py "$T/p1_record_76.json" 10 5 1 >/dev/null 2>&1; then echo "verify_code.py ACCEPTED corrupted p1_record_76"; neg=1; fi
-cp -R object how-we-built-it verify-it-yourself "$T/" 2>/dev/null
-cp "$T/p1_record_76.json" "$T/object/p1_record_76.json"
-if (cd "$T" && python3 verify-it-yourself/independent_check.py >/dev/null 2>&1); then echo "independent_check.py ACCEPTED corrupted object"; neg=1; fi
-if [ $neg -eq 0 ]; then echo "negative control: corrupted copy rejected by both checkers"; else ok=0; fi
+  then :; else nfail "the bit-flip mutation failed"; fi
+fi
+if [ $negfail -eq 0 ]; then
+  if [ -f "$N/object/p1_record_76.json" ]; then :; else nfail "the corrupted object is missing"; fi
+  if python3 - "$N/p1_record_76.before.json" "$N/object/p1_record_76.json" <<'PY'
+import json, sys
+before = json.load(open(sys.argv[1])); after = json.load(open(sys.argv[2]))
+b = before["codewords"][1][0][-1]; a = after["codewords"][1][0][-1]
+if a != 1 - b:
+    sys.exit("the target entry was not flipped")
+before["codewords"][1][0][-1] = a
+if before != after:
+    sys.exit("the mutation changed more than the target entry")
+PY
+  then echo "mutation: bit flip applied to codeword 2, row 1, last entry (and nothing else)"; else nfail "the bit-flip mutation did not change the object as intended"; fi
+fi
+
+if [ $negfail -eq 0 ]; then
+  if [ -f "$N/verify-it-yourself/verify_code.py" ]; then
+    (cd "$N" && python3 verify-it-yourself/verify_code.py object/p1_record_76.json 10 5 1) > "$N/v.out" 2>&1
+    vrc=$?
+    if [ $vrc -eq 0 ]; then nfail "verify_code.py ACCEPTED the corrupted object"
+    elif [ $vrc -ne 1 ]; then nfail "verify_code.py exited $vrc, not a mathematical rejection (exit 1)"; cat "$N/v.out"
+    elif grep -qF 'Pair (1, 2) has dim(U∩V) = 2, expected 1' "$N/v.out"; then echo "verify_code.py rejected the corrupted object (exit 1): $(grep -F 'Pair (1, 2) has dim(U∩V) = 2, expected 1' "$N/v.out" | head -1)"
+    else nfail "verify_code.py exited 1 without its mathematical rejection message"; cat "$N/v.out"; fi
+  else nfail "temporary verify_code.py is missing"; fi
+
+  if [ -f "$N/verify-it-yourself/independent_check.py" ]; then
+    (cd "$N" && python3 verify-it-yourself/independent_check.py) > "$N/i.out" 2>&1
+    irc=$?
+    if [ $irc -eq 0 ]; then nfail "independent_check.py ACCEPTED the corrupted object"
+    elif [ $irc -ne 1 ]; then nfail "independent_check.py exited $irc, not a mathematical rejection (exit 1)"; cat "$N/i.out"
+    elif grep -q '^AssertionError: ' "$N/i.out" && grep -qF 'AssertionError: pair (1,2) union rank 8 != 9' "$N/i.out"; then echo "independent_check.py rejected the corrupted object (exit 1): $(grep -F 'AssertionError: pair (1,2) union rank 8 != 9' "$N/i.out" | head -1)"
+    else nfail "independent_check.py exited 1 without its mathematical rejection message"; cat "$N/i.out"; fi
+  else nfail "temporary independent_check.py is missing"; fi
+fi
+
+if [ $negfail -eq 0 ]; then
+  echo "negative control: corrupted copy rejected by both checkers, each with its mathematical rejection"
+else
+  echo "negative control FAILED:$negwhy"
+  ok=0
+fi
 
 echo "== 5. rebuild the search program and reproduce the object"
 if command -v gcc >/dev/null 2>&1; then
