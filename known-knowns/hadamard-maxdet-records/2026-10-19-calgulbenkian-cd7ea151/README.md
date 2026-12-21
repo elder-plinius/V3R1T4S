@@ -18,7 +18,7 @@ sh verify-it-yourself/run_checks.sh
 - **Rough laptop time**: about 1 seconds (measured on the packager's laptop).
 - **Expected last line**: `ALL CHECKS PASS`
 
-The script first checks every file in `object/` against `SHA256SUMS`, then runs the standalone checker and a negative control.
+The script first checks every file in `object/` against `SHA256SUMS`, then runs the standalone checker and two negative controls: one off-diagonal pair of G changed, and the factor Q replaced by a zero denominator with an all-zero numerator. The checker accepts the factor only if `Q_den` is a nonzero integer and `Q_num` is an n x n integer matrix.
 
 ## Compared to
 
