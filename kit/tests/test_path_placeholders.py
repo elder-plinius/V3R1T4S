@@ -39,6 +39,15 @@ class QuotedPathTemplates(SourcePlaceholders):
         self.doc("Run it from `<WORKDIR>/runs/2026-10-12-0300`.")
         self.assertFail("unfilled placeholder <WORKDIR>", self.W)
 
+    def test_unfilled_field_beside_a_quoted_path_still_fails(self):
+        """The slash belongs to the log path, so the credit field is still a field left unfilled."""
+        self.doc("Attribution: `show logs/run --credit <credit>`.")
+        self.assertFail("unfilled placeholder <credit>", self.W)
+
+    def test_unfilled_field_beside_a_slash_valued_option_still_fails(self):
+        self.doc("Invoked as `format=a/b owner=<name>`.")
+        self.assertFail("unfilled placeholder <name>", self.W)
+
 
 class Unit(unittest.TestCase):
     """unfilled_placeholder() alone, so a regression is localised without building a workspace."""
@@ -51,7 +60,12 @@ class Unit(unittest.TestCase):
         for t in ("see `panel_work/novelty/<name>/body`",
                   "`runs/<date>-<time>/panel`",
                   "`a/<n>/b` and `c/<path>/d`",
-                  "prose before `x/<lens>/y` and prose after"):
+                  "prose before `x/<lens>/y` and prose after",
+                  # the separator need not touch the placeholder, only share its word
+                  "`runs/2026-10-12-0300/report-<tag>.md`",
+                  "`--out <lens>/report.md`",
+                  # a path template beside an option that has nothing left unfilled
+                  "`check --strict runs/<date>/report.md`"):
             self.assertIsNone(self.hit(t), t)
 
     def test_still_reported(self):
@@ -60,8 +74,18 @@ class Unit(unittest.TestCase):
                         ("`<WORKDIR>/runs`", "<WORKDIR>"),
                         ("a `code/span` and then <credit_name>", "<credit_name>"),
                         ("`unclosed/span <name>", "<name>"),
-                        ("`one/span` then `two/span` then <date>", "<date>")):
+                        ("`one/span` then `two/span` then <date>", "<date>"),
+                        # the span's slash is in another word: the field itself is still unfilled
+                        ("`show logs/run --credit <credit>`", "<credit>"),
+                        ("`format=a/b owner=<name>`", "<name>"),
+                        # the backticks bound the word, so the path outside them does not exempt it
+                        ("`<name>`/body", "<name>"),
+                        ("panel_work/`<name>`", "<name>")):
             self.assertEqual(self.hit(t), want, t)
+
+    def test_the_first_unfilled_field_is_the_one_reported(self):
+        """A quoted path template earlier in the line must not shadow a real field after it."""
+        self.assertEqual(self.hit("`runs/<date>/report.md` written by <credit_name>"), "<credit_name>")
 
     def test_a_span_does_not_reach_across_lines(self):
         """Backticks are per-line, so a stray backtick cannot exempt a placeholder further down the file."""

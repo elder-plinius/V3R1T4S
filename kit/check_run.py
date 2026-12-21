@@ -251,17 +251,36 @@ def check_null(c, path, label):
 CODE_SPAN_RE = re.compile(r"`[^`\n]+`")
 
 
+def quoted_path_word(t, a, b, m):
+    """Is the placeholder m inside the code span t[a:b], as part of a word that carries a path separator?
+
+    The word is the run of non-whitespace characters around the placeholder, cut off at the span's own edges, so the
+    separator has to be in the placeholder's own token rather than anywhere in the span. The backticks bound it: in
+    `<name>`/body only <name> is quoted, and <name> on its own is not a path.
+    """
+    if not (a <= m.start() and m.end() <= b):
+        return False
+    i, j = m.start(), m.end()
+    while i > a and not t[i - 1].isspace():
+        i -= 1
+    while j < b and not t[j].isspace():
+        j += 1
+    return "/" in t[i:j]
+
+
 def unfilled_placeholder(t):
-    """The first placeholder in t that is not a path template quoted in an inline code span.
+    """The first placeholder in t that is not part of a path template quoted in an inline code span.
 
     A document legitimately describes where a run saved its files, e.g. `panel_work/novelty/<name>/body` in a panel
-    file; #61 reported these as false positives. A <token> inside an inline code span that also contains "/" is
-    documentation, not a field left unfilled. WORKDIR stays reportable wherever it appears: an unfilled workspace
-    path is exactly what this check exists to catch.
+    file; #61 reported these as false positives. The exemption belongs to the placeholder itself, not to everything
+    that shares a code span with a slash: in `show logs/run --credit <credit>` the slash belongs to the log path and
+    <credit> is a field still left unfilled, so the word the placeholder sits in is what must carry the separator.
+    WORKDIR stays reportable wherever it appears: an unfilled workspace path is exactly what this check exists to
+    catch.
     """
-    spans = [m.span() for m in CODE_SPAN_RE.finditer(t) if "/" in m.group(0)]
+    spans = [(m.start() + 1, m.end() - 1) for m in CODE_SPAN_RE.finditer(t)]
     for m in PLACEHOLDER_RE.finditer(t):
-        if m.group(1) != "WORKDIR" and any(a < m.start() and m.end() < b for a, b in spans):
+        if m.group(1) != "WORKDIR" and any(quoted_path_word(t, a, b, m) for a, b in spans):
             continue
         return m
     return None
