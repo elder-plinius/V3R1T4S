@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# NOTE added 2026-12-21 (a package note, not part of the author's file): this archived script covers all four
+# cells of the target and REQUIRES ADDITIONAL INPUTS that this package does not ship. It reads nine certificate
+# files from a folder results/ under the current directory (the names are fixed in the code below) and stops with
+# an error at the first one that is missing, so it cannot run to the end from this package alone. The rebuild in
+# how-we-built-it/rebuild.sh regenerates only the four monomer-dimer files among them. This script is not the
+# package checker; the package checker is verify-it-yourself/run_checks.sh.
 """
 Standalone Exact-Arithmetic Verifier for `dimer-constant-cubic-lattice-rigorous-bounds`
 
