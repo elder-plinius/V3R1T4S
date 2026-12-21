@@ -251,14 +251,20 @@ def check_null(c, path, label):
 
 
 def binary_views(path, limit=MAX_SCAN):
-    """Readable views of a non-text file: its bytes as Latin-1 (one character per byte, so any embedded ASCII or
-    UTF-8 string survives) and as UTF-16-LE at both byte alignments (how Windows tools often store paths)."""
+    """Readable views of a non-text file, one per way a string can be stored in it.
+
+    Latin-1 gives one character per byte, so any embedded ASCII survives. It does NOT preserve a non-ASCII
+    term: UTF-8 bytes read one per byte turn an accented or CJK name into mojibake, and comparing the
+    denylist against that view misses it. UTF-8 with replacement is therefore scanned as well, which recovers
+    such a term as itself and survives invalid bytes around it. UTF-16-LE at both byte alignments covers how
+    Windows tools often store paths."""
     try:
         with open(path, "rb") as f:
             data = f.read(limit)
     except OSError:
         return []
-    return [data.decode("latin-1"), data.decode("utf-16-le", "ignore"), data[1:].decode("utf-16-le", "ignore")]
+    return [data.decode("latin-1"), data.decode("utf-8", "replace"),
+            data.decode("utf-16-le", "ignore"), data[1:].decode("utf-16-le", "ignore")]
 
 
 def leak_scan_binary(c, p, r, label, never_publish=(), workdir=None):

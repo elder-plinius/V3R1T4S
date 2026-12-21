@@ -329,6 +329,31 @@ class BadFixtures(Base):
         self.assertFail("absolute Windows user path inside binary file", "--package", P, "--workdir", self.W, "--no-exec")
         self.assertIn("never_publish.txt inside binary file", self.out)
 
+    def test_package_leak_inside_binary_non_ascii(self):
+        # A non-ASCII never-publish entry survives only in the UTF-8 view. Latin-1 reads the UTF-8 bytes one
+        # per byte and yields mojibake, and neither UTF-16-LE alignment recovers it, so before the UTF-8 view
+        # was added this file scanned clean. The trailing 0xff is invalid UTF-8 and must not hide the term.
+        marker = "M\u00e9rida\u56db"
+        w(os.path.join(self.W, "private", "never_publish.txt"), marker + "\n")
+        P = self.package()
+        with open(os.path.join(P, "object", "blob.bin"), "wb") as f:
+            f.write(b"\x00" + marker.encode("utf-8") + b"\x00\xff")
+        self.sums(P)
+        self.assertFail("never_publish.txt inside binary file", "--package", P, "--workdir", self.W, "--no-exec")
+        # one report for the file, not one per view, and it must never echo the term it matched
+        self.assertEqual(1, self.out.count("never_publish.txt inside binary file"))
+        self.assertNotIn(marker, self.out)
+
+    def test_clean_binary_in_package_is_not_flagged(self):
+        # The control for the leak fixtures above: a binary carrying no private term and no absolute path,
+        # with bytes that are invalid in some views, must not be reported at all.
+        P = self.package()
+        with open(os.path.join(P, "object", "blob.bin"), "wb") as f:
+            f.write(b"\x00\x01\x02\x03nothing private here\x00\xfe\xff\x00")
+        self.sums(P)
+        self.assertPass("--package", P, "--workdir", self.W, "--no-exec")
+        self.assertNotIn("inside binary file", self.out)
+
     def test_package_rejects_bytecode_cache(self):
         P = self.package()
         os.makedirs(os.path.join(P, "verify-it-yourself", "__pycache__"), exist_ok=True)
