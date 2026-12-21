@@ -27,8 +27,8 @@ print('whole file sha256 %s ; PARTS.sha256 says %s ; INDEX.csv says %s ; parts c
 open(out, 'wb').write(data)
 sys.exit(0 if (got == whole_sha == exp_idx and bad == 0) else 1)
 PYEOF
-echo "== z4_check.py: fixed-point and eigenfunction residuals at 1300 digits, two resolutions (about 30 s)"
-python3 -I verify-it-yourself/z4_check.py "$TMP/whole.json" the-record-we-beat/thurlby_table_4_6_excerpt.txt the-record-we-beat/oeis_A195102_data.txt | tee "$TMP/out.txt"
+echo "== z4_check.py: residuals at 1300 digits, two resolutions; both agreement metrics and the OEIS table terms tested against expected counts (about 30 s)"
+python3 -I verify-it-yourself/z4_check.py "$TMP/whole.json" the-record-we-beat/thurlby_table_4_6_excerpt.txt the-record-we-beat/oeis_A195102_data.txt the-record-we-beat/oeis_A195102_table_first_1200_terms.txt | tee "$TMP/out.txt"
 tail -n 1 "$TMP/out.txt" | grep -q "^RESULT PASS" || fail=1
 echo "== negative control: one Chebyshev coefficient of the first resolution changed by 1e-900; the check must FAIL"
 python3 -I - "$TMP/whole.json" "$TMP/neg.json" <<'PYEOF'
