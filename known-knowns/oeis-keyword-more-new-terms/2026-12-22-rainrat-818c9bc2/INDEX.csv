@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+oeis-keyword-more-new-terms,A399997 a(18) lower bound,133,129,2026-12-22T18:59:58Z,object/witness_a399997_n18_D133.json,818c9bc2473568aa89c96fac43509b4fd5935c29d3d1d1579ab4e79033122c5a
