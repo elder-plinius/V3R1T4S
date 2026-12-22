@@ -249,34 +249,41 @@ def check_null(c, path, label):
 
 
 CODE_SPAN_RE = re.compile(r"`[^`\n]+`")
-# A quoted field ends at its own quote, so a string quote bounds the word exactly as whitespace does; see
-# quoted_path_word() for why anything less makes the answer depend on formatting.
-WORD_EDGE = "\"'"
+# What a path token may be built from. This is a WHITELIST on purpose. Three earlier revisions of this exemption
+# grew a blacklist of characters that end a token - whitespace, then string quotes - and each time a character that
+# had not been thought of let a field through: a comma in `logs/run,<credit>`, a colon and braces in
+# `{"path":"logs/run","owner":"<name>"}`. A blacklist has to enumerate every separator anyone will ever write, and
+# the cost of missing one is a silent false negative, so the question is now the other way round: a token is only
+# the characters a path is actually made of, and anything else ends it.
+PATH_TOKEN_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_-./<>"
 
 
-def quoted_path_word(t, a, b, m):
-    """Is the placeholder m inside the code span t[a:b], as part of a word that carries a path separator?
+def path_token(t, a, b, m):
+    """The path token around the placeholder m inside the code span t[a:b], or None if m is not in that span.
 
-    The word is the run around the placeholder bounded by the span's own edges, whitespace, and string quotes, so the
-    separator has to be in the placeholder's own token rather than anywhere in the span.
-
-    Whitespace alone is not enough, because then the answer depends on formatting. In
-    `{"path":"logs/run","owner":"<name>"}` nothing separates the two JSON values, so a whitespace-only scan reads the
-    whole object as one word, finds the slash that belongs to the path and exempts the unfilled owner field; adding a
-    space after the comma reports it. A quote ends the value it opened, so each field is weighed on its own and both
-    spellings agree. `{"path":"runs/<date>/report.md"}` still carries its separator inside the quoted value and is
-    still exempt. Single quotes count too, or the same hole reopens in a Python dict.
-
-    The backticks bound it as well: in `<name>`/body only <name> is quoted, and <name> on its own is not a path.
+    The token is the maximal run of PATH_TOKEN_CHARS containing m. Every separator a document can put between two
+    fields - whitespace, a quote, a comma, a colon, a brace, an equals sign - is outside that set and therefore ends
+    the token, so each field is weighed on its own and two spellings of the same object cannot disagree.
     """
     if not (a <= m.start() and m.end() <= b):
-        return False
+        return None
     i, j = m.start(), m.end()
-    while i > a and not (t[i - 1].isspace() or t[i - 1] in WORD_EDGE):
+    while i > a and t[i - 1] in PATH_TOKEN_CHARS:
         i -= 1
-    while j < b and not (t[j].isspace() or t[j] in WORD_EDGE):
+    while j < b and t[j] in PATH_TOKEN_CHARS:
         j += 1
-    return "/" in t[i:j]
+    return t[i:j]
+
+
+def is_path_template(tok):
+    """Does tok read as a path with placeholders in it, rather than as something that merely contains a slash?
+
+    Two conditions. It must carry a separator. And once its placeholders are taken out, nothing shaped like a tag may
+    be left: angle brackets belong to the placeholders themselves in a path template, so any that survive the removal
+    came from markup. That is what stops `<b><name></b>`, where the slash belongs to the closing tag and there is no
+    path anywhere - the token is built only from allowed characters, so a character test alone cannot see it.
+    """
+    return "/" in tok and not set("<>") & set(PLACEHOLDER_RE.sub("", tok))
 
 
 def unfilled_placeholder(t):
@@ -285,14 +292,16 @@ def unfilled_placeholder(t):
     A document legitimately describes where a run saved its files, e.g. `panel_work/novelty/<name>/body` in a panel
     file; #61 reported these as false positives. The exemption belongs to the placeholder itself, not to everything
     that shares a code span with a slash: in `show logs/run --credit <credit>` the slash belongs to the log path and
-    <credit> is a field still left unfilled, so the word the placeholder sits in is what must carry the separator.
+    <credit> is a field still left unfilled, so the token the placeholder sits in is what must read as a path.
     WORKDIR stays reportable wherever it appears: an unfilled workspace path is exactly what this check exists to
     catch.
     """
     spans = [(m.start() + 1, m.end() - 1) for m in CODE_SPAN_RE.finditer(t)]
     for m in PLACEHOLDER_RE.finditer(t):
-        if m.group(1) != "WORKDIR" and any(quoted_path_word(t, a, b, m) for a, b in spans):
-            continue
+        if m.group(1) != "WORKDIR":
+            toks = [path_token(t, a, b, m) for a, b in spans]
+            if any(tok is not None and is_path_template(tok) for tok in toks):
+                continue
         return m
     return None
 

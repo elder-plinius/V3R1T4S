@@ -58,6 +58,20 @@ class QuotedPathTemplates(SourcePlaceholders):
         self.doc('Request body: `{"path": "logs/run", "owner": "<name>"}`.')
         self.assertFail("unfilled placeholder <name>", self.W)
 
+    def test_unfilled_csv_field_after_a_path_field_still_fails(self):
+        """A comma separates two CSV fields, so the path in the first does not vouch for the second."""
+        self.doc("Row: `logs/run,<credit>`.")
+        self.assertFail("unfilled placeholder <credit>", self.W)
+
+    def test_the_same_csv_spaced_out_still_fails(self):
+        self.doc("Row: `logs/run, <credit>`.")
+        self.assertFail("unfilled placeholder <credit>", self.W)
+
+    def test_a_placeholder_wrapped_in_markup_still_fails(self):
+        """The only slash is the closing tag's. There is no path here at all."""
+        self.doc("Rendered as `<b><name></b>`.")
+        self.assertFail("unfilled placeholder <name>", self.W)
+
 
 class Unit(unittest.TestCase):
     """unfilled_placeholder() alone, so a regression is localised without building a workspace."""
@@ -100,8 +114,29 @@ class Unit(unittest.TestCase):
                         ('`{"path":"logs/run","owner":"<name>"}`', "<name>"),
                         ('`{"path": "logs/run", "owner": "<name>"}`', "<name>"),
                         ("`{'path':'logs/run','owner':'<name>'}`", "<name>"),
-                        ('`--path "logs/run" --credit "<credit>"`', "<credit>")):
+                        ('`--path "logs/run" --credit "<credit>"`', "<credit>"),
+                        # a comma, a semicolon or a tab ends a field just as a quote does
+                        ("`logs/run,<credit>`", "<credit>"),
+                        ("`logs/run, <credit>`", "<credit>"),
+                        ("`logs/run;<credit>`", "<credit>"),
+                        ("`logs/run\t<credit>`", "<credit>"),
+                        # the slash belongs to a closing tag, so the token is markup and not a path
+                        ("`<b><name></b>`", "<name>"),
+                        ("`<em><credit></em>`", "<credit>"),
+                        ("`<a href=x><name></a>`", "<name>")):
             self.assertEqual(self.hit(t), want, t)
+
+    def test_a_field_gives_the_same_verdict_whatever_separates_it(self):
+        """The property three revisions of this exemption kept breaking: the verdict must not depend on which
+        separator, or how much whitespace, the author happened to write between two fields."""
+        for sep in (",", ", ", " ", "  ", ";", ":", "|", "\t", '","', "' '", " = ", ") ("):
+            self.assertEqual(self.hit("`logs/run%s<credit>`" % sep), "<credit>", repr(sep))
+
+    def test_a_path_template_survives_every_wrapper_we_document(self):
+        """The other half: widening what ends a token must not start reporting the paths #61 was filed about."""
+        for fmt in ("`%s`", '`{"path":"%s"}`', "`{'path': '%s'}`", "`cp '%s' .`", "`--out %s`", "`see %s here`"):
+            for p in ("panel_work/novelty/<name>/body", "runs/<date>-<time>/attempts/<lens>/report.md"):
+                self.assertIsNone(self.hit(fmt % p), fmt % p)
 
     def test_a_quoted_field_gives_the_same_verdict_however_it_is_spaced(self):
         """The bug this guards: whitespace-only word edges made `{"a":"x/y","b":"<name>"}` pass and the spaced
