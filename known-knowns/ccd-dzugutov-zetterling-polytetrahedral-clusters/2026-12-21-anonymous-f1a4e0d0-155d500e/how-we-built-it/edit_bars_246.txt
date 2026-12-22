@@ -1,0 +1,35 @@
+# Lowest energy at N = 246 reached by each edit search the author ran (author-supplied record; rerunnable with the author tools in the package).
+# Width-20 growth/deletion beams (>= 400 addition sites per state):
+beam  posted 243_to246                              -653.69049940
+beam  posted 244_to246                              -653.42285786
+beam  posted 245_to246                              -654.40074064
+beam  posted 247_to246                              -654.40074064
+beam  posted 248_to246                              -654.23823104
+beam  posted 249_to246                              -653.70446278
+beam  PR #375 241_to246                             -653.46554604
+beam  Nguyen 241_to246                              -653.51671068
+beam  Nguyen 242_to246                              -653.56621093
+beam  Nguyen 244_to246                              -653.35287103
+beam  same-author unsubmitted 223_to246             -656.02108662
+beam  same-author public PR #1524 231_to246         -656.97742337
+beam  same-author unsubmitted 241_to246             -657.12422221
+beam  same-author unsubmitted 249_to246             -657.01810529
+beam  same-author unpanelled 241_to246              -657.54441518
+beam  same-author unpanelled 249_to246              -658.02709801
+# Subset edits: align the object into a larger cluster, keep the 246 nearest atoms, relax, then 60 s of compiled lattice search from that subset (2 seeds):
+subset posted 247                                   -654.40074064
+subset posted 248                                   -654.40074064
+subset posted 249                                   -654.40074064
+subset same-author unsubmitted 249                  -657.16431611
+subset same-author unpanelled 249                   -658.02709801
+# 300 s of compiled lattice search from those subsets or grown from the 241 objects:
+search same-author unsubmitted 241_11               -657.20209358
+search same-author unsubmitted 241_12               -657.52814019
+search same-author unsubmitted 249_11               -657.17847372
+search same-author unsubmitted 249_12               -657.17023474
+search same-author unpanelled 241_11                -658.02709801
+search same-author unpanelled 241_12                -658.02709801
+search same-author unpanelled 249_11                -658.02709801
+search same-author unpanelled 249_12                -658.02709801
+search same-author unpanelled 249_13                -658.02709801
+search same-author unpanelled 249_14                -658.02709801
