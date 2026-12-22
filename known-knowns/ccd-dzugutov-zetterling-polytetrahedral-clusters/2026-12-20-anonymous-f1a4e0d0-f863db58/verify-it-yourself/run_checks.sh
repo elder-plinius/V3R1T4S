@@ -6,5 +6,9 @@ if command -v sha256sum >/dev/null 2>&1; then H="sha256sum"; else H="shasum -a 2
 grep -v ' SHA256SUMS$' SHA256SUMS | $H -c - >/dev/null 2>&1 || fail "SHA256SUMS mismatch"
 echo "integrity: all files match SHA256SUMS"
 T=$(sed -n 's/^table_value: //p' the-record-we-beat/TABLE.md)
-$PY verify-it-yourself/check_mdz.py object/mdz_231.xyz "$T" || fail "object check failed"
+"$PY" verify-it-yourself/check_mdz.py object/mdz_231.xyz "$T" || {
+    status=$?
+    echo FAIL
+    exit "$status"
+}
 echo PASS

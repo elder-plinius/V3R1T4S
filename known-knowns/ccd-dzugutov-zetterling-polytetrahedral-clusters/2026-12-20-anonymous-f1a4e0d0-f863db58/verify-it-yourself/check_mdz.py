@@ -1,4 +1,4 @@
-"""Standalone checker (Python standard library; numpy optional for the Hessian), written from the CCD definition:
+"""Standalone checker (NumPy required for the Hessian), written from the CCD definition:
 V(r) = A(r^-m - B) exp(c/(r-a)) [r<a] + B exp(d/(r-b)) [r<b]; modified Dzugutov: A 3.00, B 2.109, a 1.65,
 b 1.94, c 0.52, d 0.55, m 4. Energy = sum over pairs.
 usage: python3 check_mdz.py object.xyz table_value"""
@@ -27,6 +27,10 @@ print(f'N {N} energy {E:.10f} gradient_norm {gn:.3e} table {table} margin {E-tab
 ok = N == 231 and gn < 1e-8 and E <= table - 1e-4
 try:
     import numpy as np
+except ImportError:
+    print('INCOMPLETE: NumPy unavailable; Hessian not checked')
+    sys.exit(2)
+else:
     x = np.array(X).ravel(); h = 1e-5; H = np.empty((3*N, 3*N))
     def g(v): return np.array(eg(v.reshape(-1, 3).tolist())[1]).ravel()
     for k in range(3*N):
@@ -34,7 +38,5 @@ try:
     w = np.linalg.eigvalsh(0.5*(H+H.T)); nz = int((abs(w) < 1e-6).sum()); nn = int((w < -1e-6).sum())
     print(f'hessian: zero_modes {nz} negative_modes {nn} lambda7 {sorted(w)[6]:.4f}')
     ok = ok and nz == 6 and nn == 0
-except ImportError:
-    print('note: numpy not available, Hessian not checked (energy, gradient and margin only)')
 print('energy/gradient/margin/hessian OK' if ok else 'CHECK FAILED')
 sys.exit(0 if ok else 1)
