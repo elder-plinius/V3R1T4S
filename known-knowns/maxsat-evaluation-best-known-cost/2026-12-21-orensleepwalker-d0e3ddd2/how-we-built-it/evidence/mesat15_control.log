@@ -1,0 +1,5 @@
+b95022969e00a1317f9cd318f05edaf7 hard 1600126 soft 301 vars 465243 card clauses 11501 K 20 control: object assumed
+b95022969e00a1317f9cd318f05edaf7 K 20 SAT: such an assignment exists 8s
+b95022969e00a1317f9cd318f05edaf7 cost of the model 20
+b95022969e00a1317f9cd318f05edaf7 hard 1600126 soft 301 vars 465243 card clauses 10979 K 19 control: object assumed
+b95022969e00a1317f9cd318f05edaf7 K 19 UNSAT: no such assignment 5s

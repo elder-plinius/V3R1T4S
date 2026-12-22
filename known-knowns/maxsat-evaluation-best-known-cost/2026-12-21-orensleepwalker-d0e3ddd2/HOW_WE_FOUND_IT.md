@@ -1,0 +1,2 @@
+# How we found it (contributor text, unverified)
+An SAT solver used as a local improver (mesat_15) and the MaxSAT solver Loandra (sugar_15) went far below the best costs recorded by the MaxSAT Evaluations (40 and 28) for these files. The hard part of the claim was older: the 2014 and 2016 evaluation tables print lower numbers (7, 5, 10) from solver runs that timed out. We showed that no answer of cost 9 or less exists on either file, and that these solvers' timeout values behave as lower bounds throughout both tables; 10 itself is not excluded, which we state.
