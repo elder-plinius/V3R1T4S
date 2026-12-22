@@ -377,6 +377,15 @@ class XyzLine2NonFiniteTests(unittest.TestCase):
                 rows = load_coords(self._path("1\n%s\nAr 0.25 0.5 0.75\n" % comment), 3)
                 self.assertEqual(rows, [[D("0.25"), D("0.5"), D("0.75")]])
 
+    def test_line2_hash_comment_with_numbers_is_skipped(self):
+        for comment in ("# 1 2", "  # 1 2 3"):
+            with self.subTest(comment=comment):
+                rows = load_coords(self._path("1\n%s\nAr 0.25 0.5 0.75\n" % comment), 3)
+                self.assertEqual(rows, [[D("0.25"), D("0.5"), D("0.75")]])
+        with self.assertRaises(CoordAnomaly) as cm:
+            load_coords(self._path("1\nAr 0 NaN 1\nAr 0.25 0.5 0.75\n"), 3)
+        self.assertEqual((cm.exception.kind, cm.exception.lines), ("non_finite", [2]))
+
     def test_line2_short_labelled_row_is_not_eaten(self):
         with self.assertRaises(CoordAnomaly) as cm:
             load_coords(self._path("1\nAr 0 1\nAr 0.25 0.5 0.75\n"), 3)
