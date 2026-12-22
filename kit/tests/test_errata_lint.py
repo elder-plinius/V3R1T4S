@@ -409,6 +409,26 @@ class CheckRunErrataMode(Base):
                 else:
                     self.assertIn("prints PASS from a clean copy", out)
 
+    def test_replaced_upstream_verdict_must_be_exact_with_exit_0(self):
+        for name, repro in (
+                ("exit 0, NOT REPLACED UPSTREAM", "print('NOT REPLACED UPSTREAM')\n"),
+                ("exit 1, NOT REPLACED UPSTREAM", "print('NOT REPLACED UPSTREAM')\nraise SystemExit(1)\n"),
+                ("exit 1, REPLACED UPSTREAM", "print('REPLACED UPSTREAM')\nraise SystemExit(1)\n"),
+                ("exit 1, REPLACED UPSTREAM (N=7)", "print('REPLACED UPSTREAM (N=7)')\nraise SystemExit(1)\n"),
+                ("exit 0, ERROR: REPLACED UPSTREAM", "print('ERROR: REPLACED UPSTREAM')\n"),
+                ("exit 1, error ending in REPLACED UPSTREAM",
+                 "print('download failed: REPLACED UPSTREAM')\nraise SystemExit(1)\n")):
+            with self.subTest(name):
+                lean(self.P, repro=repro)
+                rc, out = self.cr("--package", self.P, "--errata")
+                self.assertEqual(rc, 1, out)
+                self.assertIn("its repro did not pass", out)
+                self.assertNotIn("dated observation", out)
+        lean(self.P, repro="print('REPLACED UPSTREAM')\n")
+        rc, out = self.cr("--package", self.P, "--errata")
+        self.assertEqual(rc, 0, out)
+        self.assertIn("dated observation", out)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=1)

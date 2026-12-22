@@ -390,7 +390,7 @@ def check_errata_package(c, pkg, workdir=None, execute=True, timeout=900):
             last = last_nonempty(out or "")
             if rc is None:
                 c.warn("%s: no sh found; could not run run_checks.sh" % label)
-            elif re.search(r"\bREPLACED UPSTREAM\b", last) and not re.search(r"\bFAIL\b", last):
+            elif rc == 0 and re.fullmatch(r"REPLACED UPSTREAM(?: \(N=\d+\))?", last):
                 c.warn("%s: repro says '%s': a dated observation, the original files are no longer served" % (label, last[:80]))
             elif rc != 0 or last.strip() != "PASS":
                 c.fail("%s: its repro did not pass from a clean copy (exit %s, last line: %s)" % (label, rc, last[:80]))
