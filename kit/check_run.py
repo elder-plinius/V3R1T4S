@@ -30,6 +30,7 @@ PLACEHOLDER_RE = re.compile(r"<(WORKDIR|[A-Za-z]+(?:[-_][A-Za-z]+)+|YYYY[^>]{0,2
 # Source code legitimately contains <word_word> tokens (e.g. C++ #include <unordered_map>), so it is exempt from the
 # placeholder check; documents, data and receipts are not.
 SOURCE_EXTS = (".py", ".sh", ".c", ".cc", ".cpp", ".cxx", ".h", ".hh", ".hpp", ".hxx", ".rs", ".go", ".jl", ".java")
+# Documents may also quote a path template inside an inline code span; see unfilled_placeholder() below.
 LEAK_RES = [
     (re.compile(r"/" r"Users/[^/\s'\"`)]+"), "absolute macOS user path"),
     (re.compile(r"/" r"home/[^/\s'\"`)]+"), "absolute Linux home path"),
@@ -247,6 +248,64 @@ def check_null(c, path, label):
     return good and beats in ("yes", "true")
 
 
+CODE_SPAN_RE = re.compile(r"`[^`\n]+`")
+# What a path token may be built from. This is a WHITELIST on purpose. Three earlier revisions of this exemption
+# grew a blacklist of characters that end a token - whitespace, then string quotes - and each time a character that
+# had not been thought of let a field through: a comma in `logs/run,<credit>`, a colon and braces in
+# `{"path":"logs/run","owner":"<name>"}`. A blacklist has to enumerate every separator anyone will ever write, and
+# the cost of missing one is a silent false negative, so the question is now the other way round: a token is only
+# the characters a path is actually made of, and anything else ends it.
+PATH_TOKEN_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_-./<>"
+
+
+def path_token(t, a, b, m):
+    """The path token around the placeholder m inside the code span t[a:b], or None if m is not in that span.
+
+    The token is the maximal run of PATH_TOKEN_CHARS containing m. Every separator a document can put between two
+    fields - whitespace, a quote, a comma, a colon, a brace, an equals sign - is outside that set and therefore ends
+    the token, so each field is weighed on its own and two spellings of the same object cannot disagree.
+    """
+    if not (a <= m.start() and m.end() <= b):
+        return None
+    i, j = m.start(), m.end()
+    while i > a and t[i - 1] in PATH_TOKEN_CHARS:
+        i -= 1
+    while j < b and t[j] in PATH_TOKEN_CHARS:
+        j += 1
+    return t[i:j]
+
+
+def is_path_template(tok):
+    """Does tok read as a path with placeholders in it, rather than as something that merely contains a slash?
+
+    Two conditions. It must carry a separator. And once its placeholders are taken out, nothing shaped like a tag may
+    be left: angle brackets belong to the placeholders themselves in a path template, so any that survive the removal
+    came from markup. That is what stops `<b><name></b>`, where the slash belongs to the closing tag and there is no
+    path anywhere - the token is built only from allowed characters, so a character test alone cannot see it.
+    """
+    return "/" in tok and not set("<>") & set(PLACEHOLDER_RE.sub("", tok))
+
+
+def unfilled_placeholder(t):
+    """The first placeholder in t that is not part of a path template quoted in an inline code span.
+
+    A document legitimately describes where a run saved its files, e.g. `panel_work/novelty/<name>/body` in a panel
+    file; #61 reported these as false positives. The exemption belongs to the placeholder itself, not to everything
+    that shares a code span with a slash: in `show logs/run --credit <credit>` the slash belongs to the log path and
+    <credit> is a field still left unfilled, so the token the placeholder sits in is what must read as a path.
+    WORKDIR stays reportable wherever it appears: an unfilled workspace path is exactly what this check exists to
+    catch.
+    """
+    spans = [(m.start() + 1, m.end() - 1) for m in CODE_SPAN_RE.finditer(t)]
+    for m in PLACEHOLDER_RE.finditer(t):
+        if m.group(1) != "WORKDIR":
+            toks = [path_token(t, a, b, m) for a, b in spans]
+            if any(tok is not None and is_path_template(tok) for tok in toks):
+                continue
+        return m
+    return None
+
+
 def leak_scan(c, root, label, never_publish=(), workdir=None, skip_prompt=True):
     user = os.environ.get("USER") or os.environ.get("USERNAME") or ""
     for p in walk(root):
@@ -264,8 +323,10 @@ def leak_scan(c, root, label, never_publish=(), workdir=None, skip_prompt=True):
                 break
         if workdir and workdir in t:
             c.fail("%s: the workspace's absolute path appears in %s" % (label, r))
-        if not (skip_prompt and r.split(os.sep)[0] == "prompt") and PLACEHOLDER_RE.search(t) and not r.endswith(SOURCE_EXTS):
-            c.fail("%s: unfilled placeholder %s in %s" % (label, PLACEHOLDER_RE.search(t).group(0), r))
+        if not (skip_prompt and r.split(os.sep)[0] == "prompt") and not r.endswith(SOURCE_EXTS):
+            ph = unfilled_placeholder(t)
+            if ph:
+                c.fail("%s: unfilled placeholder %s in %s" % (label, ph.group(0), r))
         low = t.lower()
         for e in never_publish:
             if e.lower() in low:
