@@ -1,11 +1,22 @@
 # Run it yourself
 
-From this folder, in a fresh shell:
+From this folder, use Python 3 with NumPy. To select an interpreter, set `V3R1T4S_PYTHON` to its executable path:
 
     sh verify-it-yourself/run_checks.sh
 
-Expected output (real output in verify-it-yourself/RECEIPTS.md): energy -515.4437403990, margin -2.167796, and with numpy
+Expected output (real output in verify-it-yourself/RECEIPTS.md): energy -515.4437403990, margin -2.167796,
 6 zero modes, 0 negative modes, lambda7 6.07. Last line: PASS.
+
+To check the missing-dependency path, use a fresh environment without NumPy:
+
+    bare=$(mktemp -d)
+    python3 -m venv --without-pip "$bare"
+    unset PYTHONPATH
+    V3R1T4S_PYTHON="$bare/bin/python3" sh verify-it-yourself/run_checks.sh
+    echo "$?"
+
+Expect energy, gradient norm and margin, then `INCOMPLETE` and `FAIL` (exit 2).
+Without the Hessian these diagnostics cannot establish a local minimum.
 
 Motif (numpy, scipy): `python3 how-we-built-it/align_crystal.py object/mdz_195.xyz sigma` prints 195 of 195 atoms.
 

@@ -6,9 +6,10 @@ Partial win p1 only: the N = 195 modified-Dzugutov cluster in object/mdz_195.xyz
 Status: CONFIRMED_PARTIAL (partial win p1). The full criterion is not claimed: its Google Scholar clause was not searched.
 
 ## Check it yourself
-`sh verify-it-yourself/run_checks.sh` from this folder. Expected last line: `PASS`. Standard-library Python checks the
-energy, gradient and margin in seconds. With numpy (or `V3R1T4S_PYTHON` pointing at a Python that has it) it also checks the
-585 x 585 finite-difference Hessian.
+Run `sh verify-it-yourself/run_checks.sh` from this folder with Python 3 and NumPy. Set `V3R1T4S_PYTHON`
+to the Python executable if needed. `PASS` requires the energy, gradient and margin checks and a
+585 x 585 finite-difference Hessian with six zero modes and no negative modes.
+Without NumPy the checker prints the scalar diagnostics and reports `INCOMPLETE`; the wrapper ends in `FAIL` (exit 2).
 
 ## Compared to
 Cambridge Cluster Database, modified-Dzugutov table (Doye and Wales, Phys. Rev. Lett. 86, 5719, 2001), row N = 195,
