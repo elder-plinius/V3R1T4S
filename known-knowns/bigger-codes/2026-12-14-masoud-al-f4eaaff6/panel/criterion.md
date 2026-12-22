@@ -2,7 +2,7 @@
 
 context: subagent
 
-I independently read `CLAIM.md` and parsed each line of `code.txt` as one hexadecimal integer. The file contains 8,328 distinct integers in the range `[0, 2**27)`, each with exactly 9 set bits. I enumerated all 34,673,628 unordered pairs and computed the population count of their XOR. The minimum is exactly 6.
+I independently read `README.md` and parsed each line of `object/code.txt` as one hexadecimal integer. The file contains 8,328 distinct integers in the range `[0, 2**27)`, each with exactly 9 set bits. I enumerated all 34,673,628 unordered pairs and computed the population count of their XOR. The minimum is exactly 6.
 
 At the 2026-12-14 13:08 UTC check, Brouwer’s distance-6 table listed 8,326 as the lower bound and 23,673 as the upper bound in the length-27, weight-9 cell. The submission satisfies `8326 < 8328 <= 23673`. The table has no separate length-27, weight-18 entry. Complementing all 27 bits is a distance-preserving bijection between weight-9 and weight-18 words, so the same bounds apply. [Brouwer’s table](https://aeb.win.tue.nl/codes/Andw.html)
 

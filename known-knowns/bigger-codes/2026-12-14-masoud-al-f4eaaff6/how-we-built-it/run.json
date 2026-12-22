@@ -25,7 +25,7 @@
     "20",
     "21600"
   ],
-  "shell_command": "env CWC_SNAPSHOT_BINARY=work/run-tools/hunt_snapshots_native32 CWC_REPAIR_WORKERS=20 OMP_NUM_THREADS=20 CWC_SNAPSHOT_MERGE_SECONDS=120 CWC_EXPANSION_SECONDS=180 bash work/run-tools/snapshot_dense_session.sh 27 6 9 work/hq-batch/batch-20261213-YHyKb1/27-6-9/start.txt work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt 3131 20 21600",
+  "shell_command": "curl -fLsS https://raw.githubusercontent.com/DenysPiven/constant-weight-codes/08fc7632992ce07ef95f626687fabdbe1cb0e73a/codes/d6/a27.6.9.8326.txt -o work/hq-batch/batch-20261213-YHyKb1/27-6-9/start.txt && printf '8e827c7d9deafb0c9e90e5227ca654a0a2c5373c3d803a858a1d9a8a96631b5e  work/hq-batch/batch-20261213-YHyKb1/27-6-9/start.txt\\n' | sha256sum --check && env CWC_SNAPSHOT_BINARY=work/run-tools/hunt_snapshots_native32 CWC_REPAIR_WORKERS=20 OMP_NUM_THREADS=20 CWC_SNAPSHOT_MERGE_SECONDS=120 CWC_EXPANSION_SECONDS=180 bash work/run-tools/snapshot_dense_session.sh 27 6 9 work/hq-batch/batch-20261213-YHyKb1/27-6-9/start.txt work/hq-batch/batch-20261213-YHyKb1/27-6-9/run-25-best.txt 3131 20 21600",
   "environment_overrides": {
     "CWC_SNAPSHOT_BINARY": "work/run-tools/hunt_snapshots_native32",
     "CWC_REPAIR_WORKERS": "20",
@@ -39,9 +39,9 @@
   "cpu_model": "Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz",
   "hardware_threads_available": 20,
   "input": {
-    "path": "work/hq-batch/batch-20261213-YHyKb1/27-6-9/start.txt",
+    "path": "https://raw.githubusercontent.com/DenysPiven/constant-weight-codes/08fc7632992ce07ef95f626687fabdbe1cb0e73a/codes/d6/a27.6.9.8326.txt",
     "sha256": "8e827c7d9deafb0c9e90e5227ca654a0a2c5373c3d803a858a1d9a8a96631b5e",
-    "snapshot": "inputs/start.txt"
+    "url": "https://raw.githubusercontent.com/DenysPiven/constant-weight-codes/08fc7632992ce07ef95f626687fabdbe1cb0e73a/codes/d6/a27.6.9.8326.txt"
   },
   "other_inputs": [
     {
