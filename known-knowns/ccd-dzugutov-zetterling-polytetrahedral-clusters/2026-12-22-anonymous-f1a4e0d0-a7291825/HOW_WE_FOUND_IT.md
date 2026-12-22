@@ -1,0 +1,5 @@
+# How we found it (contributor text, unverified)
+
+In 2026-12-19/20, bulk A15/sigma crystal carves and random square-triangle tilings decorated as Frank-Kasper phases were searched at N = 223 and neighbouring sizes with `dls.c` and pooled across `N +- 3` (`223_m401` at `-593.9241448883`), descending from no posted, public, or packaged object.
+On 2026-12-22, four 120 s `dls` seeds (`push_search.py`) confirmed `-593.9241448883`, and `lib/certify.py` polished it in 30-digit `mpmath` to `|g| = 2.757e-17` with 6 zero modes and 0 negative modes.
+All PREREG bars were re-evaluated with the new Zenodo 25502317 (N = 188) and PR #1530 (N = 246) comparators: unsubmitted leads at N = 212, 241, and 249 were killed by PR #1524 (`own231` subset edit) and PR #1530 (`own246` beam and subset edit), leaving N = 223 with the largest full-bar margin (`+0.511200` over `own231` 60 s and 180 s subset-edit searches, `+1.450977` over beams, `+3.138298` over Nguyen's public 223, and `+3.405897` over the CCD table row).
