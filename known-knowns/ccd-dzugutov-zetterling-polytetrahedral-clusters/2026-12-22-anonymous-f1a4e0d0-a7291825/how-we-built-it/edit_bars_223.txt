@@ -1,0 +1,31 @@
+# Lowest energy at N = 223 reached by each edit search the author ran (author-supplied record; rerunnable with the tools in this package).
+# Width-20 growth/deletion beams (>= 400 addition sites per state):
+beam  posted 220_to223                              -590.51824779
+beam  posted 221_to223                              -590.51824779
+beam  posted 222_to223                              -590.50288041
+beam  posted 224_to223                              -590.51824779
+beam  posted 225_to223                              -590.00756062
+beam  posted 226_to223                              -590.00756062
+beam  Nguyen 222_to223                              -590.63936763
+beam  same-author public PR #1525 195_to223         -591.89895366
+beam  same-author public PR #1524 231_to223         -592.25098717
+beam  same-author public PR #1530 246_to223         -592.06553232
+beam  same-author unsubmitted 212_to223             -590.45954129
+beam  same-author unsubmitted 241_to223             -591.14287781
+beam  same-author unpanelled 212_to223              -592.47316829
+beam  same-author unpanelled 241_to223              -590.92505136
+# Subset edits: align the object into a larger cluster, keep the 223 nearest atoms, relax, then 60 s of compiled lattice search from that subset (2 seeds):
+subset posted 224                                   -590.73943396
+subset posted 225                                   -590.38608555
+subset posted 226                                   -590.38608555
+subset same-author public PR #1524 231              -593.41294448
+subset same-author public PR #1530 246              -593.04483387
+subset same-author unsubmitted 241                  -591.64691603
+subset same-author unpanelled 241                   -591.95849231
+subset same-author unsubmitted 249 (N+26)           -586.93954911 (relaxed subset)
+subset same-author unpanelled 249 (N+26)            -587.29292313 (relaxed subset)
+# 180 s of compiled lattice search from those subsets and combined pool (Step 5 self-break):
+search sb_own231_s1 (180 s)                         -593.41294448
+search sb_own231_s2 (180 s)                         -593.41294448
+search sb_own246_s1 (180 s)                         -593.04483387
+search sb_mix_bars (180 s, pool)                    -593.41294448
