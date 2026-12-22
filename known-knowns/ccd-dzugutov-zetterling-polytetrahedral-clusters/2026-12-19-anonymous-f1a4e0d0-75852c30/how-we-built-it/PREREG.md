@@ -1,0 +1,32 @@
+# PREREG (frozen 2026-12-19T07:10:42Z, before any attack job was started; only an engine speed test from our own packaged
+# 241 object had been run. Replaces a 07:10:23Z draft of the same minute in which the criterion failed to paste.)
+
+criterion (verbatim):
+Success means coordinates for N particles such that E* under the exact pair potential of that table (Dzugutov 1992 form with the published constants, the modified form, or Z1/Z2; calibrated by reproducing ten posted point-file energies to 1e-6) is STRICTLY LOWER (direction: min) by at least 1e-4 than the live table energy for (potential, N) re-fetched immediately before claiming, AND than any value found by an arXiv/Google Scholar search for that potential's clusters; AND the structure is a certified local minimum: polish in float128 or mpmath (30 digits) to gradient norm < 1e-10 in reduced units, then the 3N x 3N Hessian in double precision has exactly 6 near-zero modes (|lambda| < 1e-6) and no negative eigenvalue; AND polishing the posted point file gives an energy at least 1e-4 higher.
+
+partial wins (verbatim):
+- p1: A certified improvement for the modified-Dzugutov potential at N in 101..250 (the largest, least-revisited range) counts as the primary realistic win; report it with the structural motif (icosahedral network type).
+- p2: Audit: any posted point file whose energy is not reproduced to 1e-6 or that polishes lower by > 1e-4.
+
+aim: the main criterion / p1 for one cell N. Eligible: N in 101..239, except cells equal to or within one atom of one of
+our packaged objects (211, 212, 213, 222, 223, 224); 240..250 are excluded (next to the 241 and 249 objects).
+
+statistic / checker: E*(X) by lib/certify.py after a 30-digit polish to gradient 2-norm < 1e-10; double Hessian with
+exactly 6 eigenvalues |lambda| < 1e-6 and none negative.
+
+bars for a cell N:
+1. public(N) = min over the live table row and every public object listed in scout.md (data/bar_public.json).
+2. beam(N) = the lowest energy reached by width-20 growth and deletion beams (every deletion; >= 400 addition sites per
+   state) started from (a) every public object, posted files included, at |N'-N| <= 3, (b) every public non-table object
+   at |N'-N| <= 12, (c) every packaged object of ours (212, 223, 241, 249) at |N'-N| <= 15.
+
+thresholds (all must hold): E*(N) <= min(public, beam) - 1e-4; polishing the posted file gives >= E*(N) + 1e-4;
+certified as above. Cells without all bars are not eligible.
+
+pick rule: among eligible cells that pass, the largest margin min(bars) - E*(N), from states found by 09:00 UTC. One N.
+Provenance recorded: packaged objects and their beams are never parents. Census: at most 0.9 N atoms shared after
+alignment with any packaged or public object other than at equal N.
+
+null_test: not needed because the claim is an explicit object checked by a deterministic energy checker against a
+table value.
+baseline: not applicable (no empirical benchmark score).
