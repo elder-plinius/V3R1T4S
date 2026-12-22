@@ -1,8 +1,10 @@
 # CRITERION
 
-context: subagent
+context: Independent check of packaged witness and published bounds
 
-I independently read `CLAIM.md` and parsed each line of `code.txt` as one hexadecimal integer. The file contains 15,131 distinct integers in the range `[0, 2**26)`, each with exactly 12 set bits. I enumerated all 114,466,015 unordered pairs and computed the population count of their XOR. The minimum is exactly 6.
+# CRITERION
+
+I independently read `README.md` and parsed each line of `object/code.txt` as one hexadecimal integer. The file contains 15,131 distinct integers in the range `[0, 2**26)`, each with exactly 12 set bits. I enumerated all 114,466,015 unordered pairs and computed the population count of their XOR. The minimum is exactly 6.
 
 At the 2026-12-14 13:08 UTC check, Brouwer’s distance-6 table listed 15,128 as the lower bound and 50,169 as the upper bound in the length-26, weight-12 cell. The submission satisfies `15128 < 15131 <= 50169`. The table has no separate length-26, weight-14 entry. Complementing all 26 bits is a distance-preserving bijection between weight-12 and weight-14 words, so the same bounds apply. [Brouwer’s table](https://aeb.win.tue.nl/codes/Andw.html)
 

@@ -1,6 +1,8 @@
 # Novelty review for A(26,6,12)
 
-context: subagent
+context: Independent literature and record review
+
+# Novelty review for A(26,6,12)
 
 At 2026-12-14T13:08:51Z, the raw Brouwer table gave 15,128 [Sma] ≤ A(26,6,12) ≤ 50,169. The `d=6` table stops at weight 13 in row 26. Complementation identifies A(26,6,14) with the same cell and gives that cell the same lower and upper bounds. The candidate contains 15,131 words, an increase of 3 over the highest lower bound I found. See `RECORD.md` for the fetch receipt. [Brouwer’s table](https://aeb.win.tue.nl/codes/Andw.html)
 

@@ -20,5 +20,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-The table data in docs/data/ is derived from Andries Brouwer's page
-https://aeb.win.tue.nl/codes/Andw.html and belongs to its authors and sources.
+The file work/run-tools/hunt_snapshots_rank24.c is adapted from
+search/hunt.c in Denys Piven's constant-weight-codes project:
+https://github.com/DenysPiven/constant-weight-codes
