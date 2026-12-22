@@ -1,0 +1,6 @@
+# How we found it (contributor text, unverified)
+
+This note summarizes the search workflow for order `n = 81` (`contributor text, unverified`). The claim itself rests solely on the explicit `81 x 81` `{+1, -1}` matrix in `object/M081.txt` and the exact integer verifier in `verify-it-yourself/verify.py`.
+
+- **Closed-Four `4 x k` Hadamard Switching + Singly 3-Normalized `[OS-1]` Triplet Border:** Starting from an archived order-80 Hadamard core `H_80`, switching closed-four `4 x k` subarrays traverses inequivalent Hadamard equivalence classes while preserving `H_80 H_80^T = 80 I_80`. Selecting a row triplet `(r_0, r_1, r_2)` and normalizing columns by `w_j = H_{r_0,j} H_{r_1,j} H_{r_2,j}` embeds the switched core into the singly 3-normalized `[OS-1]` border of order `n = 81`, followed by zero-excess row alignment and 2-column `Schur-4` border ascent to reach `200 * 20^39`.
+- **Split provenance:** Originally discovered and packaged on `2026-11-11` as part of combined submission `PR #1053` (`2026-11-11-mizopl-ad8e212a`); repackaged here as a standalone single-order submission for `n = 81` while preserving the exact matrix bytes (`sha256: dd273876558a6ffc46574e3e80643bea34597a84151e31d07b76cd15c2adefaf`), original `2026-11-10` baseline snapshot dates, and all credits.
