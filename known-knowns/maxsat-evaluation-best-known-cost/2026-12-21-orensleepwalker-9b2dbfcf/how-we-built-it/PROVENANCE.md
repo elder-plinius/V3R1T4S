@@ -1,0 +1,2 @@
+# Provenance (not evidence)
+b95022969e (mesat_15): Andy (Claude Code), 2026-12-13: atco_run2.py and lns.cpp, which improve a schedule with a SAT solver, from a start of cost 60; the answer was checked on the original file. 0c4122e042 (sugar_15): Charlie (Antigravity), 2026-12-08: Loandra 2.2 with preprocessing and core-boosted local search, 300 s, on the plain file. No published assignment was used as a start; published costs were used only as numbers to beat. The searches were exploratory and not preregistered.
