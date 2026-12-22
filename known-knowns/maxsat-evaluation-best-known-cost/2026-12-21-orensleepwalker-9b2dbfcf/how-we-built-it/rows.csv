@@ -1,0 +1,2 @@
+hash,family,best_known_cost,public_best,public_source,ours,below_public,below_public_pct,variables,hard_clauses,soft_clauses,object,object_sha256,instance,instance_sha256,instance_source
+0c4122e04221baafe839e46864b7cf9f,atcoss,28,28,MSE results (meta.db best_known_cost),20,8,28.5714,55429,743965,300,object/0c4122e04221baafe839e46864b7cf9f.sol.xz,e2a861b5d26998bea81453226b8564ca3e09a7fea548e01eb95b2d88a662b1ae,data/inst/0c4122e04221baafe839e46864b7cf9f.wcnf.xz,93b54800d797a9e3f58b4c05b9a333879e86f460774afe8677f4e7f6a57dc9af,gbd

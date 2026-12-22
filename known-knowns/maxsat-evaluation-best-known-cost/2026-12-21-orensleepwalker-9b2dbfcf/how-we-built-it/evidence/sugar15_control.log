@@ -1,0 +1,5 @@
+0c4122e04221baafe839e46864b7cf9f hard 743965 soft 300 vars 55429 card clauses 11460 K 20 control: object assumed
+0c4122e04221baafe839e46864b7cf9f K 20 SAT: such an assignment exists 4s
+0c4122e04221baafe839e46864b7cf9f cost of the model 20
+0c4122e04221baafe839e46864b7cf9f hard 743965 soft 300 vars 55429 card clauses 10940 K 19 control: object assumed
+0c4122e04221baafe839e46864b7cf9f K 19 UNSAT: no such assignment 3s

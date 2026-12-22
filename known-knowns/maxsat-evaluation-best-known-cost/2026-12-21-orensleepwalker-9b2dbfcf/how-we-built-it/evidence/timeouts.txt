@@ -1,0 +1,53 @@
+files with a proved optimum: 556 ; with two different proved optima: 0
+timeout values against the proved optimum, per solver:
+  2014 CCLS2akms      below    1  equal   32  above  461
+  2014 Eva500a        below   50  equal    8  above    0
+  2014 ISAC+2014-pms  below    0  equal    1  above    1
+  2014 MSCG           below    0  equal    2  above   57
+  2014 MaxHS          below    0  equal    3  above    0
+  2014 Open-WBO       below    0  equal    3  above   13
+  2014 Open-WBO-In    below    0  equal    1  above    0
+  2014 Open-WBO-SU    below    0  equal    0  above    3
+  2014 QMS-g2-pms     below    0  equal    1  above    8
+  2014 QMS-g3-auto    below    0  equal    2  above    0
+  2014 SAT4J-ms       below    0  equal   27  above  344
+  2014 WBO            below    0  equal    2  above    0
+  2014 WPM-2014-co    below    0  equal    6  above   23
+  2014 ahmaxsat       below    0  equal    0  above    2
+  2014 ahmaxsat-ls    below    0  equal    0  above    2
+  2014 antom          below    0  equal   45  above  122
+  2014 antom_partial  below    0  equal   51  above  120
+  2014 clasp          below    0  equal    1  above   64
+  2014 maxSatUZK      below    0  equal   16  above  198
+  2014 optimax2-r     below    0  equal    9  above  296
+  2014 optimax2-rn    below    0  equal   35  above  133
+  2014 pmifumax       below    0  equal    1  above    0
+  2014 scip-maxsat    below    0  equal   18  above  112
+  2014 toysat         below    0  equal   44  above  284
+  2014 toysat_ls      below    0  equal   47  above  216
+  2016 CCEHC2akms     below    0  equal   82  above  433
+  2016 CCLS2akms      below    3  equal   35  above  489
+  2016 LMHS-2016      below    0  equal    1  above    0
+  2016 Naps-1.02-ms   below    0  equal    2  above    3
+  2016 Open-WBO15     below    0  equal    1  above    1
+  2016 Open-WBO16     below    0  equal    1  above    1
+  2016 Optiriss6      below    0  equal    1  above    7
+  2016 QMaxSAT14      below    0  equal    2  above    0
+  2016 QMaxSAT16UC    below    0  equal    4  above    0
+  2016 WMaxSatz+      below    0  equal    1  above    0
+  2016 WPM3-2015-co   below    0  equal    5  above   22
+  2016 ahms-ls-1.70   below    0  equal    1  above    0
+  2016 maxhs-b        below    0  equal    6  above    0
+  2016 maxino16-c10   below   28  equal    2  above    0
+  2016 maxino16-dis   below   50  equal    2  above    0
+  2016 mscg2015a      below    0  equal    1  above    0
+  2016 mscg2015b      below    0  equal    1  above    0
+all values printed for the two files of the claim:
+  2014 atcoss_mesat_15.wcnf {'CCLS2akms': ('N/A', '2000', 'TO(out)(err)'), 'Eva500a': ('N/A', '7', 'TO(out)(err)'), 'maxSatUZK': ('N/A', '301', 'TO(out)(err)')}
+  2014 atcoss_sugar_15.wcnf {'CCLS2akms': ('N/A', '2000', 'TO(out)(err)'), 'Eva500a': ('N/A', '5', 'TO(out)(err)'), 'SAT4J-ms': ('N/A', '124', 'TO(out)(err)'), 'maxSatUZK': ('N/A', '75', 'TO(out)(err)'), 'optimax2-r': ('N/A', '136', '1278.55(out)(err)'), 'optimax2-rn': ('N/A', '136', '1156.73(out)(err)')}
+  2016 atcoss_mesat_15.wcnf {'CCEHC2akms': ('N/A', '2000', 'TO'), 'CCLS2akms': ('N/A', '2000', 'TO'), 'WPM3-2015-co': ('N/A', '2000', 'TO'), 'maxino16-c10': ('N/A', '10', 'TO'), 'maxino16-dis': ('N/A', '10', 'TO')}
+  2016 atcoss_sugar_15.wcnf {'CCEHC2akms': ('N/A', '2000', 'TO'), 'CCLS2akms': ('N/A', '2000', 'TO'), 'WPM3-2015-co': ('N/A', '157', 'TO'), 'maxino16-c10': ('N/A', '10', 'TO'), 'maxino16-dis': ('N/A', '10', 'TO')}
+  2014 incomplete track atcoss_mesat_15.wcnf numeric values: []
+  2014 incomplete track atcoss_sugar_15.wcnf numeric values: []
+  2016 incomplete track atcoss_mesat_15.wcnf numeric values: []
+  2016 incomplete track atcoss_sugar_15.wcnf numeric values: []
