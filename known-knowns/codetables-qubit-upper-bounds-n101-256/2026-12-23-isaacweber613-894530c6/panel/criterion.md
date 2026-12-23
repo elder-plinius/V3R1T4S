@@ -1,0 +1,12 @@
+# VERDICT (criterion skeptic)
+
+context: subagent (fresh context, claim copy only)
+
+- Parameters and live bound: n=207 is in 101..256 and k=1. `data/qubit_table_full_n1-256.html` matches the recorded sha256, parses to 33152 cells over n=1..256, and gives (207,1) = [41,69]. `data/QECC_q4_n207_k1_claimtime.html` matches its recorded sha256, its header records HTTP 200 dated 23 Dec 2026 15:52:37 GMT, and the page states lower bound 41, upper bound 69. Thus the literal live upper bound is 69.
+- Exact certificates: `object/cert_207_1_69_sh.json` (d=69) and `object/cert_207_1_68_sh.json` (d=68) both have n=207, k=1, shadow=true and match their recorded sha256 values. `check/check_cert.py` reports VERIFIED on both, and `check/check2_recurrence.py` reports check2 PASS on both. Both checkers are exact (integer and Fraction arithmetic) and independently verify pointer/index ranges, multiplier signs, positive contradiction value, and every column coefficient being <= 0. Hence the stated weight-enumerator LP with Rains shadow constraints is infeasible at d=68 and d=69, ruling out all [[207,1,d]] stabilizer codes with d >= 68 and giving an upper bound of 67, strictly 2 below 69.
+- Non-subsumption by propagation: Regenerating the table parse reproduces `data/parsed_table.json` exactly. `check/propagate.py` gives closure 69 at (207,1) from the live table, 69 after applying `data/accepted_overrides.json`, 69 after applying all 1355 rows of `data/hexagon_grassl_updates_v2.csv`, and 69 with both combined. There is no direct Hexagon row for (207,1). Thus 67 is not implied by R1/R2/R3 propagation from the saved updated bounds.
+- Prior/public comparators: The included accepted overrides and Hexagon rows give no direct entry for (207,1), and no included comparator yields a bound below 67. The package's prior-search record states that no accepted package, open PR, or TROPHY_CASE row names this cell or target.
+
+confirmed_scope: Exact integer Farkas certificates, independently rechecked in exact arithmetic, prove the stated qubit weight-enumerator LP with Rains shadow constraints infeasible at [[207,1,68]] and [[207,1,69]], establishing no [[207,1,d]] qubit stabilizer code for d >= 68 and a new upper bound 67 that is 2 below the saved live codetables.de bound 69, is not implied by propagation closure (69) from the saved table, accepted overrides, or Hexagon updates, and has no better bound in the included public comparators.
+
+pass: true
