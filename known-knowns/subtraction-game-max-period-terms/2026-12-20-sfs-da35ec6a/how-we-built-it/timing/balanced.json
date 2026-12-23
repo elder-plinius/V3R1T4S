@@ -1,0 +1,11 @@
+{
+  "kind": "balanced",
+  "command": "sh verify-it-yourself/run_checks.sh",
+  "start": "2026-12-20T12:58:19.395178+00:00",
+  "end": "2026-12-20T13:02:19.522303+00:00",
+  "elapsed_seconds": 240.127793,
+  "rc": 1,
+  "original_sha256": "da35ec6ac14ca52d971c0eb5f6176756b867f2c60df46b1d0474b147a466b8fb",
+  "object_sha256": "14d75fa2e68d6ad6aeda41089e8aa5bde83cc3ea67e6f1642faa8a7b2d22c04a",
+  "stdout_sha256": "a5c9e308f4e0e28d3150a252f82da772ca48b2ccafa3e57f988a652cbcf0e7c5"
+}
