@@ -1,0 +1,12 @@
+#!/bin/sh
+# Run from the package folder: sh verify-it-yourself/run_checks.sh
+set -u
+A="--d 7 --n 17 --table 0.29883989 --lb 0.29880715 --best 0.2988283371375"
+python3 verify-it-yourself/check_submission.py --file object/7x17_zthr.txt $A --sha256 34fbf1cbe79e8b292c4493d39199fbeca656419c3072cd62667b455342d19b82 || { echo FAIL; exit 1; }
+# Tamper test: a copy with one coordinate changed must be rejected.
+T=tampered_copy.tmp
+awk 'NR==1{printf "%.17e\n", $1+0.05; next}{print}' object/7x17_zthr.txt > "$T"
+if python3 verify-it-yourself/check_submission.py --file "$T" $A > /dev/null; then rm -f "$T"; echo "tampered copy accepted"; echo FAIL; exit 1; fi
+rm -f "$T"
+echo "tampered copy rejected"
+echo PASS
