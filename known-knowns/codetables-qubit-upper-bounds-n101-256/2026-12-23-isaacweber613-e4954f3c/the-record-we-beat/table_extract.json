@@ -1,0 +1,19 @@
+{
+  "cell": {
+    "n": 102,
+    "k": 4,
+    "live_lower": 20,
+    "live_upper": 35,
+    "closure_live": 34,
+    "closure_known": 34,
+    "certified_new_upper": 33,
+    "certified_excluded_d": 34
+  },
+  "chain": [[100, 5, 32], [101, 4, 34], [102, 3, 35], [102, 4, 35]],
+  "claims": {
+    "known_knowns_claimed_cells_this_target": 68,
+    "n102_k4_claimed_in_known_knowns": false,
+    "open_prs_snapshot_count": 597,
+    "n102_k4_claimed_in_open_prs": false
+  }
+}

@@ -1,0 +1,4 @@
+closure at cell (102,4) from live-only propagation: 34
+closure at cell (102,4) from live table plus the 68 known-knowns claimed upper values: 34
+certified upper bound from the exact shadow-LP certificate at d=34: 33
+33 < 34: strictly below the propagation closure, so the new bound is not implied by propagation.
