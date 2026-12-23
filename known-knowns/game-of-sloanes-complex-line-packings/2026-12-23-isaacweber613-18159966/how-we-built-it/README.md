@@ -1,0 +1,4 @@
+- `sym_newton.py`: independent random starts inside a symmetric family, each relaxed and then finished by Newton; also rebuilds one start.
+- `newton.py`: Newton's method on the optimality conditions for the largest overlap, with a second-order check.
+- `engine_ab.py`: smoothed-maximum objective and an L-BFGS minimiser over orbit representatives.
+- `PREREG.md`: the success rule, written before the search in this run.
