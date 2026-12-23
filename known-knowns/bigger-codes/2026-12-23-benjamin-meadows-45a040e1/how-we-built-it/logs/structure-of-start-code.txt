@@ -1,0 +1,12 @@
+code start-4260.txt: 4260 words, n = 25
+T	keep 4230
+B	keep 4206
+L	keep 2430
+Q	keep 0
+M2	keep 2435
+Rj	keep 2420
+reversal	keep 4200
+<T>	order 5	words in full orbits 4200
+<B>	order 5	words in full orbits 4200
+<T,B>	order 25	words in full orbits 4200
+non-trivial translations: 24, keeping 4200 to 4230 words

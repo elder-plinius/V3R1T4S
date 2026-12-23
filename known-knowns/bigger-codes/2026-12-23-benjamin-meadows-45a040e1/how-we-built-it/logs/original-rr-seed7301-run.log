@@ -1,0 +1,69 @@
+start M 4299 ball 4465 blocker hash
+fill: 0 free words, added 0, M 4299
+round 100 M 4299 R 128 K 316 best 4299 ball
+round 200 M 4299 R 123 K 339 best 4299 ball
+round 300 M 4299 R 118 K 142 best 4299 pattern
+round 400 M 4299 R 124 K 318 best 4299 ball
+IMPROVE round 470 M 4300
+round 500 M 4300 R 87 K 96 best 4300 pattern
+round 600 M 4300 R 129 K 248 best 4300 ball
+IMPROVE round 622 M 4301
+round 700 M 4301 R 104 K 119 best 4301 pattern
+round 800 M 4301 R 109 K 128 best 4301 pattern
+round 900 M 4301 R 42 K 49 best 4301 pattern
+round 1000 M 4301 R 129 K 273 best 4301 ball
+IMPROVE round 1082 M 4302
+round 1100 M 4302 R 104 K 122 best 4302 pattern
+round 1200 M 4302 R 129 K 296 best 4302 ball
+round 1300 M 4302 R 39 K 41 best 4302 pattern
+IMPROVE round 1357 M 4303
+round 1400 M 4303 R 39 K 42 best 4303 pattern
+round 1500 M 4303 R 39 K 50 best 4303 pattern
+round 1600 M 4303 R 125 K 329 best 4303 ball
+round 1700 M 4303 R 38 K 43 best 4303 pattern
+round 1800 M 4303 R 29 K 36 best 4303 pattern
+round 1900 M 4303 R 111 K 135 best 4303 pattern
+round 2000 M 4303 R 39 K 42 best 4303 pattern
+round 2100 M 4303 R 129 K 329 best 4303 ball
+round 2200 M 4303 R 91 K 98 best 4303 pattern
+round 2300 M 4303 R 81 K 96 best 4303 pattern
+round 2400 M 4303 R 122 K 310 best 4303 ball
+round 2500 M 4303 R 127 K 323 best 4303 ball
+round 2600 M 4303 R 28 K 29 best 4303 pattern
+round 2700 M 4303 R 129 K 338 best 4303 ball
+round 2800 M 4303 R 129 K 311 best 4303 ball
+round 2900 M 4303 R 66 K 74 best 4303 pattern
+round 3000 M 4303 R 129 K 331 best 4303 ball
+round 3100 M 4303 R 123 K 324 best 4303 ball
+round 3200 M 4303 R 124 K 310 best 4303 ball
+round 3300 M 4303 R 32 K 42 best 4303 pattern
+round 3400 M 4303 R 34 K 43 best 4303 pattern
+round 3500 M 4303 R 129 K 296 best 4303 ball
+round 3600 M 4303 R 129 K 301 best 4303 ball
+IMPROVE round 3626 M 4304
+round 3700 M 4304 R 107 K 125 best 4304 pattern
+round 3800 M 4304 R 129 K 318 best 4304 ball
+round 3900 M 4304 R 66 K 74 best 4304 pattern
+round 4000 M 4304 R 129 K 322 best 4304 ball
+round 4100 M 4304 R 129 K 310 best 4304 ball
+round 4200 M 4304 R 70 K 82 best 4304 pattern
+round 4300 M 4304 R 129 K 273 best 4304 ball
+round 4400 M 4304 R 124 K 324 best 4304 ball
+round 4500 M 4304 R 123 K 352 best 4304 ball
+round 4600 M 4304 R 42 K 47 best 4304 pattern
+round 4700 M 4304 R 43 K 44 best 4304 pattern
+round 4800 M 4304 R 28 K 31 best 4304 pattern
+round 4900 M 4304 R 129 K 330 best 4304 ball
+round 5000 M 4304 R 58 K 63 best 4304 pattern
+round 5100 M 4304 R 42 K 44 best 4304 pattern
+round 5200 M 4304 R 129 K 260 best 4304 ball
+round 5300 M 4304 R 129 K 322 best 4304 ball
+round 5400 M 4304 R 127 K 313 best 4304 ball
+round 5500 M 4304 R 58 K 62 best 4304 pattern
+round 5600 M 4304 R 100 K 274 best 4304 ball
+round 5700 M 4304 R 126 K 335 best 4304 ball
+round 5800 M 4304 R 41 K 43 best 4304 pattern
+IMPROVE round 5841 M 4305
+round 5900 M 4305 R 127 K 336 best 4305 ball
+round 6000 M 4305 R 24 K 25 best 4305 pattern
+round 6100 M 4305 R 73 K 87 best 4305 pattern

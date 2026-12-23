@@ -1,0 +1,46 @@
+cell n 25 d 6 w 9 group @scan/gens/25.6.9/g25.txt order 25
+orbits 81719
+  size 25: 81719 orbits, 80615 self-compatible
+start code 4260 words; full orbits inside it: 168 (4200 words)
+graph V 80615 E 175621340 degree min 4003 mean 4357.0 max 4446
+incumbent invariant code: 168 full orbits + 0 short-orbit words = 4200
+IMPROVE thread 1 chunk 0 orbits 144 words 3600 (short-orbit words 0)
+thread 1 chunk 0 size 144 best 144
+IMPROVE thread 2 chunk 0 orbits 168 words 4200 (short-orbit words 0)
+thread 2 chunk 0 size 168 best 168
+IMPROVE thread 0 chunk 0 orbits 168 words 4200 (short-orbit words 0)
+thread 0 chunk 0 size 168 best 168
+IMPROVE thread 1 chunk 1 orbits 147 words 3675 (short-orbit words 0)
+thread 1 chunk 1 size 147 best 147
+thread 2 chunk 1 size 168 best 168
+IMPROVE thread 0 chunk 1 orbits 170 words 4250 (short-orbit words 0)
+thread 0 chunk 1 size 170 best 170
+IMPROVE thread 1 chunk 2 orbits 149 words 3725 (short-orbit words 0)
+thread 1 chunk 2 size 149 best 149
+thread 0 chunk 2 size 170 best 170
+thread 2 chunk 2 size 168 best 168
+thread 0 chunk 3 size 170 best 170
+thread 1 chunk 3 size 149 best 149
+thread 2 chunk 3 size 168 best 168
+thread 0 chunk 4 size 170 best 170
+thread 1 chunk 4 size 149 best 149
+thread 2 chunk 4 size 168 best 168
+thread 0 chunk 5 size 170 best 170
+thread 2 chunk 5 size 168 best 168
+thread 1 chunk 5 size 149 best 149
+thread 0 chunk 6 size 170 best 170
+thread 2 chunk 6 size 168 best 168
+thread 1 chunk 6 size 149 best 149
+thread 0 chunk 7 size 170 best 170
+thread 2 chunk 7 size 168 best 168
+thread 1 chunk 7 size 149 best 149
+thread 0 chunk 8 size 170 best 170
+thread 2 chunk 8 size 168 best 168
+thread 1 chunk 8 size 149 best 149
+thread 0 chunk 9 size 170 best 170
+thread 2 chunk 9 size 168 best 168
+thread 1 chunk 9 size 149 best 149
+THREAD 0 start smith best orbits 170 words 4250
+THREAD 1 start scratch best orbits 149 words 3725
+THREAD 2 start smith best orbits 168 words 4200
+RESULT cell 25 6 9 group @scan/gens/25.6.9/g25.txt order 25 incumbent 168 best thread 0 orbits 170 words 4250

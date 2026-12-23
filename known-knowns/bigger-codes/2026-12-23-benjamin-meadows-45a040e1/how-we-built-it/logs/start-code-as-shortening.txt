@@ -1,0 +1,29 @@
+a26.6.9.5760H: 5760 words; 4260 with bit 2^25 equal to 0
+a25.6.9.4260H: 4260 words
+shortened code equals it as a set: True; in the same order: True
+bit 2^0: 3768 words with that bit 0
+bit 2^1: 3759 words with that bit 0
+bit 2^2: 3754 words with that bit 0
+bit 2^3: 3749 words with that bit 0
+bit 2^4: 3744 words with that bit 0
+bit 2^5: 3747 words with that bit 0
+bit 2^6: 3744 words with that bit 0
+bit 2^7: 3744 words with that bit 0
+bit 2^8: 3744 words with that bit 0
+bit 2^9: 3744 words with that bit 0
+bit 2^10: 3746 words with that bit 0
+bit 2^11: 3744 words with that bit 0
+bit 2^12: 3744 words with that bit 0
+bit 2^13: 3744 words with that bit 0
+bit 2^14: 3744 words with that bit 0
+bit 2^15: 3745 words with that bit 0
+bit 2^16: 3744 words with that bit 0
+bit 2^17: 3744 words with that bit 0
+bit 2^18: 3744 words with that bit 0
+bit 2^19: 3744 words with that bit 0
+bit 2^20: 3744 words with that bit 0
+bit 2^21: 3744 words with that bit 0
+bit 2^22: 3744 words with that bit 0
+bit 2^23: 3744 words with that bit 0
+bit 2^24: 3744 words with that bit 0
+bit 2^25: 4260 words with that bit 0
