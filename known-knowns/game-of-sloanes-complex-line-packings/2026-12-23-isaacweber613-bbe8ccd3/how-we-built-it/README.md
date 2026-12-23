@@ -1,0 +1,4 @@
+- `abel.py`: the search (random restarts, then orbit replacement) over orbits of a diagonal abelian group.
+- `engine_ab.py`: smoothed-maximum objective over orbit representatives and an L-BFGS minimiser.
+- `polish.py`: sequential linear programs with a trust region on the true maximum, the last step used on the object (needs scipy).
+- `PREREG.md`: the success rule, written before any result.
