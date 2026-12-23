@@ -1,0 +1,45 @@
+cell n 25 d 6 w 11 group T,L,Q,B order 625
+orbits 7176
+  size 25: 6 orbits, 0 self-compatible
+  size 125: 48 orbits, 0 self-compatible
+  size 625: 7122 orbits, 4830 self-compatible
+start code 8817 words; full orbits inside it: 3 (1875 words)
+graph V 4830 E 6145610 degree min 1931 mean 2544.8 max 2805
+incumbent invariant code: 3 full orbits + 0 short-orbit words = 1875
+IMPROVE thread 2 chunk 0 orbits 13 words 8125 (short-orbit words 0)
+thread 2 chunk 0 size 13 best 13
+IMPROVE thread 0 chunk 0 orbits 13 words 8125 (short-orbit words 0)
+thread 0 chunk 0 size 13 best 13
+IMPROVE thread 1 chunk 0 orbits 13 words 8125 (short-orbit words 0)
+thread 1 chunk 0 size 13 best 13
+thread 2 chunk 1 size 13 best 13
+thread 0 chunk 1 size 13 best 13
+thread 1 chunk 1 size 13 best 13
+thread 2 chunk 2 size 13 best 13
+thread 1 chunk 2 size 13 best 13
+thread 0 chunk 2 size 13 best 13
+thread 2 chunk 3 size 13 best 13
+thread 1 chunk 3 size 13 best 13
+thread 0 chunk 3 size 13 best 13
+thread 2 chunk 4 size 13 best 13
+thread 1 chunk 4 size 13 best 13
+thread 0 chunk 4 size 13 best 13
+thread 1 chunk 5 size 13 best 13
+thread 2 chunk 5 size 13 best 13
+thread 0 chunk 5 size 13 best 13
+thread 1 chunk 6 size 13 best 13
+thread 2 chunk 6 size 13 best 13
+thread 0 chunk 6 size 13 best 13
+thread 2 chunk 7 size 13 best 13
+thread 1 chunk 7 size 13 best 13
+thread 0 chunk 7 size 13 best 13
+thread 1 chunk 8 size 13 best 13
+thread 2 chunk 8 size 13 best 13
+thread 0 chunk 8 size 13 best 13
+thread 1 chunk 9 size 13 best 13
+thread 2 chunk 9 size 13 best 13
+thread 0 chunk 9 size 13 best 13
+THREAD 0 start smith best orbits 13 words 8125
+THREAD 1 start scratch best orbits 13 words 8125
+THREAD 2 start smith best orbits 13 words 8125
+RESULT cell 25 6 11 group T,L,Q,B order 625 incumbent 3 best thread 0 orbits 13 words 8125
