@@ -1,0 +1,24 @@
+start M 13918 ball 5941 blocker hash
+round 100 M 13918 R 554 K 797 best 13918 pattern
+IMPROVE round 200 M 13919
+round 200 M 13919 R 876 K 1811 best 13919 pattern
+IMPROVE round 227 M 13920
+round 300 M 13920 R 1469 K 4598 best 13920 pattern
+round 400 M 13920 R 1159 K 2949 best 13920 pattern
+round 500 M 13920 R 875 K 2050 best 13920 pattern
+round 600 M 13920 R 608 K 905 best 13920 pattern
+round 700 M 13920 R 696 K 966 best 13920 pattern
+round 800 M 13920 R 557 K 826 best 13920 pattern
+round 900 M 13920 R 1184 K 2946 best 13920 pattern
+round 1000 M 13920 R 1139 K 3040 best 13920 pattern
+round 1100 M 13920 R 500 K 907 best 13920 pattern
+round 1200 M 13920 R 956 K 1641 best 13920 pattern
+round 1300 M 13920 R 1149 K 2864 best 13920 pattern
+round 1400 M 13920 R 616 K 885 best 13920 pattern
+round 1500 M 13920 R 781 K 1669 best 13920 pattern
+round 1600 M 13920 R 1255 K 3504 best 13920 pattern
+round 1700 M 13920 R 1435 K 6743 best 13920 pattern
+round 1800 M 13920 R 633 K 1072 best 13920 pattern
+round 1900 M 13920 R 536 K 801 best 13920 pattern
+round 2000 M 13920 R 1154 K 3159 best 13920 pattern
+round 2100 M 13920 R 468 K 799 best 13920 pattern

@@ -1,0 +1,54 @@
+start M 13887 ball 5941 blocker hash
+IMPROVE round 3 M 13889
+IMPROVE round 12 M 13891
+IMPROVE round 19 M 13892
+IMPROVE round 26 M 13893
+IMPROVE round 57 M 13894
+IMPROVE round 73 M 13895
+IMPROVE round 93 M 13899
+round 100 M 13899 R 1149 K 3087 best 13899 pattern
+IMPROVE round 155 M 13900
+IMPROVE round 194 M 13902
+round 200 M 13902 R 881 K 1876 best 13902 pattern
+IMPROVE round 202 M 13903
+IMPROVE round 217 M 13904
+IMPROVE round 225 M 13905
+IMPROVE round 269 M 13908
+IMPROVE round 282 M 13909
+round 300 M 13909 R 1472 K 5155 best 13909 pattern
+IMPROVE round 305 M 13910
+IMPROVE round 310 M 13911
+round 400 M 13911 R 1493 K 4779 best 13911 pattern
+IMPROVE round 406 M 13912
+round 500 M 13912 R 1475 K 5270 best 13912 pattern
+round 600 M 13912 R 562 K 1085 best 13912 pattern
+round 700 M 13912 R 1150 K 4991 best 13912 pattern
+round 800 M 13912 R 562 K 1031 best 13912 pattern
+IMPROVE round 867 M 13914
+IMPROVE round 876 M 13915
+IMPROVE round 890 M 13916
+round 900 M 13916 R 645 K 1028 best 13916 pattern
+IMPROVE round 991 M 13918
+round 1000 M 13918 R 793 K 1775 best 13918 pattern
+round 1100 M 13918 R 622 K 1012 best 13918 pattern
+round 1200 M 13918 R 1408 K 3294 best 13918 pattern
+round 1300 M 13918 R 1256 K 3572 best 13918 pattern
+round 1400 M 13918 R 554 K 1588 best 13918 pattern
+round 1500 M 13918 R 1125 K 3320 best 13918 pattern
+round 1600 M 13918 R 482 K 722 best 13918 pattern
+round 1700 M 13918 R 1265 K 2851 best 13918 pattern
+IMPROVE round 1703 M 13919
+round 1800 M 13919 R 864 K 1863 best 13919 pattern
+round 1900 M 13919 R 910 K 1712 best 13919 pattern
+round 2000 M 13919 R 919 K 1910 best 13919 pattern
+round 2100 M 13919 R 897 K 1721 best 13919 pattern
+round 2200 M 13919 R 630 K 1099 best 13919 pattern
+round 2300 M 13919 R 563 K 742 best 13919 pattern
+round 2400 M 13919 R 525 K 845 best 13919 pattern
+round 2500 M 13919 R 1524 K 5438 best 13919 pattern
+round 2600 M 13919 R 756 K 1492 best 13919 pattern
+round 2700 M 13919 R 557 K 1189 best 13919 pattern
+round 2800 M 13919 R 600 K 736 best 13919 pattern
+round 2900 M 13919 R 1183 K 4242 best 13919 pattern
+round 3000 M 13919 R 1171 K 3013 best 13919 pattern
+round 3100 M 13919 R 1174 K 2901 best 13919 pattern
