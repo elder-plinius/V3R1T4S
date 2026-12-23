@@ -18,7 +18,7 @@ sh verify-it-yourself/run_checks.sh
 - **Rough laptop time**: about 5 seconds (measured on the packager's laptop).
 - **Expected last line**: `ALL CHECKS PASS`
 
-The script first checks every file in `object/` against `SHA256SUMS`, then runs the standalone checker and a negative control.
+The script first checks every file in `object/` and the reference file `the-record-we-beat/records.json` against `SHA256SUMS`, then runs the standalone checker and a negative control. The checker must find both baselines in the reference file, the order-109 Orrick value 1.877483842E78 and the value 291 * 27^53 of merged pull request 155, and the determinant above each; a missing row, an empty list or a changed value ends in `FAIL` with a nonzero exit status.
 
 ## Compared to
 

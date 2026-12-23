@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exact determinant checker for a +-1 matrix (standard library only).
 
-Usage: python3 check_det.py MATRIX_FILE EXPECT_D RECORDS_JSON [--neg]
+Usage: python3 check_det.py MATRIX_FILE EXPECT_D RECORDS_JSON [--neg] [--require NAME=VALUE ...]
   MATRIX_FILE: n lines of n integers (+1 or -1).
   EXPECT_D: the claimed normalised determinant |det| / 2**(n-1) as an exact integer.
 Three independent exact computations of det: fraction-free Bareiss elimination on Python
@@ -11,6 +11,14 @@ is divisible by 2**(n-1); D = |det| / 2**(n-1) equals EXPECT_D; the residue-clas
 bound for n = 1 mod 4 (Barba: |det| <= sqrt(2n-1) * (n-1)**((n-1)/2)) is not exceeded; D
 is compared with each record in RECORDS_JSON (decimal strings, compared exactly as
 Decimal values). --neg flips the sign of entry (0,1) (negative control: D must not match).
+--require NAME=VALUE (may be repeated) names a baseline that RECORDS_JSON must list: exactly
+one record whose "source" contains NAME and whose "value" equals VALUE as a Decimal. Each is
+reported under required_baselines, and required_baselines_listed_and_exceeded is true only if
+every required baseline is listed that way and D is greater than its VALUE (null if none was
+required). reference_records_well_formed is false, and the list is read as empty, unless
+RECORDS_JSON holds an object whose "records" is a list of objects, each with a string
+"source" and a finite decimal string "value". Without these two keys an empty list, a
+dropped row or a changed value would go unnoticed: all() over fewer rows is still true.
 The last output line is a JSON object.
 """
 import sys, json, decimal
@@ -96,8 +104,23 @@ def det_fraction(A):
     return d
 
 
+def dec(s):
+    """the finite Decimal that a string stands for, else None"""
+    if type(s) is not str:
+        return None
+    try:
+        v = decimal.Decimal(s)
+    except decimal.InvalidOperation:
+        return None
+    return v if v.is_finite() else None
+
+
 def main():
-    path, expect, rec = sys.argv[1], int(sys.argv[2]), json.load(open(sys.argv[3]))
+    path, expect = sys.argv[1], int(sys.argv[2])
+    try:
+        rec = json.load(open(sys.argv[3]))
+    except (OSError, ValueError):
+        rec = None  # unreadable or not JSON: reported below as not well formed
     A = [[int(x) for x in l.split()] for l in open(path) if l.strip()]
     n = len(A)
     res = {"file": path.split("/")[-1], "n": n}
@@ -117,11 +140,29 @@ def main():
     res["abs_det_le_Barba_bound"] = (ad * ad <= bar2)
     decimal.getcontext().prec = 60
     res["ratio_to_Barba_bound"] = str((decimal.Decimal(ad * ad) / decimal.Decimal(bar2)).sqrt())[:8]
+    # The reference list must have the expected form, and the baselines named with --require must be in it.
+    # An empty list, a dropped row or a changed value must not pass: all() over fewer rows is still true.
+    rows = rec.get("records") if type(rec) is dict else None
+    res["reference_records_well_formed"] = (type(rows) is list and all(
+        type(r) is dict and type(r.get("source")) is str and dec(r.get("value")) is not None for r in rows))
+    if not res["reference_records_well_formed"]:
+        rows = []
     cmp = []
-    for r in rec["records"]:
+    for r in rows:
         rv = decimal.Decimal(r["value"])
         cmp.append({"source": r["source"], "value": r["value"], "D_greater": decimal.Decimal(D) > rv})
     res["comparison_with_records"] = cmp
+    need = []
+    for spec in [sys.argv[i + 1] for i in range(4, len(sys.argv) - 1) if sys.argv[i] == "--require"]:
+        name, _, val = spec.rpartition("=")
+        rv = dec(val)
+        hits = [r for r in rows
+                if name and rv is not None and name in r["source"] and decimal.Decimal(r["value"]) == rv]
+        need.append({"name": name, "value": val, "listed_once_with_this_value": len(hits) == 1,
+                     "D_greater": rv is not None and decimal.Decimal(D) > rv})
+    res["required_baselines"] = need
+    res["required_baselines_listed_and_exceeded"] = (
+        all(x["listed_once_with_this_value"] and x["D_greater"] for x in need) if need else None)
     k = (n - 1) // 4
     e = 2 * k - 1
     q, rem = divmod(D, k ** e)
