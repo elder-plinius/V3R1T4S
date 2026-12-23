@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+brainfuck-constants-shorter,bars 1 to 11 for 22 wrapping constants,"optimal at any step count; certificate over 2,067,601 canonical programs","same bars, shortest under 5000 steps",2026-12-10T21:13:20Z,object/certificate.json,af8d55cbcb67998634c888e1f8e4fe2fa7735e71a2a66219ba974be5f2a81911
