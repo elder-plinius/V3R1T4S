@@ -1,0 +1,8 @@
+cwcsearch NW=2 n=76 d=14 w=8 mode=exchange seed=4 start=s1.txt
+start size 89
+span dimension 75
+span dimension 75 > --span-maxdim 24: span/coset enumeration skipped
+one-swap neighbours: 48416 new pool words
+pool size 48416
+round 0: no exchange applies
+final size 89 (start 89) written to s2.txt

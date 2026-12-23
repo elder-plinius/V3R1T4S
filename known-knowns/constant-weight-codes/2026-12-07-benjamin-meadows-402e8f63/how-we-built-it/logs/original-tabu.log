@@ -1,0 +1,6 @@
+cwcsearch NW=2 n=76 d=14 w=8 mode=tabu seed=4 start=s2.txt
+start size 89, target 90
+iter 1000000: size 90 conflicts 3 (best 1 at this size)
+iter 2000000: size 90 conflicts 2 (best 1 at this size)
+iter 2047637: size 90 found, written to best.txt
+final: best size 90 (start 89) in best.txt

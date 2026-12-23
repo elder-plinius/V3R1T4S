@@ -1,0 +1,18 @@
+start code sha256 c5c043372c88af09675dd4b827d2a8a5d720552aec25ce40a40b5c2a89556e50 (89 words)
+cwcsearch NW=2 n=76 d=14 w=8 mode=exchange seed=4 start=start.txt
+start size 89
+span dimension 75
+span dimension 75 > --span-maxdim 24: span/coset enumeration skipped
+one-swap neighbours: 48416 new pool words
+pool size 48416
+round 0: no exchange applies
+final size 89 (start 89) written to s2.txt
+cwcsearch NW=2 n=76 d=14 w=8 mode=tabu seed=4 start=s2.txt
+start size 89, target 90
+iter 1000000: size 90 conflicts 3 (best 1 at this size)
+iter 2000000: size 90 conflicts 2 (best 1 at this size)
+iter 2047637: size 90 found, written to best.txt
+final: best size 90 (start 89) in best.txt
+CPU seconds of all steps (user+system): 103.8
+search output equals the object (without its first line), byte for byte
+PASS
