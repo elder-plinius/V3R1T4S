@@ -1,0 +1,3 @@
+# Verify
+From this folder: `sh verify-it-yourself/run_checks.sh` (last line PASS). Needs python3 (standard library), curl and sha256sum. verify-it-yourself/RECEIPTS.md holds a real run. A single row by hand: download the instance named in expected.txt from the pinned-commit URL in run_checks.sh, then `python3 verify-it-yourself/check_schedule.py <instance.fjs> object/<file>.json` prints `VALID makespan=` followed by the makespan.
+To rebuild schedules of this kind (not deterministic; multi-threaded CP-SAT): how-we-built-it/solve.py takes `<instance.fjs> <seconds> <workers> <seed> <out.json> [hint.json]`.
