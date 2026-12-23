@@ -1,0 +1,10 @@
+2_5-3_9_d7_g2_s1 admissible orbits: 150264 (450360 points) done: best=65 words=65
+2_5-3_9_d7_g1_s1 admissible orbits: 209952 (629856 points) done: best=63 words=63
+2_5-3_9_d7_g4_s1 admissible orbits: 10206 (49086 points) done: best=51 words=51
+2_5-3_9_d7_g3_s1 admissible orbits: 150264 (450360 points) done: best=64 words=64
+2_5-3_9_d7_g6_s1 admissible orbits: 2040 (30360 points) done: best=62 words=62
+2_5-3_9_d7_g7_s1 admissible orbits: 48 (396 points) done: best=15 words=15
+2_5-3_9_d7_g5_s1 admissible orbits: 68580 (272700 points) done: best=64 words=64
+2_5-3_9_d7_g9_s1 admissible orbits: 15732 (187596 points) done: best=78 words=78
+2_5-3_9_d7_g10_s1 admissible orbits: 3402 (49086 points) done: best=66 words=66
+2_5-3_9_d7_g8_s1 admissible orbits: 23976 (214488 points) done: best=66 words=66
