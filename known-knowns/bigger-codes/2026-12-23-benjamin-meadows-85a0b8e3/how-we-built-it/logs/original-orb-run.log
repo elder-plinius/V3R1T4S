@@ -1,0 +1,12 @@
+group T,L,Q,B order 625
+orbits 12464
+  size 5: 2 orbits, 2 self-compatible
+  size 25: 6 orbits, 0 self-compatible
+  size 125: 118 orbits, 10 self-compatible
+  size 625: 12338 orbits, 7820 self-compatible
+start code 13887 words; full orbits inside it: 15 (9375 words)
+graph V 7820 E 11310700 degree min 2320 mean 2892.8 max 3304
+incumbent invariant code: 15 full orbits + 10 short-orbit words = 9385
+IMPROVE thread 0 chunk 0 orbits 21 words 13135 (short-orbit words 10)
+thread 0 chunk 0 size 21 best 21
+thread 0 chunk 1 size 21 best 21

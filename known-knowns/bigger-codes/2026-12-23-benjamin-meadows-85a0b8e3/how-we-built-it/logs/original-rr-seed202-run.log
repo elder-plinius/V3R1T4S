@@ -1,0 +1,245 @@
+start M 13135 ball 5941 blocker hash
+fill: 13750 free words, added 719, M 13854
+IMPROVE round 0 M 13854
+IMPROVE round 19 M 13857
+IMPROVE round 31 M 13861
+IMPROVE round 45 M 13863
+IMPROVE round 49 M 13875
+IMPROVE round 61 M 13877
+IMPROVE round 78 M 13878
+IMPROVE round 85 M 13879
+IMPROVE round 93 M 13889
+round 100 M 13889 R 76 K 82 best 13889 pattern
+IMPROVE round 110 M 13893
+IMPROVE round 115 M 13894
+IMPROVE round 136 M 13895
+IMPROVE round 170 M 13896
+IMPROVE round 182 M 13897
+round 200 M 13897 R 95 K 97 best 13897 pattern
+IMPROVE round 241 M 13898
+round 300 M 13898 R 174 K 375 best 13898 ball
+IMPROVE round 367 M 13899
+IMPROVE round 369 M 13900
+IMPROVE round 396 M 13901
+round 400 M 13901 R 93 K 103 best 13901 pattern
+IMPROVE round 434 M 13902
+IMPROVE round 456 M 13904
+IMPROVE round 462 M 13905
+round 500 M 13905 R 204 K 439 best 13905 ball
+IMPROVE round 549 M 13906
+round 600 M 13906 R 305 K 382 best 13906 pattern
+IMPROVE round 611 M 13907
+round 700 M 13907 R 85 K 91 best 13907 pattern
+IMPROVE round 783 M 13908
+round 800 M 13908 R 170 K 362 best 13908 ball
+IMPROVE round 889 M 13909
+round 900 M 13909 R 168 K 373 best 13909 ball
+IMPROVE round 944 M 13910
+round 1000 M 13910 R 123 K 148 best 13910 pattern
+IMPROVE round 1088 M 13911
+round 1100 M 13911 R 363 K 488 best 13911 pattern
+round 1200 M 13911 R 204 K 442 best 13911 ball
+round 1300 M 13911 R 133 K 144 best 13911 pattern
+IMPROVE round 1311 M 13912
+IMPROVE round 1362 M 13913
+round 1400 M 13913 R 205 K 439 best 13913 ball
+round 1500 M 13913 R 159 K 356 best 13913 ball
+round 1600 M 13913 R 168 K 367 best 13913 ball
+round 1700 M 13913 R 176 K 383 best 13913 ball
+round 1800 M 13913 R 381 K 488 best 13913 pattern
+round 1900 M 13913 R 90 K 93 best 13913 pattern
+IMPROVE round 1960 M 13914
+round 2000 M 13914 R 178 K 392 best 13914 ball
+round 2100 M 13914 R 164 K 359 best 13914 ball
+round 2200 M 13914 R 166 K 354 best 13914 ball
+round 2300 M 13914 R 164 K 374 best 13914 ball
+round 2400 M 13914 R 189 K 411 best 13914 ball
+IMPROVE round 2480 M 13915
+round 2500 M 13915 R 83 K 87 best 13915 pattern
+round 2600 M 13915 R 170 K 359 best 13915 ball
+round 2700 M 13915 R 131 K 162 best 13915 pattern
+round 2800 M 13915 R 176 K 388 best 13915 ball
+round 2900 M 13915 R 162 K 358 best 13915 ball
+round 3000 M 13915 R 163 K 178 best 13915 pattern
+round 3100 M 13915 R 77 K 85 best 13915 pattern
+IMPROVE round 3114 M 13916
+round 3200 M 13916 R 169 K 366 best 13916 ball
+IMPROVE round 3208 M 13917
+IMPROVE round 3283 M 13918
+round 3300 M 13918 R 155 K 371 best 13918 ball
+round 3400 M 13918 R 179 K 395 best 13918 ball
+round 3500 M 13918 R 175 K 377 best 13918 ball
+round 3600 M 13918 R 186 K 377 best 13918 ball
+round 3700 M 13918 R 91 K 98 best 13918 pattern
+round 3800 M 13918 R 163 K 362 best 13918 ball
+round 3900 M 13918 R 177 K 386 best 13918 ball
+IMPROVE round 3927 M 13919
+round 4000 M 13919 R 307 K 367 best 13919 pattern
+IMPROVE round 4045 M 13920
+round 4100 M 13920 R 178 K 370 best 13920 ball
+round 4200 M 13920 R 74 K 75 best 13920 pattern
+round 4300 M 13920 R 225 K 247 best 13920 pattern
+round 4400 M 13920 R 163 K 361 best 13920 ball
+round 4500 M 13920 R 82 K 94 best 13920 pattern
+round 4600 M 13920 R 85 K 87 best 13920 pattern
+round 4700 M 13920 R 380 K 467 best 13920 pattern
+round 4800 M 13920 R 326 K 404 best 13920 pattern
+round 4900 M 13920 R 189 K 381 best 13920 ball
+round 5000 M 13920 R 185 K 400 best 13920 ball
+round 5100 M 13920 R 181 K 406 best 13920 ball
+round 5200 M 13920 R 78 K 79 best 13920 pattern
+round 5300 M 13920 R 220 K 267 best 13920 pattern
+round 5400 M 13920 R 128 K 147 best 13920 pattern
+round 5500 M 13920 R 162 K 360 best 13920 ball
+IMPROVE round 5566 M 13921
+round 5600 M 13921 R 152 K 364 best 13921 ball
+round 5700 M 13921 R 71 K 74 best 13921 pattern
+round 5800 M 13921 R 180 K 386 best 13921 ball
+round 5900 M 13921 R 204 K 432 best 13921 ball
+round 6000 M 13921 R 372 K 469 best 13921 pattern
+round 6100 M 13921 R 178 K 373 best 13921 ball
+round 6200 M 13921 R 359 K 444 best 13921 pattern
+round 6300 M 13921 R 234 K 265 best 13921 pattern
+round 6400 M 13921 R 204 K 436 best 13921 ball
+round 6500 M 13921 R 335 K 429 best 13921 pattern
+IMPROVE round 6571 M 13922
+round 6600 M 13922 R 332 K 420 best 13922 pattern
+round 6700 M 13922 R 175 K 375 best 13922 ball
+round 6800 M 13922 R 159 K 178 best 13922 pattern
+round 6900 M 13922 R 189 K 386 best 13922 ball
+round 7000 M 13922 R 136 K 145 best 13922 pattern
+round 7100 M 13922 R 173 K 206 best 13922 pattern
+round 7200 M 13922 R 191 K 408 best 13922 ball
+round 7300 M 13922 R 191 K 392 best 13922 ball
+round 7400 M 13922 R 188 K 381 best 13922 ball
+IMPROVE round 7431 M 13923
+round 7500 M 13923 R 208 K 242 best 13923 pattern
+round 7600 M 13923 R 179 K 388 best 13923 ball
+round 7700 M 13923 R 189 K 387 best 13923 ball
+round 7800 M 13923 R 87 K 94 best 13923 pattern
+round 7900 M 13923 R 179 K 389 best 13923 ball
+round 8000 M 13923 R 296 K 366 best 13923 pattern
+round 8100 M 13923 R 164 K 363 best 13923 ball
+round 8200 M 13923 R 175 K 390 best 13923 ball
+round 8300 M 13923 R 170 K 359 best 13923 ball
+round 8400 M 13923 R 166 K 368 best 13923 ball
+round 8500 M 13923 R 145 K 159 best 13923 pattern
+round 8600 M 13923 R 110 K 113 best 13923 pattern
+round 8700 M 13923 R 93 K 96 best 13923 pattern
+round 8800 M 13923 R 191 K 408 best 13923 ball
+IMPROVE round 8842 M 13924
+round 8900 M 13924 R 168 K 352 best 13924 ball
+round 9000 M 13924 R 91 K 99 best 13924 pattern
+round 9100 M 13924 R 123 K 129 best 13924 pattern
+round 9200 M 13924 R 189 K 399 best 13924 ball
+round 9300 M 13924 R 169 K 186 best 13924 pattern
+round 9400 M 13924 R 204 K 429 best 13924 ball
+IMPROVE round 9484 M 13925
+round 9500 M 13925 R 155 K 186 best 13925 pattern
+round 9600 M 13925 R 172 K 206 best 13925 pattern
+round 9700 M 13925 R 171 K 364 best 13925 ball
+round 9800 M 13925 R 311 K 402 best 13925 pattern
+round 9900 M 13925 R 79 K 85 best 13925 pattern
+round 10000 M 13925 R 171 K 376 best 13925 ball
+round 10100 M 13925 R 155 K 370 best 13925 ball
+round 10200 M 13925 R 120 K 458 best 13925 ball
+round 10300 M 13925 R 153 K 362 best 13925 ball
+round 10400 M 13925 R 189 K 399 best 13925 ball
+round 10500 M 13925 R 134 K 152 best 13925 pattern
+round 10600 M 13925 R 190 K 379 best 13925 ball
+round 10700 M 13925 R 158 K 178 best 13925 pattern
+round 10800 M 13925 R 167 K 371 best 13925 ball
+round 10900 M 13925 R 293 K 385 best 13925 pattern
+round 11000 M 13925 R 276 K 382 best 13925 pattern
+round 11100 M 13925 R 189 K 380 best 13925 ball
+round 11200 M 13925 R 175 K 366 best 13925 ball
+round 11300 M 13925 R 152 K 359 best 13925 ball
+round 11400 M 13925 R 171 K 367 best 13925 ball
+round 11500 M 13925 R 166 K 370 best 13925 ball
+round 11600 M 13925 R 156 K 370 best 13925 ball
+round 11700 M 13925 R 334 K 442 best 13925 pattern
+round 11800 M 13925 R 188 K 411 best 13925 ball
+round 11900 M 13925 R 165 K 366 best 13925 ball
+round 12000 M 13925 R 293 K 402 best 13925 pattern
+round 12100 M 13925 R 164 K 369 best 13925 ball
+round 12200 M 13925 R 206 K 434 best 13925 ball
+round 12300 M 13925 R 170 K 351 best 13925 ball
+round 12400 M 13925 R 357 K 465 best 13925 pattern
+round 12500 M 13925 R 75 K 84 best 13925 pattern
+round 12600 M 13925 R 125 K 146 best 13925 pattern
+round 12700 M 13925 R 188 K 401 best 13925 ball
+round 12800 M 13925 R 161 K 359 best 13925 ball
+round 12900 M 13925 R 134 K 143 best 13925 pattern
+round 13000 M 13925 R 239 K 270 best 13925 pattern
+round 13100 M 13925 R 94 K 99 best 13925 pattern
+round 13200 M 13925 R 155 K 177 best 13925 pattern
+round 13300 M 13925 R 208 K 244 best 13925 pattern
+round 13400 M 13925 R 90 K 97 best 13925 pattern
+round 13500 M 13925 R 224 K 250 best 13925 pattern
+round 13600 M 13925 R 286 K 362 best 13925 pattern
+round 13700 M 13925 R 152 K 368 best 13925 ball
+round 13800 M 13925 R 170 K 364 best 13925 ball
+round 13900 M 13925 R 154 K 165 best 13925 pattern
+round 14000 M 13925 R 96 K 103 best 13925 pattern
+round 14100 M 13925 R 382 K 485 best 13925 pattern
+round 14200 M 13925 R 188 K 403 best 13925 ball
+round 14300 M 13925 R 81 K 88 best 13925 pattern
+round 14400 M 13925 R 154 K 173 best 13925 pattern
+round 14500 M 13925 R 188 K 413 best 13925 ball
+round 14600 M 13925 R 169 K 354 best 13925 ball
+round 14700 M 13925 R 129 K 135 best 13925 pattern
+round 14800 M 13925 R 162 K 355 best 13925 ball
+round 14900 M 13925 R 169 K 357 best 13925 ball
+round 15000 M 13925 R 179 K 384 best 13925 ball
+round 15100 M 13925 R 77 K 80 best 13925 pattern
+round 15200 M 13925 R 171 K 379 best 13925 ball
+round 15300 M 13925 R 402 K 504 best 13925 pattern
+round 15400 M 13925 R 203 K 425 best 13925 ball
+round 15500 M 13925 R 327 K 424 best 13925 pattern
+round 15600 M 13925 R 364 K 568 best 13925 pattern
+round 15700 M 13925 R 167 K 358 best 13925 ball
+round 15800 M 13925 R 147 K 160 best 13925 pattern
+round 15900 M 13925 R 101 K 107 best 13925 pattern
+round 16000 M 13925 R 174 K 197 best 13925 pattern
+IMPROVE round 16067 M 13926
+round 16100 M 13926 R 149 K 154 best 13926 pattern
+round 16200 M 13926 R 178 K 377 best 13926 ball
+round 16300 M 13926 R 80 K 84 best 13926 pattern
+round 16400 M 13926 R 167 K 369 best 13926 ball
+round 16500 M 13926 R 177 K 388 best 13926 ball
+round 16600 M 13926 R 180 K 203 best 13926 pattern
+round 16700 M 13926 R 176 K 199 best 13926 pattern
+round 16800 M 13926 R 167 K 359 best 13926 ball
+round 16900 M 13926 R 169 K 386 best 13926 ball
+round 17000 M 13926 R 80 K 82 best 13926 pattern
+round 17100 M 13926 R 303 K 486 best 13926 pattern
+round 17200 M 13926 R 326 K 417 best 13926 pattern
+round 17300 M 13926 R 156 K 191 best 13926 pattern
+round 17400 M 13926 R 176 K 377 best 13926 ball
+round 17500 M 13926 R 147 K 157 best 13926 pattern
+round 17600 M 13926 R 311 K 380 best 13926 pattern
+round 17700 M 13926 R 175 K 368 best 13926 ball
+round 17800 M 13926 R 304 K 372 best 13926 pattern
+round 17900 M 13926 R 169 K 388 best 13926 ball
+round 18000 M 13926 R 236 K 274 best 13926 pattern
+round 18100 M 13926 R 125 K 135 best 13926 pattern
+round 18200 M 13926 R 188 K 373 best 13926 ball
+round 18300 M 13926 R 162 K 180 best 13926 pattern
+round 18400 M 13926 R 165 K 365 best 13926 ball
+round 18500 M 13926 R 344 K 437 best 13926 pattern
+round 18600 M 13926 R 278 K 333 best 13926 pattern
+round 18700 M 13926 R 130 K 157 best 13926 pattern
+round 18800 M 13926 R 191 K 395 best 13926 ball
+round 18900 M 13926 R 161 K 357 best 13926 ball
+round 19000 M 13926 R 361 K 533 best 13926 pattern
+round 19100 M 13926 R 151 K 358 best 13926 ball
+round 19200 M 13926 R 169 K 372 best 13926 ball
+round 19300 M 13926 R 74 K 79 best 13926 pattern
+round 19400 M 13926 R 165 K 369 best 13926 ball
+round 19500 M 13926 R 190 K 401 best 13926 ball
+round 19600 M 13926 R 164 K 359 best 13926 ball
+round 19700 M 13926 R 175 K 379 best 13926 ball
+round 19800 M 13926 R 300 K 367 best 13926 pattern
+round 19900 M 13926 R 177 K 403 best 13926 ball
+round 20000 M 13926 R 205 K 424 best 13926 ball
+RESULT start 13135 best 13926 rounds 20000
