@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+codetables-eaqecc-qubit-gaps,"n=27 k=9 c=16","[[27,9,10;16]]_2, d=10","[[27,9,9-18;16]]_2, d_lower=9 d_upper=18",2026-12-23T15:28:29Z,object/object.json,026d2142694fd567285b57ae2c85a9e2647bdc2bcfa7be266de73c0c96caca0f
