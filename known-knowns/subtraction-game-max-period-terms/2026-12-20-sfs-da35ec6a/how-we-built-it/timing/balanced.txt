@@ -1,0 +1,50 @@
+legal play and literal recurrence 2 5 7 9 11 15 17 22 23 24 25 27 29 onset 252 period 18090
+legal play and literal recurrence 2 5 7 9 11 17 21 22 23 24 25 27 29 onset 230 period 18090
+compiled window 4aaaa728d24580e326b55e1c0e03f49217734ab79b6a11b0110f83c0bca309ff
+compiled replay f4ba29e4ccf5841444188f149bbe61a0b91a4a96314366a4747adfef2935c75e
+compiled timetables 0ef2a3fa8ef0435b0b121065f9c48ffc359b5ae5dc2431cfa67e625132d4d3b0
+compiled outcome 513179aebae1855b1a6cfed47d47e5e19c148bb6e4ee7f8e78937a89fb26b654
+nimber 23 all sets 4194304 first gap 3570 row 37fe91a14bbfeed4642cc39ba70f83662b813c3e66f7475aa11ae8b8285bebc9
+outcome 25 16777216 1036 1 422 labels ce056fef8698e01c63aedf7832bb5d517f87d270cdddeadbf63f1a3e314afe7d
+binary 25 full histogram 69d56b5ece755fac3ef4d82a4727c16484be20ff6819ebfff6f3388e366bb5a8
+window all 400 controls and 4 recorded intervals matched
+replay all 400 controls and 4 recorded intervals matched
+independently regenerated through 8388608
+independently regenerated through 16777216
+independently regenerated through 25165824
+independently regenerated through 33554432
+independently regenerated through 41943040
+independently regenerated through 50331648
+independently regenerated through 58720256
+independently regenerated through 67108864
+independently regenerated through 75497472
+independently regenerated through 83886080
+independently regenerated through 92274688
+independently regenerated through 100663296
+independently regenerated through 109051904
+independently regenerated through 117440512
+independently regenerated through 125829120
+independently regenerated through 134217728
+independently regenerated through 142606336
+independently regenerated through 150994944
+independently regenerated through 159383552
+independently regenerated through 167772160
+independently regenerated through 176160768
+independently regenerated through 184549376
+independently regenerated through 192937984
+independently regenerated through 201326592
+independently regenerated through 209715200
+independently regenerated through 218103808
+independently regenerated through 226492416
+independently regenerated through 234881024
+independently regenerated through 243269632
+independently regenerated through 251658240
+independently regenerated through 260046848
+independently regenerated through 268435456
+ordered labels SHA-256 9ac68b5c3ac8ae1d38762d5bac60a59adcafb93cd6a5649b18d762e6d725d3b3
+controls: 400
+best_control: 468
+real: 18090
+real_beats_all_controls: yes
+command: sh verify-it-yourself/run_checks.sh
+FAIL
