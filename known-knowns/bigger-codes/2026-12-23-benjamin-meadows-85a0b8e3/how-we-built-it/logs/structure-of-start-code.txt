@@ -1,0 +1,11 @@
+code start-13887.txt: 13887 words, n = 26
+<T>	order 5	words in full orbits 13615
+<L>	order 5	words in full orbits 13325
+<Q>	order 5	words in full orbits 13005
+<B>	order 5	words in full orbits 12985
+<T,L>	order 25	words in full orbits 12900
+<T,L,Q>	order 125	words in full orbits 11250
+<T,B,L>	order 125	words in full orbits 10875
+<T,L,Q,B>	order 625	words in full orbits 9375
+non-trivial quadratic shifts: 124, keeping 13102 to 13750 words
+other shifts: 3000, keeping at most 258 words
