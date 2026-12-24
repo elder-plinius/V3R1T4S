@@ -1,0 +1,51 @@
+start M 4250 ball 4465 blocker hash
+fill: 150 free words, added 15, M 4265
+IMPROVE round 0 M 4265
+IMPROVE round 2 M 4267
+IMPROVE round 3 M 4268
+IMPROVE round 4 M 4269
+IMPROVE round 5 M 4270
+IMPROVE round 7 M 4272
+IMPROVE round 10 M 4273
+IMPROVE round 11 M 4274
+IMPROVE round 12 M 4275
+IMPROVE round 15 M 4276
+IMPROVE round 16 M 4277
+IMPROVE round 17 M 4278
+IMPROVE round 19 M 4279
+IMPROVE round 22 M 4280
+IMPROVE round 25 M 4281
+IMPROVE round 30 M 4282
+IMPROVE round 37 M 4283
+IMPROVE round 46 M 4284
+IMPROVE round 56 M 4285
+IMPROVE round 82 M 4286
+IMPROVE round 86 M 4287
+round 100 M 4287 R 128 K 263 best 4287 ball
+IMPROVE round 102 M 4288
+round 200 M 4288 R 128 K 271 best 4288 ball
+IMPROVE round 285 M 4289
+round 300 M 4289 R 106 K 137 best 4289 pattern
+IMPROVE round 325 M 4290
+IMPROVE round 334 M 4291
+IMPROVE round 395 M 4292
+round 400 M 4292 R 50 K 51 best 4292 pattern
+IMPROVE round 415 M 4293
+IMPROVE round 484 M 4294
+round 500 M 4294 R 128 K 300 best 4294 ball
+IMPROVE round 530 M 4295
+round 600 M 4295 R 128 K 301 best 4295 ball
+round 700 M 4295 R 125 K 319 best 4295 ball
+round 800 M 4295 R 40 K 52 best 4295 pattern
+round 900 M 4295 R 125 K 317 best 4295 ball
+round 1000 M 4295 R 51 K 56 best 4295 pattern
+IMPROVE round 1100 M 4296
+round 1100 M 4296 R 128 K 292 best 4296 ball
+IMPROVE round 1101 M 4297
+round 1200 M 4297 R 76 K 88 best 4297 pattern
+IMPROVE round 1227 M 4298
+round 1300 M 4298 R 128 K 259 best 4298 ball
+IMPROVE round 1301 M 4299
+round 1400 M 4299 R 58 K 69 best 4299 pattern
+round 1500 M 4299 R 115 K 313 best 4299 ball
+RESULT start 4250 best 4299 rounds 1500
