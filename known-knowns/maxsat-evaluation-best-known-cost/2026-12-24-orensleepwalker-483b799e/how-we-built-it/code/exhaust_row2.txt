@@ -1,0 +1,9 @@
+L=1 allowed=2 subsets=4 -> no subset flips: cost <= 1 impossible in this model
+L=2 allowed=6 subsets=64 -> no subset flips: cost <= 2 impossible in this model
+L=3 allowed=17 subsets=131072 -> no subset flips: cost <= 3 impossible in this model
+L=4 allowed=23 subsets=8388608 -> no subset flips: cost <= 4 impossible in this model
+L=5 allowed=27: too many for exhaustive
+
+real	7m31.683s
+user	6m15.894s
+sys	0m18.046s
