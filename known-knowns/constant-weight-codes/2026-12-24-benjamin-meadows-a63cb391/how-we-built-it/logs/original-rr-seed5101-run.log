@@ -1,0 +1,56 @@
+start M 8125 ball 5160 blocker hash
+fill: 28400 free words, added 681, M 8806
+IMPROVE round 0 M 8806
+IMPROVE round 1 M 8808
+IMPROVE round 4 M 8809
+IMPROVE round 11 M 8811
+IMPROVE round 12 M 8814
+IMPROVE round 15 M 8815
+IMPROVE round 25 M 8816
+IMPROVE round 31 M 8817
+IMPROVE round 42 M 8818
+IMPROVE round 43 M 8819
+IMPROVE round 46 M 8820
+IMPROVE round 66 M 8821
+IMPROVE round 97 M 8822
+round 100 M 8822 R 169 K 364 best 8822 ball
+IMPROVE round 115 M 8823
+IMPROVE round 140 M 8824
+IMPROVE round 153 M 8825
+IMPROVE round 181 M 8826
+round 200 M 8826 R 144 K 162 best 8826 pattern
+IMPROVE round 222 M 8827
+IMPROVE round 262 M 8828
+round 300 M 8828 R 151 K 170 best 8828 pattern
+IMPROVE round 312 M 8829
+IMPROVE round 323 M 8830
+IMPROVE round 345 M 8831
+round 400 M 8831 R 181 K 204 best 8831 pattern
+IMPROVE round 405 M 8832
+IMPROVE round 444 M 8833
+round 500 M 8833 R 46 K 53 best 8833 pattern
+IMPROVE round 571 M 8834
+round 600 M 8834 R 99 K 104 best 8834 pattern
+IMPROVE round 628 M 8835
+round 700 M 8835 R 153 K 337 best 8835 ball
+IMPROVE round 785 M 8836
+IMPROVE round 790 M 8837
+round 800 M 8837 R 153 K 328 best 8837 ball
+IMPROVE round 892 M 8838
+round 900 M 8838 R 153 K 321 best 8838 ball
+round 1000 M 8838 R 81 K 83 best 8838 pattern
+IMPROVE round 1014 M 8839
+round 1100 M 8839 R 158 K 208 best 8839 pattern
+IMPROVE round 1133 M 8840
+IMPROVE round 1172 M 8841
+IMPROVE round 1174 M 8842
+round 1200 M 8842 R 50 K 54 best 8842 pattern
+IMPROVE round 1219 M 8843
+IMPROVE round 1227 M 8844
+IMPROVE round 1241 M 8845
+IMPROVE round 1281 M 8846
+round 1300 M 8846 R 160 K 373 best 8846 ball
+IMPROVE round 1310 M 8847
+round 1400 M 8847 R 124 K 346 best 8847 ball
+round 1500 M 8847 R 92 K 99 best 8847 pattern
+RESULT start 8125 best 8847 rounds 1500

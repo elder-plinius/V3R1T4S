@@ -1,0 +1,269 @@
+started 2026-12-24T03:37:08Z
+hosted file sha256 e6e4845cf02d59fca520f0428a7f39f041293d0e6b522efea07058b96a43e1df
+a25.6.11.8817H: 8817 words of length 25
+start file sha256 21851391596035a848ec882653bcc95ae87f93f8597207328067bbfcc96ee28e, the 8817-word code as 0/1 rows
+== stage 1: orb2, group T,L,Q,B (order 625), random seed 1001, 3 threads
+cell n 25 d 6 w 11 group T,L,Q,B order 625
+orbits 7176
+  size 25: 6 orbits, 0 self-compatible
+  size 125: 48 orbits, 0 self-compatible
+  size 625: 7122 orbits, 4830 self-compatible
+start code 8817 words; full orbits inside it: 3 (1875 words)
+graph V 4830 E 6145610 degree min 1931 mean 2544.8 max 2805
+incumbent invariant code: 3 full orbits + 0 short-orbit words = 1875
+IMPROVE thread 1 chunk 0 orbits 13 words 8125 (short-orbit words 0)
+thread 1 chunk 0 size 13 best 13
+IMPROVE thread 2 chunk 0 orbits 13 words 8125 (short-orbit words 0)
+thread 2 chunk 0 size 13 best 13
+IMPROVE thread 0 chunk 0 orbits 13 words 8125 (short-orbit words 0)
+thread 0 chunk 0 size 13 best 13
+thread 1 chunk 1 size 13 best 13
+thread 0 chunk 1 size 13 best 13
+thread 2 chunk 1 size 13 best 13
+thread 0 chunk 2 size 13 best 13
+thread 1 chunk 2 size 13 best 13
+thread 2 chunk 2 size 13 best 13
+thread 0 chunk 3 size 13 best 13
+thread 1 chunk 3 size 13 best 13
+thread 2 chunk 3 size 13 best 13
+thread 0 chunk 4 size 13 best 13
+thread 1 chunk 4 size 13 best 13
+thread 2 chunk 4 size 13 best 13
+thread 0 chunk 5 size 13 best 13
+thread 1 chunk 5 size 13 best 13
+thread 2 chunk 5 size 13 best 13
+thread 0 chunk 6 size 13 best 13
+thread 1 chunk 6 size 13 best 13
+thread 2 chunk 6 size 13 best 13
+thread 0 chunk 7 size 13 best 13
+thread 1 chunk 7 size 13 best 13
+thread 2 chunk 7 size 13 best 13
+thread 0 chunk 8 size 13 best 13
+thread 1 chunk 8 size 13 best 13
+thread 2 chunk 8 size 13 best 13
+thread 0 chunk 9 size 13 best 13
+thread 1 chunk 9 size 13 best 13
+thread 2 chunk 9 size 13 best 13
+THREAD 0 start smith best orbits 13 words 8125
+THREAD 1 start scratch best orbits 13 words 8125
+THREAD 2 start smith best orbits 13 words 8125
+RESULT cell 25 6 11 group T,L,Q,B order 625 incumbent 3 best thread 0 orbits 13 words 8125
+after stage 1, 2026-12-24T03:41:50Z; times:
+0m0.000000s 0m0.000000s
+4m41.210000s 0m0.290000s
+stage 1 output sha256 df44f531e3afd73e6a908bd39a03e2cc9e98314c2e3b8f71b0099ae488225f1f, the 8125-word code
+== stage 2: rr, random seed 5101, 1310 rounds
+start M 8125 ball 5160 blocker hash
+fill: 28400 free words, added 681, M 8806
+IMPROVE round 0 M 8806
+IMPROVE round 1 M 8808
+IMPROVE round 4 M 8809
+IMPROVE round 11 M 8811
+IMPROVE round 12 M 8814
+IMPROVE round 15 M 8815
+IMPROVE round 25 M 8816
+IMPROVE round 31 M 8817
+IMPROVE round 42 M 8818
+IMPROVE round 43 M 8819
+IMPROVE round 46 M 8820
+IMPROVE round 66 M 8821
+IMPROVE round 97 M 8822
+round 100 M 8822 R 169 K 364 best 8822 ball
+IMPROVE round 115 M 8823
+IMPROVE round 140 M 8824
+IMPROVE round 153 M 8825
+IMPROVE round 181 M 8826
+round 200 M 8826 R 144 K 162 best 8826 pattern
+IMPROVE round 222 M 8827
+IMPROVE round 262 M 8828
+round 300 M 8828 R 151 K 170 best 8828 pattern
+IMPROVE round 312 M 8829
+IMPROVE round 323 M 8830
+IMPROVE round 345 M 8831
+round 400 M 8831 R 181 K 204 best 8831 pattern
+IMPROVE round 405 M 8832
+IMPROVE round 444 M 8833
+round 500 M 8833 R 46 K 53 best 8833 pattern
+IMPROVE round 571 M 8834
+round 600 M 8834 R 99 K 104 best 8834 pattern
+IMPROVE round 628 M 8835
+round 700 M 8835 R 153 K 337 best 8835 ball
+IMPROVE round 785 M 8836
+IMPROVE round 790 M 8837
+round 800 M 8837 R 153 K 328 best 8837 ball
+IMPROVE round 892 M 8838
+round 900 M 8838 R 153 K 321 best 8838 ball
+round 1000 M 8838 R 81 K 83 best 8838 pattern
+IMPROVE round 1014 M 8839
+round 1100 M 8839 R 158 K 208 best 8839 pattern
+IMPROVE round 1133 M 8840
+IMPROVE round 1172 M 8841
+IMPROVE round 1174 M 8842
+round 1200 M 8842 R 50 K 54 best 8842 pattern
+IMPROVE round 1219 M 8843
+IMPROVE round 1227 M 8844
+IMPROVE round 1241 M 8845
+IMPROVE round 1281 M 8846
+round 1300 M 8846 R 160 K 373 best 8846 ball
+IMPROVE round 1310 M 8847
+RESULT start 8125 best 8847 rounds 1310
+after stage 2, 2026-12-24T04:05:40Z; times:
+0m0.000000s 0m0.000000s
+24m30.020000s 0m0.390000s
+stage 2 output sha256 d30b572451758c05d994f3fe980ba3b53961fc22e23f0a85c7e82020defa77f0, the 8847-word code
+== stage 3: rr, random seed 7101, 12654 rounds
+start M 8847 ball 5160 blocker hash
+fill: 0 free words, added 0, M 8847
+IMPROVE round 79 M 8848
+IMPROVE round 95 M 8849
+round 100 M 8849 R 156 K 163 best 8849 pattern
+IMPROVE round 158 M 8850
+round 200 M 8850 R 163 K 175 best 8850 pattern
+round 300 M 8850 R 96 K 101 best 8850 pattern
+round 400 M 8850 R 163 K 344 best 8850 ball
+round 500 M 8850 R 161 K 343 best 8850 ball
+round 600 M 8850 R 146 K 327 best 8850 ball
+round 700 M 8850 R 165 K 352 best 8850 ball
+IMPROVE round 777 M 8851
+round 800 M 8851 R 162 K 385 best 8851 ball
+IMPROVE round 843 M 8852
+round 900 M 8852 R 59 K 70 best 8852 pattern
+IMPROVE round 935 M 8853
+round 1000 M 8853 R 89 K 95 best 8853 pattern
+round 1100 M 8853 R 157 K 322 best 8853 ball
+round 1200 M 8853 R 47 K 48 best 8853 pattern
+IMPROVE round 1213 M 8854
+round 1300 M 8854 R 163 K 340 best 8854 ball
+round 1400 M 8854 R 157 K 346 best 8854 ball
+round 1500 M 8854 R 169 K 372 best 8854 ball
+round 1600 M 8854 R 166 K 377 best 8854 ball
+round 1700 M 8854 R 122 K 147 best 8854 pattern
+round 1800 M 8854 R 130 K 173 best 8854 pattern
+round 1900 M 8854 R 182 K 220 best 8854 pattern
+IMPROVE round 1902 M 8855
+round 2000 M 8855 R 158 K 175 best 8855 pattern
+round 2100 M 8855 R 105 K 113 best 8855 pattern
+round 2200 M 8855 R 109 K 121 best 8855 pattern
+round 2300 M 8855 R 101 K 107 best 8855 pattern
+round 2400 M 8855 R 154 K 335 best 8855 ball
+round 2500 M 8855 R 162 K 387 best 8855 ball
+round 2600 M 8855 R 159 K 176 best 8855 pattern
+round 2700 M 8855 R 158 K 341 best 8855 ball
+round 2800 M 8855 R 150 K 188 best 8855 pattern
+round 2900 M 8855 R 160 K 347 best 8855 ball
+round 3000 M 8855 R 53 K 55 best 8855 pattern
+round 3100 M 8855 R 70 K 71 best 8855 pattern
+round 3200 M 8855 R 149 K 323 best 8855 ball
+IMPROVE round 3233 M 8856
+round 3300 M 8856 R 156 K 340 best 8856 ball
+round 3400 M 8856 R 102 K 119 best 8856 pattern
+round 3500 M 8856 R 165 K 382 best 8856 ball
+IMPROVE round 3555 M 8857
+round 3600 M 8857 R 155 K 326 best 8857 ball
+IMPROVE round 3606 M 8858
+round 3700 M 8858 R 90 K 95 best 8858 pattern
+round 3800 M 8858 R 144 K 332 best 8858 ball
+round 3900 M 8858 R 134 K 332 best 8858 ball
+round 4000 M 8858 R 158 K 164 best 8858 pattern
+IMPROVE round 4009 M 8859
+IMPROVE round 4032 M 8860
+round 4100 M 8860 R 89 K 100 best 8860 pattern
+round 4200 M 8860 R 83 K 92 best 8860 pattern
+round 4300 M 8860 R 140 K 322 best 8860 ball
+round 4400 M 8860 R 167 K 340 best 8860 ball
+round 4500 M 8860 R 96 K 99 best 8860 pattern
+IMPROVE round 4509 M 8861
+round 4600 M 8861 R 97 K 114 best 8861 pattern
+round 4700 M 8861 R 167 K 368 best 8861 ball
+round 4800 M 8861 R 87 K 96 best 8861 pattern
+round 4900 M 8861 R 161 K 367 best 8861 ball
+round 5000 M 8861 R 110 K 342 best 8861 ball
+round 5100 M 8861 R 74 K 84 best 8861 pattern
+round 5200 M 8861 R 230 K 284 best 8861 pattern
+round 5300 M 8861 R 162 K 338 best 8861 ball
+round 5400 M 8861 R 58 K 62 best 8861 pattern
+round 5500 M 8861 R 45 K 53 best 8861 pattern
+IMPROVE round 5543 M 8862
+round 5600 M 8862 R 149 K 339 best 8862 ball
+IMPROVE round 5612 M 8863
+round 5700 M 8863 R 248 K 335 best 8863 pattern
+round 5800 M 8863 R 45 K 48 best 8863 pattern
+round 5900 M 8863 R 78 K 88 best 8863 pattern
+round 6000 M 8863 R 263 K 305 best 8863 pattern
+round 6100 M 8863 R 165 K 391 best 8863 ball
+round 6200 M 8863 R 133 K 314 best 8863 ball
+round 6300 M 8863 R 159 K 344 best 8863 ball
+round 6400 M 8863 R 159 K 182 best 8863 pattern
+round 6500 M 8863 R 163 K 377 best 8863 ball
+round 6600 M 8863 R 187 K 201 best 8863 pattern
+round 6700 M 8863 R 48 K 48 best 8863 pattern
+round 6800 M 8863 R 145 K 177 best 8863 pattern
+round 6900 M 8863 R 166 K 347 best 8863 ball
+round 7000 M 8863 R 135 K 313 best 8863 ball
+round 7100 M 8863 R 90 K 96 best 8863 pattern
+round 7200 M 8863 R 144 K 320 best 8863 ball
+IMPROVE round 7212 M 8864
+round 7300 M 8864 R 144 K 327 best 8864 ball
+round 7400 M 8864 R 146 K 169 best 8864 pattern
+round 7500 M 8864 R 142 K 153 best 8864 pattern
+IMPROVE round 7512 M 8865
+round 7600 M 8865 R 90 K 99 best 8865 pattern
+round 7700 M 8865 R 152 K 345 best 8865 ball
+round 7800 M 8865 R 55 K 61 best 8865 pattern
+round 7900 M 8865 R 49 K 53 best 8865 pattern
+round 8000 M 8865 R 53 K 54 best 8865 pattern
+round 8100 M 8865 R 78 K 90 best 8865 pattern
+round 8200 M 8865 R 177 K 362 best 8865 ball
+round 8300 M 8865 R 155 K 349 best 8865 ball
+round 8400 M 8865 R 153 K 325 best 8865 ball
+round 8500 M 8865 R 167 K 348 best 8865 ball
+round 8600 M 8865 R 183 K 195 best 8865 pattern
+round 8700 M 8865 R 119 K 448 best 8865 ball
+round 8800 M 8865 R 208 K 306 best 8865 pattern
+round 8900 M 8865 R 44 K 46 best 8865 pattern
+round 9000 M 8865 R 169 K 346 best 8865 ball
+round 9100 M 8865 R 149 K 349 best 8865 ball
+round 9200 M 8865 R 52 K 52 best 8865 pattern
+round 9300 M 8865 R 139 K 326 best 8865 ball
+round 9400 M 8865 R 62 K 76 best 8865 pattern
+round 9500 M 8865 R 91 K 98 best 8865 pattern
+round 9600 M 8865 R 168 K 198 best 8865 pattern
+round 9700 M 8865 R 188 K 217 best 8865 pattern
+round 9800 M 8865 R 145 K 318 best 8865 ball
+round 9900 M 8865 R 175 K 355 best 8865 ball
+round 10000 M 8865 R 57 K 59 best 8865 pattern
+round 10100 M 8865 R 97 K 98 best 8865 pattern
+round 10200 M 8865 R 163 K 355 best 8865 ball
+round 10300 M 8865 R 159 K 326 best 8865 ball
+round 10400 M 8865 R 168 K 390 best 8865 ball
+round 10500 M 8865 R 160 K 333 best 8865 ball
+round 10600 M 8865 R 103 K 107 best 8865 pattern
+round 10700 M 8865 R 151 K 162 best 8865 pattern
+round 10800 M 8865 R 153 K 348 best 8865 ball
+IMPROVE round 10877 M 8866
+round 10900 M 8866 R 61 K 63 best 8866 pattern
+round 11000 M 8866 R 177 K 202 best 8866 pattern
+round 11100 M 8866 R 205 K 225 best 8866 pattern
+round 11200 M 8866 R 93 K 98 best 8866 pattern
+round 11300 M 8866 R 64 K 69 best 8866 pattern
+round 11400 M 8866 R 148 K 318 best 8866 ball
+round 11500 M 8866 R 148 K 316 best 8866 ball
+round 11600 M 8866 R 140 K 324 best 8866 ball
+round 11700 M 8866 R 165 K 405 best 8866 ball
+round 11800 M 8866 R 44 K 45 best 8866 pattern
+round 11900 M 8866 R 143 K 312 best 8866 ball
+round 12000 M 8866 R 48 K 48 best 8866 pattern
+round 12100 M 8866 R 146 K 166 best 8866 pattern
+round 12200 M 8866 R 163 K 403 best 8866 ball
+round 12300 M 8866 R 84 K 90 best 8866 pattern
+round 12400 M 8866 R 132 K 187 best 8866 pattern
+round 12500 M 8866 R 95 K 100 best 8866 pattern
+round 12600 M 8866 R 50 K 50 best 8866 pattern
+IMPROVE round 12654 M 8867
+RESULT start 8847 best 8867 rounds 12654
+after stage 3, 2026-12-24T07:44:48Z; times:
+0m0.000000s 0m0.010000s
+208m32.560000s 0m0.490000s
+stage 3 output sha256 a63cb391d77a928f7c4f16acac1d08cb2a540c4bb80319ce649b5c1aa5ff4c79, the 8867-word code
+equals the object, byte for byte
+PASS

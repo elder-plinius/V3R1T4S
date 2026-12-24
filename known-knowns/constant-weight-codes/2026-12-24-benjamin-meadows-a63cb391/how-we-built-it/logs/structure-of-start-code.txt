@@ -1,0 +1,11 @@
+code start-8817.txt: 8817 words, n = 25
+<T>	order 5	words in full orbits 8085
+<L>	order 5	words in full orbits 8030
+<Q>	order 5	words in full orbits 6740
+<B>	order 5	words in full orbits 5165
+<T,L>	order 25	words in full orbits 7350
+<T,L,Q>	order 125	words in full orbits 5375
+<T,B,L>	order 125	words in full orbits 3500
+<T,L,Q,B>	order 625	words in full orbits 1875
+non-trivial quadratic shifts: 124, keeping 7623 to 8461 words
+other shifts: 3000, keeping at most 242 words

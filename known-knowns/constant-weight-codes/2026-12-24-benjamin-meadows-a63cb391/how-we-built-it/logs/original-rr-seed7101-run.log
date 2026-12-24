@@ -1,0 +1,223 @@
+start M 8847 ball 5160 blocker hash
+fill: 0 free words, added 0, M 8847
+IMPROVE round 79 M 8848
+IMPROVE round 95 M 8849
+round 100 M 8849 R 156 K 163 best 8849 pattern
+IMPROVE round 158 M 8850
+round 200 M 8850 R 163 K 175 best 8850 pattern
+round 300 M 8850 R 96 K 101 best 8850 pattern
+round 400 M 8850 R 163 K 344 best 8850 ball
+round 500 M 8850 R 161 K 343 best 8850 ball
+round 600 M 8850 R 146 K 327 best 8850 ball
+round 700 M 8850 R 165 K 352 best 8850 ball
+IMPROVE round 777 M 8851
+round 800 M 8851 R 162 K 385 best 8851 ball
+IMPROVE round 843 M 8852
+round 900 M 8852 R 59 K 70 best 8852 pattern
+IMPROVE round 935 M 8853
+round 1000 M 8853 R 89 K 95 best 8853 pattern
+round 1100 M 8853 R 157 K 322 best 8853 ball
+round 1200 M 8853 R 47 K 48 best 8853 pattern
+IMPROVE round 1213 M 8854
+round 1300 M 8854 R 163 K 340 best 8854 ball
+round 1400 M 8854 R 157 K 346 best 8854 ball
+round 1500 M 8854 R 169 K 372 best 8854 ball
+round 1600 M 8854 R 166 K 377 best 8854 ball
+round 1700 M 8854 R 122 K 147 best 8854 pattern
+round 1800 M 8854 R 130 K 173 best 8854 pattern
+round 1900 M 8854 R 182 K 220 best 8854 pattern
+IMPROVE round 1902 M 8855
+round 2000 M 8855 R 158 K 175 best 8855 pattern
+round 2100 M 8855 R 105 K 113 best 8855 pattern
+round 2200 M 8855 R 109 K 121 best 8855 pattern
+round 2300 M 8855 R 101 K 107 best 8855 pattern
+round 2400 M 8855 R 154 K 335 best 8855 ball
+round 2500 M 8855 R 162 K 387 best 8855 ball
+round 2600 M 8855 R 159 K 176 best 8855 pattern
+round 2700 M 8855 R 158 K 341 best 8855 ball
+round 2800 M 8855 R 150 K 188 best 8855 pattern
+round 2900 M 8855 R 160 K 347 best 8855 ball
+round 3000 M 8855 R 53 K 55 best 8855 pattern
+round 3100 M 8855 R 70 K 71 best 8855 pattern
+round 3200 M 8855 R 149 K 323 best 8855 ball
+IMPROVE round 3233 M 8856
+round 3300 M 8856 R 156 K 340 best 8856 ball
+round 3400 M 8856 R 102 K 119 best 8856 pattern
+round 3500 M 8856 R 165 K 382 best 8856 ball
+IMPROVE round 3555 M 8857
+round 3600 M 8857 R 155 K 326 best 8857 ball
+IMPROVE round 3606 M 8858
+round 3700 M 8858 R 90 K 95 best 8858 pattern
+round 3800 M 8858 R 144 K 332 best 8858 ball
+round 3900 M 8858 R 134 K 332 best 8858 ball
+round 4000 M 8858 R 158 K 164 best 8858 pattern
+IMPROVE round 4009 M 8859
+IMPROVE round 4032 M 8860
+round 4100 M 8860 R 89 K 100 best 8860 pattern
+round 4200 M 8860 R 83 K 92 best 8860 pattern
+round 4300 M 8860 R 140 K 322 best 8860 ball
+round 4400 M 8860 R 167 K 340 best 8860 ball
+round 4500 M 8860 R 96 K 99 best 8860 pattern
+IMPROVE round 4509 M 8861
+round 4600 M 8861 R 97 K 114 best 8861 pattern
+round 4700 M 8861 R 167 K 368 best 8861 ball
+round 4800 M 8861 R 87 K 96 best 8861 pattern
+round 4900 M 8861 R 161 K 367 best 8861 ball
+round 5000 M 8861 R 110 K 342 best 8861 ball
+round 5100 M 8861 R 74 K 84 best 8861 pattern
+round 5200 M 8861 R 230 K 284 best 8861 pattern
+round 5300 M 8861 R 162 K 338 best 8861 ball
+round 5400 M 8861 R 58 K 62 best 8861 pattern
+round 5500 M 8861 R 45 K 53 best 8861 pattern
+IMPROVE round 5543 M 8862
+round 5600 M 8862 R 149 K 339 best 8862 ball
+IMPROVE round 5612 M 8863
+round 5700 M 8863 R 248 K 335 best 8863 pattern
+round 5800 M 8863 R 45 K 48 best 8863 pattern
+round 5900 M 8863 R 78 K 88 best 8863 pattern
+round 6000 M 8863 R 263 K 305 best 8863 pattern
+round 6100 M 8863 R 165 K 391 best 8863 ball
+round 6200 M 8863 R 133 K 314 best 8863 ball
+round 6300 M 8863 R 159 K 344 best 8863 ball
+round 6400 M 8863 R 159 K 182 best 8863 pattern
+round 6500 M 8863 R 163 K 377 best 8863 ball
+round 6600 M 8863 R 187 K 201 best 8863 pattern
+round 6700 M 8863 R 48 K 48 best 8863 pattern
+round 6800 M 8863 R 145 K 177 best 8863 pattern
+round 6900 M 8863 R 166 K 347 best 8863 ball
+round 7000 M 8863 R 135 K 313 best 8863 ball
+round 7100 M 8863 R 90 K 96 best 8863 pattern
+round 7200 M 8863 R 144 K 320 best 8863 ball
+IMPROVE round 7212 M 8864
+round 7300 M 8864 R 144 K 327 best 8864 ball
+round 7400 M 8864 R 146 K 169 best 8864 pattern
+round 7500 M 8864 R 142 K 153 best 8864 pattern
+IMPROVE round 7512 M 8865
+round 7600 M 8865 R 90 K 99 best 8865 pattern
+round 7700 M 8865 R 152 K 345 best 8865 ball
+round 7800 M 8865 R 55 K 61 best 8865 pattern
+round 7900 M 8865 R 49 K 53 best 8865 pattern
+round 8000 M 8865 R 53 K 54 best 8865 pattern
+round 8100 M 8865 R 78 K 90 best 8865 pattern
+round 8200 M 8865 R 177 K 362 best 8865 ball
+round 8300 M 8865 R 155 K 349 best 8865 ball
+round 8400 M 8865 R 153 K 325 best 8865 ball
+round 8500 M 8865 R 167 K 348 best 8865 ball
+round 8600 M 8865 R 183 K 195 best 8865 pattern
+round 8700 M 8865 R 119 K 448 best 8865 ball
+round 8800 M 8865 R 208 K 306 best 8865 pattern
+round 8900 M 8865 R 44 K 46 best 8865 pattern
+round 9000 M 8865 R 169 K 346 best 8865 ball
+round 9100 M 8865 R 149 K 349 best 8865 ball
+round 9200 M 8865 R 52 K 52 best 8865 pattern
+round 9300 M 8865 R 139 K 326 best 8865 ball
+round 9400 M 8865 R 62 K 76 best 8865 pattern
+round 9500 M 8865 R 91 K 98 best 8865 pattern
+round 9600 M 8865 R 168 K 198 best 8865 pattern
+round 9700 M 8865 R 188 K 217 best 8865 pattern
+round 9800 M 8865 R 145 K 318 best 8865 ball
+round 9900 M 8865 R 175 K 355 best 8865 ball
+round 10000 M 8865 R 57 K 59 best 8865 pattern
+round 10100 M 8865 R 97 K 98 best 8865 pattern
+round 10200 M 8865 R 163 K 355 best 8865 ball
+round 10300 M 8865 R 159 K 326 best 8865 ball
+round 10400 M 8865 R 168 K 390 best 8865 ball
+round 10500 M 8865 R 160 K 333 best 8865 ball
+round 10600 M 8865 R 103 K 107 best 8865 pattern
+round 10700 M 8865 R 151 K 162 best 8865 pattern
+round 10800 M 8865 R 153 K 348 best 8865 ball
+IMPROVE round 10877 M 8866
+round 10900 M 8866 R 61 K 63 best 8866 pattern
+round 11000 M 8866 R 177 K 202 best 8866 pattern
+round 11100 M 8866 R 205 K 225 best 8866 pattern
+round 11200 M 8866 R 93 K 98 best 8866 pattern
+round 11300 M 8866 R 64 K 69 best 8866 pattern
+round 11400 M 8866 R 148 K 318 best 8866 ball
+round 11500 M 8866 R 148 K 316 best 8866 ball
+round 11600 M 8866 R 140 K 324 best 8866 ball
+round 11700 M 8866 R 165 K 405 best 8866 ball
+round 11800 M 8866 R 44 K 45 best 8866 pattern
+round 11900 M 8866 R 143 K 312 best 8866 ball
+round 12000 M 8866 R 48 K 48 best 8866 pattern
+round 12100 M 8866 R 146 K 166 best 8866 pattern
+round 12200 M 8866 R 163 K 403 best 8866 ball
+round 12300 M 8866 R 84 K 90 best 8866 pattern
+round 12400 M 8866 R 132 K 187 best 8866 pattern
+round 12500 M 8866 R 95 K 100 best 8866 pattern
+round 12600 M 8866 R 50 K 50 best 8866 pattern
+IMPROVE round 12654 M 8867
+round 12700 M 8867 R 88 K 90 best 8867 pattern
+round 12800 M 8867 R 87 K 91 best 8867 pattern
+round 12900 M 8867 R 163 K 182 best 8867 pattern
+round 13000 M 8867 R 135 K 151 best 8867 pattern
+round 13100 M 8867 R 88 K 107 best 8867 pattern
+round 13200 M 8867 R 154 K 344 best 8867 ball
+round 13300 M 8867 R 163 K 399 best 8867 ball
+round 13400 M 8867 R 161 K 339 best 8867 ball
+round 13500 M 8867 R 174 K 367 best 8867 ball
+round 13600 M 8867 R 163 K 376 best 8867 ball
+round 13700 M 8867 R 152 K 320 best 8867 ball
+round 13800 M 8867 R 59 K 67 best 8867 pattern
+round 13900 M 8867 R 162 K 387 best 8867 ball
+round 14000 M 8867 R 166 K 364 best 8867 ball
+round 14100 M 8867 R 123 K 363 best 8867 ball
+round 14200 M 8867 R 67 K 68 best 8867 pattern
+round 14300 M 8867 R 159 K 337 best 8867 ball
+round 14400 M 8867 R 52 K 56 best 8867 pattern
+round 14500 M 8867 R 53 K 55 best 8867 pattern
+round 14600 M 8867 R 168 K 344 best 8867 ball
+round 14700 M 8867 R 168 K 404 best 8867 ball
+round 14800 M 8867 R 165 K 388 best 8867 ball
+round 14900 M 8867 R 52 K 54 best 8867 pattern
+round 15000 M 8867 R 169 K 381 best 8867 ball
+round 15100 M 8867 R 263 K 313 best 8867 pattern
+round 15200 M 8867 R 51 K 67 best 8867 pattern
+round 15300 M 8867 R 86 K 91 best 8867 pattern
+round 15400 M 8867 R 105 K 112 best 8867 pattern
+round 15500 M 8867 R 85 K 116 best 8867 pattern
+round 15600 M 8867 R 164 K 358 best 8867 ball
+round 15700 M 8867 R 120 K 309 best 8867 ball
+round 15800 M 8867 R 163 K 366 best 8867 ball
+round 15900 M 8867 R 161 K 345 best 8867 ball
+round 16000 M 8867 R 172 K 199 best 8867 pattern
+round 16100 M 8867 R 154 K 336 best 8867 ball
+round 16200 M 8867 R 229 K 325 best 8867 pattern
+round 16300 M 8867 R 135 K 319 best 8867 ball
+round 16400 M 8867 R 86 K 95 best 8867 pattern
+round 16500 M 8867 R 93 K 94 best 8867 pattern
+round 16600 M 8867 R 165 K 349 best 8867 ball
+round 16700 M 8867 R 159 K 340 best 8867 ball
+round 16800 M 8867 R 159 K 327 best 8867 ball
+round 16900 M 8867 R 158 K 335 best 8867 ball
+round 17000 M 8867 R 156 K 359 best 8867 ball
+round 17100 M 8867 R 160 K 335 best 8867 ball
+round 17200 M 8867 R 156 K 344 best 8867 ball
+round 17300 M 8867 R 102 K 107 best 8867 pattern
+round 17400 M 8867 R 67 K 70 best 8867 pattern
+round 17500 M 8867 R 102 K 112 best 8867 pattern
+round 17600 M 8867 R 74 K 76 best 8867 pattern
+round 17700 M 8867 R 154 K 179 best 8867 pattern
+round 17800 M 8867 R 136 K 320 best 8867 ball
+round 17900 M 8867 R 118 K 314 best 8867 ball
+round 18000 M 8867 R 92 K 93 best 8867 pattern
+round 18100 M 8867 R 94 K 104 best 8867 pattern
+round 18200 M 8867 R 161 K 351 best 8867 ball
+round 18300 M 8867 R 169 K 363 best 8867 ball
+round 18400 M 8867 R 212 K 227 best 8867 pattern
+round 18500 M 8867 R 167 K 403 best 8867 ball
+round 18600 M 8867 R 165 K 351 best 8867 ball
+round 18700 M 8867 R 167 K 410 best 8867 ball
+round 18800 M 8867 R 163 K 368 best 8867 ball
+round 18900 M 8867 R 256 K 314 best 8867 pattern
+round 19000 M 8867 R 153 K 339 best 8867 ball
+round 19100 M 8867 R 66 K 69 best 8867 pattern
+round 19200 M 8867 R 62 K 63 best 8867 pattern
+round 19300 M 8867 R 162 K 347 best 8867 ball
+round 19400 M 8867 R 117 K 318 best 8867 ball
+round 19500 M 8867 R 63 K 64 best 8867 pattern
+round 19600 M 8867 R 147 K 319 best 8867 ball
+round 19700 M 8867 R 105 K 121 best 8867 pattern
+round 19800 M 8867 R 80 K 86 best 8867 pattern
+round 19900 M 8867 R 63 K 65 best 8867 pattern
+round 20000 M 8867 R 46 K 49 best 8867 pattern
+RESULT start 8847 best 8867 rounds 20000
