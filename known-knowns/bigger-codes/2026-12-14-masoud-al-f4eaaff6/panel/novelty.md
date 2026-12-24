@@ -1,0 +1,18 @@
+# Novelty review for A(27,6,9)
+
+context: subagent
+
+At 2026-12-14T13:08:51Z, the raw Brouwer table gave 8,326 [Ali] ≤ A(27,6,9) ≤ 23,673. The `d=6` table stops at weight 13 in row 27. Complementation identifies A(27,6,18) with the same cell and gives that cell the same lower and upper bounds. The candidate contains 8,328 words, an increase of 2 over the highest lower bound I found. See `RECORD.md` for the fetch receipt. [Brouwer’s table](https://aeb.win.tue.nl/codes/Andw.html)
+
+I searched the last 24 months for the direct and complementary parameters and checked Echols’s Table 1 and Lysenstøen’s four improved bounds. I also checked Rosin’s Table 1, Dzoba’s prescribed-automorphism paper and Iskandar’s cyclic-orbit paper, and Chang’s single-cell upper-bound paper. These sources provide no higher value for the target. [Echols](https://arxiv.org/html/2608.13906v1) · [Lysenstøen](https://arxiv.org/html/2607.19550v1) · [Dzoba](https://arxiv.org/html/2610.24025v1) · [Iskandar](https://arxiv.org/html/2611.24958v1) · [Chang](https://arxiv.org/abs/2611.00173) · [Rosin](https://arxiv.org/html/2603.00174v1)
+
+I checked V3R1T4S’s trophy case, the `constant-weight-codes` and `bigger-codes` records, and open and closed PR search results. The previous V3R1T4S trophy is 8,325 words, credited to a Daniel Gangl 8,324-word seed. The 8,326-word bound is also the subject of open V3R1T4S PR #1397 and source PR #64. Dzoba reports an 8,112-word construction and quotes the earlier 8,324 table value. [Trophy entry](https://github.com/elder-plinius/V3R1T4S/blob/main/TROPHY_CASE.md) · [PR #1397](https://github.com/elder-plinius/V3R1T4S/pull/1397) · [Source PR #64](https://github.com/DenysPiven/constant-weight-codes/pull/64) I checked the public CWC and Echols source trees and release listings. The upstream CWC, V3R1T4S and Echols GitHub release endpoints returned no releases. [V3R1T4S PRs](https://github.com/elder-plinius/V3R1T4S/pulls?q=is%3Apr+constant-weight-codes) · [CWC upstream](https://github.com/DenysPiven/constant-weight-codes) · [Echols’s repository](https://github.com/williamechols/cwc-seeded-tabu-search)
+
+The adjacent published certificates give these one-coordinate shortening maxima. Padding any eligible length-26 code from the table gives a smaller cardinality as well. Coordinate relabelling, complementation and deletion preserve or reduce cardinality.
+
+- 11,388 words for A(28,6,9) give at most 7,735 words across all 28 coordinate slices fixed to 0. [Certificate](https://aeb.win.tue.nl/codes/cwc/d6/a28.6.9.11388H)
+- 19,227 words for A(28,6,10) give at most 7,293 words across all 28 coordinate slices fixed to 1. [Certificate](https://aeb.win.tue.nl/codes/cwc/d6/a28.6.10.19227H)
+
+The certificate credited to Masoud Alipour is the closest public construction I found. The submitted `code.txt` retains 8,277 of its 8,326 words, removes 49 and inserts 51. In the bipartite graph with an edge for each cross-conflict at Hamming distance below six, the changes form 1 component of size 49 removed / 51 inserted. I also exhausted every weight-9 word at length 27: zero outside words can be inserted while preserving the public certificate, and none of the 26 outside words with exactly one blocker form a distance-six pair sharing that blocker. Thus a direct insertion or a one-word-for-two swap cannot improve the public certificate. I count this coordinated enlargement as a new lower-bound witness under step 6. The exhaustive check covers direct insertions and one-word-for-two exchanges, while the component counts describe the submitted changes. [Public same-cell certificate](https://aeb.win.tue.nl/codes/cwc/d6/a27.6.9.8326H)
+
+pass: true
