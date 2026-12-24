@@ -23,6 +23,5 @@ This package establishes a lower bound for this cell. The exact maximum remains 
 
 Masoud ([masoud-al](https://github.com/masoud-al)) ran the search and obtained the witness.
 The search builds on [Denys Piven's constant-weight-codes project](https://github.com/DenysPiven/constant-weight-codes).
-The search was seeded from the exact published 8,326-word certificate credited to Masoud Alipour: [A(27,6,9) = 8,326](https://aeb.win.tue.nl/codes/cwc/d6/a27.6.9.8326H).
+The seed was the exact [previous 8,326-word certificate](https://aeb.win.tue.nl/codes/cwc/d6/a27.6.9.8326H) published by Brouwer and credited to Masoud Alipour.
 [Brouwer's tables](https://aeb.win.tue.nl/codes/Andw.html) list the previous bound and attribution.
-[Previous certificate](https://aeb.win.tue.nl/codes/cwc/d6/a27.6.9.8326H)
