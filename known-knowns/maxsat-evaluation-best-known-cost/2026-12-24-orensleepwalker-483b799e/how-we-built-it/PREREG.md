@@ -1,0 +1,17 @@
+Frozen UTC: 2026-12-24T15:32:27Z
+Purpose: one claim on target maxsat-evaluation-best-known-cost for the family bnn-verification, version 3: 2 instances (7228cf74c3, e8d9dce1cd), each a separate full win, with new and lower assignments (3 and 14) replacing version 2's (5 and 42). e8d9dce1cd has family 'unknown' in meta.db; its MSE 2020 file name places it in this benchmark (CLAIM.md).
+Earlier versions: runs/2026-12-21-0110-maxsat-bnn2 (version 2, costs 5 and 42, panel 3/3 pass on 2026-12-24, not filed; its NOVELTY reviewer found costs 3 and 15 with his own search and a public cost of 25 on 7228cf74c3 that version 2 had missed); runs/2026-12-21-0110-maxsat-bnn (frozen, never built).
+Disclosure: the assignments were found before this plan was frozen, in exploratory searches on 2026-12-24 (provenance/ in the claim): 7228cf74c3 cost 3 first by the version 2 NOVELTY reviewer, then independently by the claim author's exhaustive enumeration in a model of the network; e8d9dce1cd cost 14 by the claim author's runs of that reviewer's tabu search. Both were expanded to full assignments by unit propagation and checked before the freeze with an independent checker and the GBD hash. This plan fixes the objects, the checks and the counting rule.
+null_test: not needed because each result is an explicit complete assignment checked by a deterministic checker against a published number; no statistic or chance enters the decision.
+
+Objects (fixed now, sha256):
+8f6aad4a828257d2292a0cb1335f3f14dce8b3296c05806d694164924d163f51  object/7228cf74c3606b3ef226831276a20707.sol.xz  cost 3
+ae53f5080a0a0975f4aa1b792648373a5828654003bd6ce88b281d90582becb0  object/e8d9dce1cd33f43868d4d6e975bcca70.sol.xz  cost 14
+Board: meta.db fetched 2026-12-24T15:31:19Z, sha256 68255bd64fdbed02a6d0120963f8530812d1b723eed8947384e156122cd32b4a (unchanged from version 2).
+Criterion: the bank's success criterion (target.md), separately for each row: meta.db has disqualified 'no', optimal_cost 'unknown', a numeric best_known_cost B and a family other than aes/aes-key-recovery; gbdc.wcnfhash of the instance file equals the row's hash; build/verify.py (sha256 50061f197c36d7c09ab35c5da7765b8f92d824b0a8efdff9da42904c287c76bb) finds every variable assigned once, no falsified hard clause, the listed cost, and a cost strictly below B.
+Novelty rule: the cost must also be strictly below every public cost we know for the same instance (rows.csv, public_best and public_source): 25 for 7228cf74c3 (nnarodytska/maxrr, MaxHS upper bound), 85 for e8d9dce1cd. A row is dropped if any public source shows a cost at or below ours, or a proven optimum.
+Counting rule: a row that fails any check is dropped and listed; the others stand on their own. Before filing, meta.db is fetched again and rows that moved are withdrawn.
+Not claimed: optimality (the model check in CLAIM.md is evidence, not a proof on the WCNF files); anything about the network or its robustness beyond the cost of the given file; any search method as new.
+Known gaps: none beyond CLAIM.md's limits (the model check is done in a re-implementation of the network, not on the WCNF; the logs in github.com/msakai/bnn-verification were searched by file name, not opened).
+Instances: not included in claim/ (140 MB each, 132.7 million clauses); rows.csv gives sha256 and source, code/fetch.py downloads them.
+Review: three fresh reviewers (REPRODUCE, NOVELTY, CRITERION), each seeing only the claim folder (novelty also the public web; criterion also the bank entry and kit rules). All three must pass.
