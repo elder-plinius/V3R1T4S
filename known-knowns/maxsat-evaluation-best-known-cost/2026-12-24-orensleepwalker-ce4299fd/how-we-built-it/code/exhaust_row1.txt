@@ -1,0 +1,3 @@
+L=1 allowed=5 subsets=32 -> no subset flips: cost <= 1 impossible in this model
+L=2 allowed=13 subsets=8192 -> no subset flips: cost <= 2 impossible in this model
+L=3 allowed=19 subsets=524288 -> FLIP FOUND (subset 42101)

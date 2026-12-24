@@ -1,0 +1,5 @@
+L=25 allowed=142 -> FOUND cost 25 (steps 437, restarts 2, best slack 1, 3.2s)
+L=20 allowed=110 -> not found (steps 5240, restarts 14, best slack -5, 40.0s)
+L=15 allowed=84 -> FOUND cost 15 (steps 3607, restarts 9, best slack 0, 15.9s)
+L=10 allowed=59 -> not found (steps 11267, restarts 36, best slack -5, 40.0s)
+L=6 allowed=34 -> not found (steps 18622, restarts 62, best slack -9, 43.1s)
