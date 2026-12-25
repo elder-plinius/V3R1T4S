@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+matrix-1-to-n2-extremal-det-perm,"p1: A350859(7) (maximum permanent of a 7 x 7 matrix filled with the first 49 primes)",734767410804026256,706643486981929248 (p1 reference recomputed from the A350566(7) rank pattern; no published OEIS bound),2026-12-25T17:37:33Z,data/A350859_7_matrix.txt,28123549cf5daee4d5bd89a949295bbc3d9d501c9a2ad7b9449aa851a285f9f7
