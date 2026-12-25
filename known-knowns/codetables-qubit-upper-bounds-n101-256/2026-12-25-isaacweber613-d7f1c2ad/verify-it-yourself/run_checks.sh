@@ -1,0 +1,22 @@
+#!/bin/sh
+cd "$(dirname "$0")/.." || { echo FAIL; exit 1; }
+if command -v python3 >/dev/null 2>&1; then _PY=python3; else _PY=python; fi
+"$_PY" - <<'MANIFEST_CHECK' || { echo FAIL; exit 1; }
+import hashlib, pathlib, sys
+for line in pathlib.Path("SHA256SUMS").read_text(encoding="utf-8").splitlines():
+    if not line.strip():
+        continue
+    h, rel = line.split(None, 1)
+    rel = rel.strip().lstrip("*")
+    p = pathlib.Path(rel)
+    if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest() != h:
+        print("FAIL: SHA256 mismatch for", rel)
+        sys.exit(1)
+MANIFEST_CHECK
+# Run from the package folder: sh verify-it-yourself/run_checks.sh
+ok=1
+for f in object/cert_194_1_64_sh.json object/cert_194_1_65_sh.json; do
+  python3 -I verify-it-yourself/check_cert.py "$f" || ok=0
+  python3 -I verify-it-yourself/check2_recurrence.py "$f" || ok=0
+done
+if [ $ok = 1 ]; then echo PASS; else echo FAIL; exit 1; fi
