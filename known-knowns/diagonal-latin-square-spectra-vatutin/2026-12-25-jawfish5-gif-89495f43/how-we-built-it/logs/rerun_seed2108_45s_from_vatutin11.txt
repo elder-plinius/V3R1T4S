@@ -1,0 +1,6 @@
+# rerun while packaging: ls_dls_search 21 2108 45 0 <Vatutin live n=21 square> out; cmp out object: differs (continued to 6 intercalates)
+RESULT n=21 seed=2108 start=11 best=6 iters=13093888 acc=149611 valid=1 recount=6
+n=21 seed=2108 new best 10 at iter 274973
+n=21 seed=2108 new best 8 at iter 277477
+n=21 seed=2108 new best 7 at iter 277805
+n=21 seed=2108 new best 6 at iter 10711845

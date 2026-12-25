@@ -1,0 +1,13 @@
+# How we found it (contributor text, unverified)
+
+The brief was the V3R1T4S target diagonal-latin-square-spectra-vatutin: find an explicit diagonal Latin square of order n (10 <= n <= 28) that strictly improves one listed cell of Vatutin's OEIS proving lists, here the minimum number of intercalates in a diagonal Latin square (A307163). This package claims only A307163(21).
+
+Setting the bar. We fetched the OEIS A307163 entry and its proving list a307163_4.txt, which give a(21) <= 11, and Eduard I. Vatutin's own live proving list https://evatutin.narod.ru/A307163_proving_list.txt (last modified Nov 14 2026), which gives "n=21, a(21)<=11". The square posted there under that header is a diagonal Latin square with 11 intercalates when recounted, so the live bar for this cell is <= 11.
+
+What worked. We wrote a randomized local search in C (how-we-built-it/ls_dls_search.c). It proposes cycle switches between two rows, two columns or two symbols, keeps a move only if the square is still a diagonal Latin square, and accepts or rejects it by simulated annealing on the intercalate count, with restarts from the best square and random kicks when stuck. Each run had a 12-second time limit. For n = 21 the recorded runs were seed 2108 (start 11, best 7, reached through 10 at iteration 274973, 8 at iteration 277477 and 7 at iteration 277805), seed 2115 from the same start square (start 11, best 8) and seed 2122 from the 7-intercalate square (start 7, best 7). The start square of seeds 2108 and 2115 is the square posted under "n=21, a(21)<=11" in Vatutin's proving list, a diagonal Latin square with 11 intercalates. The seed-2108 output is object/A307163_n21.txt.
+
+What we could not fully reconstruct. No provenance gap: the start square of the seed-2108 run is the posted n = 21 square, which is kept in the package as how-we-built-it/controls/vatutin_proving_list_n21_11.txt.
+
+Checking. Two independently written verifiers, one in C and one in Python, both confirm that the object is a 21 x 21 diagonal Latin square with exactly 7 intercalates, and both recount Vatutin's live baseline square as 11.
+
+Limits. The search is heuristic and randomized, so 7 is an upper bound for A307163(21), not a minimum. The solver stops on wall-clock time, and the same seed keeps improving if it runs longer: a 45-second rerun of seed 2108 from the same start square continued to 6 intercalates. That later square is a different object and is not claimed in this package, which claims only the object with 7. Any output square can be checked with the verifiers; the claim rests on the object file itself.
