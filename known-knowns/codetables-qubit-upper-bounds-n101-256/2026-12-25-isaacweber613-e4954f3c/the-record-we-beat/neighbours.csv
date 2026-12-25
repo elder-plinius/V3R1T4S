@@ -1,0 +1,7 @@
+n,k,relation,source,listed_upper,implies_upper
+100,5,live table cell,"codetables full table snapshot",32,32
+101,4,R3 from (100,5),propagate.py,34,33
+102,3,R3 from (101,4),propagate.py,35,34
+102,4,R1 from (102,3),propagate.py,35,34
+102,4,closure (live table only),propagate.py,,34
+102,4,closure (live plus 68 known-knowns claims),propagate.py,,34
