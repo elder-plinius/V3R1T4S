@@ -1,0 +1,13 @@
+# VERDICT (criterion skeptic)
+
+context: subagent (fresh context, claim copy only)
+
+- Scope: CLAIM.md targets codetables-qubit-upper-bounds-n101-256 at (n,k)=(189,1); n=189 lies in 101..256 and k=1.
+- Live cell and table: data/QECC_q4_n189_k1_claimtime.html (HTTP 200, Date 2026-12-23T15:52:28 GMT in data/QECC_q4_n189_k1_headers.txt; sha256 e71e5b3b29df202e1a0243231cc8c18b22580ce4494ceb898dcc38dfe1367283 matches CLAIM.md) reports lower 37, upper 63. Full table data/qubit_table_full_n1-256.html sha256 26245491ba119789eb338424ade4e6b5a74dd46e12df7cec47dd79845de4b0b6 matches CLAIM.md; check/parse_table.py yields 33152 cells with n-range 1..256 and parsed (189,1)=[37,63].
+- Certificates at d=63 and d=62: object/cert_189_1_63_sh.json (n=189,k=1,d=63,shadow=true) and object/cert_189_1_62_sh.json (n=189,k=1,d=62,shadow=true) match their claimed sha256 hashes. check/check_cert.py exited 0 with VERIFIED output (value=2865 digits, 62+2+63 multipliers at d=63; value=2209 digits, 61+2+62 multipliers at d=62; max column coefficient <=0 in both), and check/check2_recurrence.py exited 0 PASS on both using the three-term recurrence and exact Fractions. Both checkers enforce exact integer/Fraction arithmetic, all Farkas column coefficients <=0, positive certificate value, and valid equality/inequality/shadow multiplier indices and signs. Infeasibility at d=62 rules out any distance >=62 because a code of distance d'>=62 satisfies the d=62 equalities for j<62, the inequalities for j>=62, and shadow nonnegativity; hence the upper bound is at most 61, strictly below live 63 by 2.
+- Propagation closure: check/propagate.py on the parsed live table gives closure (189,1)=63; with data/accepted_overrides.json (68 entries, no 189,k key) closure is 63; including all 1355 rows of data/hexagon_grassl_updates_v2.csv (no direct (189,1) entry; only (189,4..10)) closure remains 63. Thus 61 is not already implied by the standard propagation rules.
+- Prior/public status: CLAIM.md reports none of 68 accepted packages, 597 open PRs, or TROPHY_CASE names this cell or target; by scoping I did not inspect the repo or PR snapshot, and no file in claim/ contradicts that report.
+
+confirmed_scope: For n=189 (in 101..256) and k=1, two independently re-checked exact Farkas certificates (object/cert_189_1_63_sh.json and object/cert_189_1_62_sh.json) refute the shadow-enumerator quantum weight-enumerator LP at the live upper bound d=63 and at d=62, proving no [[189,1,d]] stabilizer code exists for d>=62 and lowering the live cell-page upper bound 63 to at most 61, while live, accepted-override, and Hexagon-row propagation closures at (189,1) all remain 63 and CLAIM.md reports no prior public claim on this cell.
+
+pass: true
