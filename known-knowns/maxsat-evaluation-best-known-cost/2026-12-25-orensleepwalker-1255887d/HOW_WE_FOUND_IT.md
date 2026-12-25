@@ -1,0 +1,2 @@
+# How we found it (contributor text, unverified)
+These files encode learning a Bayesian network of bounded tree-width (limit 2 or 3) from data scores: each variable picks a parent set, the cost is the negated score. General MaxSAT solvers stalled above our costs. We searched over parent sets directly, letting the original file (held in a SAT solver) accept or reject every move, which kept every step valid for the file itself. Each final answer was checked on the original WCNF file.
