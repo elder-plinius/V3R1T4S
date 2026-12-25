@@ -1,0 +1,2 @@
+# rerun while packaging: ls_dls_search 16 1615 2 0 <Vatutin live n=16 square> out; cmp out object: differs (stopped before iteration 1818400)
+RESULT n=16 seed=1615 start=2 best=2 iters=1133568 acc=12238 valid=1 recount=2
