@@ -1,0 +1,2 @@
+status: CONFIRMED_SOLUTION
+confirmed_scope: For the single explicit object at (n,k,c) = (27,9,16) in object.json, S is a 34 x 54 GF(2) matrix of rank 34 = n-k+c with symplectic Gram rank 32 = 2c, full exact enumeration of all 2^20 vectors in span(S)^perp excluding the 4-vector intersection span(S) cap span(S)^perp gives d = 10 with 9 minimizers, independent full enumeration of all 4^10 classical codewords agrees, and the saved table page of verified sha256 c84dea1ab3b3657e268462019569f0bf6b3cb15872ae0675d47ae9ae62536e6a records [[27,9,9-18;16]]_2, satisfying 9 < 10 <= 18.
