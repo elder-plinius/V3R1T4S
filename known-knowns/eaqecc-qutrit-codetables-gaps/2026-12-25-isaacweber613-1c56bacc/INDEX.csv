@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+eaqecc-qutrit-codetables-gaps,"(n=32,k=15,c=9)",10,"9-14 ([[32,15,9-14;9]]_3)",2026-12-23T15:42:11Z,object/eaqecc_32_15_10_9.json,1c56bacca795888184c3243be827c9fcd59efe67fac11f7c45e93991d5d79d70
