@@ -1,0 +1,17 @@
+Frozen UTC: 2026-12-21T14:36:06Z
+Purpose: one claim on target maxsat-evaluation-best-known-cost for the family bounded-treewidth-bayesian-networks: 2 instances, each a separate full win (project lead, 2026-12-21: only the clean rows; one claim per small family).
+Disclosure: the assignments and the evidence were found in exploratory work before this plan was frozen. This plan fixes the objects, the checks and the counting rule. Both answers: Andy (Claude Code), 2026-12-21, file_anneal.py: simulated annealing over parent sets, in which the original file, held in a SAT solver, accepts or rejects every candidate; about 300 s. Starts: 6e33df7fcb from Charlie's (Antigravity) Loandra answer of cost 50124399153 (2026-12-18), 0c0a29fa05 from Charlie's CP-SAT answer of cost 49911103569 (2026-12-20). No published assignment or network was used as a start; published costs were used only as numbers to beat.
+
+null_test: not needed because each result is an explicit complete assignment checked by a deterministic checker against a published number; no statistic or chance enters the decision.
+
+Objects (fixed now, sha256):
+8144f3f6989aefcfc7ebcc539ac02aee96d8f6de8dd4587c31fc4a801efab0e5  object/6e33df7fcb2ffecd52a125a8d3a4fa2e.sol.xz  cost 49978139691
+affea3b9ea899e18c667af7eaec7b22a5ac806fe3fa519e6d7b5069c1b6671e7  object/0c0a29fa0592bda0bdc60af531d271ae.sol.xz  cost 49898579768
+Board: meta.db fetched 2026-12-21T14:28:50Z, sha256 68255bd64fdbed02a6d0120963f8530812d1b723eed8947384e156122cd32b4a.
+Criterion: the bank's success criterion (target.md), separately for each row: meta.db has disqualified 'no', optimal_cost 'unknown', a numeric best_known_cost B and a family other than aes/aes-key-recovery; gbdc.wcnfhash of the instance file equals the row's hash; build/verify.py (sha256 50061f197c36d7c09ab35c5da7765b8f92d824b0a8efdff9da42904c287c76bb) finds every variable assigned once, no falsified hard clause, the listed cost, and cost < B.
+Novelty rule: the cost must also be strictly below every public cost we know for the same instance, and below every published cost of a file or network with the same scores and the same or a stricter width limit. A number printed for a timed-out run is set aside only if it is below a proved lower bound of the file.
+Left out of the family's 7 won rows: a8f2daae61, 72317f1645, 3e71614d6e (these files accept networks wider than their limit, and a published score without a limit is at or below ours or may be reachable), e64772b2c6 and b508d50132 (a published network score for the same data is below ours, though the files reject the networks we rebuilt at that score).
+Counting rule: a row that fails any check is dropped and listed; the others stand on their own. Before filing, meta.db is fetched again and rows that moved are withdrawn.
+Not claimed: optimality; partial wins p1 and p2; a record for the Bayesian-network problem beyond the cost of the given files; any search method as new.
+Known gaps: the per-file tables of the 2015 evaluation, which used both files, are not archived (only summary pages are), so 2015 values are unknown to us. Neither row is proved optimal. The bound in evidence/ rests on a script and unit propagation, not on a formal proof file.
+Review: three fresh reviewers (REPRODUCE, NOVELTY, CRITERION), each seeing only the claim folder (novelty also the public web; criterion also the bank entry and kit rules). All three must pass.
