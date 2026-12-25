@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+golomb-square-grid-distinct-distances,"A193838(20) (smallest k such that 20 points of the k x k lattice grid have all mutual distances distinct)",32 (upper bound),<= 33 (OEIS A193838 comments; AZsPCs 2009),2026-12-25T18:28:56Z,data/A193838_20_k32.txt,5488a15359d42d84e67256bcde5adaa46e55dd04f2e744f591356ae068c953c5
