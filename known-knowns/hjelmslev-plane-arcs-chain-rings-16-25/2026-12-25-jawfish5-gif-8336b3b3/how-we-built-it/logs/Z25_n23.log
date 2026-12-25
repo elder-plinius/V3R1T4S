@@ -1,0 +1,3 @@
+FOUND n=23 k=566 (t=2.439s, steps=394754, restarts=1)
+FOUND n=23 k=567 (t=2.741s, steps=446012, restarts=1)
+DONE n=23 best_k=567 (tried k=568, best_E=12, steps=3350063, restarts=16)
