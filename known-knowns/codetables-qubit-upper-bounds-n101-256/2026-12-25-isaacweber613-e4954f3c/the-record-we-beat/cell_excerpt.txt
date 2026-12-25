@@ -1,0 +1,13 @@
+cell: [[102,4]]
+live lower bound: 20
+live upper bound: 35
+source URL (cell): https://codetables.de/QECC.php?q=4&n=102&k=4
+cell fetch UTC: 2026-12-23T15:26:34Z (HTTP 200)
+cell page sha256: 501c088103a7f820b7fa9b31088fc5c092eca72c04dacaae4f15e9d636873162
+source URL (full table): https://www.codetables.de/QECC/Tables_color.php?q=4&n0=1&n1=256&k0=0&k1=256
+full table fetch UTC: 2026-12-23T15:16:43Z (HTTP 200)
+full table sha256: 26245491ba119789eb338424ade4e6b5a74dd46e12df7cec47dd79845de4b0b6
+extracted text: Bounds on [[102,4]] lower bound: 20 upper bound: 35
+propagation closure (live-only): 34
+propagation closure (live + 68 known-knowns claimed values): 34
+certified new upper bound: 33
