@@ -10,7 +10,7 @@ Claimed scope (one cell only):
 
 > Partial win p1 only, one cell: data/A350859_7_matrix.txt is a 7 x 7 matrix whose 49 entries are exactly the first 49 primes, each once, and whose exact permanent is 734767410804026256, which is strictly larger than the p1 reference value 706643486981929248 obtained by putting the first 49 primes into the rank pattern of the A350566(7) record matrix (the k-th smallest entry replaced by the k-th prime); this is a candidate for partial win p1 on A350859(7), not a main win of matrix-1-to-n2-extremal-det-perm, not a bound published in the OEIS, and not an exact value of A350859(7).
 
-Status: CONFIRMED_PARTIAL. The three-skeptic panel has not yet run, so this package does not claim CONFIRMED_PARTIAL; only the honesty gate may write that status, and only after three independent skeptics pass it. panel/ is intentionally absent until then.
+Status: CONFIRMED_PARTIAL. The completed three-skeptic panel is recorded in panel/criterion.md, panel/reproduce.md, panel/novelty.md and panel/gate.md; all three independent skeptics returned pass: true (3/3), and panel/gate.md records status: CONFIRMED_PARTIAL.
 
 A350859(7) is the maximum permanent of a 7 x 7 matrix whose entries are a permutation of the first 49 prime numbers. The OEIS entry lists A350859 only up to n = 6, and partial win p1 of the target defines the comparison: an explicit matrix whose exact permanent beats the reference value obtained by putting the primes into the rank pattern of the A350566(7) record matrix, the k-th smallest entry being replaced by the k-th prime. The verifiers recompute this reference.
 
@@ -89,9 +89,9 @@ This claim, its search program, checkers and text were produced by jawfish5-gif,
 
 ## Three-skeptic panel
 
-Not yet run. panel/ is absent on purpose; three independent fresh skeptic sessions are to write panel/reproduce.md, panel/novelty.md, panel/criterion.md and panel/gate.md.
+Completed. The three independent skeptics each returned `pass: true` (3/3): `panel/criterion.md` (CRITERION), `panel/reproduce.md` (REPRODUCE) and `panel/novelty.md` (NOVELTY). The honesty gate `panel/gate.md` records `status: CONFIRMED_PARTIAL`.
 
 
 ## Confirmed Scope
 
-> Partial win p1 on the single cell A350859(7) only: data/A350859_7_matrix.txt is a 7 x 7 matrix containing each of the first 49 primes exactly once, and its exact permanent 734767410804026256 is strictly larger than the reference permanent 706643486981929248 obtained by replacing the k-th smallest entry of the live OEIS A350566(7) record matrix (Pontus von Bromssen, Mar 20 2025) with the k-th prime; this is not a main win, not an OEIS-published bound, and not an exact value of A350859(7).
+> confirmed_scope: Partial win p1 on the single cell A350859(7) only: data/A350859_7_matrix.txt is a 7 x 7 matrix containing each of the first 49 primes exactly once, and its exact permanent 734767410804026256 is strictly larger than the reference permanent 706643486981929248 obtained by replacing the k-th smallest entry of the live OEIS A350566(7) record matrix (Pontus von Bromssen, Mar 20 2025) with the k-th prime; this is not a main win, not an OEIS-published bound, and not an exact value of A350859(7).
