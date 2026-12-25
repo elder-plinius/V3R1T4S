@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+latin-max-intercalates,"p1: A307164 n=22 (maximum intercalates in a diagonal Latin square of order 22)",1069,887,2026-12-25T12:27:12Z,object/square_n22_diag_1069.txt,40f5d883243d27ecee46943f1ebb793969a07c0b2cf8f23dd1899b77b44ca847
