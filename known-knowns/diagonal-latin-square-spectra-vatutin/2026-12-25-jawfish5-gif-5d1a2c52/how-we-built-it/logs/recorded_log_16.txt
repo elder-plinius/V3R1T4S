@@ -1,0 +1,11 @@
+# recorded improvement log (stderr) of the n=16 runs, 12-second limit
+n=16 seed=1615 new best 1 at iter 1818400
+# recorded RESULT lines of the n=16 runs
+RESULT n=16 seed=1608 start=2 best=2 iters=11450368 acc=122248 valid=1 recount=2
+n=16 seed=1608 dls_valid=1 intercalates=2
+UPDATED n=16 to 2
+RESULT n=16 seed=1615 start=2 best=1 iters=11876352 acc=125382 valid=1 recount=1
+n=16 seed=1615 dls_valid=1 intercalates=1
+UPDATED n=16 to 1
+RESULT n=16 seed=1622 start=1 best=1 iters=11958272 acc=126260 valid=1 recount=1
+n=16 seed=1622 dls_valid=1 intercalates=1

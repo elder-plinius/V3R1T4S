@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+diagonal-latin-square-spectra-vatutin,"A307163(16) (minimum intercalates in a diagonal Latin square of order 16)",1,2,2026-12-25T15:47:10Z,object/A307163_n16.txt,5d1a2c52c4fe5752385d5ce95f9bb943120cdb6291d869f6795cc7c739ff06b6

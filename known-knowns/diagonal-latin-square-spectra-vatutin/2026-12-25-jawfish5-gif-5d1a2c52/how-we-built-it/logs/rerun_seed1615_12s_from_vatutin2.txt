@@ -1,0 +1,3 @@
+# rerun while packaging: ls_dls_search 16 1615 12 0 <Vatutin live n=16 square> out; cmp out object: identical
+RESULT n=16 seed=1615 start=2 best=1 iters=5082112 acc=53860 valid=1 recount=1
+n=16 seed=1615 new best 1 at iter 1818400
