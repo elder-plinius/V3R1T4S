@@ -1,0 +1,4 @@
+- `find_packing.py`: the search in one script (random restarts, orbit replacement, symmetry-free relaxation).
+- `engine.py`: smoothed-maximum objective over orbit representatives and an L-BFGS minimiser.
+- `polish.py`: sequential linear programs with a trust region on the true maximum, the last step used on the object.
+- `PREREG.md`: the success rule, written before any result.
