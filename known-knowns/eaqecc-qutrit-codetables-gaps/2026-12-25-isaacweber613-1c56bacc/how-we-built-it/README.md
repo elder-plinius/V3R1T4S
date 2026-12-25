@@ -1,0 +1,3 @@
+# How the object was built
+
+`build_eaqecc.py` is the construction script from the run (it reads the earlier workspace's [32,19,10]_9 object and GF(9) helpers, which are not shipped in this package; the built object is shipped byte-identically as `object/eaqecc_32_15_10_9.json`). The construction is: G9 is the 19 x 32 generator matrix of the classical [32,19,10]_9 code over GF(9)=GF(3)[w]/(w^2-w-1); D9 is its Hermitian dual (13 x 32, rank 13); S = phi(D9) has 26 rows and 64 columns over GF(3), where phi(a+bw)=(a|b) and rows r and w*r are included for each row r of D9. The hull dimension K - rank(G G^H)=4, so k=K-4=15 and c=32-K-4=9. The weight-10 witness vector in the object lies in C and outside the hull, giving EA distance exactly 10.
