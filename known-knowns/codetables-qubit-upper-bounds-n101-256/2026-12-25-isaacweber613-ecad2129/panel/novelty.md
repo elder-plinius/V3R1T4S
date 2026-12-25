@@ -1,0 +1,10 @@
+# VERDICT (novelty skeptic)
+context: subagent (fresh context, claim copy only)
+
+- Primary table fetch (one attempt, no retries, UA naming V3R1T4S): https://codetables.de/QECC.php?q=4&n=195&k=1 fetched 2026-12-23T15:58:31Z–15:58:32Z UTC, HTTP 200. Value: lower bound 38, upper bound 65. SHA-256 461231b53dcd99a198d3f9f63b3459f3cadcfa79fe4b40f40edc1b6621e86d8c, identical to saved claim-time page data/QECC_q4_n195_k1_claimtime.html (Date: Wed, 23 Dec 2026 15:52:29 GMT). Saved full table hash also matches CLAIM.md.
+- Claimed bound 63 is strictly below live 65 (improvement 2). Both independent checkers pass on object/cert_195_1_64_sh.json and object/cert_195_1_65_sh.json: `check/check_cert.py` and `check/check2_recurrence.py` verify exact Farkas infeasibility at d=64 and d=65.
+- Propagation and public Hexagon updates: data/hexagon_grassl_updates_v2.csv (1,355 rows, SHA-256 ea8df7450e51b67ceff0b12d12e8c5520c221ac0bd13bf085de1051abccce6b6) has no (195,1) row. It is byte-identical to the companion CSV of the 2026-12-21 Hexagon paper https://hexagonmath.org/2612.05431. Including all 68 accepted values in data/accepted_overrides.json, R1/R2/R3 closure at (195,1) remains 65. Nearest propagation blockers are [[194,2]] 65→64 (giving 64+1=65 by R3) and [[196,1]] 66→65 (giving 65 by R2). No Hexagon row or closure implies <=63 or <=64.
+- Known-knowns and PR audit (checked 2026-12-23 UTC): V3R1T4S main snapshot commit f74d96a. TROPHY_CASE.md has no codetables row. The 68 accepted known-knowns entries contain only one n=195 cell, [[195,2]]=64; none name [[195,1]]. GitHub pull-request search for "195,1", "195_1", and "[[195,1]]" returned 0 open and 0 closed; search for the target name returned 0 open and 69 closed; among 597 open repo PRs none matched this cell.
+- Literature/code search covering 2024-12-23 to 2026-12-23 found no newer claim on [[195,1]] or a <=64/63 codetables qubit upper bound. Recent works either raise lower bounds (arXiv:2611.08744, arXiv:2612.01298) or lower upper bounds at other pairs (arXiv:2612.05431, all 1,355 rows checked above).
+
+pass: true
