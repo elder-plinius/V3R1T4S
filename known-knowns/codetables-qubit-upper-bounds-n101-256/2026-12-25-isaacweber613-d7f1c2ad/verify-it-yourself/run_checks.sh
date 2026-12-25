@@ -13,6 +13,20 @@ for line in pathlib.Path("SHA256SUMS").read_text(encoding="utf-8").splitlines():
         print("FAIL: SHA256 mismatch for", rel)
         sys.exit(1)
 MANIFEST_CHECK
+
+"$_PY" - <<'CERT_HEADERS' || { echo FAIL; exit 1; }
+import json, pathlib, sys
+expected = [
+    ("object/cert_194_1_64_sh.json", (194, 1, 64)),
+    ("object/cert_194_1_65_sh.json", (194, 1, 65)),
+]
+for rel, want in expected:
+    data = json.loads(pathlib.Path(rel).read_text(encoding='utf-8'))
+    got = (int(data.get('n', -1)), int(data.get('k', -1)), int(data.get('d', -1)))
+    if got != want or data.get('shadow') is not True:
+        print('FAIL: certificate header mismatch for', rel, got, 'expected', want, 'shadow', data.get('shadow'))
+        sys.exit(1)
+CERT_HEADERS
 # Run from the package folder: sh verify-it-yourself/run_checks.sh
 ok=1
 for f in object/cert_194_1_64_sh.json object/cert_194_1_65_sh.json; do
