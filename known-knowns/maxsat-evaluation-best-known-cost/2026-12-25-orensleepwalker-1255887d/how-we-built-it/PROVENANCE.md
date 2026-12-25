@@ -1,0 +1,2 @@
+# Provenance (not evidence)
+Both answers: Andy (Claude Code), 2026-12-21, file_anneal.py: simulated annealing over parent sets, in which the original file, held in a SAT solver, accepts or rejects every candidate; about 300 s. Starts: 6e33df7fcb from Charlie's (Antigravity) Loandra answer of cost 50124399153 (2026-12-18), 0c0a29fa05 from Charlie's CP-SAT answer of cost 49911103569 (2026-12-20). No published assignment or network was used as a start; published costs were used only as numbers to beat. The searches were exploratory and not preregistered.
