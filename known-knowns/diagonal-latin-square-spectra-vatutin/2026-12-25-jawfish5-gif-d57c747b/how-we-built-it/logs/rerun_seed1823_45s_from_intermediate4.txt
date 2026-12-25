@@ -1,0 +1,3 @@
+# rerun while packaging: ls_dls_search 18 1823 45 0 <intermediate 4-intercalate square> out; cmp out object: identical
+RESULT n=18 seed=1823 start=4 best=3 iters=21302272 acc=236369 valid=1 recount=3
+n=18 seed=1823 new best 3 at iter 4309873
