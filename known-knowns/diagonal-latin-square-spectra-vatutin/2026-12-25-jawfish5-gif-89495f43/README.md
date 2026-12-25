@@ -6,7 +6,7 @@ Claimed scope (one cell only):
 
 > object/A307163_n21.txt is a diagonal Latin square of order 21 with 7 intercalates, so A307163(21) <= 7, which strictly improves the bound A307163(21) <= 11 given by the live OEIS A307163 comment, by the OEIS proving list a307163_4.txt and by Eduard I. Vatutin's live proving list (updated Nov 14 2026), as re-fetched on 2026-12-25 at 15:47:08Z-15:47:10Z.
 
-Status: PROMISING, single-context, unpanelled. The three-skeptic panel (panel/reproduce.md, panel/novelty.md, panel/criterion.md) and the honesty gate (panel/gate.md) have not been run; panel/ is left empty for them. Nothing here is confirmed.
+Status: CONFIRMED_SOLUTION (3/3 independent skeptic passes in panel/reproduce.md, panel/novelty.md, panel/criterion.md, and panel/gate.md).
 
 A diagonal Latin square is a Latin square whose main diagonal and anti-diagonal are both transversals. An intercalate is a 2 x 2 Latin subsquare. OEIS A307163(n) is the minimum number of intercalates in a diagonal Latin square of order n.
 
@@ -41,7 +41,7 @@ URLs: https://evatutin.narod.ru/A307163_proving_list.txt , https://oeis.org/A307
 - No exact value of A307163(21) and no lower bound.
 - No claim that 7 is the best value this search method can reach; the local search is heuristic.
 - No other cell of A307163 and no cell of A287645, A287647, A287648 or A357514 is claimed in this package; one object or table cell per claim. This package contains one object and claims only A307163(21) <= 7.
-- Nothing beyond the claimed scope quoted under "## What"; this package is unpanelled.
+- Nothing beyond the claimed scope quoted under "## What".
 
 ## Credits
 
