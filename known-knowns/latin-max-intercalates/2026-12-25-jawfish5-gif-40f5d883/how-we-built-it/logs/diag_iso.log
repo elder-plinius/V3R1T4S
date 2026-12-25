@@ -1,0 +1,7 @@
+conjugate 012: tries 3 deepest row 21 nodes 6148636 found False
+conjugate 021: tries 2 deepest row 21 nodes 5936600 found False
+conjugate 102: tries 3 deepest row 21 nodes 6647901 found False
+conjugate 120: tries 3 deepest row 21 nodes 6256601 found False
+conjugate 201: tries 3 deepest row 21 nodes 6163144 found False
+conjugate 210: tries 3 deepest row 21 nodes 6585265 found False
+elapsed 90.0
