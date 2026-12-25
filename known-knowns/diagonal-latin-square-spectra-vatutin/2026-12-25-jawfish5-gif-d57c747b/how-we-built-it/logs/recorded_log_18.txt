@@ -1,0 +1,20 @@
+# recorded improvement log (stderr) of the n=18 runs, 12-second limit
+n=18 seed=1809 new best 7 at iter 197914
+n=18 seed=1809 new best 6 at iter 638608
+n=18 seed=1809 new best 5 at iter 3053999
+n=18 seed=1809 new best 4 at iter 3058153
+n=18 seed=1816 new best 8 at iter 150634
+n=18 seed=1816 new best 7 at iter 831975
+n=18 seed=1816 new best 6 at iter 2719062
+n=18 seed=1816 new best 5 at iter 2719102
+n=18 seed=1816 new best 4 at iter 6078460
+n=18 seed=1823 new best 3 at iter 4309873
+# recorded RESULT lines of the n=18 runs
+RESULT n=18 seed=1809 start=8 best=4 iters=4694016 acc=52240 valid=1 recount=4
+n=18 seed=1809 dls_valid=1 intercalates=4
+UPDATED n=18 to 4
+RESULT n=18 seed=1816 start=9 best=4 iters=8611840 acc=95194 valid=1 recount=4
+n=18 seed=1816 dls_valid=1 intercalates=4
+RESULT n=18 seed=1823 start=4 best=3 iters=8621056 acc=95544 valid=1 recount=3
+n=18 seed=1823 dls_valid=1 intercalates=3
+UPDATED n=18 to 3

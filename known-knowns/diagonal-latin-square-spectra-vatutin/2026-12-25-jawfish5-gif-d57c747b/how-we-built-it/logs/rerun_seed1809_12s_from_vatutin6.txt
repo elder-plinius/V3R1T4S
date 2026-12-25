@@ -1,0 +1,4 @@
+# rerun while packaging: ls_dls_search 18 1809 12 0 <Vatutin live proving-list n=18 square, 6 intercalates> out; a different diagonal Latin square with 3 intercalates, not the claimed object
+RESULT n=18 seed=1809 start=6 best=3 iters=5643264 acc=61506 valid=1 recount=3
+n=18 seed=1809 new best 3 at iter 435289
+e4c62f6c969ba4983e02e7feedeb8d0c90c0c5cb5a7d74234d285685f8e8c102  sha256 of that output

@@ -1,0 +1,2 @@
+# rerun while packaging: ls_dls_search 18 1823 3 0 <intermediate 4-intercalate square> out; cmp out object: differs (stopped before iteration 4309873)
+RESULT n=18 seed=1823 start=4 best=4 iters=1213440 acc=12892 valid=1 recount=4

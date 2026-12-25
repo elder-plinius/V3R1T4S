@@ -1,0 +1,5 @@
+# rerun while packaging: ls_dls_search 18 1809 12 0 <OEIS a307163_4.txt n=18 square, 9 intercalates> out; cmp out intermediate square: differs
+RESULT n=18 seed=1809 start=9 best=4 iters=5482496 acc=60289 valid=1 recount=4
+n=18 seed=1809 new best 7 at iter 38126
+n=18 seed=1809 new best 5 at iter 38970
+n=18 seed=1809 new best 4 at iter 1336643
