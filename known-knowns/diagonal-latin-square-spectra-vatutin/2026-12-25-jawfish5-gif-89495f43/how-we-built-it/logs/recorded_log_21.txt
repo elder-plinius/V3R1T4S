@@ -1,0 +1,14 @@
+# recorded improvement log (stderr) of the n=21 runs, 12-second limit
+n=21 seed=2108 new best 10 at iter 274973
+n=21 seed=2108 new best 8 at iter 277477
+n=21 seed=2108 new best 7 at iter 277805
+n=21 seed=2115 new best 10 at iter 372210
+n=21 seed=2115 new best 8 at iter 659808
+# recorded RESULT lines of the n=21 runs
+RESULT n=21 seed=2108 start=11 best=7 iters=5568512 acc=63727 valid=1 recount=7
+n=21 seed=2108 dls_valid=1 intercalates=7
+UPDATED n=21 to 7
+RESULT n=21 seed=2115 start=11 best=8 iters=5696512 acc=66046 valid=1 recount=8
+n=21 seed=2115 dls_valid=1 intercalates=8
+RESULT n=21 seed=2122 start=7 best=7 iters=5837824 acc=67254 valid=1 recount=7
+n=21 seed=2122 dls_valid=1 intercalates=7
