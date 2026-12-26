@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+sokoban-max-moves-small-boards,"(2 boxes, 24 spaces) (minimum player steps of the listed board)",130,127,2026-12-26T20:21:03Z,object/board.sok,719c0dfb95c29321e299ff97c0dd189eacfd63c246ec1a6a9949bfc9a1f106c0
