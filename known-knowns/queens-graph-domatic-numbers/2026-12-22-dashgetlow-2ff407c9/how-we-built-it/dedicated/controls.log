@@ -1,0 +1,9 @@
+unsat exit 20 ['s UNSATISFIABLE'] seconds 0.25
+check exit 0 ['s VERIFIED'] seconds 0.13
+sat exit 10 ['s SATISFIABLE'] seconds 0.01
+reject exit 1 ['s NOT VERIFIED'] seconds 0.14
+A19 exit 10 ['s SATISFIABLE'] seconds 0.82
+A 1072899 original clauses satisfied
+B19 exit 10 ['s SATISFIABLE'] seconds 0.25
+B 157820 original clauses satisfied
+PREFLIGHT PASS

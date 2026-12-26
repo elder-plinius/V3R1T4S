@@ -1,0 +1,10 @@
+Progress lines removed. Complete raw log SHA-256 274c56bcc6700dd0583fed4870d8d5f023ffd42ef120d5d5f1bca6ca89b2d6a8
+c turning on binary mode checking
+c parsing input formula with 36105 variables and 1043995 clauses
+c finished parsing, read 8685177670 bytes from proof file
+c detected empty clause; start verification via backward checking
+c 815030 of 1043995 clauses in core                            
+c 1380286 of 1447847 lemmas in core using 11013855119 resolution steps
+c 0 RAT lemmas in core; 1350623 redundant literals in core lemmas
+s VERIFIED
+c verification time: 60503.608 seconds

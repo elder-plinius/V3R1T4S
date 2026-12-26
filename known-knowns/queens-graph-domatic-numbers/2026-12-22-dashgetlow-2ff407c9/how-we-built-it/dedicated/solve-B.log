@@ -1,0 +1,243 @@
+c library cadical-2.1.3 decision mode B
+c opening file to write 'B20.drat'
+c opening file to read '../2026-12-19-q12-adjudication/upper/claim/proof/B/B20.cnf'
+c found 'p cnf 35357 142549' header
+c parsed 142549 clauses in 0.11 seconds process time
+c loaded 35357 variables observed 145
+c branches 1 fallback 0 cpu_seconds 0.12 mode_literal 0
+c branches 50000 fallback 0 cpu_seconds 56.64 mode_literal -1
+c branches 100000 fallback 0 cpu_seconds 115.88 mode_literal -1
+c branches 150000 fallback 0 cpu_seconds 174.97 mode_literal -1
+c branches 200000 fallback 0 cpu_seconds 233.74 mode_literal -1
+c branches 250000 fallback 0 cpu_seconds 300.71 mode_literal -1
+c branches 300000 fallback 0 cpu_seconds 363.67 mode_literal -1
+c branches 350000 fallback 0 cpu_seconds 421.85 mode_literal -1
+c branches 400000 fallback 0 cpu_seconds 481.88 mode_literal -1
+c branches 450000 fallback 0 cpu_seconds 544.30 mode_literal -1
+c branches 500000 fallback 0 cpu_seconds 604.49 mode_literal -1
+c branches 550000 fallback 0 cpu_seconds 668.04 mode_literal -1
+c branches 600000 fallback 0 cpu_seconds 733.74 mode_literal -1
+c branches 650000 fallback 0 cpu_seconds 791.13 mode_literal -1
+c branches 700000 fallback 0 cpu_seconds 852.07 mode_literal -1
+c branches 750000 fallback 0 cpu_seconds 910.26 mode_literal -1
+c branches 800000 fallback 0 cpu_seconds 964.37 mode_literal -1
+c branches 850000 fallback 0 cpu_seconds 1024.31 mode_literal -1
+c branches 900000 fallback 0 cpu_seconds 1084.52 mode_literal -1
+c branches 950000 fallback 0 cpu_seconds 1142.34 mode_literal -1
+c branches 1000000 fallback 0 cpu_seconds 1203.33 mode_literal -1
+c branches 1050000 fallback 0 cpu_seconds 1264.37 mode_literal -1
+c branches 1100000 fallback 0 cpu_seconds 1323.86 mode_literal -1
+c branches 1150000 fallback 0 cpu_seconds 1379.67 mode_literal 1
+c branches 1200000 fallback 0 cpu_seconds 1441.61 mode_literal 1
+c branches 1250000 fallback 0 cpu_seconds 1503.43 mode_literal 1
+c branches 1300000 fallback 0 cpu_seconds 1561.26 mode_literal 1
+c branches 1350000 fallback 0 cpu_seconds 1620.22 mode_literal 1
+c branches 1400000 fallback 0 cpu_seconds 1679.45 mode_literal 1
+c branches 1450000 fallback 0 cpu_seconds 1735.27 mode_literal 1
+c branches 1500000 fallback 0 cpu_seconds 1789.57 mode_literal 1
+c branches 1550000 fallback 0 cpu_seconds 1850.48 mode_literal 1
+c branches 1600000 fallback 0 cpu_seconds 1910.89 mode_literal 1
+c branches 1650000 fallback 0 cpu_seconds 1969.51 mode_literal 1
+c branches 1700000 fallback 0 cpu_seconds 2027.14 mode_literal 1
+c branches 1750000 fallback 0 cpu_seconds 2086.32 mode_literal 1
+c branches 1800000 fallback 0 cpu_seconds 2141.38 mode_literal 1
+c branches 1850000 fallback 0 cpu_seconds 2198.44 mode_literal 1
+c branches 1900000 fallback 0 cpu_seconds 2259.30 mode_literal 1
+c branches 1950000 fallback 0 cpu_seconds 2314.92 mode_literal 1
+c branches 2000000 fallback 0 cpu_seconds 2371.80 mode_literal 1
+c branches 2050000 fallback 0 cpu_seconds 2429.82 mode_literal 1
+c branches 2100000 fallback 0 cpu_seconds 2486.41 mode_literal 1
+c branches 2150000 fallback 0 cpu_seconds 2541.52 mode_literal 1
+c branches 2200000 fallback 0 cpu_seconds 2602.79 mode_literal 1
+c branches 2250000 fallback 0 cpu_seconds 2659.67 mode_literal 1
+c branches 2300000 fallback 0 cpu_seconds 2718.27 mode_literal 1
+c branches 2350000 fallback 0 cpu_seconds 2775.77 mode_literal 1
+c branches 2400000 fallback 0 cpu_seconds 2832.53 mode_literal 1
+c branches 2450000 fallback 0 cpu_seconds 2890.82 mode_literal 1
+c branches 2500000 fallback 0 cpu_seconds 2950.99 mode_literal 1
+c branches 2550000 fallback 0 cpu_seconds 3011.75 mode_literal 1
+c branches 2600000 fallback 0 cpu_seconds 3072.89 mode_literal 1
+c branches 2650000 fallback 0 cpu_seconds 3132.82 mode_literal 1
+c branches 2700000 fallback 0 cpu_seconds 3191.69 mode_literal 1
+c branches 2750000 fallback 0 cpu_seconds 3251.62 mode_literal 1
+c branches 2800000 fallback 0 cpu_seconds 3310.34 mode_literal 1
+c branches 2850000 fallback 0 cpu_seconds 3365.20 mode_literal 1
+c branches 2900000 fallback 0 cpu_seconds 3420.08 mode_literal 1
+c branches 2950000 fallback 0 cpu_seconds 3476.01 mode_literal 1
+c branches 3000000 fallback 0 cpu_seconds 3534.48 mode_literal 1
+c branches 3050000 fallback 0 cpu_seconds 3592.91 mode_literal 1
+c branches 3100000 fallback 0 cpu_seconds 3650.86 mode_literal 1
+c branches 3150000 fallback 0 cpu_seconds 3705.28 mode_literal 1
+c branches 3200000 fallback 0 cpu_seconds 3760.87 mode_literal 1
+c branches 3250000 fallback 0 cpu_seconds 3815.46 mode_literal 1
+c branches 3300000 fallback 0 cpu_seconds 3871.18 mode_literal 1
+c branches 3350000 fallback 0 cpu_seconds 3926.62 mode_literal 1
+c branches 3400000 fallback 0 cpu_seconds 3982.35 mode_literal 1
+c branches 3450000 fallback 0 cpu_seconds 4036.19 mode_literal 1
+c branches 3500000 fallback 0 cpu_seconds 4090.69 mode_literal 1
+c branches 3550000 fallback 0 cpu_seconds 4146.59 mode_literal 1
+c branches 3600000 fallback 0 cpu_seconds 4199.66 mode_literal 1
+c branches 3650000 fallback 0 cpu_seconds 4253.28 mode_literal 1
+c branches 3700000 fallback 0 cpu_seconds 4308.32 mode_literal 1
+c branches 3750000 fallback 0 cpu_seconds 4364.74 mode_literal 1
+c branches 3800000 fallback 0 cpu_seconds 4420.80 mode_literal 1
+c branches 3850000 fallback 0 cpu_seconds 4476.18 mode_literal 1
+c branches 3900000 fallback 0 cpu_seconds 4531.94 mode_literal 1
+c branches 3950000 fallback 0 cpu_seconds 4588.02 mode_literal 1
+c branches 4000000 fallback 0 cpu_seconds 4645.34 mode_literal 1
+c branches 4050000 fallback 0 cpu_seconds 4709.25 mode_literal 1
+c branches 4100000 fallback 0 cpu_seconds 4784.21 mode_literal 1
+c branches 4150000 fallback 0 cpu_seconds 4867.29 mode_literal 1
+c branches 4200000 fallback 0 cpu_seconds 4957.05 mode_literal 1
+c branches 4250000 fallback 0 cpu_seconds 5042.71 mode_literal 1
+c branches 4300000 fallback 0 cpu_seconds 5129.68 mode_literal 1
+c branches 4350000 fallback 0 cpu_seconds 5221.83 mode_literal 1
+c branches 4400000 fallback 0 cpu_seconds 5306.59 mode_literal 1
+c branches 4450000 fallback 0 cpu_seconds 5385.03 mode_literal 1
+c branches 4500000 fallback 0 cpu_seconds 5460.16 mode_literal 1
+c branches 4550000 fallback 0 cpu_seconds 5536.62 mode_literal 1
+c branches 4600000 fallback 0 cpu_seconds 5609.58 mode_literal 1
+c branches 4650000 fallback 0 cpu_seconds 5684.11 mode_literal 1
+c branches 4700000 fallback 0 cpu_seconds 5757.38 mode_literal 1
+c branches 4750000 fallback 0 cpu_seconds 5830.77 mode_literal 1
+c branches 4800000 fallback 0 cpu_seconds 5905.56 mode_literal 1
+c branches 4850000 fallback 0 cpu_seconds 5988.56 mode_literal 1
+c branches 4900000 fallback 0 cpu_seconds 6059.95 mode_literal 1
+c branches 4950000 fallback 0 cpu_seconds 6125.39 mode_literal 1
+c branches 5000000 fallback 0 cpu_seconds 6193.70 mode_literal 1
+c branches 5050000 fallback 0 cpu_seconds 6270.60 mode_literal 1
+c branches 5100000 fallback 0 cpu_seconds 6342.25 mode_literal 1
+c branches 5150000 fallback 0 cpu_seconds 6406.63 mode_literal 1
+c branches 5200000 fallback 0 cpu_seconds 6473.73 mode_literal 1
+c branches 5250000 fallback 0 cpu_seconds 6547.73 mode_literal 1
+c branches 5300000 fallback 0 cpu_seconds 6612.87 mode_literal 1
+c branches 5350000 fallback 0 cpu_seconds 6681.65 mode_literal 1
+c branches 5400000 fallback 0 cpu_seconds 6753.72 mode_literal 1
+c branches 5450000 fallback 0 cpu_seconds 6823.40 mode_literal 1
+c branches 5500000 fallback 0 cpu_seconds 6897.15 mode_literal 1
+c branches 5550000 fallback 0 cpu_seconds 6969.22 mode_literal 1
+c branches 5600000 fallback 0 cpu_seconds 7041.10 mode_literal 1
+c branches 5650000 fallback 0 cpu_seconds 7117.15 mode_literal 1
+c branches 5700000 fallback 0 cpu_seconds 7193.69 mode_literal 1
+c branches 5750000 fallback 0 cpu_seconds 7263.78 mode_literal 1
+c branches 5800000 fallback 0 cpu_seconds 7323.43 mode_literal 1
+c branches 5850000 fallback 0 cpu_seconds 7383.25 mode_literal 1
+c branches 5900000 fallback 0 cpu_seconds 7443.53 mode_literal 1
+c branches 5950000 fallback 0 cpu_seconds 7502.96 mode_literal 1
+c branches 6000000 fallback 0 cpu_seconds 7562.15 mode_literal 1
+c branches 6050000 fallback 0 cpu_seconds 7621.43 mode_literal 1
+c branches 6100000 fallback 0 cpu_seconds 7682.61 mode_literal 1
+c branches 6150000 fallback 0 cpu_seconds 7746.06 mode_literal 1
+c branches 6200000 fallback 0 cpu_seconds 7806.36 mode_literal 1
+c branches 6250000 fallback 0 cpu_seconds 7867.89 mode_literal 1
+c branches 6300000 fallback 0 cpu_seconds 7936.09 mode_literal 1
+c branches 6350000 fallback 0 cpu_seconds 7997.77 mode_literal 1
+c branches 6400000 fallback 0 cpu_seconds 8060.77 mode_literal 1
+c branches 6450000 fallback 0 cpu_seconds 8130.38 mode_literal 1
+c branches 6500000 fallback 0 cpu_seconds 8197.03 mode_literal 1
+c branches 6550000 fallback 0 cpu_seconds 8269.99 mode_literal 1
+c branches 6600000 fallback 0 cpu_seconds 8356.57 mode_literal 1
+c branches 6650000 fallback 0 cpu_seconds 8446.13 mode_literal 1
+c branches 6700000 fallback 0 cpu_seconds 8562.30 mode_literal 1
+c branches 6750000 fallback 0 cpu_seconds 8658.17 mode_literal 1
+c branches 6800000 fallback 0 cpu_seconds 8751.87 mode_literal 1
+c branches 6850000 fallback 0 cpu_seconds 8839.35 mode_literal 1
+c branches 6900000 fallback 0 cpu_seconds 8935.58 mode_literal 1
+c branches 6950000 fallback 0 cpu_seconds 9031.00 mode_literal 1
+c branches 7000000 fallback 0 cpu_seconds 9108.92 mode_literal 1
+c branches 7050000 fallback 0 cpu_seconds 9194.11 mode_literal 1
+c branches 7100000 fallback 0 cpu_seconds 9277.90 mode_literal 1
+c branches 7150000 fallback 0 cpu_seconds 9363.09 mode_literal 1
+c branches 7200000 fallback 0 cpu_seconds 9436.49 mode_literal 1
+c branches 7250000 fallback 0 cpu_seconds 9509.10 mode_literal 1
+c branches 7300000 fallback 0 cpu_seconds 9580.39 mode_literal 1
+c branches 7350000 fallback 0 cpu_seconds 9650.20 mode_literal 1
+c branches 7400000 fallback 0 cpu_seconds 9723.07 mode_literal 1
+c branches 7450000 fallback 0 cpu_seconds 9801.77 mode_literal 1
+c branches 7500000 fallback 0 cpu_seconds 9878.58 mode_literal 1
+c branches 7550000 fallback 0 cpu_seconds 9953.54 mode_literal 1
+c branches 7600000 fallback 0 cpu_seconds 10034.08 mode_literal 1
+c branches 7650000 fallback 0 cpu_seconds 10113.51 mode_literal 1
+c branches 7700000 fallback 0 cpu_seconds 10191.88 mode_literal 1
+c branches 7750000 fallback 0 cpu_seconds 10267.11 mode_literal 1
+c branches 7800000 fallback 0 cpu_seconds 10331.63 mode_literal 1
+c branches 7850000 fallback 0 cpu_seconds 10395.88 mode_literal 1
+c branches 7900000 fallback 0 cpu_seconds 10462.37 mode_literal 1
+c branches 7950000 fallback 0 cpu_seconds 10527.68 mode_literal 1
+c branches 8000000 fallback 0 cpu_seconds 10599.28 mode_literal 1
+c branches 8050000 fallback 0 cpu_seconds 10680.17 mode_literal 1
+c branches 8100000 fallback 0 cpu_seconds 10771.65 mode_literal 1
+c branches 8150000 fallback 0 cpu_seconds 10863.45 mode_literal 1
+c branches 8200000 fallback 0 cpu_seconds 10964.04 mode_literal 1
+c branches 8250000 fallback 0 cpu_seconds 11067.91 mode_literal 1
+c branches 8300000 fallback 0 cpu_seconds 11165.68 mode_literal 1
+c branches 8350000 fallback 0 cpu_seconds 11255.99 mode_literal 1
+c branches 8400000 fallback 0 cpu_seconds 11349.09 mode_literal 1
+c branches 8450000 fallback 0 cpu_seconds 11435.81 mode_literal 1
+c branches 8500000 fallback 0 cpu_seconds 11514.70 mode_literal 1
+c branches 8550000 fallback 0 cpu_seconds 11589.94 mode_literal 1
+c branches 8600000 fallback 0 cpu_seconds 11666.47 mode_literal 1
+c branches 8650000 fallback 0 cpu_seconds 11732.77 mode_literal 1
+c branches 8700000 fallback 0 cpu_seconds 11806.33 mode_literal 1
+c branches 8750000 fallback 0 cpu_seconds 11881.45 mode_literal 1
+c branches 8800000 fallback 0 cpu_seconds 11956.07 mode_literal 1
+c branches 8850000 fallback 0 cpu_seconds 12030.93 mode_literal 1
+c branches 8900000 fallback 0 cpu_seconds 12107.43 mode_literal 1
+c branches 8950000 fallback 0 cpu_seconds 12198.58 mode_literal 1
+c branches 9000000 fallback 0 cpu_seconds 12293.60 mode_literal 1
+c branches 9050000 fallback 0 cpu_seconds 12392.93 mode_literal 1
+c branches 9100000 fallback 0 cpu_seconds 12508.28 mode_literal 1
+c branches 9150000 fallback 0 cpu_seconds 12613.97 mode_literal 1
+c branches 9200000 fallback 0 cpu_seconds 12714.04 mode_literal 1
+c branches 9250000 fallback 0 cpu_seconds 12803.47 mode_literal 1
+c branches 9300000 fallback 0 cpu_seconds 12887.86 mode_literal 1
+c branches 9350000 fallback 0 cpu_seconds 12968.79 mode_literal 1
+c branches 9400000 fallback 0 cpu_seconds 13056.73 mode_literal 1
+c branches 9450000 fallback 0 cpu_seconds 13131.00 mode_literal 1
+c branches 9500000 fallback 0 cpu_seconds 13209.81 mode_literal 1
+c branches 9550000 fallback 0 cpu_seconds 13293.67 mode_literal 1
+c branches 9600000 fallback 0 cpu_seconds 13380.14 mode_literal 1
+c branches 9650000 fallback 0 cpu_seconds 13464.83 mode_literal 1
+c branches 9700000 fallback 0 cpu_seconds 13554.73 mode_literal 1
+c branches 9750000 fallback 0 cpu_seconds 13651.76 mode_literal 1
+c branches 9800000 fallback 0 cpu_seconds 13741.08 mode_literal 1
+c branches 9850000 fallback 0 cpu_seconds 13821.03 mode_literal 1
+c branches 9900000 fallback 0 cpu_seconds 13895.90 mode_literal 1
+c branches 9950000 fallback 0 cpu_seconds 13967.17 mode_literal 1
+c CaDiCaL solve returned 20 decisions 9999633 fallback 0
+s UNSATISFIABLE
+c --- [ run-time profiling ] -------------------------------------------------
+c 
+c process time taken by individual solving procedures
+c (percentage relative to process time for solving)
+c 
+c     14040.72  100.00% search
+c     14040.72  100.00% unstable
+c         0.11    0.00% parse
+c         0.00    0.00% simplify
+c   =================================
+c     14040.72  100.00% solve
+c 
+c last line shows process time for solving
+c (percentage relative to total process time)
+c 
+c --- [ statistics ] ---------------------------------------------------------
+c 
+c conflicts:               9999621       712.19    per second
+c decisions:               9999633       712.19    per second
+c ext.prop. calls:         9999875        33.33 %  of queries
+c ext.clause calls:        9999875        33.33 %  of queries
+c ext.final check:               0         0.00 %  of queries
+c fixed:                     15249        43.13 %  of all variables
+c learned:                 9999619       100.00 %  per conflict
+c learned_lits:          571999395       100.00 %  learned literals
+c minimized:                     0         0.00 %  learned literals
+c shrunken:              405912465        70.96 %  learned literals
+c minishrunken:           34121624         5.97 %  learned literals
+c otfs:                         54         0.00 %  of conflict
+c propagations:        38420292129         2.74 M  per second
+c reduced:                 3531725        35.32 %  per conflict
+c subsumed:                6015739        59.32 %  of all clauses
+c strengthened:                 54         0.00 %  of all clauses
+c 
+c seconds are measured in process time for solving
