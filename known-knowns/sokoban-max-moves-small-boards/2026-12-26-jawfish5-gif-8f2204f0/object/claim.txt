@@ -1,0 +1,6 @@
+target_id: sokoban-max-moves-small-boards
+boxes: 2
+spaces: 26
+optimal_moves: 155
+archive_italic_moves: 142
+archive_url: https://sokoban-max-moves.herokuapp.com/
