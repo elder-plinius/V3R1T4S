@@ -1,0 +1,122 @@
+{
+  "pid": 90073,
+  "started": "2026-12-20T09:28:56+00:00",
+  "status": "ready for panel",
+  "queued": [],
+  "jobs": {
+    "solve-B": {
+      "started": "2026-12-20T09:28:56+00:00",
+      "pid": 90074,
+      "command": [
+        "/usr/sbin/taskpolicy",
+        "-b",
+        "./guide",
+        "B",
+        "../2026-12-19-q12-adjudication/upper/claim/proof/B/B20.cnf",
+        "B20.drat"
+      ],
+      "result": "UNSAT",
+      "cnf_sha256": "834f7a17a0dc4626312ee3298a33450243c25bf190a2c16cd2f315333778e845",
+      "elapsed_s": 16600.51,
+      "bytes": 593529437,
+      "branches": 9950000,
+      "fallback": 0,
+      "ended": "2026-12-21T17:02:01+00:00",
+      "exit_code": 20,
+      "verdicts": [
+        "s UNSATISFIABLE"
+      ],
+      "log_sha256": "8d9da072fb7c12b1972d24d414abe4fe6cb7692c06e039d623f05b2737303834",
+      "proof_sha256": "494c8de955a204ae8caccf2bb9f3b263f22376c228566550afeb6b20d7964f5a"
+    },
+    "check-B": {
+      "started": "2026-12-21T17:02:03+00:00",
+      "pid": 19366,
+      "command": [
+        "/usr/sbin/taskpolicy",
+        "-b",
+        "../2026-12-19-q12-adjudication/tools/drat-trim",
+        "../2026-12-19-q12-adjudication/upper/claim/proof/B/B20.cnf",
+        "B20.drat",
+        "-i",
+        "-b",
+        "-t",
+        "2592000"
+      ],
+      "result": "VERIFIED",
+      "cnf_sha256": "834f7a17a0dc4626312ee3298a33450243c25bf190a2c16cd2f315333778e845",
+      "elapsed_s": 20622.17,
+      "bytes": 593529437,
+      "ended": "2026-12-21T22:45:45+00:00",
+      "exit_code": 0,
+      "verdicts": [
+        "s VERIFIED"
+      ],
+      "log_sha256": "d21693b772ff5d75eb95608cb5fafef15ca9e23796a27d6ac53e5fd2d730efbb",
+      "proof_sha256": "494c8de955a204ae8caccf2bb9f3b263f22376c228566550afeb6b20d7964f5a"
+    },
+    "solve-A": {
+      "started": "2026-12-21T22:45:46+00:00",
+      "pid": 29804,
+      "command": [
+        "/usr/sbin/taskpolicy",
+        "-b",
+        "./guide",
+        "A",
+        "../2026-12-19-q12-adjudication/upper/claim/proof/A/A20.cnf",
+        "A20.drat"
+      ],
+      "result": "UNSAT",
+      "cnf_sha256": "c4815c65c0056b099d7b7da6d37ca11a5b2954d3ffa40324ebb8300cfbe24f4c",
+      "elapsed_s": 5759.02,
+      "bytes": 8685177670,
+      "branches": 1350000,
+      "fallback": 0,
+      "ended": "2026-12-22T01:00:05+00:00",
+      "exit_code": 20,
+      "verdicts": [
+        "s UNSATISFIABLE"
+      ],
+      "log_sha256": "85d90dabb8d092794df85ec9204ba3a41a525b8ccd26d9e8fc4598cd3c6c9bf7",
+      "proof_sha256": "095cc0db4db52f96d391cacb89c7567064bb27144361aa9a143b1df18c8c646a"
+    },
+    "check-A": {
+      "started": "2026-12-22T01:00:27+00:00",
+      "pid": 32106,
+      "command": [
+        "/usr/sbin/taskpolicy",
+        "-b",
+        "../2026-12-19-q12-adjudication/tools/drat-trim",
+        "../2026-12-19-q12-adjudication/upper/claim/proof/A/A20.cnf",
+        "A20.drat",
+        "-i",
+        "-b",
+        "-t",
+        "2592000"
+      ],
+      "result": "VERIFIED",
+      "cnf_sha256": "c4815c65c0056b099d7b7da6d37ca11a5b2954d3ffa40324ebb8300cfbe24f4c",
+      "elapsed_s": 5428.49,
+      "bytes": 8685177670,
+      "ended": "2026-12-22T17:48:52+00:00",
+      "exit_code": 0,
+      "verdicts": [
+        "s VERIFIED"
+      ],
+      "log_sha256": "274c56bcc6700dd0583fed4870d8d5f023ffd42ef120d5d5f1bca6ca89b2d6a8",
+      "proof_sha256": "095cc0db4db52f96d391cacb89c7567064bb27144361aa9a143b1df18c8c646a"
+    }
+  },
+  "verified": [
+    "B",
+    "A"
+  ],
+  "max_awake_s": 86400,
+  "job_cap_s": 21600,
+  "updated": "2026-12-22T17:49:18+00:00",
+  "awake_seconds": 48461.6,
+  "manifest_sha256": "2c2d16fa7950e70c1b73da9a3380d6266836ddfdab08d68b57a3623bd64b0d3a",
+  "supervisor_sha256": "cb959c4fe470cdfd4f1be44604fad62c11ac514836d30a02708a176aabe10a1b",
+  "summary": "2 of 2 fresh solver proofs verified. A new formal decision requires a fresh panel.",
+  "closed": "2026-12-22T17:49:18+00:00"
+}
