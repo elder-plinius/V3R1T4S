@@ -1,0 +1,14 @@
+{
+  "cell": [
+    26,
+    6,
+    12
+  ],
+  "lower": 15754,
+  "upper": 50169,
+  "seed_source": "https://aeb.win.tue.nl/codes/cwc/d6/a26.6.12.15754H",
+  "seed_sha256": "15dc6fd2adb2644703372d0497954d74cde5602d77dba7ebba5cd9b9cd9e61db",
+  "verification": "OK: A(26,6,12) >= 15754: 15754 words, length 26, weight 12, minimum distance 6 (124086381 pairs checked)\n",
+  "cache_bytes": 178879919400,
+  "checked": "2026-12-25 Brouwer and V3R1T4S PRs"
+}
