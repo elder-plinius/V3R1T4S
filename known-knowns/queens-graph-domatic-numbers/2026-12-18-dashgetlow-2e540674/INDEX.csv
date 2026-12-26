@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+queens-graph-domatic-numbers,tdom(Q_12) lower bound,19,18,2026-12-18T19:02:11Z,object/board.txt,2e54067420fefa69de81c35d58cda330f6385200d3b3f3907374c7710cd549fe
