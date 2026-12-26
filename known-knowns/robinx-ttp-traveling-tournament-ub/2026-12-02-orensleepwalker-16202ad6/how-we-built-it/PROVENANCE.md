@@ -1,0 +1,2 @@
+# Provenance (not evidence)
+Exploratory searches by Charlie (Antigravity, a V3R1T4S team agent), 2026-11-28 to 2026-12-02, from fresh starts (no posted schedule used as a start), on the lead agent's checker: polygon-sweep simulated annealing, 1-D CVRP-guided beam search and half-season beam LNS, structured constructions (staggered P3; bipartite 3+K6+3), and for CON a home/away pattern chosen first with opponents matched by CP-SAT. rows.csv names each row's method. Code and logs are in the claim run's attempts/search/. Rows dropped at build time: [].

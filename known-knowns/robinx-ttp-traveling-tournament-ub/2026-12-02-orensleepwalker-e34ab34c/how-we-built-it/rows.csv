@@ -1,0 +1,2 @@
+instance,family,best_ub,best_ub_literature,record,best_lb,ours,below_by,equals_lb,record_holder,object,object_sha256,instance_url,instance_sha256,method
+CON32,CON,1358,/,1358,1344,1344,14,yes,David Van Bulck,object/CON32_1344.xml,3a207f1ebc0cd0461df6dc4aea62a17aaa277b08b8af111894d3f60100b353ed,https://robinxval.ugent.be/validator/Repository/TravelOptimization/Instances/CON32.xml,2b5b946b6f2a3ff5cbbd962233adb5f21e3bf1b1e3df357112de781488bf6dfa,"calendar-first home/away pattern + CP-SAT (con_hap_benders.py, run_con_hap_strike.py)"
