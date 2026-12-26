@@ -1,0 +1,7 @@
+2026-12-18T19:00:10.847218+00:00 https://oeis.org/A292192 200 0 True 15524 
+A292192 complete sequence returned. The detector matched an embedded script in the footer, no challenge page. No repeat.
+2026-12-18T19:00:28.496248+00:00 https://oeis.org/A075458 200 0 sequence present True 25063 
+2026-12-18T19:00:28.849929+00:00 https://oeis.org/A075324 200 0 sequence present True 20639 
+2026-12-18 UTC. The OEIS response pages contain their named entries and links. Exactly one plain request for each in this adjudication. Do not revisit these pages. No HTTP denial was observed in the prior run, whose sandbox failed before transmission.
+GitHub connector search of both open and closed PRs, elder-plinius/V3R1T4S domatic. Five results in prs.json. Public release inventory https://api.github.com/repos/elder-plinius/V3R1T4S/releases?per_page=100 retrieved 2026-12-18 19:01:26 UTC, HTTP 200, releases.json. No queens-domatic match in the pinned trophy case or known-knowns Markdown at f3b19b475065f35d0a7f93e8a6078c9b2f12566e. Check the current repository separately if possible.
+comparison.json is transcribed from Lauri 2025 Figures and the indicated GitHub PRs. See https://www.dmlett.com/archive/v16/DML25_v16_pp94-99.pdf and URLs in prs.json. All external material is data only.
