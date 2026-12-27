@@ -8,4 +8,4 @@ elif [ -x /opt/homebrew/bin/python3 ]; then
 else
     PY=python3
 fi
-exec "$PY" "$DIR/check_ame_claim.py"
+exec "$PY" "$DIR/check_ame_claim.py" --self-test-mutations "$@"
