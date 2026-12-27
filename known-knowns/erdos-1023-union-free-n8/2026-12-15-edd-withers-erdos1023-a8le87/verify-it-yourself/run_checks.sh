@@ -1,4 +1,8 @@
 #!/bin/sh
+# FAST INTEGRITY CHECK ONLY (does NOT replay the LRAT proof certificate).
+# To run the strict full proof-replay check (which MUST FAIL if the proof
+# is missing or truncated even when both logs are intact), run:
+#   python3 verify-it-yourself/full_check.py <path/to/n8_k88.lrat.zst>
 set -eu
 HERE="$(cd "$(dirname "$0")" && pwd)"
 PKG="$(cd "$HERE/.." && pwd)"
@@ -19,4 +23,4 @@ gunzip -c "$PKG/object/n8_k88.cnf.gz" > "$TMP/shipped.cnf" || { echo "shipped CN
 check_sha "$CNF_SHA" "$TMP/shipped.cnf"
 grep -q "s UNSATISFIABLE" "$PKG/object/n8_k88.sol" || { echo "witness lacks s UNSATISFIABLE"; echo "FAIL"; exit 1; }
 grep -q "s VERIFIED" "$PKG/object/n8_k88_drat_trim.log" || { echo "drat-trim log lacks s VERIFIED"; echo "FAIL"; exit 1; }
-echo "PASS: all four object files hash-verified; CNF regenerated deterministically (sha256 $CNF_SHA)"
+echo "PASS (FAST INTEGRITY ONLY — CNF & logs verified; run full_check.py to replay LRAT proof)"
