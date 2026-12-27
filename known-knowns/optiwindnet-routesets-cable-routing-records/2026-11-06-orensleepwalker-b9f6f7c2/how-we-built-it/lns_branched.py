@@ -7,7 +7,7 @@ import argparse, json, math, pickle, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
 import numpy as np, networkx as nx
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'common')); import checks
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import checks
 from optiwindnet.db.model import open_database, RouteSet, NodeSet
 from optiwindnet.db.storage import G_from_routeset, L_from_nodeset
 from optiwindnet.converting import S_from_G
