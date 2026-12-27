@@ -5,13 +5,13 @@ Real output of `TMPDIR=/var/tmp bash verify-it-yourself/run_checks.sh`, run from
 ```
 == 1. sha256sum -c SHA256SUMS and witness hash
 SHA256SUMS: all OK
-data/A193838_20_k32.txt sha256 5488a15359d42d84e67256bcde5adaa46e55dd04f2e744f591356ae068c953c5 matches
+object/A193838_20_k32.txt sha256 5488a15359d42d84e67256bcde5adaa46e55dd04f2e744f591356ae068c953c5 matches
 == 2. compile the C verifier fresh (gcc -std=c11 -O2 -Wall -Wextra) into /var/tmp/tmp.M7USVlCDmL
 gcc -std=c11 -O2 -Wall -Wextra verify-it-yourself/verify_c.c: compiled
 no compiler warnings
 == 3. positive checks on the witness (both verifiers)
-C verifier accepts the witness data/A193838_20_k32.txt (exit 0): ACCEPT: A193838(20) <= 32: 20 distinct integer points in canonical position, bounding box 32 x 32 fits in a 32 x 32 grid, all 190 squared distances pairwise distinct, and k = 32 < live upper bound U = 33
-PY verifier accepts the witness data/A193838_20_k32.txt (exit 0): ACCEPT: A193838(20) <= 32: 20 distinct integer points in canonical position, bounding box 32 x 32 fits in a 32 x 32 grid, all 190 squared distances pairwise distinct, and k = 32 < live upper bound U = 33
+C verifier accepts the witness object/A193838_20_k32.txt (exit 0): ACCEPT: A193838(20) <= 32: 20 distinct integer points in canonical position, bounding box 32 x 32 fits in a 32 x 32 grid, all 190 squared distances pairwise distinct, and k = 32 < live upper bound U = 33
+PY verifier accepts the witness object/A193838_20_k32.txt (exit 0): ACCEPT: A193838(20) <= 32: 20 distinct integer points in canonical position, bounding box 32 x 32 fits in a 32 x 32 grid, all 190 squared distances pairwise distinct, and k = 32 < live upper bound U = 33
 == 4. calibration baselines
 copy OK (cmp identical, before checks): calibration baseline a(14) = 18
 copy OK (cmp identical, before checks): calibration baseline 20 points in the 33 x 33 grid

@@ -8,7 +8,7 @@ checked: Friday Dec 25, 2026, about 11:34-11:39 AM MT (America/Denver)
 
 pass: true. No public source found that beats or ties k = 32 for n = 20. The live best known upper bound for A193838(20) is still 33, so the claimed A193838(20) <= 32 is a strict improvement and is novel as of Dec 25, 2026.
 
-Witness checked for identity only (novelty scope): data/A193838_20_k32.txt, SHA-256 5488a15359d42d84e67256bcde5adaa46e55dd04f2e744f591356ae068c953c5.
+Witness checked for identity only (novelty scope): object/A193838_20_k32.txt, SHA-256 5488a15359d42d84e67256bcde5adaa46e55dd04f2e744f591356ae068c953c5.
 
 ## Live sources re-fetched (curl, Dec 25, 2026 ~11:34 MT)
 

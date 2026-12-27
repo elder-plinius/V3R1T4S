@@ -4,7 +4,7 @@ skeptic: criterion
 pass: true
 package: 2026-12-25-jawfish5-gif-5488a153
 cell: A193838(20) <= 32
-confirmed_scope: "Main win (criterion A) on the single cell A193838(20) only: data/A193838_20_k32.txt gives 20 distinct integer points in {0,...,31}^2 (a 32 x 32 lattice grid) whose 190 pairwise squared Euclidean distances are all distinct, establishing the upper bound A193838(20) <= 32, strictly improving the live upper bound 33 (OEIS A193838 / AZsPCs 2009); this is an upper bound only and does not establish the exact value of A193838(20)."
+confirmed_scope: "Main win (criterion A) on the single cell A193838(20) only: object/A193838_20_k32.txt gives 20 distinct integer points in {0,...,31}^2 (a 32 x 32 lattice grid) whose 190 pairwise squared Euclidean distances are all distinct, establishing the upper bound A193838(20) <= 32, strictly improving the live upper bound 33 (OEIS A193838 / AZsPCs 2009); this is an upper bound only and does not establish the exact value of A193838(20)."
 ---
 
 # CRITERION audit: A193838(20) <= 32
@@ -13,7 +13,7 @@ Auditor: independent CRITERION skeptic, fresh context, judging only the claim pa
 
 ## Checklist
 
-1. **One cell per package (kit/RULES.md rule 4; kit/SUBMIT.md "one object or table cell per package"): PASS.** The package contains exactly one witness, `data/A193838_20_k32.txt`. README.md, claim.md and sources/live_check.md each state one cell only (A193838(20) <= 32). The A193838(21) result is in a separate package and is not claimed here.
+1. **One cell per package (kit/RULES.md rule 4; kit/SUBMIT.md "one object or table cell per package"): PASS.** The package contains exactly one witness, `object/A193838_20_k32.txt`. README.md, claim.md and sources/live_check.md each state one cell only (A193838(20) <= 32). The A193838(21) result is in a separate package and is not claimed here.
 
 2. **Off-by-one rule: PASS.** Every line of the witness is a pair of decimal integers. min x = 0, max x = 31, min y = 0, max y = 31. After translation, max(x) - min(x) + 1 = 32 and max(y) - min(y) + 1 = 32, so the points lie in {0,...,31}^2, a 32 x 32 grid, and the bounding-box side is 32, not 31. The claim text uses this +1 convention correctly.
 
@@ -30,7 +30,7 @@ Auditor: independent CRITERION skeptic, fresh context, judging only the claim pa
 
 5. **AI disclosure: PASS.** README.md Credits and "AI disclosure" both say "jawfish5-gif, with AI assistance from Grok Bot (Newton)". A case-insensitive search of every file in the package for underlying model or model-provider names found none.
 
-confirmed_scope: Main win (criterion A) on the single cell A193838(20) only: data/A193838_20_k32.txt gives 20 distinct integer points in {0,...,31}^2 (a 32 x 32 lattice grid) whose 190 pairwise squared Euclidean distances are all distinct, establishing the upper bound A193838(20) <= 32, strictly improving the live upper bound 33 (OEIS A193838 / AZsPCs 2009); this is an upper bound only and does not establish the exact value of A193838(20).
+confirmed_scope: Main win (criterion A) on the single cell A193838(20) only: object/A193838_20_k32.txt gives 20 distinct integer points in {0,...,31}^2 (a 32 x 32 lattice grid) whose 190 pairwise squared Euclidean distances are all distinct, establishing the upper bound A193838(20) <= 32, strictly improving the live upper bound 33 (OEIS A193838 / AZsPCs 2009); this is an upper bound only and does not establish the exact value of A193838(20).
 
 ## Verdict
 

@@ -1,7 +1,7 @@
 #!/bin/sh
 # Run from the package folder:  bash verify-it-yourself/run_checks.sh
 # Checks the single cell A193838(20) <= 32 of golomb-square-grid-distinct-distances:
-#   data/A193838_20_k32.txt holds 20 distinct integer points in canonical position (min x = min y = 0)
+#   object/A193838_20_k32.txt holds 20 distinct integer points in canonical position (min x = min y = 0)
 #   inside a 32 x 32 grid, with all 190 squared distances pairwise distinct, and 32 < 33.
 # Steps:
 #   1. sha256sum -c SHA256SUMS over the whole package, and the witness sha256 equals 5488a15359d42d84e67256bcde5adaa46e55dd04f2e744f591356ae068c953c5.
@@ -26,7 +26,7 @@ ok=1
 T=$(mktemp -d) || { echo FAIL; exit 1; }
 trap 'rm -rf "$T"' EXIT
 N_DIR="$T/neg"
-OBJ="data/A193838_20_k32.txt"
+OBJ="object/A193838_20_k32.txt"
 CSRC="verify-it-yourself/verify_c.c"
 PYV="verify-it-yourself/verify_py.py"
 CBIN="$T/verify_c"

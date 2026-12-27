@@ -8,7 +8,7 @@ Cell: A193838(20) (one cell only)
 
 There exist 20 distinct points of Z^2 that lie in some 32 x 32 grid of lattice points and whose C(20,2) = 190 mutual Euclidean distances are pairwise distinct. Therefore A193838(20) <= 32.
 
-Witness: data/A193838_20_k32.txt (sha256 5488a15359d42d84e67256bcde5adaa46e55dd04f2e744f591356ae068c953c5), 20 points in canonical position (min x = 0, min y = 0):
+Witness: object/A193838_20_k32.txt (sha256 5488a15359d42d84e67256bcde5adaa46e55dd04f2e744f591356ae068c953c5), 20 points in canonical position (min x = 0, min y = 0):
 
 ```
     0 4
