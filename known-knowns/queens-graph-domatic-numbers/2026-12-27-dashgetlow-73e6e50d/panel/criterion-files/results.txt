@@ -1,0 +1,12 @@
+Receipts and proof input hashes matched. Both logs report UNSAT and VERIFIED.
+Profiles after sixteen 7s [(7, 7, 7, 11), (7, 7, 8, 10), (7, 7, 9, 9), (7, 8, 8, 9), (8, 8, 8, 8)]
+D4 orbits of seven-classes 105
+All disjoint small pairs from A supports, with D4 closure, exactly equal B rows 7040
+B two-colour obstructions {'closed neighborhood below two': 6960, 'attack odd cycle': 76, 'odd cycle including domination obligations': 4}
+Lauri 2025 Figure 3.4c attacking pairs 0
+Lauri 2025 Figure 3.2c attacking pairs 57
+V3R1T4S PR 1062 attacking pairs 45
+A tree-whole19 91995 clauses satisfied, decoded profile {8: 11, 7: 8} cyclic relabel also SAT
+A tree-slice19 521053 clauses satisfied, decoded profile {8: 11, 7: 8} prefix and residual match
+B whole19 76829 clauses satisfied, decoded profile {8: 11, 7: 8} cyclic relabel also SAT
+B slice19 3213321 clauses satisfied, decoded profile {8: 11, 7: 8} prefix and residual match

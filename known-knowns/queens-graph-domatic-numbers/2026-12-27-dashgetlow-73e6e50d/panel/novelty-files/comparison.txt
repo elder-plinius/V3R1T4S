@@ -1,0 +1,26 @@
+Fig 3.2c 12 20 attacking pairs 57 closed misses 0 open misses 64 D4 and relabelling equivalent False
+Fig 3.3c 12 18 attacking pairs 125 closed misses 0 open misses 0 D4 and relabelling equivalent False
+Fig 3.4c 12 18 attacking pairs 0 closed misses 0 open misses 144 D4 and relabelling equivalent False
+Corr. 2b 10 16 attacking pairs 0 closed misses 0 open misses 100 D4 and relabelling equivalent False
+Corr. 2c 11 18 attacking pairs 0 closed misses 0 open misses 121 D4 and relabelling equivalent False
+PR 1062 12 21 attacking pairs 45 closed misses 0 open misses 75 D4 and relabelling equivalent False
+PR 1609 12 19 attacking pairs 116 closed misses 0 open misses 0 D4 and relabelling equivalent False
+PR 1610 control 12 19 attacking pairs 121 closed misses 0 open misses 0 D4 and relabelling equivalent False
+p2 control 12 19 attacking pairs 0 closed misses 0 open misses 144 D4 and relabelling equivalent True
+PR 1610 transform 0 missed sevens 280 example [0, 14, 29, 58, 87, 116, 133]
+PR 1610 transform 1 missed sevens 280 example [0, 14, 31, 58, 85, 112, 129]
+PR 1610 transform 2 missed sevens 280 example [0, 14, 31, 58, 85, 112, 129]
+PR 1610 transform 3 missed sevens 280 example [0, 14, 29, 58, 87, 116, 133]
+PR 1610 transform 4 missed sevens 280 example [0, 14, 31, 58, 85, 112, 129]
+PR 1610 transform 5 missed sevens 280 example [0, 14, 29, 58, 87, 116, 133]
+PR 1610 transform 6 missed sevens 280 example [0, 14, 29, 58, 87, 116, 133]
+PR 1610 transform 7 missed sevens 280 example [0, 14, 31, 58, 85, 112, 129]
+16 sevens + 3 eights, leftover [9, 14, 58, 62, 81, 85, 129, 134] (6, 10, 12)
+16 sevens + 3 eights, leftover [16, 24, 30, 34, 109, 113, 119, 127] (6, 10, 12)
+16 sevens + 3 eights, leftover [2, 21, 49, 69, 74, 94, 122, 141] (6, 10, 12)
+16 sevens + 3 eights, leftover [19, 25, 29, 35, 108, 114, 118, 124] (6, 10, 12)
+16 sevens + 3 eights, leftover [29, 44, 64, 69, 74, 79, 99, 114] (3, 8, 10)
+16 sevens + 3 eights, leftover [29, 39, 54, 69, 74, 89, 104, 114] (3, 8, 10)
+16 sevens + 3 eights, leftover [30, 44, 53, 62, 81, 90, 99, 113] (3, 8, 10)
+16 sevens + 3 eights, leftover [30, 39, 62, 67, 76, 81, 104, 113] (3, 8, 10)
+fractional exact partition, total 20, mass 16 on sevens and 4 on eights

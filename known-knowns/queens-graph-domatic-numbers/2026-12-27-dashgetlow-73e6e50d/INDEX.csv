@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+queens-graph-domatic-numbers,idom(Q_12) upper bound,19,20,2026-12-27T16:50:49.249694Z,object/remainders.txt,73e6e50d00a6d8a39aa8607cc651b3edeb405136002f02e5c35995ea8ba639d5
