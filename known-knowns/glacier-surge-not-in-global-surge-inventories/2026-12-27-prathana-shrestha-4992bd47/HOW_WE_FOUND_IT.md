@@ -1,0 +1,3 @@
+Contributor text, unverified.
+All glaciers of 4 km or more that the newest inventory does not list were screened with a few points each in the ITS_LIVE time series (12,611 with data, all 19 regions). This basin was nearly missed, because only one of its three points lay in the fast part. Tana Glacier in Alaska looked as good but missed a height test fixed beforehand and is left as a lead.
+The first account of this surge was wrong: the RGI flowline runs along the slow edge of the stream, so the sea front seemed to react a year late. A skeptic found it. The second account follows five lines of the main stream. What failed on the way: a height test with too few passes, a stricter start rule, a badly drawn search box, a water rule fooled by muddy water.

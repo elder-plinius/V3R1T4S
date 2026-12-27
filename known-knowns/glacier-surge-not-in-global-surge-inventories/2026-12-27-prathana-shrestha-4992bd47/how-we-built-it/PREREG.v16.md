@@ -1,0 +1,6 @@
+# Correction of PREREG.v15.md, fixed Sun Dec 27 05:36:38 UTC 2026, after the five lines were traced and before any speed along them was read
+null_test: required
+Change 1: the measure is the component of the velocity ALONG the streamline (signed), not the length of the vector. In almost still ice the length is pushed up by noise. In the fast phase both are the same within a few per cent (reported).
+Change 2: a second measure is reported next to it: pairs 330 to 400 days apart, by the year of the first image (small errors, but surface waves that stand still can pull it towards zero). It must show the same order (inland before coast), otherwise the result is called open.
+Everything else as in PREREG.v15.md: start = first spring from 2020 on with at least 2 times the median of the springs 2016-2019 AND 20 m/yr above it, not undercut later; MET if at least three kilometres that lie 5 km or more above the front of 2021 start at least one year before BOTH of the last two kilometres before the front of 2021; middle line decides, at least three of
+the four others must agree. The opposite reading (as a multiple of its own tiny speed the coast may come first) is computed as well (first spring with 3 times the own median, without the 20 m/yr) and reported.
