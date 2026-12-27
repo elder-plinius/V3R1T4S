@@ -8,8 +8,8 @@ Expected last line: PASS. Needs bash or sh, gcc (C11, __int128), python3 and sha
 
 To run the verifiers directly on the witness:
 
-    python3 verify-it-yourself/verify_ryser.py data/A350859_7_matrix.txt
-    gcc -std=c11 -O2 -Wall -Wextra verify-it-yourself/verify_glynn.c -o verify_glynn_A350859 && ./verify_glynn_A350859 data/A350859_7_matrix.txt
+    python3 verify-it-yourself/verify_ryser.py object/A350859_7_matrix.txt
+    gcc -std=c11 -O2 -Wall -Wextra verify-it-yourself/verify_glynn.c -o verify_glynn_A350859 && ./verify_glynn_A350859 object/A350859_7_matrix.txt
 
 Expected output of the Python verifier (exit status 0):
 

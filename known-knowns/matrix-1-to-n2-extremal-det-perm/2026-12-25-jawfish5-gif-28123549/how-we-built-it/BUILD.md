@@ -15,4 +15,4 @@ Run logs (verbatim):
 - logs/P1max_d.log: ILS mode=1 n=7 seed=734766353795375168 best=734766353795375168 evals=10518144 rounds=1113
 - logs/P1max_e.log: TABU mode=1 n=7 seed=734766353795375168 best=734767410804026256 evals=10219440 steps=8690
 
-The witness data/A350859_7_matrix.txt is the best matrix of these runs with its leading permanent line removed and trailing spaces stripped.
+The witness object/A350859_7_matrix.txt is the best matrix of these runs with its leading permanent line removed and trailing spaces stripped.

@@ -1,6 +1,6 @@
 #!/bin/sh
 # Run from the package folder:  bash verify-it-yourself/run_checks.sh   (or: sh verify-it-yourself/run_checks.sh)
-# Checks data/A350859_7_matrix.txt: a 7 x 7 matrix whose entries are exactly the first 49 primes, whose
+# Checks object/A350859_7_matrix.txt: a 7 x 7 matrix whose entries are exactly the first 49 primes, whose
 # exact permanent is strictly larger than the p1 reference permanent 706643486981929248 (partial win p1, cell A350859(7)).
 #   1. sha256sum -c SHA256SUMS over the whole package;
 #   2. compile verify-it-yourself/verify_glynn.c fresh with gcc -std=c11 -O2 -Wall -Wextra into a temporary
@@ -23,7 +23,7 @@ ok=1
 T=$(mktemp -d) || { echo FAIL; exit 1; }
 trap 'rm -rf "$T"' EXIT
 N="$T/neg"
-OBJ="data/A350859_7_matrix.txt"
+OBJ="object/A350859_7_matrix.txt"
 CSRC="verify-it-yourself/verify_glynn.c"
 PYV="verify-it-yourself/verify_ryser.py"
 CBIN="$T/verify_glynn"
