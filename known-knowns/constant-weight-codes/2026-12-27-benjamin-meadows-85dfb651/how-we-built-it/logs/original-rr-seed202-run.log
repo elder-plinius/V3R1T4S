@@ -1,0 +1,11 @@
+start M 3312 ball 85 blocker hash
+IMPROVE round 2 M 3313
+IMPROVE round 3 M 3319
+IMPROVE round 8 M 3320
+IMPROVE round 9 M 3322
+IMPROVE round 15 M 3324
+IMPROVE round 18 M 3325
+IMPROVE round 22 M 3326
+IMPROVE round 23 M 3327
+round 100 M 3327 R 1309 K 5743 best 3327 pattern
+round 200 M 3327 R 1330 K 6274 best 3327 ball

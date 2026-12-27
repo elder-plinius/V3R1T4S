@@ -1,0 +1,22 @@
+started 2026-12-27T18:32:29Z
+hosted file sha256 821776afa9e624e2de08d620caae448c369b32c1ea15f0c2cc29ea2ad454050a
+a19.4.7.3312H: 3312 words of length 19
+start file sha256 718b47644cf9a72c1bee71268f9b10f0f4c28b426327acc5e52954643e429c9a, the 3312-word code as 0/1 rows
+== rr, random seed 202, 23 rounds, ruins of 20% to 40% of the code
+start M 3312 ball 85 blocker hash
+IMPROVE round 2 M 3313
+IMPROVE round 3 M 3319
+IMPROVE round 8 M 3320
+IMPROVE round 9 M 3322
+IMPROVE round 15 M 3324
+IMPROVE round 18 M 3325
+IMPROVE round 22 M 3326
+IMPROVE round 23 M 3327
+RESULT start 3312 best 3327 rounds 23
+finished 2026-12-27T18:35:57Z; times:
+0m0.010000s 0m0.010000s
+0m15.190000s 0m1.270000s
+rebuilt file sha256 943ee3c29fbd6ffe261b0ff7a5965fc1279acb8394e24ea70ec469ca071fe001
+header: # rr 19 4 7 <code> <out> --seed 202 --iters 30000 --fmin 0.20 --fmax 0.40 --work 1e8 --rounds 23 --no-fill | round 23 M=3327
+equals the object byte for byte, apart from the --rounds value in the header line
+PASS
