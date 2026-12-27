@@ -5,7 +5,7 @@ pass: true
 # REPRODUCE audit: A193838(21) <= 35
 
 Package: 2026-12-25-jawfish5-gif-9ef4ec30
-Witness: data/A193838_21_k35.txt
+Witness: object/A193838_21_k35.txt
 Auditor: independent REPRODUCE skeptic. The check below was written from scratch in a temporary folder and does not call the package verifiers.
 
 ## Independent exact-integer recomputation

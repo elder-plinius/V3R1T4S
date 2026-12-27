@@ -8,7 +8,7 @@ Cell: A193838(21) (one cell only)
 
 There exist 21 distinct points of Z^2 that lie in some 35 x 35 grid of lattice points and whose C(21,2) = 210 mutual Euclidean distances are pairwise distinct. Therefore A193838(21) <= 35.
 
-Witness: data/A193838_21_k35.txt (sha256 9ef4ec30dfe0ba456e1b14823672d55acd338bdc29b50d774f6d19e1c7f7a6d4), 21 points in canonical position (min x = 0, min y = 0):
+Witness: object/A193838_21_k35.txt (sha256 9ef4ec30dfe0ba456e1b14823672d55acd338bdc29b50d774f6d19e1c7f7a6d4), 21 points in canonical position (min x = 0, min y = 0):
 
 ```
     0 4

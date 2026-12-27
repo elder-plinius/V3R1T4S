@@ -8,7 +8,7 @@ checked: Friday Dec 25, 2026, about 11:34-11:39 AM MT (America/Denver)
 
 pass: true. No public source found that beats or ties k = 35 for n = 21. The live best known upper bound for A193838(21) is still 36, so the claimed A193838(21) <= 35 is a strict improvement and is novel as of Dec 25, 2026.
 
-Witness checked for identity only (novelty scope): data/A193838_21_k35.txt, SHA-256 9ef4ec30dfe0ba456e1b14823672d55acd338bdc29b50d774f6d19e1c7f7a6d4.
+Witness checked for identity only (novelty scope): object/A193838_21_k35.txt, SHA-256 9ef4ec30dfe0ba456e1b14823672d55acd338bdc29b50d774f6d19e1c7f7a6d4.
 
 ## Live sources re-fetched (curl, Dec 25, 2026 ~11:34 MT)
 

@@ -8,8 +8,8 @@ Expected last line: PASS. Needs bash or sh, gcc (C11), python3 and sha256sum. A 
 
 To run the verifiers directly on the witness:
 
-    python3 verify-it-yourself/verify_py.py data/A193838_21_k35.txt 21 35 36
-    gcc -std=c11 -O2 -Wall -Wextra verify-it-yourself/verify_c.c -o ./golomb_verify_c && ./golomb_verify_c data/A193838_21_k35.txt 21 35 36
+    python3 verify-it-yourself/verify_py.py object/A193838_21_k35.txt 21 35 36
+    gcc -std=c11 -O2 -Wall -Wextra verify-it-yourself/verify_c.c -o ./golomb_verify_c && ./golomb_verify_c object/A193838_21_k35.txt 21 35 36
 
 Expected output of each (exit status 0):
 
@@ -17,4 +17,4 @@ Expected output of each (exit status 0):
 
 Direct compilation writes a binary into this folder; delete it afterwards (run_checks.sh itself compiles into a temporary folder and removes it). Or simply use run_checks.sh, which leaves no binary behind.
 
-object/A193838_21_k35.txt is a byte-identical copy of data/A193838_21_k35.txt (sha256 9ef4ec30dfe0ba456e1b14823672d55acd338bdc29b50d774f6d19e1c7f7a6d4).
+object/A193838_21_k35.txt is the witness (sha256 9ef4ec30dfe0ba456e1b14823672d55acd338bdc29b50d774f6d19e1c7f7a6d4).
