@@ -1,9 +1,9 @@
 # Run It Yourself
 
-Verify the packaged `744` TESS SPOC eclipse mid-times (`object/eclipse_times.csv`), global-minimum Keplerian LTTE solution, honest-sigma `ΔBIC`, primary-secondary in-phase correlation, and file SHA-256 checksums:
+Reproduce the blind global period search (`400–6000 d`), 8-parameter weighted Keplerian LTTE fit with Jacobian uncertainties, alias rejection table, `>10σ` test, and elapsed-vs-sampled phase coverage audit purely from `object/eclipse_times.csv`:
 
 ```bash
 bash verify-it-yourself/run_checks.sh
 ```
 
-Expected final line: `PASS`. (`python3` with `numpy` required.)
+Runs `verify-it-yourself/fit_and_verify_etv.py` (pure NumPy, ~2 s, reads `object/eclipse_times.csv` only for fitting) followed by `verify-it-yourself/verify_etv.py`. Expected final line: `PASS`.

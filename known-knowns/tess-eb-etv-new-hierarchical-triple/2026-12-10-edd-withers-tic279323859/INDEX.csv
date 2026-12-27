@@ -1,2 +1,2 @@
-target_id,claim_id,status,tic_id,main_id,p_out_d,dbic_honest
-tess-eb-etv-new-hierarchical-triple,2026-12-10-edd-withers-tic279323859,CONFIRMED_SOLUTION,279323859,UCAC4 155-008982,2687.61,21381.0
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+tess-eb-etv-new-hierarchical-triple,outer LTTE solution (eclipse mid-times),P_out=2687.64+/-39.79 d; A=984.61+/-10.95 s (89.9 sigma); elapsed=88.8%; sampled=18.6%,no published triple/ETV solution (TIC 279323859),2026-12-11T00:25:15Z,object/eclipse_times.csv,46d883b9f3a8e7a6c2d78ea74b6e02c91d183f35a61a0a6a5b371eed6e383ed1
