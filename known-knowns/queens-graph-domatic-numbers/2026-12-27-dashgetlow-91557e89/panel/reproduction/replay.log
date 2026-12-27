@@ -1,0 +1,22 @@
+3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]
+Apple clang version 21.0.0 (clang-2100.5.3.3)
+attacking pairs, missed exterior demands (0, 0) sizes [7, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+line duplicates, absent colors (0, 0)
+12 size 0 independent 1 maximal 0
+12 size 1 independent 144 maximal 0
+12 size 2 independent 7700 maximal 0
+12 size 3 independent 199400 maximal 0
+12 size 4 independent 2739386 maximal 0
+12 size 5 independent 20609544 maximal 0
+12 size 6 independent 84871680 maximal 0
+12 size 7 independent 186506000 maximal 840
+12 size 8 independent 207667564 maximal 287088
+k 7 eligible 396 invariant8 0
+k 8 eligible 114628 invariant8 272
+complete regenerated.txt nodes 193352
+trials 182 nodes 193352 max-picked 17 hits 1
+5ce15ecec30680e13a9cbcd6a4eb7de29244ac7897bf2702e941059c157f033d  data/n12-k7.bin
+85005553aeb661b8cf1c47db20c8024a6a598429baeb7e9190e9be001f560a18  data/n12-k8.bin
+91557e89d0b63d5c078e659cbc9f4e7ca09da2e159d9cce0da82d27ee7192096  candidates/half19.txt
+91557e89d0b63d5c078e659cbc9f4e7ca09da2e159d9cce0da82d27ee7192096  regenerated.txt
+Both fresh builds, both tables, both boards and run logs match.
