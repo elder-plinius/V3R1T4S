@@ -1,0 +1,19 @@
+c parsed a formula with 30003 variables and 74096 clauses
+c topTable reallocation from 1024 to 1536
+c increasing the number of buckets from 1024 to 1536
+c topTable reallocation from 1536 to 2304
+c increasing the number of buckets from 1536 to 2304
+c topTable reallocation from 2304 to 3456
+c increasing the number of buckets from 2304 to 3456
+c WARNING hint already satisfied in lemma with index 19970914
+c WARNING hint already satisfied in lemma with index 28147178
+c topTable reallocation from 3456 to 5184
+c increasing the number of buckets from 3456 to 5184
+c WARNING hint already satisfied in lemma with index 35519187
+c WARNING hint already satisfied in lemma with index 35722951
+c WARNING hint already satisfied in lemma with index 35723007
+c WARNING hint already satisfied in lemma with index 35723239
+c VERIFIED
+c allocated 5184 8545492 300030
+c Added clauses = 35746668.  Deleted clauses = 35627415.  Max live clauses = 415360
+c verification time = 228.90 secs
