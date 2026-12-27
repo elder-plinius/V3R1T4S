@@ -14,4 +14,4 @@ Run logs (verbatim):
 - logs/P1min_c.log: ILS mode=2 n=7 seed=25891882449166752 best=25858416181497744 evals=10760400 rounds=1354
 - logs/P1min_e.log: ILS mode=2 n=7 seed=25858416181497744 best=25858416181497744 evals=10271184 rounds=1886
 
-The witness data/A350858_7_matrix.txt is the best matrix of these runs with its leading permanent line removed and trailing spaces stripped.
+The witness object/A350858_7_matrix.txt is the best matrix of these runs with its leading permanent line removed and trailing spaces stripped.

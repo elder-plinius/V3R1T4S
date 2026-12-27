@@ -8,13 +8,13 @@ Claim type: partial win p1 (one cell only: A350858(7))
 
 Claimed scope (one cell only):
 
-> Partial win p1 only, one cell: data/A350858_7_matrix.txt is a 7 x 7 matrix whose 49 entries are exactly the first 49 primes, each once, and whose exact permanent is 25858416181497744, which is strictly smaller than the p1 reference value 25891882449166752 obtained by putting the first 49 primes into the rank pattern of the A350565(7) record matrix (the k-th smallest entry replaced by the k-th prime); this is a candidate for partial win p1 on A350858(7), not a main win of matrix-1-to-n2-extremal-det-perm, not a bound published in the OEIS, and not an exact value of A350858(7).
+> Partial win p1 only, one cell: object/A350858_7_matrix.txt is a 7 x 7 matrix whose 49 entries are exactly the first 49 primes, each once, and whose exact permanent is 25858416181497744, which is strictly smaller than the p1 reference value 25891882449166752 obtained by putting the first 49 primes into the rank pattern of the A350565(7) record matrix (the k-th smallest entry replaced by the k-th prime); this is a candidate for partial win p1 on A350858(7), not a main win of matrix-1-to-n2-extremal-det-perm, not a bound published in the OEIS, and not an exact value of A350858(7).
 
 Status: CONFIRMED_PARTIAL. The completed three-skeptic panel is recorded in panel/criterion.md, panel/reproduce.md, panel/novelty.md and panel/gate.md; all three independent skeptics returned pass: true (3/3), and panel/gate.md records status: CONFIRMED_PARTIAL.
 
 A350858(7) is the minimum permanent of a 7 x 7 matrix whose entries are a permutation of the first 49 prime numbers. The OEIS entry lists A350858 only up to n = 6, and partial win p1 of the target defines the comparison: an explicit matrix whose exact permanent beats the reference value obtained by putting the primes into the rank pattern of the A350565(7) record matrix, the k-th smallest entry being replaced by the k-th prime. The verifiers recompute this reference.
 
-- Object: data/A350858_7_matrix.txt, seven lines of seven decimal integers (sha256 3ff9a45a86c73807a8bb3cb75f0df05c1dd463427ab367577199fa39fdf9ff37). object/A350858_7_matrix.txt is a byte-identical copy kept for the kit layout (kit/SUBMIT.md section 1 asks for object/).
+- Object: object/A350858_7_matrix.txt, seven lines of seven decimal integers (sha256 3ff9a45a86c73807a8bb3cb75f0df05c1dd463427ab367577199fa39fdf9ff37).
 - Witness: the 7 x 7 matrix
 
       2   3   5   7  11  13  17
@@ -94,4 +94,4 @@ Completed. The three independent skeptics each returned `pass: true` (3/3): `pan
 
 ## Confirmed Scope
 
-> confirmed_scope: Partial win p1 on the single cell A350858(7) only: data/A350858_7_matrix.txt is a 7 x 7 matrix containing each of the first 49 primes exactly once, and its exact permanent 25858416181497744 is strictly smaller than the reference permanent 25891882449166752 obtained by replacing the k-th smallest entry of the live OEIS A350565(7) record matrix (Pontus von Bromssen, Aug 30 2025) with the k-th prime; this is not a main win, not an OEIS-published bound, and not an exact value of A350858(7).
+> confirmed_scope: Partial win p1 on the single cell A350858(7) only: object/A350858_7_matrix.txt is a 7 x 7 matrix containing each of the first 49 primes exactly once, and its exact permanent 25858416181497744 is strictly smaller than the reference permanent 25891882449166752 obtained by replacing the k-th smallest entry of the live OEIS A350565(7) record matrix (Pontus von Bromssen, Aug 30 2025) with the k-th prime; this is not a main win, not an OEIS-published bound, and not an exact value of A350858(7).

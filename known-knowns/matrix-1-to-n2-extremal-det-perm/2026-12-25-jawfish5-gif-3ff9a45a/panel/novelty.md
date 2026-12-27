@@ -9,7 +9,7 @@ pass: true
 
 context: subagent
 
-Claim audited: data/A350858_7_matrix.txt (sha256 3ff9a45a86c73807a8bb3cb75f0df05c1dd463427ab367577199fa39fdf9ff37; object/A350858_7_matrix.txt is byte-identical) is a 7 x 7 matrix whose entries are exactly the first 49 primes, with exact permanent 25858416181497744, strictly smaller than the p1 reference 25891882449166752 obtained by putting the first 49 primes into the rank pattern of the A350565(7) record matrix. This skeptic was started only for the NOVELTY role, did not build the package, and did not read the other panel files.
+Claim audited: object/A350858_7_matrix.txt (sha256 3ff9a45a86c73807a8bb3cb75f0df05c1dd463427ab367577199fa39fdf9ff37) is a 7 x 7 matrix whose entries are exactly the first 49 primes, with exact permanent 25858416181497744, strictly smaller than the p1 reference 25891882449166752 obtained by putting the first 49 primes into the rank pattern of the A350565(7) record matrix. This skeptic was started only for the NOVELTY role, did not build the package, and did not read the other panel files.
 
 The p1 bar, quoted from known-unknowns/record-tables/matrix-1-to-n2-extremal-det-perm.md: "For A350858(7) or A350859(7) (min or max permanent of a 7 x 7 matrix filled with the first 49 primes), for which no bound is published: an explicit matrix whose exact permanent beats the reference value obtained by putting the primes into the rank pattern of the A350565(7) (for the minimum) or A350566(7) (for the maximum) record matrix. The k-th smallest entry is replaced by the k-th prime. The verifier recomputes this reference."
 

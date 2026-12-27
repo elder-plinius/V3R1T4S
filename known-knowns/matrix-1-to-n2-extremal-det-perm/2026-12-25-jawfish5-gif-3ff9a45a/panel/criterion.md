@@ -22,7 +22,7 @@ The full success criterion of the target covers the main cells A085000(8), A0850
 - README.md: "Claim type: partial win p1 (one cell only: A350858(7))". The claimed-scope quote begins "Partial win p1 only, one cell".
 - INDEX.csv has exactly one data row, cell "p1: A350858(7) (minimum permanent of a 7 x 7 matrix filled with the first 49 primes)".
 - PROVENANCE.md: "partial win p1, cell A350858(7) only".
-- data/A350858_7_matrix.txt and object/A350858_7_matrix.txt are byte-identical (cmp), sha256 3ff9a45a86c73807a8bb3cb75f0df05c1dd463427ab367577199fa39fdf9ff37, whose first 8 hex digits are the submission-id suffix. One object.
+- object/A350858_7_matrix.txt is the single witness file, sha256 3ff9a45a86c73807a8bb3cb75f0df05c1dd463427ab367577199fa39fdf9ff37, whose first 8 hex digits are the submission-id suffix. One object.
 - The other p1 cell A350859(7) appears once, under "## Not claimed". The main cells appear only in the "Not claimed" list. No second cell is claimed.
 
 ## 3. Live OEIS, fetched by me
@@ -83,6 +83,6 @@ README.md (Credits and AI disclosure), AI_DISCLOSURE.md and PROVENANCE.md all sa
 
 Partial win p1 on A350858(7) is met literally: one explicit 7 x 7 matrix of the first 49 primes, exact permanent strictly below the reference recomputed from the live A350565(7) record matrix, one cell only, no main-win overclaim.
 
-confirmed_scope: Partial win p1 on the single cell A350858(7) only: data/A350858_7_matrix.txt is a 7 x 7 matrix containing each of the first 49 primes exactly once, and its exact permanent 25858416181497744 is strictly smaller than the reference permanent 25891882449166752 obtained by replacing the k-th smallest entry of the live OEIS A350565(7) record matrix (Pontus von Bromssen, Aug 30 2025) with the k-th prime; this is not a main win, not an OEIS-published bound, and not an exact value of A350858(7).
+confirmed_scope: Partial win p1 on the single cell A350858(7) only: object/A350858_7_matrix.txt is a 7 x 7 matrix containing each of the first 49 primes exactly once, and its exact permanent 25858416181497744 is strictly smaller than the reference permanent 25891882449166752 obtained by replacing the k-th smallest entry of the live OEIS A350565(7) record matrix (Pontus von Bromssen, Aug 30 2025) with the k-th prime; this is not a main win, not an OEIS-published bound, and not an exact value of A350858(7).
 
 pass: true
