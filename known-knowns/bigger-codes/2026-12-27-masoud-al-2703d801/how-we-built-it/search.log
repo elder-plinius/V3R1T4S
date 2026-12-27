@@ -1,0 +1,468 @@
+Building shared 24-bit cache: 68987179800 bytes, 28 workers
+Worker 0 seed 28201 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.0
+Worker 1 seed 28202 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.1
+Worker 2 seed 28203 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.2
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 0 initial minimum candidate conflicts 1
+worker 0 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 3 seed 28204 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.3
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 1 initial minimum candidate conflicts 1
+worker 1 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 4 seed 28205 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.4
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 2 initial minimum candidate conflicts 1
+worker 2 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 5 seed 28206 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.5
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 3 initial minimum candidate conflicts 1
+worker 3 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 6 seed 28207 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.6
+it 4872 best 8868 (3 s)
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 4 initial minimum candidate conflicts 1
+worker 4 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 7 seed 28208 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.7
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 5 initial minimum candidate conflicts 1
+worker 5 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 8 seed 28209 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.8
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 6 initial minimum candidate conflicts 1
+worker 6 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 9 seed 28210 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.9
+it 8147 best 8869 (6 s)
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 7 initial minimum candidate conflicts 1
+worker 7 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 10 seed 28211 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.10
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 8 initial minimum candidate conflicts 1
+worker 8 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 11 seed 28212 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.11
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 9 initial minimum candidate conflicts 1
+worker 9 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 12 seed 28213 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.12
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 10 initial minimum candidate conflicts 1
+worker 10 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 13 seed 28214 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.13
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 11 initial minimum candidate conflicts 1
+worker 11 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+it 5688 best 8868 (5 s)
+Worker 14 seed 28215 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.14
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 12 initial minimum candidate conflicts 1
+worker 12 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+it 7040 best 8869 (6 s)
+it 7727 best 8870 (7 s)
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 13 initial minimum candidate conflicts 1
+worker 13 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 15 seed 28216 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.15
+it 8471 best 8871 (8 s)
+it 13170 best 8868 (12 s)
+it 9667 best 8872 (10 s)
+Worker 16 seed 28217 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.16
+it 3977 best 8868 (4 s)
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 14 initial minimum candidate conflicts 1
+worker 14 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+it 5028 best 8869 (5 s)
+it 17835 best 8870 (17 s)
+Worker 17 seed 28218 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.17
+it 14484 best 8868 (14 s)
+it 14623 best 8869 (14 s)
+it 14637 best 8870 (14 s)
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 15 initial minimum candidate conflicts 1
+worker 15 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+it 9107 best 8868 (9 s)
+it 9123 best 8869 (9 s)
+Worker 18 seed 28219 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.18
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 16 initial minimum candidate conflicts 1
+worker 16 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+it 11138 best 8870 (12 s)
+it 12020 best 8871 (13 s)
+it 12168 best 8872 (13 s)
+Worker 19 seed 28220 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.19
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 17 initial minimum candidate conflicts 1
+worker 17 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+it 13096 best 8873 (14 s)
+Worker 20 seed 28221 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.20
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 18 initial minimum candidate conflicts 1
+worker 18 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+it 22882 best 8871 (25 s)
+it 23067 best 8872 (25 s)
+Worker 21 seed 28222 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.21
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 19 initial minimum candidate conflicts 1
+worker 19 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 22 seed 28223 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.22
+it 17674 best 8873 (23 s)
+it 17355 best 8871 (25 s)
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 20 initial minimum candidate conflicts 1
+worker 20 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+it 5500 best 8868 (10 s)
+it 12073 best 8868 (17 s)
+Worker 23 seed 28224 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.23
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 21 initial minimum candidate conflicts 1
+worker 21 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+it 19667 best 8874 (23 s)
+Worker 24 seed 28225 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.24
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 22 initial minimum candidate conflicts 1
+worker 22 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+Worker 25 seed 28226 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.25
+it 16500 best 8868 (29 s)
+it 20980 best 8872 (32 s)
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 23 initial minimum candidate conflicts 1
+worker 23 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+Worker 26 seed 28227 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.26
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 24 initial minimum candidate conflicts 1
+worker 24 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+Worker 27 seed 28228 output work/hq-batch/serial-20261226/25-6-11/run-82-best.txt.worker.27
+it 27326 best 8869 (38 s)
+it 8347 best 8868 (16 s)
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 25 initial minimum candidate conflicts 1
+worker 25 profile 1 drop_budget 6 accept_one_in 8 reset_every 16384 snapshot_loss 2
+it 25440 best 8874 (38 s)
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 26 initial minimum candidate conflicts 1
+worker 26 profile 2 drop_budget 12 accept_one_in 4 reset_every 8192 snapshot_loss 4
+it 6125 best 8868 (12 s)
+it 26116 best 8875 (36 s)
+it 14289 best 8868 (28 s)
+it 26627 best 8876 (37 s)
+it 30066 best 8870 (43 s)
+space 4457400, 5159 neighbours per word, start 8867, after fill 8867
+worker 27 initial minimum candidate conflicts 1
+worker 27 profile 0 drop_budget 3 accept_one_in 16 reset_every 32768 snapshot_loss 0
+it 3303 best 8868 (6 s)
+it 16413 best 8869 (36 s)
+it 15457 best 8869 (30 s)
+it 15459 best 8870 (30 s)
+it 32742 best 8868 (49 s)
+it 2273 best 8868 (5 s)
+it 33248 best 8869 (50 s)
+it 30306 best 8877 (44 s)
+it 6465 best 8869 (13 s)
+it 24651 best 8869 (49 s)
+it 24817 best 8870 (50 s)
+it 23263 best 8869 (48 s)
+it 20056 best 8869 (42 s)
+it 22738 best 8870 (48 s)
+it 43198 best 8873 (79 s)
+it 31219 best 8871 (63 s)
+it 47736 best 8870 (81 s)
+it 47816 best 8871 (81 s)
+it 32056 best 8872 (65 s)
+it 34537 best 8869 (79 s)
+it 46366 best 8874 (86 s)
+it 19194 best 8869 (41 s)
+it 30249 best 8870 (62 s)
+it 30519 best 8871 (63 s)
+it 40144 best 8873 (84 s)
+it 30906 best 8872 (64 s)
+it 45541 best 8870 (77 s)
+it 42074 best 8875 (85 s)
+it 45179 best 8871 (88 s)
+it 47327 best 8871 (81 s)
+it 33028 best 8873 (68 s)
+it 25902 best 8868 (55 s)
+it 50515 best 8872 (88 s)
+it 37012 best 8874 (77 s)
+it 29731 best 8869 (64 s)
+it 52410 best 8872 (103 s)
+it 32024 best 8870 (69 s)
+it 57597 best 8875 (109 s)
+it 54009 best 8876 (110 s)
+it 35893 best 8871 (88 s)
+it 59909 best 8873 (120 s)
+it 60838 best 8873 (109 s)
+it 63214 best 8876 (121 s)
+it 33881 best 8871 (85 s)
+it 39445 best 8871 (105 s)
+it 45994 best 8873 (107 s)
+it 38601 best 8870 (82 s)
+it 39319 best 8871 (84 s)
+it 48399 best 8874 (112 s)
+it 42529 best 8872 (102 s)
+it 64815 best 8877 (132 s)
+it 43595 best 8872 (93 s)
+it 54209 best 8870 (134 s)
+it 67085 best 8877 (142 s)
+it 60497 best 8874 (140 s)
+it 67842 best 8878 (138 s)
+it 68774 best 8879 (140 s)
+it 48038 best 8873 (102 s)
+it 53740 best 8870 (139 s)
+it 69883 best 8872 (152 s)
+it 65744 best 8875 (163 s)
+it 50678 best 8868 (134 s)
+it 72935 best 8878 (159 s)
+it 76993 best 8873 (167 s)
+it 54854 best 8872 (151 s)
+it 79087 best 8874 (159 s)
+it 52500 best 8869 (138 s)
+it 68362 best 8876 (168 s)
+it 70762 best 8875 (148 s)
+it 69292 best 8875 (156 s)
+it 80242 best 8875 (162 s)
+it 72497 best 8876 (152 s)
+it 72499 best 8877 (152 s)
+it 59512 best 8872 (139 s)
+it 83149 best 8876 (168 s)
+it 83217 best 8877 (168 s)
+it 82410 best 8874 (178 s)
+it 82413 best 8875 (178 s)
+it 64491 best 8874 (136 s)
+it 64964 best 8875 (137 s)
+it 83847 best 8876 (181 s)
+it 62697 best 8873 (146 s)
+it 78839 best 8878 (165 s)
+it 87750 best 8877 (189 s)
+it 78548 best 8878 (190 s)
+it 75799 best 8871 (191 s)
+it 75826 best 8872 (191 s)
+it 83270 best 8876 (184 s)
+it 78747 best 8876 (166 s)
+it 100808 best 8878 (205 s)
+it 92854 best 8877 (204 s)
+it 98751 best 8878 (224 s)
+it 76850 best 8873 (209 s)
+it 77067 best 8874 (209 s)
+it 102529 best 8878 (230 s)
+it 97535 best 8878 (213 s)
+it 97958 best 8879 (214 s)
+it 98090 best 8880 (215 s)
+it 106518 best 8879 (238 s)
+it 78511 best 8868 (214 s)
+it 91900 best 8873 (237 s)
+it 92224 best 8874 (238 s)
+it 80788 best 8869 (219 s)
+it 80946 best 8870 (219 s)
+it 91776 best 8874 (220 s)
+it 85813 best 8875 (240 s)
+it 93575 best 8875 (224 s)
+it 98178 best 8868 (253 s)
+it 94609 best 8876 (226 s)
+it 119712 best 8880 (265 s)
+it 108599 best 8881 (249 s)
+it 117809 best 8879 (265 s)
+it 109414 best 8882 (250 s)
+it 115510 best 8879 (261 s)
+it 121256 best 8880 (272 s)
+it 97027 best 8870 (258 s)
+it 97152 best 8871 (258 s)
+it 120361 best 8874 (296 s)
+it 98415 best 8876 (279 s)
+it 125529 best 8879 (276 s)
+it 126906 best 8883 (287 s)
+it 99973 best 8872 (276 s)
+it 127824 best 8875 (312 s)
+it 102195 best 8873 (281 s)
+it 117355 best 8873 (285 s)
+it 130670 best 8876 (318 s)
+it 144110 best 8879 (309 s)
+it 105810 best 8874 (289 s)
+it 105815 best 8875 (289 s)
+it 145188 best 8880 (312 s)
+it 116297 best 8869 (316 s)
+it 116305 best 8870 (316 s)
+it 148496 best 8881 (319 s)
+it 126462 best 8874 (304 s)
+it 132727 best 8877 (335 s)
+it 133155 best 8878 (336 s)
+it 127596 best 8875 (306 s)
+it 132900 best 8877 (293 s)
+it 132913 best 8878 (293 s)
+it 135305 best 8879 (341 s)
+it 125768 best 8871 (336 s)
+it 139742 best 8880 (350 s)
+it 126223 best 8871 (341 s)
+it 127237 best 8872 (343 s)
+it 127826 best 8873 (344 s)
+it 147817 best 8880 (335 s)
+it 143730 best 8879 (316 s)
+it 166089 best 8881 (374 s)
+it 124448 best 8871 (350 s)
+it 156396 best 8881 (354 s)
+it 153566 best 8880 (337 s)
+it 130792 best 8872 (363 s)
+it 148916 best 8876 (364 s)
+it 177513 best 8882 (397 s)
+it 150095 best 8877 (367 s)
+it 146087 best 8877 (360 s)
+it 146344 best 8878 (360 s)
+it 147054 best 8879 (362 s)
+it 156700 best 8878 (381 s)
+it 164825 best 8881 (373 s)
+it 190690 best 8880 (421 s)
+it 164084 best 8881 (426 s)
+it 164085 best 8882 (426 s)
+it 193272 best 8881 (426 s)
+it 182641 best 8880 (428 s)
+it 158817 best 8872 (429 s)
+it 184706 best 8881 (432 s)
+it 144997 best 8871 (403 s)
+it 159995 best 8874 (437 s)
+it 147458 best 8872 (408 s)
+it 149937 best 8873 (414 s)
+it 196184 best 8882 (456 s)
+it 166824 best 8875 (458 s)
+it 213539 best 8883 (484 s)
+it 172921 best 8875 (476 s)
+it 172940 best 8876 (477 s)
+it 186920 best 8880 (457 s)
+it 168024 best 8876 (470 s)
+it 180411 best 8873 (501 s)
+it 171635 best 8873 (485 s)
+it 173013 best 8874 (488 s)
+it 181391 best 8877 (507 s)
+it 232747 best 8884 (524 s)
+it 191864 best 8874 (525 s)
+it 192261 best 8875 (526 s)
+it 187278 best 8877 (523 s)
+it 190738 best 8878 (531 s)
+it 209911 best 8876 (574 s)
+it 209872 best 8876 (575 s)
+it 212998 best 8878 (598 s)
+it 226415 best 8877 (621 s)
+it 281897 best 8885 (639 s)
+it 227426 best 8875 (638 s)
+it 282575 best 8881 (662 s)
+it 282866 best 8882 (663 s)
+it 283010 best 8883 (663 s)
+it 290562 best 8884 (679 s)
+it 268985 best 8881 (652 s)
+it 245763 best 8878 (686 s)
+it 253009 best 8879 (702 s)
+it 254179 best 8880 (704 s)
+it 253510 best 8877 (705 s)
+it 254820 best 8878 (707 s)
+it 256088 best 8879 (710 s)
+it 260016 best 8881 (717 s)
+it 246866 best 8874 (692 s)
+it 262797 best 8882 (735 s)
+it 297347 best 8879 (726 s)
+it 262145 best 8875 (737 s)
+it 264130 best 8879 (751 s)
+it 265410 best 8881 (754 s)
+it 278920 best 8882 (795 s)
+it 296791 best 8883 (832 s)
+it 300679 best 8884 (840 s)
+it 297115 best 8879 (840 s)
+it 363530 best 8885 (871 s)
+it 311323 best 8885 (874 s)
+it 312189 best 8880 (878 s)
+it 365532 best 8880 (880 s)
+it 383838 best 8886 (913 s)
+it 389494 best 8882 (902 s)
+it 333808 best 8876 (950 s)
+it 344090 best 8881 (970 s)
+it 348700 best 8882 (979 s)
+it 348653 best 8877 (987 s)
+it 353084 best 8877 (1002 s)
+it 422980 best 8884 (1014 s)
+it 357122 best 8878 (1010 s)
+it 430757 best 8882 (1006 s)
+it 433292 best 8884 (1011 s)
+it 362109 best 8879 (1033 s)
+it 447344 best 8882 (1057 s)
+it 376837 best 8883 (1063 s)
+it 448460 best 8885 (1079 s)
+it 462685 best 8886 (1121 s)
+it 531539 best 8882 (1305 s)
+it 478980 best 8880 (1366 s)
+it 496456 best 8878 (1410 s)
+it 602852 best 8882 (1438 s)
+it 532861 best 8879 (1512 s)
+it 537181 best 8876 (1521 s)
+it 660681 best 8883 (1572 s)
+it 550311 best 8877 (1562 s)
+it 645939 best 8883 (1583 s)
+it 584414 best 8880 (1658 s)
+it 602258 best 8881 (1707 s)
+it 602453 best 8882 (1707 s)
+it 602493 best 8883 (1708 s)
+it 608363 best 8880 (1730 s)
+it 625234 best 8878 (1772 s)
+it 639175 best 8881 (1819 s)
+it 733519 best 8884 (1804 s)
+it 638987 best 8879 (1815 s)
+it 651025 best 8884 (1848 s)
+it 789230 best 8886 (1872 s)
+it 753832 best 8885 (1859 s)
+it 676580 best 8879 (1922 s)
+it 672934 best 8880 (1912 s)
+it 820608 best 8886 (2023 s)
+it 851789 best 8887 (2064 s)
+it 855263 best 8888 (2071 s)
+it 721160 best 8882 (2054 s)
+it 875574 best 8889 (2114 s)
+it 888477 best 8890 (2153 s)
+it 785186 best 8885 (2218 s)
+it 835917 best 8880 (2370 s)
+it 897313 best 8884 (2548 s)
+it 904141 best 8886 (2570 s)
+it 892135 best 8881 (2543 s)
+it 892139 best 8882 (2543 s)
+it 1079120 best 8881 (2602 s)
+it 1081226 best 8882 (2607 s)
+it 918392 best 8883 (2621 s)
+it 747438 best 8868 (2702 s)
+it 969283 best 8884 (2766 s)
+it 1027824 best 8881 (2929 s)
+it 1089942 best 8887 (3098 s)
+it 1096358 best 8885 (3120 s)
+it 1293605 best 8883 (3158 s)
+it 1123851 best 8888 (3196 s)
+it 892938 best 8869 (3235 s)
+it 1173371 best 8889 (3336 s)
+it 1206661 best 8886 (3414 s)
+it 1426263 best 8883 (3473 s)
+it 1245296 best 8890 (3547 s)
+it 1324535 best 8883 (3736 s)
+it 1357649 best 8884 (3832 s)
+it 1360013 best 8885 (3849 s)
+it 1360510 best 8887 (3850 s)
+it 1603122 best 8885 (3855 s)
+it 1603458 best 8884 (3910 s)
+it 1421678 best 8887 (4026 s)
+it 1550550 best 8888 (4396 s)
+it 1571398 best 8889 (4451 s)
+it 1910624 best 8885 (4669 s)
+it 1697578 best 8890 (4817 s)
+it 2073399 best 8886 (5009 s)
+it 2075136 best 8887 (5013 s)
+it 2059400 best 8886 (5034 s)
+it 2068143 best 8883 (5118 s)
+it 2108577 best 8887 (5115 s)
+it 2089809 best 8887 (5148 s)
+it 2139297 best 8888 (5191 s)
+it 2338447 best 8884 (5785 s)
+it 2434173 best 8889 (5897 s)
+it 2452951 best 8888 (5926 s)
+it 2216638 best 8888 (6296 s)
+it 2553327 best 8888 (6270 s)
+it 2294879 best 8889 (6523 s)
+it 1803227 best 8868 (6490 s)
+it 2367624 best 8891 (6720 s)
+it 2429390 best 8882 (6954 s)
+it 3132032 best 8885 (7711 s)
+it 3329830 best 8889 (8053 s)
+it 3432855 best 8891 (8329 s)
+it 2930765 best 8883 (8433 s)
+it 3526847 best 8892 (8564 s)
+it 3001838 best 8884 (8646 s)

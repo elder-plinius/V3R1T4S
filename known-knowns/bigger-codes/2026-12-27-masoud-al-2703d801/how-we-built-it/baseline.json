@@ -1,0 +1,15 @@
+{
+  "cell": [
+    25,
+    6,
+    11
+  ],
+  "lower": 8867,
+  "upper": 24630,
+  "seed_source": "https://github.com/elder-plinius/V3R1T4S/pull/1567",
+  "author": "Benjamin Meadows",
+  "revision": "ec6b568a97d9c4ca45948fa0e401f2dfeb05a5c1",
+  "seed_sha256": "c3f3c83077d11d017aa45ad6ad4fab82a065ca4e491ca587acc70e4d3d15c803",
+  "verification": "OK: A(25,6,11) >= 8867: 8867 words, length 25, weight 11, minimum distance 6 (39307411 pairs checked)\n",
+  "checked": "2026-12-26"
+}
