@@ -1,0 +1,40 @@
+2026-12-27T18:32:37Z
+start M 3312 ball 85 blocker hash
+IMPROVE round 2 M 3313
+IMPROVE round 3 M 3319
+IMPROVE round 8 M 3320
+IMPROVE round 9 M 3322
+IMPROVE round 15 M 3324
+IMPROVE round 18 M 3325
+IMPROVE round 22 M 3326
+IMPROVE round 23 M 3327
+round 100 M 3327 R 1309 K 5743 best 3327 pattern
+Command exited with non-zero status 124
+	Command being timed: "timeout 600 nice -n 19 ./rr 19 4 7 start.txt res-19-4-7-pbig.txt --seed 202 --iters 30000 --fmin 0.20 --fmax 0.40 --work 1e8 --rounds 1000000000 --no-fill"
+	User time (seconds): 41.80
+	System time (seconds): 0.68
+	Percent of CPU this job got: 7%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 10:00.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9156
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 37271
+	Voluntary context switches: 4
+	Involuntary context switches: 8773
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 124
+exit 124
+2026-12-27T18:42:37Z
+4eb5cd1a68a7e73ae30224be08b4b4d505ef36f88ea008e507abe2cd960e6206  exact/rr
+718b47644cf9a72c1bee71268f9b10f0f4c28b426327acc5e52954643e429c9a  exact/start.txt
+85dfb651932b647b45e9a6155d8cee6536d33d7ab9d71e40b40ca88232d9e47d  res-19-4-7-pbig.txt

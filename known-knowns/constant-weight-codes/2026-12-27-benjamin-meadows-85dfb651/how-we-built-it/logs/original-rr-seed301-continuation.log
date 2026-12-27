@@ -1,0 +1,19 @@
+start M 3327 ball 85 blocker hash
+round 100 M 3327 R 776 K 1786 best 3327 pattern
+round 200 M 3327 R 1330 K 6554 best 3327 ball
+round 300 M 3327 R 1330 K 6596 best 3327 ball
+round 400 M 3327 R 1330 K 6591 best 3327 ball
+round 500 M 3327 R 1330 K 6366 best 3327 ball
+round 600 M 3327 R 1330 K 6574 best 3327 ball
+round 700 M 3327 R 1330 K 6339 best 3327 ball
+round 800 M 3327 R 1178 K 3529 best 3327 pattern
+round 900 M 3327 R 1314 K 5749 best 3327 pattern
+round 1000 M 3327 R 1330 K 6635 best 3327 ball
+round 1100 M 3327 R 815 K 1978 best 3327 pattern
+round 1200 M 3327 R 1330 K 6558 best 3327 ball
+round 1300 M 3327 R 813 K 1931 best 3327 pattern
+round 1400 M 3327 R 1330 K 6413 best 3327 ball
+round 1500 M 3327 R 1246 K 5565 best 3327 pattern
+round 1600 M 3327 R 1330 K 6290 best 3327 ball
+round 1700 M 3327 R 1278 K 5740 best 3327 pattern
+round 1800 M 3327 R 736 K 1962 best 3327 pattern
