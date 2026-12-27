@@ -3,10 +3,9 @@
 ## What
 The 3-colouring of K_271 in object/R_3_3_15.txt has no colour-1 triangle, no colour-2 triangle and no colour-3 K_15 (checked exhaustively), so R(3,3,15) >= 272, which exceeds the R(3,3,15) >= 269 of DS1 (revision of April 24, 2026, Table XIb) and every bound I found in newer arXiv papers or implied by DS1's Section 6.2 constructions; it is a corollary of the same object's 266-vertex R(3,3,14) colouring via the folklore colour-3 join.
 
-Corrections to the panel text:
-- panel/novelty.md gives 261 for the DS1 6.2.g bound 4R(3,14) - 3 (the value in DS1's text, from R(3,14) >= 66); with DS1's current R(3,14) >= 67 it is 265, as panel/gate.md says. Both are below 272.
+Changes after filing (2026-12-05, following the maintainer's requests on the sibling packages #733, #734, #735 and #754): the path note that stood here was removed; and the panel files and how-we-built-it/PREREG.md were reworded so that they name shipped files by their paths in this package and say in words which files they mention are not shipped (the skeptics' own scripts and work files, the run report, the author's literature search record). The object is byte-identical.
 
-Changes after filing (2026-12-05, following the maintainer's requests on the sibling packages #733, #734, #735 and #754): the path note that stood here was removed; and the panel files and how-we-built-it/PREREG.md were reworded so that they name shipped files by their paths in this package and say in words which files they mention are not shipped (the skeptics' own scripts and work files, the run report, the author's literature search record). No number, finding, verdict or timestamp in those files was changed, and the object is byte-identical.
+Changed on 2026-12-27: the best bound implied by DS1's general constructions in panel/novelty.md went from 261 (the value in DS1's text, 4R(3,14) - 3 with R(3,14) >= 66) to 265 (the same formula with DS1's current R(3,14) >= 67), as panel/gate.md already gave. 272 is above both, so no verdict changes.
 
 ## Check it yourself
 ```sh

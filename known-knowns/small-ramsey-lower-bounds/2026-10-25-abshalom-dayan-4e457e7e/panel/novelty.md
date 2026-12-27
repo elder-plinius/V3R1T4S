@@ -24,11 +24,11 @@ context: headless claude -p session (claude-sonnet-5-5, effort high), fresh, sta
 - Search was limited: a very recent unlisted preprint or unpublished Exoo data cannot be excluded.
 
 ## 5. Does a published construction or bound already imply >= 272?
-- DS1 6.2.g: R(3,k,l) >= 4R(k,l-1)-3 gives only 261 for R(3,3,15) (DS1 says so). The colour-3 join (R(3,3,15) >= R(3,3,14) + 5) gives 247 from DS1's 242. No general theorem gives R(3,3,k) >= R(5,k), so R(5,14) >= 267 does not imply R(3,3,14) >= 267.
+- DS1 6.2.g: R(3,k,l) >= 4R(k,l-1)-3 gives only 265 for R(3,3,15), from DS1's current R(3,14) >= 67 (DS1's text says 261, from 66). The colour-3 join (R(3,3,15) >= R(3,3,14) + 5) gives 247 from DS1's 242. No general theorem gives R(3,3,k) >= R(5,k), so R(5,14) >= 267 does not imply R(3,3,14) >= 267.
 - The Exoo-Tatarevic paper (arXiv:1504.02403) publishes the METHOD (split the K5-free colour of a (5,k) colouring into two triangle-free colours) and used it for its R(3,3,k) entries. It predates Kuznetsov's R(5,14) >= 267 circulant (arXiv:1505.07186v5). Applying the method to that input and getting a valid split is a computational result, not a published statement. No located source states or implies R(3,3,14) >= 267 or R(3,3,15) >= 272.
 - Honest weakness: the 272 is an application of a published method to a published input plus a folklore join, and the margin over the table is +3 (but +25 on the R(3,3,14) base). Strictness is met.
 
 ## Verdict
-Primary table fetched honestly (HTTP 200, value 269 quoted). The object is valid by my own check. 272 strictly exceeds DS1's 269 and the implied 261/247. No open PR, trophy entry, or paper in the last 24 months that I could find reaches 272 for this cell, and no published construction implies it. Residual risk is only an unseen preprint or unpublished data.
+Primary table fetched honestly (HTTP 200, value 269 quoted). The object is valid by my own check. 272 strictly exceeds DS1's 269 and the implied 265/247. No open PR, trophy entry, or paper in the last 24 months that I could find reaches 272 for this cell, and no published construction implies it. Residual risk is only an unseen preprint or unpublished data.
 
 pass: true
