@@ -1,11 +1,15 @@
 # Modified-Dzugutov N = 138 (Cambridge Cluster Database): a lower certified local minimum
 
-Credit: jawfish5-gif, with AI assistance: Grok Bot (Newton).
+Credit: jawfish5-gif, with AI assistance from Grok Bot (Newton).
+
+Status: CONFIRMED_SOLUTION
+
+Original discovery date: 2026-12-18. Prospective preregistration, fresh replication and fresh panel date: 2026-12-27.
+
+confirmed_scope: object/mDzugutov_138.txt is a certified local minimum of the modified Dzugutov potential with 40-digit energy -353.652112900508, 40-digit gradient 2-norm 1.0032e-24 and exactly 6 near-zero Hessian modes with no negative mode, lying 0.121137901 below the live CCD modified-Dzugutov table value -353.530975 for N = 138 and 0.121137427 below the polished posted CCD N = 138 structure, with no claim of global optimality.
 
 ## What
-The 138-atom structure in object/mDzugutov_138.txt is a certified local minimum (40-digit gradient 2-norm 1.0032e-24, exactly 6 Hessian near-zero modes, 0 negative modes, smallest vibrational eigenvalue 6.860908) of the modified Dzugutov pair potential with the Cambridge Cluster Database constants, with energy -353.652112900508, 0.121138 below the live CCD modified-Dzugutov table N = 138 entry (-353.530975, re-verified 2026-12-18) and 0.121137 below the polished posted N = 138 structure, and below every public record found across CCD, V3R1T4S, Nguyen (2026), Olivier (2026), quantavane-cluster-records (2026), DataCite, and arXiv; it is not claimed to be a proven global minimum.
-
-The 138-atom structure in object/mDzugutov_138.txt is a certified local minimum (40-digit gradient 2-norm 1.0e-24, exactly 6 Hessian near-zero modes, no negative modes) of the modified Dzugutov pair potential with the Cambridge Cluster Database constants, with energy -353.652112900508, 0.121138 below the live CCD modified-Dzugutov table N = 138 entry (-353.530975, fetched 2026-12-18T19:12:49Z) and 0.121137 below the polished posted N = 138 structure, and below every hosted improvement or published value the searches recorded here found; it is not shown to be a global minimum.
+object/mDzugutov_138.txt is a certified local minimum of the modified Dzugutov potential with 40-digit energy -353.652112900508, 40-digit gradient 2-norm 1.0032e-24 and exactly 6 near-zero Hessian modes with no negative mode, lying 0.121137901 below the live CCD modified-Dzugutov table value -353.530975 for N = 138 and 0.121137427 below the polished posted CCD N = 138 structure, with no claim of global optimality.
 
 ## Check it yourself
 `sh verify-it-yourself/run_checks.sh` (Python 3 with numpy; a few seconds on a laptop). Expected last line: `PASS`.
@@ -37,8 +41,8 @@ Other reports checked for N = 138 (details in the-record-we-beat/PRIOR_ART.md):
 - No claim about any other size or potential.
 - The prior-art check is the set of sources listed above and in the-record-we-beat/PRIOR_ART.md, not an exhaustive
   Google Scholar crawl.
-- The three panel checks in panel/ were run by automated scripts in assistant sessions, not by independent human
-  reviewers or separately launched fresh skeptic agents. panel/gate.md records this and does not mark the claim confirmed.
+- Original discovery and packaging date: 2026-12-18. That discovery run had no preregistration ("No PREREG.md was frozen before this search, so none is included." in how-we-built-it/README.md). The original 2026-12-18 panel files are archived untouched in how-we-built-it/panel-history-2026-12-18/.
+- Prospective preregistration, fresh replication and fresh three-skeptic panel date: 2026-12-27. The files now in panel/ are those fresh independent reviews (reproduce, novelty and criterion, each pass: true). See panel/gate.md.
 
 ## Credits
 - J. P. K. Doye, D. J. Wales and S. I. Simdyankin, "Global optimization and the energy landscapes of Dzugutov clusters",

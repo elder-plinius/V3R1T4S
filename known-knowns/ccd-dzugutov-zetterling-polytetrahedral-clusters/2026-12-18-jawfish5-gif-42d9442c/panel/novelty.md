@@ -1,43 +1,70 @@
-# NOVELTY skeptic review: modified-Dzugutov N = 138
+# Novelty review: modified-Dzugutov N = 138 (PR 1512)
 
-context: fresh independent Grok Bot (Newton) skeptic subagent session launched separately from discovery and packaging on 2026-12-18 (read-only audit of the bundle)
+context: run in a fresh independent subagent session on 2026-12-27 with access only to the isolated claim bundle (claim/) and the novelty task; public sources and the public elder-plinius/V3R1T4S repository were queried as the novelty mandate requires. No prior panel files were read.
 
-# Skeptic 3 (novelty) review: modified-Dzugutov N = 138, E = -353.652112900508
+role: novelty
+target: ccd-dzugutov-zetterling-polytetrahedral-clusters
+cell: modified Dzugutov (mDzugutov), N = 138
+object: claim/object/mDzugutov_138.txt
+object sha256: 42d9442cc09c1742cb6a535a7cb9e7831c4c0658fcb8b9740678dadfc6153df1
+claimed energy: -353.652112900508 (certified local minimum; not claimed to be a global minimum)
 
-Bundle: `known-knowns/ccd-dzugutov-zetterling-polytetrahedral-clusters/2026-12-18-jawfish5-gif-42d9442c` (read only; nothing in the bundle was edited).
-Review run: 18 Dec 2026, 19:53–19:56 UTC (12:53–12:56 PM MST). Reviewer: Skeptic 3 (`novelty`), fresh context.
+## 1. Primary table and status page (fetched once each, no retries)
 
-## Verdict: CONFIRMED
+| URL | fetch time (UTC) | HTTP | result |
+|---|---|---|---|
+| https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/mDzugutov/table.html | 2026-12-27T17:44:03Z | 200 | row N = 138: -353.530975 (sha256 68d9e0face9713fba7cb3cf45d447a0c26ea5a6e9a3c72436419dbcb3ac82c2f, identical to the 2026-12-18 snapshot cited in claim/prereg/PREREG.md) |
+| https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/Dzugutov.html | 2026-12-27T17:44:04Z | 200 | status page still invites improvements by email; lists no updated values (sha256 80789f7bb6b5b54307f9bb53a025ec3c54430fcb30bdcd272cfba8921b7367ad) |
 
-I found no live public source that lists a modified-Dzugutov N = 138 structure below the Cambridge Cluster Database (CCD) value of -353.530975. So -353.652112900508 (0.121138 below the table) looks novel as of this check. This is a best-effort search, not an exhaustive one (see Limits).
+Neighbouring rows on the same table: N = 136 -347.997584, N = 137 -350.766455, N = 139 -356.286129.
 
-## What the bundle says
+Margin of the object against the live table row: -353.530975 - (-353.652112900508) = 0.121137901, which rounds to the claimed 0.121138.
 
-- `the-record-we-beat/TABLE.md`: the live CCD modified-Dzugutov table, fetched 2026-12-18T19:12:49Z, sha256 68d9e0fa...2c2f, Last-Modified 25 Jul 2024 14:43:56 GMT. The N = 138 cell is -353.530975 (C1). The posted points file recomputes to -353.530975423400 and polishes to -353.530975473714.
-- `the-record-we-beat/PRIOR_ART.md` (checked about 19:00–19:15 UTC): lists Nguyen's dataset (Zenodo 10.5281/zenodo.24760234, GitHub commit 7d9294e, 42 mDzugutov sizes, no 138), V3R1T4S PR #375 (mDzugutov improvements at 74, 134, 177, 241; its audit row for mDzugutov_138 matches the table), Olivier's Zenodo 10.5281/zenodo.23775350 (mDzugutov 74, 134, 177, 186), DataCite, arXiv, and the absence of an accepted known-knowns entry. It does **not** mention a fourth public source that I found (Quantavane, below). That source does not cover N = 138.
+## 2. Literature, code and repository search (last 24 months)
 
-## Independent live checks
+- arXiv API (Dzugutov AND cluster, newest first): newest hits are cond-mat/0610395 (2006), cond-mat/0205374, cond-mat/0109057, cond-mat/0011018. No arXiv paper from the last 24 months reports modified-Dzugutov cluster minima.
+- DataCite query "Dzugutov": three relevant deposits of lower modified-Dzugutov minima, none covering N = 138:
+  - 10.5281/zenodo.23775349 / .23775350 (Olivier, 2026-10-29): mDz N = 74, 134, 177, 186 (and Z1 54, 68).
+  - 10.5281/zenodo.24760234 / .24760235 (Nguyen, Thanh Van, 2026-12-02): 42 modified-Dzugutov sizes. The GitHub mirror Thanh-Van-2001/cluster-minima-2026 (master, pushed 2026-12-02) lists xyz/mDzugutov_136, _137, _142 and no _138 or _139. Its N = 137 structure has E = -351.272890085654 (a different cell; it cannot give an N = 138 structure by deletion, restriction, relabelling, symmetry or polish).
+  - 10.5281/zenodo.25502316 / .25502317 (Faafiti, 2026-12-21): release zip downloaded and inspected; modified-Dzugutov N = 74, 97, 98, 99, 103, 134, 177, 188, 241. No N = 138.
+- GitHub arhancanli/quantavane-cluster-records (pushed 2026-12-12, no releases): records.tsv lists modified-Dzugutov N = 204, 205, 206 only.
+- Web search for modified-Dzugutov cluster minima returned the CCD table and the deposits above.
+- elder-plinius/V3R1T4S TROPHY_CASE.md (main): no Dzugutov entry.
+- elder-plinius/V3R1T4S known-knowns/: no ccd-dzugutov-zetterling-polytetrahedral-clusters directory on the default branch (98 family directories listed).
+- elder-plinius/V3R1T4S pull requests matching "Dzugutov" (open and closed, 6 hits): 1512 (this claim, excluded), 375 (mDzugutov N = 74, 134, 177, 241 plus Z1/Z2), 1524 (N = 231), 1525 (N = 195), 1530 (N = 246), 1543 (N = 223). A search for "N = 138" with Dzugutov returns only 1512. No other PR claims a modified-Dzugutov N = 138 value.
 
-1. **CCD live table.** `https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/mDzugutov/table.html`, fetched 18 Dec 2026 about 19:54 UTC: HTTP 200, Last-Modified Thu, 25 Jul 2024 14:43:56 GMT, sha256 `68d9e0face9713fba7cb3cf45d447a0c26ea5a6e9a3c72436419dbcb3ac82c2f` (same as the bundle). Row N = 138 reads `-353.530975 C1`. The Dzugutov status page (Last-Modified 23 Feb 2026) still only invites improvements by email and lists none.
-2. **V3R1T4S PRs and issues.** GitHub search API, `repo:elder-plinius/V3R1T4S dzugutov`: 1 hit, PR #375 (open, opened 2026-10-18T05:19:58Z, last updated 2026-11-07T04:47:11Z). Searches for `mDzugutov`, `quantavane`, `Canli`, `Nguyen` and `Olivier` turned up no other Dzugutov claim. A search for `138` returned only unrelated PRs. In PR #375's object JSON (`dzugutov_zetterling_20_records_and_502_audit.json`, at the PR head), the 20 new records are mDzugutov 74, 134, 177, 241 plus Z1/Z2 sizes. Its audit row `mDzugutov_138` records `recomputed_raw_energy -353.5309754233996`, which matches the table, so it is not an improvement. None of the 7 PR comments mentions 138.
-3. **`https://v3r1t4s.org/data.json`** (built 2026-12-18T13:00:55Z, commit f74d96a76456): `ccd-dzugutov-zetterling-polytetrahedral-clusters` appears only in the open `ku` (known-unknowns) list. The `feed` (383 entries), `board`, `news` and `counts` contain no Dzugutov result, so no accepted result exists. The public repo's `known-knowns/` listing has no directory for this target (HTTP 404).
-4. **Nguyen, GitHub `Thanh-Van-2001/cluster-minima-2026`.** The default branch is `master`, not `main` (the `commits/main` query returns 422). Latest `master` is `7d9294e7dc`, committed 2026-12-02T19:55:31Z ("Add the Zenodo DOI"). The repo was last pushed 2026-12-02T19:55:33Z, and it has 2 commits, 1 branch, tag v1.0, 0 forks and 0 issues. The tree at `master` has 42 `xyz/mDzugutov_*.xyz` files, including 136, 137 and 142, and **no 138**. `minima.csv` has 42 mDzugutov rows with the same sizes and no 138. `overlap.csv` has no 138 row.
-5. **Nguyen, Zenodo.** The Zenodo API returned HTTP 403 to this box, so I checked DataCite instead. `10.5281/zenodo.24760234` and `.24760235` are both version v1.0, created 2026-12-02T19:44:47Z and updated 2026-12-02T19:44:48Z. No later version is registered.
-6. **Olivier, Zenodo `10.5281/zenodo.23775350`** (DataCite description, created 2026-10-29): modified-Dzugutov sizes 74, 134, 177 and 186 only. No 138.
-7. **Additional source not in the bundle: `arhancanli/quantavane-cluster-records`** (created and pushed 2026-12-12T13:23Z, single commit 81cddaf). It claims seven lower-energy CCD structures: modified Dzugutov **204, 205, 206** and Gupta Na 307, 359, 360, 365. `records.tsv` lists only those. A clone of the repo has no occurrence of "138". It does not affect N = 138, but the bundle's prior-art note should cite it for completeness.
-8. **arXiv API** (`https://export.arxiv.org/api/query`): `all:Dzugutov` gives 36 results, the newest being 2611.32273 (24 Nov 2026, microphase separation). `all:"modified Dzugutov"` gives 1 result (2511.18879, glass dynamics). `all:Dzugutov AND all:minima` gives 4 results, all from 2000–2008. `all:"353.530975"` gives 0 results. None of these is a table of cluster minima newer than the CCD.
-9. **DataCite** searches for `dzugutov`, `putative global minima clusters` and `Cambridge Cluster Database minima`: the only cluster-minimum datasets for modified Dzugutov are Nguyen (2–3 Dec 2026) and Olivier (29 Oct 2026). The CLSS dataset (Zenodo 23466236) does not mention Dzugutov.
-10. **Web search** for `"353.530975"`, `"mDzugutov" 138`, `"modified Dzugutov" 138 cluster` and `Dzugutov cluster global minima 2026 lower energy` returned only irrelevant pages or the 2000 Doye–Wales paper. No competing N = 138 structure turned up.
+No competing or lower published or submitted modified-Dzugutov N = 138 value was found.
 
-## Limits
+## 3. Comparison with published structures for this cell and neighbouring cells
 
-- Zenodo's own API returned 403, so Zenodo version history was checked through DataCite metadata only.
-- GitHub code search needs authentication and was not used. Repository search was used instead.
-- Unpublished results, such as anything emailed to the CCD keepers but not posted, cannot be ruled out.
-- Google Scholar was not crawled directly.
+Posted CCD point files, fetched 2026-12-27T17:44:04Z to 17:44:06Z, all HTTP 200:
 
-## Recommendation
+| file | sha256 | header energy |
+|---|---|---|
+| mDzugutov/points/137 | 45fedffb3e5c32a3dbba46a605bcf7bb1d4e6b743d36c612ddb929fb3eaed3c6 | -350.7664552889 |
+| mDzugutov/points/138 | 81ff778fd0127402b01115124c29298914de1336c687f30b1d1dbf4d6012bd29 | -353.5309754234 |
+| mDzugutov/points/139 | 024dbd0a069ce44c3c924ada26f9ae0a93144f9c5d87cc4f94b723ff8b47f90b | -356.2861286341 |
 
-Novelty is confirmed. Before submission, add `arhancanli/quantavane-cluster-records` (12 Dec 2026; mDzugutov 204–206) to `PRIOR_ART.md` so the prior-art list is complete. Changing SHA256SUMS would follow from that edit, so it is the bundle owner's call. I did not edit the bundle.
+Energies use the CCD modified-Dzugutov constants (A 3.00, m 4, c 0.52, a 1.65, B 2.109, d 0.55, b 1.94); local polish is scipy L-BFGS-B with the analytic gradient, vectorized NumPy.
+
+- Object as given: E = -353.652112900508; polished: -353.652112900508 (max gradient component 4.5e-14).
+- CCD 138 as posted: -353.530975423400; polished: -353.530975473714. The object is lower by 0.121137427, which rounds to the claimed 0.121137.
+- CCD 137 polished: -350.766455361400. CCD 139 polished: -356.286128660245.
+- Sorted pair-distance spectrum (9453 pairs), object vs polished CCD 138: max absolute difference 1.146649, RMS 0.210095. The object is not the CCD 138 structure, nor a relabelling, rigid motion, symmetry copy or local polish of it (all of those preserve the pair-distance spectrum).
+
+Single-atom deletion plus local polish (all 139 deletions, L-BFGS-B maxiter 300, gtol 1e-6; no deletion landed within 0.05 of the claim, so none needed tightening):
+
+| source | deletions | lowest polished energy | deleted atom index | best minus claim |
+|---|---|---|---|---|
+| CCD 139 polished | 139 | -353.481698576102 | 2 | +0.170414324 |
+| CCD 139 as posted | 139 | -353.481698576102 | 2 | +0.170414324 |
+
+Best eight deletion energies: -353.481698576, -353.216558714, -353.184369543, -353.171193379, -353.148666102, -353.145700212, -353.142708724, -353.140906928. No deletion reaches or beats -353.652112900508. The best deletion is even above the CCD 138 table value -353.530975, so this edit does not improve on the published N = 138 structure either.
+
+The claim does not present the object as seeded from a published object, and no trivial edit of a published structure checked here (polish of CCD 138, or any single-atom deletion of CCD 139 followed by polish) reproduces or beats it.
+
+## 4. Verdict
+
+The object energy -353.652112900508 is strictly below the live CCD table row -353.530975, the polished CCD N = 138 point file -353.530975473714, and the best single-atom deletion of CCD N = 139 after local polish, -353.481698576. No lower or equal modified-Dzugutov N = 138 value was found in the literature, code deposits, TROPHY_CASE.md, known-knowns/ or the open and closed pull requests. The result strictly beats everything known for this cell. This verdict covers novelty only; certification of the local minimum belongs to the other reviews.
 
 pass: true

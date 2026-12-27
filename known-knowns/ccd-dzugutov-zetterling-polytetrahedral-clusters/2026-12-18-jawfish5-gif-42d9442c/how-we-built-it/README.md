@@ -53,3 +53,16 @@ https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/mDzugutov/points/all.ta
 https://github.com/Thanh-Van-2001/cluster-minima-2026 (commit 7d9294e).
 
 No PREREG.md was frozen before this search, so none is included.
+
+
+## Replication note (added 2026-12-27; the original text above is kept unchanged)
+
+- Original discovery date: 2026-12-18 (UTC). The discovery run described above is the 2026-12-18 search.
+  Its original disclosure is kept verbatim above: "No PREREG.md was frozen before this search, so none is included."
+- Replication date: 2026-12-27 (UTC). On 2026-12-27 a fresh, prospectively registered replication was run on the
+  fixed object object/mDzugutov_138.txt (sha256 42d9442cc09c1742cb6a535a7cb9e7831c4c0658fcb8b9740678dadfc6153df1),
+  which was discovered on 2026-12-18. The replication does not re-run the discovery search; it re-checks the fixed object.
+- The replication's preregistration, how-we-built-it/PREREG.md, was frozen before any replication measurement.
+  The fresh run receipt is verify-it-yourself/REPLICATION_RECEIPT_2026-12-27.md.
+- The replication date 2026-12-27 is distinct from the original discovery date 2026-12-18. The 2026-12-27
+  preregistration does not apply retroactively to the 2026-12-18 discovery run.
