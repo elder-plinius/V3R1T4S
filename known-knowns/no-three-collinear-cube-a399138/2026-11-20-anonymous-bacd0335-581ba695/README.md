@@ -19,7 +19,9 @@ Expected last line: `PASS`. On a modern laptop this takes a few seconds in total
 | [OEIS A399138](https://oeis.org/A399138) | a(7) upper bound | 98 (trivial, 2·7²) | 2026-11-20T14:28:00Z |
 | [arXiv 2609.25133](https://arxiv.org/abs/2609.25133) (v1) | a(7) | lower bound 73 only; no upper bound below 98 | 2026-11-20T14:28:00Z |
 
-This submission: **a(7) <= 97**, a genuine improvement on the previous (trivial) ceiling of 98. The lower bound (73) is untouched; the open window for a(7) narrows from [73, 98] to [73, 97].
+This submission: **a(7) <= 97**, the original improvement over the trivial ceiling of `98` credited in the links section of [OEIS A399138](https://oeis.org/A399138) (at submission time, `2026-11-20`, narrowing `[73, 98]` to `[73, 97]`).
+
+**Subsequent external updates (recorded for completeness, checked `2026-12-27`):** OEIS `A399138` now also links Aleksei Kudriashov's subsequent computer-assisted proof that **`a(7) <= 90`** ([`iwasborninbali/oeis-A399138`](https://github.com/iwasborninbali/oeis-A399138)) and Zihan Zhuang's lower bound **`a(7) >= 74`** (`Dec 2, 2026`). This package proves and archives the original `a(7) <= 97` ceiling result only; it does not claim `97` is the current best upper bound.
 
 ## Not claimed
 
