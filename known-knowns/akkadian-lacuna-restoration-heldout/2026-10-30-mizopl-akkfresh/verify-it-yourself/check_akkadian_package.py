@@ -6,7 +6,7 @@ EXPECTED_FILES = {
     "object/akkadian_audit_manifest.json": (326637, "7e5e592d5c9f056ae11bc04eebe65e1bf1139024642c709f4da6b7a25c3b8097"),
     "object/prereg_split_and_mask_manifest.json": (190476, "06ba9a82589d8eeb31433480b275e4821df574938d1104ea607558cc88104877"),
     "object/baseline_frozen_manifest.json": (979, "b30998900a380114736b025b5e1fc333754af49e59eafae456c8cddb358d82c4"),
-    "object/test_tensors_recipe.md": (3498, "10e76d818b299317b99422d379cd443ff1825dbdf44d0878485bac07fb82f3bc"),
+    "object/test_tensors_recipe.md": (8287, "c939aef42b7661ec4c5eeee7ee59dc3e88ab7d5ed45a8b15d5b1bde47dfcc0b2"),
     "object/akkadian_predictions_part1.csv": (831159, "f6669e1dbd8e383baab4e29bea5b62c8d16b25eee602f0119a76e389858cc905"),
     "object/akkadian_predictions_part2.csv": (837389, "7a4a4d9b62615aa995d283f97bff252eaa997a157c1931f4d36cea3146396cce"),
     "object/akkadian_predictions_part3.csv": (846352, "01fee33f699f9a77efd270f60f361a2b17066cf8e1ad5681bfe958083090999f"),
@@ -48,6 +48,50 @@ def main():
     if prereg["commit_sha"] != "e26fa2cb33964bfe549770d311120ba1f804d81f":
         fail("Pre-registration commit SHA mismatch")
 
+    prereg_m = json.load(open(os.path.join(root, "object/prereg_split_and_mask_manifest.json")))
+    dedup_m = prereg_m["deduplication_and_composition_filtering"]
+    mp_m = prereg_m["masked_positions"]
+    tok_m = prereg_m["tokenizer"]
+    if (
+        prereg_m.get("split_seed") != 20261031
+        or prereg_m.get("mask_seed") != 20261031
+        or prereg_m.get("upstream_data_sha256") != "b970895b8be1ff6dfe8b569110b311d9d6f3b213e60d1a61e6b963da783623a3"
+        or dedup_m.get("unique_id_text_records_split_80_20") != 14430
+        or dedup_m.get("final_clean_train_documents") != 9221
+        or dedup_m.get("final_test_documents") != 2886
+        or mp_m.get("n_masked_positions_total") != 38151
+        or mp_m.get("frozen_masked_positions_csv_sha256") != prereg["frozen_masked_positions_csv_sha256"]
+        or mp_m.get("frozen_test_tensors_npz_sha256") != prereg["frozen_test_tensors_npz_sha256"]
+        or tok_m.get("vocab_txt_sha256") != prereg["tokenizer_vocab_txt_sha256"]
+        or len(tok_m.get("injected_99_tokens", [])) != 99
+        or len(prereg_m.get("train_clean_id_texts", [])) != 9221
+        or len(prereg_m.get("test_heldout_id_texts", [])) != 2886
+        or len(set(prereg_m["train_clean_id_texts"])) != 9221
+        or len(set(prereg_m["test_heldout_id_texts"])) != 2886
+        or not set(prereg_m["train_clean_id_texts"]).isdisjoint(set(prereg_m["test_heldout_id_texts"]))
+        or hashlib.sha256("\n".join(prereg_m["train_clean_id_texts"]).encode("utf-8")).hexdigest()
+        != "176b51bb9ccabb1da9981d4266d0efeb0d9f3e5a49505348125ee2a0ba88d86a"
+        or hashlib.sha256("\n".join(prereg_m["test_heldout_id_texts"]).encode("utf-8")).hexdigest()
+        != "fa1928220ddac7abbeb4483ac8f49ff2ee31f1845fc7a57eb872e5d18a6b323f"
+    ):
+        fail("prereg_split_and_mask_manifest.json internal consistency mismatch")
+
+    base_m = json.load(open(os.path.join(root, "object/baseline_frozen_manifest.json")))
+    if (
+        base_m.get("split_seed") != 20261031
+        or base_m.get("mask_seed") != 20261031
+        or base_m.get("n_train_docs_clean") != 9221
+        or base_m.get("n_test_docs_heldout") != 2886
+        or base_m.get("n_masked_positions") != 38151
+        or base_m.get("mbert_akk_baseline_top5_predictions_csv_sha256")
+        != "cbc4e1803b1933d03c7162c190ae5c077b0cb323f41d82d1016e0c38cc2a4c7e"
+        or base_m.get("mbert_baseline_top128_npz_sha256")
+        != "8ccae4404c30475cfed188f9020a9a71e25269c4d47cd549d8a3544e62f8821e"
+        or base_m.get("mbert_prior_bin_sha256")
+        != "be2fe1fc859fb2583e6f39ba91e40b6fb65aac6a8b58ae461ea3b7adecf07768"
+    ):
+        fail("baseline_frozen_manifest.json metadata mismatch")
+
     rows = []
     for i in range(1, 7):
         with open(os.path.join(root, f"object/akkadian_predictions_part{i}.csv")) as f:
@@ -67,20 +111,37 @@ def main():
         models[m]["h10"] = np.zeros(N, dtype=np.int64)
         models[m]["r100"] = np.zeros(N, dtype=np.int64)
 
+    prev_doc = 0
     for idx, r in enumerate(rows):
         if int(r["mask_idx"]) != idx:
             fail(f"mask_idx mismatch at {idx}")
-        lbl_arr[idx] = int(r["label_id"])
-        doc_arr[idx] = int(r["doc_idx"])
+        lbl = int(r["label_id"])
+        doc = int(r["doc_idx"])
+        sw = int(r["is_single_word"])
+        if not (0 <= lbl < 119547) or not (0 <= doc < 2886) or doc < prev_doc or sw not in (0, 1):
+            fail(f"Row metadata out of range at {idx}")
+        prev_doc = doc
+        lbl_arr[idx] = lbl
+        doc_arr[idx] = doc
         genre_arr[idx] = int(r["genre_id"])
-        single_arr[idx] = int(r["is_single_word"])
+        single_arr[idx] = sw
         for m in models:
             ps = [int(r[f"{m}_p{k}"]) for k in range(1, 6)]
-            if len(set(ps)) != 5:
-                fail(f"Duplicate top-5 candidates in {m} at {idx}")
+            if len(set(ps)) != 5 or any(not (0 <= pid < 119547) for pid in ps):
+                fail(f"Invalid or duplicate top-5 candidates in {m} at {idx}")
+            h10 = int(r[f"{m}_h10"])
+            r100 = int(r[f"{m}_r100"])
+            if h10 not in (0, 1) or not (0 <= r100 <= 100):
+                fail(f"Invalid h10/r100 range in {m} at {idx}")
+            if lbl in ps:
+                if r100 != ps.index(lbl) + 1 or h10 != 1:
+                    fail(f"Rank/hit mismatch in {m} at {idx}")
+            else:
+                if (1 <= r100 <= 5) or ((h10 == 1) != (1 <= r100 <= 10)):
+                    fail(f"Non-top5 rank/h10 mismatch in {m} at {idx}")
             models[m]["p"][idx] = ps
-            models[m]["h10"][idx] = int(r[f"{m}_h10"])
-            models[m]["r100"][idx] = int(r[f"{m}_r100"])
+            models[m]["h10"][idx] = h10
+            models[m]["r100"][idx] = r100
 
     part_meta = manifest["index_partition_metadata"]
     kept_idx = set(part_meta["kept_token_mask_indices"])
@@ -114,6 +175,16 @@ def main():
     cl_h1, cl_h5, cl_h10, cl_mrr, _ = score_subset("cl", all_mask)
     m1_h1, m1_h5, m1_h10, m1_mrr, _ = score_subset("m1", all_mask)
     pc_h1, pc_h5, pc_h10, pc_mrr, _ = score_subset("pc", all_mask)
+
+    bm_att = base_m["metrics_with_attention_mask"]
+    if (
+        bm_att.get("hits_1") != int(round(mb_h1 * N))
+        or bm_att.get("hits_5") != int(round(mb_h5 * N))
+        or bm_att.get("hits_10") != int(round(mb_h10 * N))
+        or abs(bm_att.get("mrr", -1.0) - mb_mrr) > 1e-5
+        or abs(bm_att.get("hit_at_5", -1.0) - mb_h5) > 1e-5
+    ):
+        fail("baseline_frozen_manifest.json metrics disagree with recomputed MBERT+Akk predictions")
 
     _, mb_mo_h5, _, mb_mo_mrr, _ = score_subset("mb", is_mask_only)
     _, cl_mo_h5, _, cl_mo_mrr, _ = score_subset("cl", is_mask_only)

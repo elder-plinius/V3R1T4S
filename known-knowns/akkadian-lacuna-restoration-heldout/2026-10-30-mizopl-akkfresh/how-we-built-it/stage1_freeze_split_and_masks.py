@@ -14,8 +14,8 @@ import torch
 from transformers import BertTokenizer, BertTokenizerFast
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-WORK_DIR = os.environ.get("AKK_WORK_DIR", SCRIPT_DIR)
-REPO_DIR = os.environ.get("AKK_REPO_DIR", os.path.join(WORK_DIR, "akk_repo"))
+WORK_DIR = os.path.abspath(os.environ.get("AKK_WORK_DIR", SCRIPT_DIR))
+REPO_DIR = os.path.abspath(os.environ.get("AKK_REPO_DIR", os.path.join(WORK_DIR, "akk_repo")))
 sys.path.insert(0, REPO_DIR)
 import types, importlib.machinery
 nltk_mod = types.ModuleType("nltk")
@@ -56,6 +56,14 @@ def main():
 
     # Load preprocessed deduplicated 14,430 records (first occurrence of each id_text in data/akk_from_jsons.jsonl)
     dedup_path = os.path.join(WORK_DIR, "dedup_14430_preprocessed.jsonl")
+    if not os.path.isfile(dedup_path):
+        raise FileNotFoundError(
+            f"Missing {dedup_path}. Run stage0_preprocess_dedup.py with the same AKK_WORK_DIR first."
+        )
+    dedup_sha = sha256_file(dedup_path)
+    assert dedup_sha == "01f8d9c7b25d2ca0c606eec1b8c032f8bf0282d6ff2b8aaf71f83927397eca53", (
+        f"dedup_14430_preprocessed.jsonl SHA-256 mismatch: {dedup_sha}"
+    )
     dedup_docs = [json.loads(line) for line in open(dedup_path, "r", encoding="utf-8")]
     assert len(dedup_docs) == 14430
 
@@ -187,6 +195,30 @@ def main():
     with open(os.path.join(WORK_DIR, "akk_tokenizer/vocab.txt"), "r", encoding="utf-8") as fv:
         akk_tokens = fv.read().splitlines()
 
+    # Upstream Hugging Face `tokenizers` (`BertWordPieceTokenizer.train`) emits the contiguous
+    # single-character continuation alphabet (`##<c>`) in per-process randomized Rust HashMap
+    # iteration order. Canonicalize strictly that block by descending training-corpus non-initial
+    # character frequency (tie-broken by first occurrence in `train_txt_path`) so slot assignment
+    # for the 4 new `##<c>` continuation tokens (`##😇`, `##Ŋ`, `##̣`, `##ǵ`) is 100% deterministic.
+    noninit_freq = Counter()
+    noninit_first = {}
+    word_pos = 0
+    for r in train_clean:
+        for w in r["bert_input"].split():
+            for ch in w[1:]:
+                noninit_freq[ch] += 1
+                if ch not in noninit_first:
+                    noninit_first[ch] = word_pos
+            word_pos += 1
+    cont_indices = [i for i, t in enumerate(akk_tokens) if t.startswith("##") and len(t) == 3]
+    if cont_indices:
+        c_lo, c_hi = cont_indices[0], cont_indices[-1] + 1
+        assert cont_indices == list(range(c_lo, c_hi)), "Unexpected non-contiguous single-char ## block"
+        akk_tokens[c_lo:c_hi] = sorted(
+            akk_tokens[c_lo:c_hi],
+            key=lambda t: (-noninit_freq.get(t[2], 0), noninit_first.get(t[2], word_pos), t[2]),
+        )
+
     base_tok = BertTokenizer.from_pretrained("bert-base-multilingual-cased")
     inject_new_tokens_to_tokenizer(akk_tokens, base_tok, base_tok.all_special_tokens)
     main_tok_dir = os.path.join(WORK_DIR, "main_tokenizer")
@@ -310,8 +342,12 @@ def main():
     with open(json_manifest_path, "w", encoding="utf-8") as fj:
         json.dump(prereg_manifest, fj, indent=2, ensure_ascii=False)
 
-    print(f"Saved {json_manifest_path} (sha256: {sha256_file(json_manifest_path)})")
+    print(f"Saved {train_txt_path} (sha256: {sha256_file(train_txt_path)})")
+    print(f"Saved {test_txt_path} (sha256: {sha256_file(test_txt_path)})")
+    print(f"Saved {vocab_txt_path} (sha256: {vocab_sha256})")
     print(f"Saved {csv_path} (sha256: {sha256_file(csv_path)})")
+    print(f"Saved {npz_path} (sha256: {sha256_file(npz_path)})")
+    print(f"Saved {json_manifest_path} (sha256: {sha256_file(json_manifest_path)})")
     print(f"Stage I (SEED={SPLIT_SEED}) local freeze completed in {time.time()-t0:.2f}s.")
 
 

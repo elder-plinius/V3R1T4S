@@ -21,7 +21,7 @@ PASS
 
 ## 2. Rebuild the Pre-Registered Split, Tokenizer, Models, and Predictions from Upstream `SLAB-NLP/Akk`
 
-- See `object/test_tensors_recipe.md` and `how-we-built-it/PREREG.md` for the exact chronological pre-registration commits pushed to GitHub before training:
+- See `object/test_tensors_recipe.md` and `how-we-built-it/PREREG.md` for the exact clean-directory Stage 0 preprocessing/deduplication + Stage I split/masking rebuild commands, pinned dependency versions, intermediate `dedup_14430_preprocessed.jsonl` digest (`01f8d9c7...`, `14,430` records), and chronological pre-registration commits pushed to GitHub before training:
   1. **Stage I Pre-Registration Commit (`e26fa2cb33964bfe549770d311120ba1f804d81f`, `2026-10-30T08:24:24Z`)**: Published `object/prereg_split_and_mask_manifest.json` (`sha256: 06ba9a82589d8eeb31433480b275e4821df574938d1104ea607558cc88104877`) and `how-we-built-it/stage1_freeze_split_and_masks.py` before any model training started.
   2. **Stage II Frozen `MBERT+Akk` Baseline Commit (`00db937`, `2026-10-30T14:09Z`)**: Published `object/baseline_frozen_manifest.json` (`mbert_akk_baseline_top5_predictions.csv` `sha256: cbc4e1803b1933d03c7162c190ae5c077b0cb323f41d82d1016e0c38cc2a4c7e`, `Hit@5 = 0.88158`, `MRR = 0.83160`) before Stage III `CLSS-Akk-v3` ran.
-- All Stage I, II, and III build scripts (`stage1_freeze_split_and_masks.py`, `train_mbert_akk_baseline.py`, `continue_mbert_akk_baseline.py`, `eval_mbert_baseline_frozen.py`, `build_corpus_bin.py`, `clss_akk_engine_v3.c`, and `stage3_run_clss_and_export.py`) are shipped in `how-we-built-it/`.
+- All Stage 0, I, II, and III build scripts (`stage0_preprocess_dedup.py`, `stage1_freeze_split_and_masks.py`, `train_mbert_akk_baseline.py`, `continue_mbert_akk_baseline.py`, `eval_mbert_baseline_frozen.py`, `build_corpus_bin.py`, `clss_akk_engine_v3.c`, and `stage3_run_clss_and_export.py`) are shipped in `how-we-built-it/`.

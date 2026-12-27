@@ -35,7 +35,7 @@ Our independent checker verified the exact byte count and SHA-256 digest of ever
 | `object/akkadian_audit_manifest.json` | `326,637` | `7e5e592d5c9f056ae11bc04eebe65e1bf1139024642c709f4da6b7a25c3b8097` | Exact Match |
 | `object/prereg_split_and_mask_manifest.json` | `190,476` | `06ba9a82589d8eeb31433480b275e4821df574938d1104ea607558cc88104877` | Exact Match |
 | `object/baseline_frozen_manifest.json` | `979` | `b30998900a380114736b025b5e1fc333754af49e59eafae456c8cddb358d82c4` | Exact Match |
-| `object/test_tensors_recipe.md` | `3,498` | `10e76d818b299317b99422d379cd443ff1825dbdf44d0878485bac07fb82f3bc` | Exact Match |
+| `object/test_tensors_recipe.md` | `8,287` | `c939aef42b7661ec4c5eeee7ee59dc3e88ab7d5ed45a8b15d5b1bde47dfcc0b2` | Exact Match |
 | `object/akkadian_predictions_part1.csv` | `831,159` | `f6669e1dbd8e383baab4e29bea5b62c8d16b25eee602f0119a76e389858cc905` | Exact Match |
 | `object/akkadian_predictions_part2.csv` | `837,389` | `7a4a4d9b62615aa995d283f97bff252eaa997a157c1931f4d36cea3146396cce` | Exact Match |
 | `object/akkadian_predictions_part3.csv` | `846,352` | `01fee33f699f9a77efd270f60f361a2b17066cf8e1ad5681bfe958083090999f` | Exact Match |
@@ -44,12 +44,17 @@ Our independent checker verified the exact byte count and SHA-256 digest of ever
 | `object/akkadian_predictions_part6.csv` | `846,334` | `0ae0fe2878b2c10ddd6d8a137164668ae672ba74cb6bfc69edaf633214a44c92` | Exact Match |
 | `how-we-built-it/clss_akk_engine_v3.c` | `36,050` | `9d867163e19e757d044a4e25c09e677400e837c5c71facfb21416c879134d3af` | Exact Match |
 | `how-we-built-it/build_corpus_bin.py` | `4,420` | `d6da9205c4ffeeb76ee36c9922f9f19390fda5061ae3dcef46ab8924981b17f6` | Exact Match |
-| `how-we-built-it/stage1_freeze_split_and_masks.py` | `15,510` | `b72ceeeb4df6cb49e82e94c0160e7751a43b4cb8a4617efd8219485e430001b0` | Exact Match |
+| `how-we-built-it/stage0_preprocess_dedup.py` | `4,323` | `8b7e838721d993b9709104e4e6b7cb63631c4d2d1b7d5ea8194d4c03da1e6a23` | Exact Match |
+| `how-we-built-it/stage1_freeze_split_and_masks.py` | `17,496` | `1c3f40e8045d457c03c30d82c07fadb39a3894deb9b57a598f22118a04a1a346` | Exact Match |
 | `how-we-built-it/train_mbert_akk_baseline.py` | `7,406` | `ab41d64c456b58d3331cad4ab22ac39d3f2e2aad4354e658c6f17387c94efcb4` | Exact Match |
 | `how-we-built-it/continue_mbert_akk_baseline.py` | `7,344` | `3b284fe50a523004b579d7c0a9e20d341a05144025db5d4281beba1ee4d7957c` | Exact Match |
 | `how-we-built-it/eval_mbert_baseline_frozen.py` | `8,047` | `c3efa6073f4728fc136f83d5ae9168b15c598a24f3772c9cdb06918c31a789d8` | Exact Match |
 | `how-we-built-it/stage3_run_clss_and_export.py` | `33,371` | `23563da416521a34d7e14bbab6220e072eeee17ee081fecf7e06f1a927568d1d` | Exact Match |
-| `verify-it-yourself/check_akkadian_package.py` | `11,882` | `0aa6c966138ae7827f23d206b007eea4a504193ae6168fcdefed4a9496c222fe` | Exact Match |
+| `verify-it-yourself/check_akkadian_package.py` | `15,806` | `680d7b9a6e478f87a8f3a4e8a012308e5eb70851439b58fe20ae1457cffff80e` | Exact Match |
+
+### 2.1 Clean-Directory Stage 0 + Stage I Replay Verification
+
+Executing the exact clean-directory commands in `object/test_tensors_recipe.md` (`AKK_WORK_DIR=. python3 .../stage0_preprocess_dedup.py` followed by `AKK_WORK_DIR=. python3 .../stage1_freeze_split_and_masks.py` against `SLAB-NLP/Akk@dfd2a66d4305cf36981e4fd3fde823a5020161dd`) reproduced `14,430` first-occurrence preprocessed records (`dedup_14430_preprocessed.jsonl`, `122,919,509` bytes, `sha256: 01f8d9c7b25d2ca0c606eec1b8c032f8bf0282d6ff2b8aaf71f83927397eca53`) and matched every pre-registered train, held-out, tokenizer vocabulary, frozen-position, and manifest SHA-256 digest (`bert_train_clean.txt`, `bert_test_heldout.txt`, `main_tokenizer/vocab.txt`, `frozen_masked_positions.csv`, `frozen_test_tensors_seed20261031.npz`, and `prereg_split_and_mask_manifest.json`) identically across `5/5` independent clean trials.
 
 ---
 
