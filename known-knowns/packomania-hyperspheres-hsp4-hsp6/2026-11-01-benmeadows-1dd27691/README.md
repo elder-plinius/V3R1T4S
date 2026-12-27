@@ -6,6 +6,13 @@
 
 Conditions recorded by the panel gate: queue caveat: the 26-Sep-2026 'Moki & Julio *many* 4666 candidates' bundle on Packomania's pending list is category-unspecified and cannot be resolved; N = 213 must be re-checked against the live table once that bundle disappears from the pending list. No email submission was made.
 
+## Status note (added 2026-12-27, after maintainer review of PR #892)
+
+The comparison value 0.204053178162 is the value the Packomania hsp4 table posted for N = 213 on 1 November 2026 (radius.txt fetched 2026-11-01T14:32Z, sha256 f3ddaa944aac014718bc9f5438700698abedac0189266198df8bb60772ac569f). The sentences above and the files in panel/ are unchanged and describe the sources as read on that date. The current table already lists this result, rounded to 12 decimals. Both files were re-fetched on 2026-12-27 (HTTP 200 after a redirect from http to https, Last-Modified Sat, 26 Dec 2026 22:53:39 GMT):
+
+- https://www.packomania.com/hsp4/txt/radius.txt, retrieved 2026-12-27T19:40:55Z, sha256 ae6e95c860a7b9ffc0268b56daa1580c37689986b032d8aacdcbae51166f25e5: row `213 0.204056619522`, which is r* = 0.20405661952173... rounded to 12 decimals.
+- https://www.packomania.com/hsp4/txt/author.txt, retrieved 2026-12-27T19:40:56Z, sha256 ba1db6449c634d9bc48ab904de60575e3fbd292bdda55c5fbd2e7b81b678e1fd: row `213 Benjamin Meadows`.
+
 ## Check it yourself
 
 From this folder, Python 3 standard library only (about 1 second on a laptop):
