@@ -14,7 +14,7 @@ Run `sh verify-it-yourself/run_checks.sh` from this directory. Python3 standard 
 
 ## Compared To
 
-Sources and exact retrieval metadata are in the-record-we-beat/FRESH-RECEIPTS.json. The legacy folder name is required by the pinned submission format; it does not mean a published record has been beaten. Graham–Sloane (1980) section12 proves n4 positive and odd n/n6 negative; the current inspected survey does not record n8 as settled. The limited claim is 'a computational exclusion not recorded in inspected current sources'. This is not an exhaustive literature or priority certification.
+Sources and exact retrieval metadata are in the-record-we-beat/FRESH-RECEIPTS.json. The legacy folder name is required by the pinned submission format; it does not mean a published record has been beaten. Graham–Sloane (1980) section12 proves n4 positive and odd n/n6 negative; the current inspected survey does not record n8 as settled. **Earlier independent submission noted (`2026-12-27`):** on `elder-plinius/V3R1T4S`, earlier independent open submission **[PR #894](https://github.com/elder-plinius/V3R1T4S/pull/894)** (`CharanRayudu`, `windmill-kn2-harmonious-graham-sloane`) also reports that `K_8^(2)` admits no harmonious labelling. This package is an independent reproducible exclusion strictly scoped to the finite `n = 8` case (`202,927,725` choices with centre fixed at `0`; `449,472` admissible blades; no complementary pair), not a priority claim or a proof for larger `n`.
 
 ## Not Claimed
 
