@@ -9,16 +9,29 @@ Expected last line: `PASS` (verify-it-yourself/RECEIPTS.md has the full output).
 object/ and sensitivity-v5/; re-derives every code's DETECTS / PASSES / UNDECIDED flags and every quake's class at the
 real and both fake origins from the per-sensor results in object/quakes/ (plus object/v4_ctrl_refetch.json for 13
 codes), under the v4 rules for the headline map object/map.csv and under the PREREG.v5 rules for
-sensitivity-v5/map.csv; re-derives LISTED and the NCEI ids from how-we-built-it/ncei_2026-11-07/; checks the IOC
+sensitivity-v5/map.csv; checks each LISTED flag against its shipped NCEI ids; checks the IOC
 request list how-we-built-it/ioc_requests.csv against the quakes (one stage-1 row per gauge with its ETA, a stage-2 row
 per v4 control-day window, every response a line of ioc_windows_1/2.tsv with that sha256); and recomputes the headline,
 Wilson interval, bounds over 264, the SIGNAL x LISTED counts, the fake-origin rate and a deterministic worst case of the
 fake-catalog null for both maps. It cannot recompute r, arrivals or control days without the raw IOC series.
 
+To re-derive LISTED and the NCEI ids as well, download the NCEI events pages (not shipped) into an empty folder outside
+this package, one file per page, saving each response body unchanged:
+
+    mkdir "$HOME/ncei_pages"
+    curl -o "$HOME/ncei_pages/p1.json" "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/tsunamis/events?minYear=2015&maxYear=2026&itemsPerPage=200&page=1"
+    curl -o "$HOME/ncei_pages/p2.json" "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/tsunamis/events?minYear=2015&maxYear=2026&itemsPerPage=200&page=2"
+    sh verify-it-yourself/run_checks.sh "$HOME/ncei_pages"
+
+If `totalPages` in page 1 is above 2, fetch the further pages too; the scripts stop or fail when a page is missing. They
+compare the sha256 of the pages with those fetched on 2026-11-07 (231 events; the-record-we-beat/RECORD.md). With equal
+hashes any LISTED difference is a FAIL. The live API now returns more than 231 events, so expect other hashes: each
+LISTED difference is then printed as a note, with the quake, its class and both id lists, and does not fail the check.
+
 Other offline scripts, from this folder:
 
     python3 how-we-built-it/code/summarize_v4_from_map.py    # object/map_summary.txt and object/null.json (needs numpy)
-    python3 how-we-built-it/code/relist_ncei.py              # LISTED against the 2026-11-07 NCEI pages (standard library)
+    python3 how-we-built-it/code/relist_ncei.py "$HOME/ncei_pages"   # LISTED against the downloaded NCEI pages (standard library)
     python3 how-we-built-it/code/list_ioc_requests.py        # how-we-built-it/ioc_requests.csv (standard library)
 
 ## Without our code

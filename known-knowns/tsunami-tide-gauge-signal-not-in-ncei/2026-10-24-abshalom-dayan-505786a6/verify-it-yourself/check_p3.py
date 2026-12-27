@@ -1,4 +1,8 @@
-"""Standalone checker for the p3 completeness map (Python standard library only). Run from the package folder.
+"""Standalone checker for the p3 completeness map (Python standard library only). Run from the package folder:
+
+    python3 verify-it-yourself/check_p3.py [DIR]
+
+DIR (optional) is a folder holding the NCEI events API pages you downloaded yourself; see RUN_IT_YOURSELF.md.
 
 Headline map (object/map.csv): the rules frozen before scoring, PREREG.md section 2-3 with PREREG.v2 to PREREG.v4 (code
 with the PREREG.v6 corrections). Per gauge code and origin, from the per-sensor results in object/quakes/:
@@ -11,8 +15,11 @@ with the PREREG.v6 corrections). Per gauge code and origin, from the per-sensor 
   SIGNAL_UNDECIDED (an undecided site) or NO_SIGNAL. No overlap rule.
 Sensitivity map (sensitivity-v5/map.csv): the post-hoc PREREG.v5 rules (literal control days, every tied sensor, the
 24 h overlap rule), checked from the same per-sensor results.
-Also checked: LISTED and the NCEI ids of both maps against the NCEI events pages saved on 2026-11-07 (rule of
-PREREG.md section 3 as implemented: calendar dates within 1 day, epicentres within 1000 km or no NCEI coordinates);
+With DIR also checked: LISTED and the NCEI ids of both maps against those pages (rule of PREREG.md section 3 as
+implemented: calendar dates within 1 day, epicentres within 1000 km or no NCEI coordinates). If the sha256 values are
+those of the 2026-11-07 pages (the-record-we-beat/RECORD.md), any difference is a FAIL; if not, NCEI has changed its
+listing since, and every difference is printed as a note. Without DIR, LISTED is only checked for consistency with the
+shipped NCEI ids. Also checked:
 every gauge in scope has a model arrival time (ETA) and a stage-1 row in how-we-built-it/ioc_requests.csv with that ETA;
 every v4 control-day window has a stage-2 row; every response named there is a line of ioc_windows_1/2.tsv with that
 sha256; headline, Wilson interval, bounds over 264, SIGNAL x LISTED, fake-origin rate and a deterministic worst case of
@@ -125,11 +132,21 @@ for f in sorted(glob.glob(os.path.join(obj, 'quakes', '*.json'))):
 need(len(Q) == 264, f'{len(Q)} quake files, expected 264')
 need(used_ref == set(REF), 'object/v4_ctrl_refetch.json holds codes the v4 rule does not need')
 
-# 3. both maps agree with the derived classes; LISTED re-derived from the saved NCEI pages
-ev = []
-for f in sorted(glob.glob(os.path.join(hw, 'ncei_2026-11-07', 'events_2015_2026_p*.json'))):
-    ev += json.load(open(f))['items']
-need(len(ev) == 231, f'{len(ev)} NCEI events in the 2026-11-07 pages, expected 231')
+# 3. both maps agree with the derived classes; LISTED re-derived from user-downloaded NCEI pages, if given
+NCEI_SHA = {'6b1ac6d5d53cea261adc708ffdd57ab029e17c9a4a1e30c2a6e8c92bd4fe3f9c': 'page 1',
+            '865b4ec11de93d6121647e02621cdcab7a54deb2d3f354d94a2560c7f84a9e7b': 'page 2'}  # 2026-11-07, RECORD.md
+NOTES, ev, same = [], None, False
+if len(sys.argv) > 1:
+    pages = sorted(glob.glob(os.path.join(sys.argv[1], '*.json')))
+    if not pages:
+        sys.exit(f'no .json pages in {sys.argv[1]}')
+    raw = [open(f, 'rb').read() for f in pages]; docs = [json.loads(b) for b in raw]
+    ev = [e for d in docs for e in d['items']]
+    need(len({e['id'] for e in ev}) == len(ev) == docs[0]['totalItems'], f"{len(ev)} NCEI events in {sys.argv[1]}, the API reports {docs[0]['totalItems']}: a page is missing or doubled")
+    same = {hashlib.sha256(b).hexdigest() for b in raw} == set(NCEI_SHA)
+    NOTES.append(f'NCEI pages: {len(ev)} events, sha256 ' + ('equal to the 2026-11-07 pages' if same else 'not those of the 2026-11-07 pages; LISTED differences are notes'))
+else:
+    NOTES.append('NCEI pages not given: LISTED not re-derived (RUN_IT_YOURSELF.md says how)')
 
 
 def gc(a, b, c, d):
@@ -176,7 +193,10 @@ for key, path, cls in (('v4', os.path.join(obj, 'map.csv'), c4), ('v5_sensitivit
                 need((int(r[f'{nm}_usable_sites']), int(r[f'{nm}_pass_sites'])) == (nu, npass), f"{key} map.csv {r['id']} {nm} site counts")
             if key == 'v4':
                 need(int(r[f'{nm}_detect_sites']) == nd, f"{key} map.csv {r['id']} {nm} detecting sites")
-        need(r['ncei_ids'] == listed_ids(r) and r['listed'] == str(bool(r['ncei_ids'])), f"{key} map.csv {r['id']}: LISTED differs from the 2026-11-07 NCEI pages")
+        need(r['listed'] == str(bool(r['ncei_ids'])), f"{key} map.csv {r['id']}: LISTED disagrees with its NCEI ids")
+        if ev is not None and r['ncei_ids'] != listed_ids(r):
+            msg = f"{key} map.csv {r['id']} ({r['real_cls']}): NCEI ids {r['ncei_ids'] or 'none'} in the map, {listed_ids(r) or 'none'} in the given pages"
+            need(False, msg) if same else NOTES.append(msg)
     res[key] = headline(m)
     for k, v in exp[key].items():
         need(json.dumps(res[key].get(k)) == json.dumps(v), f'{key} {k}: computed {res[key].get(k)}, expected {v}')
@@ -205,6 +225,8 @@ for lab, q in Q.items():
             if t and t[0] in per and per[t[0]][nm].get('detects'):
                 need(any(k[:3] == (lab, g['code'], nm) and 'v4' in k[3] for k in st2), f"{lab} {g['code']} {nm}: no v4 stage-2 request row")
 print(json.dumps(res))
+for x in NOTES:
+    print('note:', x)
 for x in FAILS[:20]:
     print('mismatch:', x)
 print('FAIL' if FAILS else 'PASS')

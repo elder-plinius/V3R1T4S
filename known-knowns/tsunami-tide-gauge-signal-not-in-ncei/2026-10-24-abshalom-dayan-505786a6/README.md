@@ -55,11 +55,13 @@ and passing site count of object/map.csv at all 792 origins (264 quakes, real an
 
 Expected last line: `PASS` (under a second on a laptop; Python 3 standard library, no network). It checks the sha256 of
 every file in object/ and sensitivity-v5/; re-derives every class at the real and both fake origins from the per-sensor
-results, under the v4 rules for object/map.csv and under the PREREG.v5 rules for sensitivity-v5/map.csv; re-derives the
-LISTED flag and NCEI ids of every quake from the NCEI events pages saved on 2026-11-07; checks that every gauge in scope
+results, under the v4 rules for object/map.csv and under the PREREG.v5 rules for sensitivity-v5/map.csv; checks
+each LISTED flag against its shipped NCEI ids; checks that every gauge in scope
 has a model arrival time and a request row in how-we-built-it/ioc_requests.csv; and recomputes the headline, bounds,
 SIGNAL x LISTED counts and fake-origin rate of both maps. It cannot recompute r, arrivals or control days: that needs
 the raw IOC series (about 1.4 GB), which are not shipped. RUN_IT_YOURSELF.md rebuilds them from IOC.
+The NCEI events pages are not shipped either: download them as RUN_IT_YOURSELF.md says and give their folder to
+`run_checks.sh`, and it also re-derives the LISTED flag and NCEI ids of every quake.
 
 IOC requests: how-we-built-it/ioc_requests.csv has one row per quake, gauge code and window read (stage 1, and the
 control-day windows of stage 2), with the code's site, its model arrival time (ETA, minutes after the origin), its tied
@@ -89,8 +91,8 @@ differs from the origin's UTC calendar date by at most 1 day (or it has no day a
 epicenter is within 1000 km of the ComCat epicenter or it has no coordinates. The time tolerance is therefore 1
 calendar day on either side, which allows clock-time gaps of up to just under 48 h; it is not +/-24 h.
 
-Against the live events API (231 events for 2015-2026, fetched 2026-11-07T00:12Z, saved in
-how-we-built-it/ncei_2026-11-07/ with sha256 in RECORD.md), how-we-built-it/code/relist_ncei.py gives the same LISTED
+Against the live events API (231 events for 2015-2026, fetched 2026-11-07T00:12Z; URLs, sizes and sha256
+in the-record-we-beat/RECORD.md, pages not shipped), how-we-built-it/code/relist_ncei.py gives the same LISTED
 flag and the same NCEI ids for all 264 quakes as both maps; no class or count changes. The pairs the rule matches only
 loosely (how-we-built-it/ncei_2026-11-07/relist.txt):
 - us7000gbu4 (M 6.6, 2022-01-14, Sunda Strait, NO_SIGNAL) matches NCEI 6087, an event in the Rio de la Plata estuary,
@@ -100,6 +102,11 @@ loosely (how-we-built-it/ncei_2026-11-07/relist.txt):
 - Four more pairs are 25.5-25.7 h apart; each of those quakes also has an NCEI match within 24 h, or is NO_DATA.
 Neither named quake is a SIGNAL. With coordinates required and a strict +/-24 h clock tolerance, 106 instead of 108 of
 the 221 scored quakes are listed and all 33 listed SIGNALs stay listed; the headline does not change.
+
+Changed on 2026-12-27, at the maintainer's request: the two NCEI events pages of 2026-11-07 were removed from this package;
+check_p3.py and relist_ncei.py now read pages you download and compare their sha256 with those of 2026-11-07. The live
+API returned more than 231 events when the maintainer looked on 2026-12-09, so pages fetched now will not have those
+hashes, and the scripts then print each LISTED difference as an NCEI change. No map, class or count changed.
 
 ## Sensitivity analysis: the post-hoc PREREG.v5 rules (not the claim)
 After the v4 map was scored, the run's own break-it check found passes with strong control-day peaks at the wrong time,

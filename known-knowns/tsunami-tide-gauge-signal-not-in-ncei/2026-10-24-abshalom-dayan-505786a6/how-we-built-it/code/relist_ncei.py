@@ -1,7 +1,11 @@
-"""Re-derive the LISTED flags of both maps against the NCEI events API pages saved on 2026-11-07
-(how-we-built-it/ncei_2026-11-07/). Python 3 standard library only. Run from the package folder:
+"""Re-derive the LISTED flags of both maps against the NCEI events API pages in a folder you give.
+The pages are not shipped; RUN_IT_YOURSELF.md says how to download them. Python 3 standard library only. Run from the
+package folder:
 
-    python3 how-we-built-it/code/relist_ncei.py > how-we-built-it/ncei_2026-11-07/relist.txt
+    python3 how-we-built-it/code/relist_ncei.py DIR
+
+It compares the pages' sha256 with those fetched on 2026-11-07 (the-record-we-beat/RECORD.md) and says so on standard
+error. how-we-built-it/ncei_2026-11-07/relist.txt is its standard output on the 2026-11-07 pages.
 
 The rule is the one frozen in PREREG.md section 3 and implemented in attempts/completeness-map/code/summarize_map.py
 (listed()): an NCEI tsunami event of any validity and any cause is a match when
@@ -11,12 +15,22 @@ The rule is the one frozen in PREREG.md section 3 and implemented in attempts/co
 So the clock-time tolerance is up to 1 day on either side of the origin's calendar date: an event up to just under 48 h
 from the origin can match. The script also prints every matched pair with no coordinates, no NCEI clock time, or a
 clock-time gap above 24 h, and the listed counts under a strict variant (coordinates required, |gap| <= 24 h)."""
-import csv, datetime as dt, glob, json, math, os
+import csv, datetime as dt, glob, hashlib, json, math, os, sys
 
 H = os.path.dirname(os.path.abspath(__file__)); PKG = os.path.dirname(os.path.dirname(H))
-ev = []
-for f in sorted(glob.glob(os.path.join(PKG, 'how-we-built-it', 'ncei_2026-11-07', 'events_2015_2026_p*.json'))):
-    ev += json.load(open(f))['items']
+NCEI_SHA = {'6b1ac6d5d53cea261adc708ffdd57ab029e17c9a4a1e30c2a6e8c92bd4fe3f9c': 'page 1',
+            '865b4ec11de93d6121647e02621cdcab7a54deb2d3f354d94a2560c7f84a9e7b': 'page 2'}  # 2026-11-07, RECORD.md
+pages = sorted(glob.glob(os.path.join(sys.argv[1], '*.json'))) if len(sys.argv) == 2 else []
+if not pages:
+    sys.exit('usage: python3 how-we-built-it/code/relist_ncei.py DIR   (DIR holds the downloaded NCEI events pages, *.json)')
+ev, seen = [], set()
+for f in pages:
+    b = open(f, 'rb').read(); h = hashlib.sha256(b).hexdigest(); seen.add(h); d = json.loads(b); ev += d['items']
+    print(f"{os.path.basename(f)}: {len(b)} bytes, sha256 {h}, {'equal to 2026-11-07 ' + NCEI_SHA[h] if h in NCEI_SHA else 'not a 2026-11-07 page'}", file=sys.stderr)
+if len({e['id'] for e in ev}) != len(ev) or len(ev) != d['totalItems']:
+    sys.exit(f"{len(ev)} events read, the API reports {d['totalItems']}: a page is missing or doubled")
+if seen != set(NCEI_SHA):
+    print('NCEI has changed its listing since 2026-11-07, or the pages were saved differently: differences below may be NCEI updates.', file=sys.stderr)
 print(f'NCEI events 2015-2026 in the saved pages: {len(ev)}')
 UC = ('SIGNAL', 'NO_SIGNAL', 'SIGNAL_UNDECIDED')
 

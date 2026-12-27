@@ -11,8 +11,9 @@
   NCEI event (any validity) within +/-1 calendar day and 1000 km, or without coordinates (object/map.csv, column listed).
 - Live re-check, 2026-11-07: the same two events API URLs fetched again at 2026-11-07T00:12:11Z (page=1, HTTP 200,
   85220 bytes, sha256 6b1ac6d5d53cea261adc708ffdd57ab029e17c9a4a1e30c2a6e8c92bd4fe3f9c) and 2026-11-07T00:12:18Z (page=2,
-  HTTP 200, 13091 bytes, sha256 865b4ec11de93d6121647e02621cdcab7a54deb2d3f354d94a2560c7f84a9e7b), saved as
-  how-we-built-it/ncei_2026-11-07/events_2015_2026_p1.json and _p2.json. Extracted: 231 events for 2015-2026. With the
+  HTTP 200, 13091 bytes, sha256 865b4ec11de93d6121647e02621cdcab7a54deb2d3f354d94a2560c7f84a9e7b). The pages are not
+  shipped (RUN_IT_YOURSELF.md says how to download them; the live API returned more than 231 events when the maintainer
+  looked on 2026-12-09, so these hashes no longer recur). Extracted: 231 events for 2015-2026. With the
   LISTED rule (README.md, section "LISTED") the same 115 quakes are listed, with the same NCEI ids, as on 2026-10-24
   (how-we-built-it/ncei_2026-11-07/relist.txt).
 - Per-event tide-gauge rows: runups API, typeMeasurementId=2 (fetch times and sha256 in how-we-built-it/inputs.tsv).
