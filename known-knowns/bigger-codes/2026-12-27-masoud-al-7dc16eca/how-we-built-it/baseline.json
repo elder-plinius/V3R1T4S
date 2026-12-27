@@ -1,0 +1,14 @@
+{
+  "cell": [
+    26,
+    6,
+    12
+  ],
+  "lower": 15773,
+  "upper": 50169,
+  "brouwer": 15754,
+  "seed_source": "work/hq-batch/serial-20261225/26-6-12/run-76-best.txt",
+  "seed_sha256": "104f747b8ff2f001fb33437cfb3db8b5d7386512b5bbb13f1132c5f3b4d391b9",
+  "verification": "OK: A(26,6,12) >= 15773: 15773 words, length 26, weight 12, minimum distance 6 (124385878 pairs checked)\n",
+  "checked": "2026-12-26"
+}
