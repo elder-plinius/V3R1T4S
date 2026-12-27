@@ -1,0 +1,3 @@
+From this folder, in a fresh shell: `sh verify-it-yourself/run_checks.sh`. Expected output: verify-it-yourself/RECEIPTS.md.
+Rebuild the object (needs network, numpy, scipy, pyproj, rasterio, zarr, pyshp, shapely): how-we-built-it/pairs7.py and mainseries.py read the public ITS_LIVE cube ITS_LIVE_vel_EPSG3413 v2.2 along the flowline and along the five lines of mainstream.py; is2.py fetches ICESat-2 passes for the box 92.0,80.33,94.2,80.62; refdem.py (with dh.py) makes the fixed surface;
+seafront_open.py reads the Sentinel-2 scenes; build2.py joins them and removes copied passes; check_claim.py is the full check; package_v2.py writes the object. The Sentinel-2 image of 2018 was left out because the water rule failed on it.
