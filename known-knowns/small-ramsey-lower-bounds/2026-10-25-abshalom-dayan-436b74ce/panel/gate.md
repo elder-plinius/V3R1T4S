@@ -25,7 +25,7 @@ confirmed_scope: The circulant 3-colouring of K_182 in object/R_3_5_6.txt (sha25
 - Bar: DS1 revision #18 (April 24, 2026), Table XIb, R(3,5,6) >= 181 [Ex17], read by NOVELTY (PDF 11:17:29Z), CRITERION
   (11:21:21Z) and this run's first fetch (11:04:12Z), PDF sha256 9519a676... each time. 183 > 181, not a tie. Panel fetches
   are under 6 hours old.
-- Implied bounds: 6.2.g at best 4R(5,5) - 3 = 169 (with R(5,5) >= 43), 6.2.q at most 116, 6.2.r 68, Rowley's 6.2.j
+- Implied bounds: 6.2.g at best 4R(3,3,5) - 3 = 177 (third form, with R(3,3,5) >= 45), 6.2.q at most 116, 6.2.r 68, Rowley's 6.2.j
   recurrence about 170 at most; none reaches 182 (NOVELTY and CRITERION agree). R(6,9) >= 183 [Kuz] is a two-colour
   bound and does not imply the split.
 - Newer papers: NOVELTY (arXiv API 174 entries, full texts of 2601.15183 and 2509.03784 grepped, two web searches,

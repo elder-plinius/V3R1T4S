@@ -58,6 +58,7 @@ Table XIb, row k=5: `89 139 181 241` with refs `Ex17 Ex17 Ex17 6.2.g`, so R(3,5,
 Null model and subsumption check: DS1 says lower bounds implied by the general constructions in Section 6.2 "are not listed", so I evaluated them myself:
 - 6.2.g, R(3,k,l) >= 4R(k,l-1)-3, gives 4R(5,5)-3 >= 169.
 - The second form of 6.2.g gives 4R(4,6)-3 >= 141.
+- The third form of 6.2.g gives 4R(3,3,5)-3 >= 4*45-3 = 177, the best of the three.
 - 6.2.q gives (3-1)(R(5,6)-1) >= 116, using R(5,6) >= 59 from Exoo's page.
 - 6.2.r gives 4(R(3,6)-1) = 68.
 - Rowley's L-recurrence in 6.2.j gives about 170 at most.

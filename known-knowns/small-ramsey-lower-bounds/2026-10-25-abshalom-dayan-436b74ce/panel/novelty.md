@@ -28,12 +28,12 @@ novelty: CONFIRMED (strictly above every source I could read)
 
 ## 5. Do published general constructions or neighbouring-cell bounds already imply >= 183?
 DS1 section 6.2 constructions, evaluated at (3,5,6) with DS1's own two-colour values (R(5,5) >= 43, R(4,6) >= 36, R(3,5) = 14, R(3,6) = 18, R(5,6) >= 58):
-- 6.2.g R(3,k,l) >= 4R(k,l-1)-3: 4*43-3 = 169 (k=5,l=6); 4*36-3 = 141 (k=6,l=5). Both < 183 (169 is the best, and DS1 itself lists the 181 as Ex17, not 6.2.g, at this cell).
+- 6.2.g R(3,k,l) >= 4R(k,l-1)-3: 4*43-3 = 169 (k=5,l=6); 4*36-3 = 141 (k=6,l=5). Third form of 6.2.g: 4R(3,3,5)-3 = 4*45-3 = 177. All < 183 (177 is the best, and DS1 itself lists the 181 as Ex17, not 6.2.g, at this cell).
 - 6.2.q/o product bounds: (R(3,5)-1)(R(6)-1) = 65; (R(3)-1)(R(5,6)-1) = 2*57 = 114. 6.2.r (k1+1)(R(k2-k1+1,..)-1): 4*17 = 68. All far below 183.
 - 6.2.j cyclic/Giraud/Rowley recurrences: no numeric (3,5,6) value stated in DS1; Rowley's items (6.1.f) concern (3,6,6), (3,7,7) etc., and R(3,5,6) <= R(3,6,6) gives nothing from below.
 - Monotone neighbours: R(3,5,6) >= R(3,5,5) >= 139, R(3,4,6) >= 117, both < 183. Larger neighbours give only upper bounds on R(3,5,6).
 - The claimed construction (split the K9-free colour of the Kuznetsov (6,9) circulant on Z_182) is the Exoo-Tatarevic splitting idea; the Kuznetsov two-colour bound R(6,9) >= 183 alone does not imply a 3-colouring, since a K9-free graph need not split into K3-free + K5-free parts. No published statement gives 183 here.
-- Strict-beat check: 183 > 181 (DS1) > 169 (best implied). No tie.
+- Strict-beat check: 183 > 181 (DS1) > 177 (best implied). No tie.
 
 ## Verdict
 The DS1 value (181, table fetched live, HTTP 200) is strictly below the claimed 183; no 2024-2026 paper, no trophy-case row, no open PR and no general construction I evaluated reaches 183 for the cell (3,5,6). Residual risk: unpublished Exoo data behind the personal-communication entry.
