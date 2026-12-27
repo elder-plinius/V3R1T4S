@@ -1,0 +1,14 @@
+91557e89d0b63d5c078e659cbc9f4e7ca09da2e159d9cce0da82d27ee7192096
+{'squares': 144, 'classes': 19, 'sizes': [8, 7, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], 'edges': 2596, 'tests': 2736, 'attacks_required': 2592}
+rejected: shape
+rejected: label
+rejected: label
+rejected: class count
+rejected: empty class
+rejected: uncovered square
+rejected: duplicate square
+rejected: domination, independence
+valid size 7 records 840
+valid size 8 records 287088
+replay 1 {'squares': 144, 'classes': 19, 'sizes': [8, 7, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], 'edges': 2596, 'tests': 2736, 'attacks_required': 2592}
+replay 2 {'squares': 144, 'classes': 19, 'sizes': [8, 7, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], 'edges': 2596, 'tests': 2736, 'attacks_required': 2592}

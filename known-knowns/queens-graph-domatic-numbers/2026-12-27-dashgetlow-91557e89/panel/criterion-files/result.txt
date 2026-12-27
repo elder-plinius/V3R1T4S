@@ -1,0 +1,9 @@
+sha256 91557e89d0b63d5c078e659cbc9f4e7ca09da2e159d9cce0da82d27ee7192096
+sizes by label [8, 7, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+edges 2596 exterior tests 2592
+candidate conflicts, misses (0, 0)
+Lauri 2025 Figure 3.2c 20 labels, conflicts, misses (57, 0)
+Lauri 2025 Figure 3.3c 18 labels, conflicts, misses (125, 0)
+Lauri 2025 Figure 3.4c 18 labels, conflicts, misses (0, 0)
+V3R1T4S PR 1062 21 labels, conflicts, misses (45, 0)
+swaps 9820 by (independent, dominating) [((False, False), 9740), ((False, True), 4), ((True, False), 76)]

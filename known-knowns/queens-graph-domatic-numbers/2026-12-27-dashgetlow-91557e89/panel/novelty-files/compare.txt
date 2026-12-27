@@ -1,0 +1,28 @@
+sha256 91557e89d0b63d5c078e659cbc9f4e7ca09da2e159d9cce0da82d27ee7192096
+sizes [7, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8] attacks,missed (0, 0)
+symmetries, indexed rot(i), transpose(rot(i)) for i=0..3 [True, False, False, False, True, False, False, False]
+prior | n k attacks misses | min edits forward reverse | max identical teams at n=12
+original 3.2c | 12 20 57 0 | 92 91 | 0
+original 3.3c | 12 18 125 0 | 99 97 | 0
+original 3.4c | 12 18 0 0 | 100 98 | 1
+Stackruns 12 | 12 21 45 0 | 91 93 | 0
+V3R1T4S PR 1062 | 12 21 45 0 | 91 93 | 0
+V3R1T4S PR 1609 | 12 19 116 0 | 103 101 | 0
+original 3.2b | 11 18 28 0 | 72 70 | -
+original 3.3b | 11 16 109 0 | 81 75 | -
+original 3.4b | 11 17 0 0 | 79 77 | -
+status 2c | 11 18 0 0 | 75 73 | -
+Stackruns 11 | 11 19 29 0 | 73 72 | -
+V3R1T4S PR 954 | 11 19 36 0 | 70 71 | -
+V3R1T4S PR 1358 | 11 17 114 0 | 78 75 | -
+original 3.2a | 10 16 33 0 | 62 57 | -
+original 3.3a | 10 15 95 0 | 68 61 | -
+original 3.4a | 10 15 0 0 | 65 60 | -
+status 2a | 10 17 18 0 | 56 53 | -
+status 2b | 10 16 0 0 | 60 56 | -
+V3R1T4S PR 1063 | 10 16 94 0 | 65 62 | -
+original 3.1a | 9 13 43 0 | 50 42 | -
+original 3.1b | 9 14 75 0 | 50 43 | -
+original 3.1c | 9 14 0 0 | 48 41 | -
+status 1a | 9 15 32 0 | 48 44 | -
+status 1b | 9 15 0 0 | 48 43 | -
