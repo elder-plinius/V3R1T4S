@@ -1,0 +1,5 @@
+# Historical source, strength three and nine symbols
+
+On 28 December 2026 the user had already opened [Grömping’s index](https://github.com/ugroempi/CAs/blob/main/ColbournTables.md) in Dia. The page identified its Colbourn source as November 2024 and displayed latest commit e99e0b9. At the user’s request the assistant used the visible link labelled t3v9 in that open page, row 3 column 9. No navigation to reload or retry the previously blocked index. The link leads directly to the [author’s t3v9 table](https://data2intelligence.de/ColbournTables/t3v9.html). The table was rendered in the browser. The assistant read the displayed table and its accessibility text without another request.
+
+The page heading specifies t=3 and v=9. The comparison on the right is CAs 0.25-1. The attached colbourn.txt is the assistant’s transcription of an excerpt of the rendered k, eCAN and row.type fields, where C means Colbourn and e means extra. Row k=134 names SCPHF Conditional Expectation (CLS) and k=140 names CPHF Sim Annealing (TJ-IM). This is a text transcription, not a copy of the HTML or a user attestation.

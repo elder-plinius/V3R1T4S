@@ -1,0 +1,51 @@
+20316 113 113 all, t3v9 all, t3v9 eligible
+all
+91 1457 [('91', 'CITED', 'colbourn-2024-11-ug'), ('91', 'VERIFIED', 'pr-main')]
+92 2023 [('92', 'VERIFIED', 'pr-20'), ('93', 'VERIFIED', 'pr-214')]
+93 2023 [('93', 'VERIFIED', 'pr-214')]
+94 2025 [('100', 'VERIFIED', 'pr-1')]
+100 2025 [('100', 'VERIFIED', 'pr-1')]
+101 2106 [('101', 'VERIFIED', 'pr-1')]
+102 2169 [('134', 'CITED', 'colbourn-2024-11-ug'), ('140', 'VERIFIED', 'pr-293')]
+103 2169 [('134', 'CITED', 'colbourn-2024-11-ug'), ('140', 'VERIFIED', 'pr-293')]
+134 2169 [('134', 'CITED', 'colbourn-2024-11-ug'), ('140', 'VERIFIED', 'pr-293')]
+135 2169 [('140', 'VERIFIED', 'pr-293')]
+140 2169 [('140', 'VERIFIED', 'pr-293')]
+141 2529 [('182', 'VERIFIED', 'pr-34'), ('182', 'CITED', 'doi:10.1002/jcd.21963')]
+colbourn tag
+91 1457 [('91', 'CITED', 'colbourn-2024-11-ug')]
+92 2105 [('92', 'CITED', 'colbourn-2024-11-ug')]
+93 2169 [('134', 'CITED', 'colbourn-2024-11-ug')]
+94 2169 [('134', 'CITED', 'colbourn-2024-11-ug')]
+100 2169 [('134', 'CITED', 'colbourn-2024-11-ug')]
+101 2169 [('134', 'CITED', 'colbourn-2024-11-ug')]
+102 2169 [('134', 'CITED', 'colbourn-2024-11-ug')]
+103 2169 [('134', 'CITED', 'colbourn-2024-11-ug')]
+134 2169 [('134', 'CITED', 'colbourn-2024-11-ug')]
+135 2185 [('140', 'CITED', 'colbourn-2024-11-ug')]
+140 2185 [('140', 'CITED', 'colbourn-2024-11-ug')]
+141 2673 [('162', 'CITED', 'colbourn-2024-11-ug')]
+Bergeron [('92', '2024'), ('93', '2025'), ('94', '2025'), ('95', '2025'), ('96', '2025'), ('97', '2025'), ('98', '2025'), ('99', '2025'), ('100', '2025'), ('101', '2106')]
+Numaro 40 []
+residual or direct 3 (2169, '134', '9', '2169')
+residual or direct 4 (3481, '114', '9', '31329')
+residual or direct 5 (4373, '115', '9', '354289')
+residual or direct 6 (5822, '107', '9', '4244913')
+array.txt 2168 102 a3ebaf7073c4adf36a8a4bc18b2c4f24fda1a4590edb403d1bca0fc589ffe7f7
+pair profiles 16 maxima histogram [(27, 8), (33, 330), (34, 48), (40, 524), (41, 1018), (81, 4), (96, 14), (97, 3166), (104, 32), (152, 6), (224, 1)]
+CA_2169_3_140_9.txt 2169 140 bd0122f338a2d08c4e31fb7f84282b7d525daa31300a2a79902d2044f232b78e
+pair profiles 2 maxima histogram [(27, 9540), (97, 190)]
+Yuan target pair deficits, lower bound on edited cells 227506 2253
+novelty-bergeron-100.txt 2025 100 357341b1a5dffeccd2ebf1a3c4709db124050e45285f614a4a6a837ea5e339dd
+pair profiles 3 maxima histogram [(25, 1620), (81, 3330)]
+Bergeron old pair excess, lower bound on edited cells 0 0
+novelty-bergeron-101.txt 2106 101 1113e1b4633860bff0e13e4e716c715915028d8f7216fc5d8ecb14a4734760d4
+pair profiles 4 maxima histogram [(26, 168), (34, 1632), (90, 3250)]
+Bergeron old pair excess, lower bound on edited cells 720 8
+Yuan excess over 27 2100088 20793
+novelty-bergeron-100.txt 2025 100 357341b1a5dffeccd2ebf1a3c4709db124050e45285f614a4a6a837ea5e339dd
+pair profiles 3 maxima histogram [(25, 1620), (81, 3330)]
+Bergeron excess over 50 41709 422
+novelty-bergeron-101.txt 2106 101 1113e1b4633860bff0e13e4e716c715915028d8f7216fc5d8ecb14a4734760d4
+pair profiles 4 maxima histogram [(26, 168), (34, 1632), (90, 3250)]
+Bergeron excess over 50 26092 261

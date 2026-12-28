@@ -1,0 +1,4 @@
+dependent counts 10920 10920 both 0 inverse checked 728
+special [(0, 1, 10), (3, 7, 10), (4, 6, 10), (5, 8, 10)] collision order [(0, 1), (3, 7), (4, 6), (5, 8), (2, 9), (0, 1), (3, 7)]
+trials 242 orientations 252 words [12, 20, 8, 28, 10, 34, 18, 36, 48, 46, 0]
+Independent expansion matches, rows 2168 distinct rows 2168
