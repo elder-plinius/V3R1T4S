@@ -1,0 +1,11 @@
+Nodes with 1 queens: 28
+Nodes with 2 queens: 344
+Nodes with 3 queens: 6640
+Nodes with 4 queens: 139064
+Nodes with 5 queens: 2875333
+Nodes with 6 queens: 57364346
+No covers with 0 to 6 queens. Complete 7-queen census: 288
+22 classes, size histogram [(7, 8), (8, 13), (9, 1)]
+21 classes, size histogram [(8, 20), (9, 1)]
+288 validated and matched in both files
+Maximum disjoint seven-square teams: 11 [283, 255, 232, 271, 216, 178, 124, 191, 105, 47, 28]
