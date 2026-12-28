@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+ccd-sutton-chen-clusters,p2_audit_3x78_posted_point_files,2 of 234 posted files not reproduced within 1e-4 reading block 1 (9-6 N=23; 10-8 N=21); plus 1 format defect (10-8 N=12; both blocks reproduce); 0 polished drops > 1e-3 measured against the table energy,posted CCD Sutton-Chen tables 12-6 / 9-6 / 10-8 (78 rows each),2026-12-28T23:15:03Z,object/sc_p2_audit.csv,ac6639ae715043fe89bfcf3e7483a2262fc1553799db93e73ae3c3e8ce53ee85

@@ -1,0 +1,11 @@
+# How we built it
+
+- `PREREG.md`: the frozen prospective preregistration, copied verbatim (sha256 6e80bce561ca263d7bed5143978f67d8ff2bbe856e7b216db9a2668abf319854).
+- `RETROSPECTIVE.md`: a separate note written after the audit, disclosing the limits of the preregistration, quoting the p2 criterion, stating the reading rules set later and declaring the null test.
+- `src/sc_calib.c`: the search run's calibration and audit evaluator (analytic-gradient L-BFGS). It takes the parameters from each file's header and reads the first N coordinate lines. Its input directory must contain `points_12-6/points/`, `points_9-6/points/` and `points_10-8/points/` (the original search layout); run `sh baselines/fetch_baselines.sh`, then link the external cache's `${V3R_CACHE:-$HOME/.cache/v3r1t4s-sc-p2}/data/points/VARIANT` directories into that layout to reuse it. From the package folder: `cc -O2 -o ../sc_calib how-we-built-it/src/sc_calib.c -lm`, then run `../sc_calib` with that directory.
+- `src/audit_verify.py`: the search run's independent Python check of the files later classified as 2 failing files plus 1 format defect (it contains the search workspace path; it is contributor code, not part of the check).
+- `src/sc_audit_blocks.c`: block-by-block audit with the true variant parameters, used to re-verify the finding before packaging. From the package folder: `sh baselines/fetch_baselines.sh && cc -O2 -o ../sc_audit how-we-built-it/src/sc_audit_blocks.c -lm && ../sc_audit "${V3R_CACHE:-$HOME/.cache/v3r1t4s-sc-p2}/data"`.
+
+These are contributor sources, not part of the check. The check itself is `verify-it-yourself/run_checks.sh`, which does not depend on them. Build outputs belong outside the package.
+
+Audit summary: 2 failing files plus 1 format defect. Of the 234 posted files, reading block 1 of each file under the true parameters of its variant, exactly 2 fail to reproduce their table energy within 1e-4: `9-6/points/23` (which is the 10-8 N = 23 file) and `10-8/points/21` (block 1 of an 8-frame trajectory; blocks 6 to 8 do reproduce its table energy). `10-8/points/12` has a format defect (its block-1 header reads n = 0, m = 0) and a second block with slightly different coordinates, but both blocks reproduce its table energy. No polished block ends more than 1e-3 below its table energy. NUMERICAL.
