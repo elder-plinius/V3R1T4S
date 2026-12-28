@@ -1,0 +1,8 @@
+replay seed 0 bytes 26068 SHA-256 16ce24ff880ee9fa22608a144b45fc0ed4f4325b95602a65e6df5ae130cb9f52 identical
+343 x 38, 5 symbols. Missing 0. Controls: copy column 1 over 38: 3600. Delete row 1: 119.
+replay seed 123 bytes 26068 SHA-256 16ce24ff880ee9fa22608a144b45fc0ed4f4325b95602a65e6df5ae130cb9f52 identical
+343 x 38, 5 symbols. Missing 0. Controls: copy column 1 over 38: 3600. Delete row 1: 119.
+independent set method (missing tuples, deficient triples) original (0, 0) copy (3600, 36) delete (119, 119)
+monic cubic coefficients 1 0 1 1
+coefficients 80 derived 80 difference []
+matched 123 normalized rows, 125 inverse rows with 31 bijections, 95 schedule rows

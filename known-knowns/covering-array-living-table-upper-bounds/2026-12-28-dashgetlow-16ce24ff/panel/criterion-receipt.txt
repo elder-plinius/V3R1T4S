@@ -1,0 +1,40 @@
+array.txt 26068 16ce24ff880ee9fa22608a144b45fc0ed4f4325b95602a65e6df5ae130cb9f52
+colbourn.png 325469 e9fa3a5b10dfb3a3d2b909d649e3808939e285124978881d134c829ec2a3260c
+ca_table.csv 7949598 0b01d63e24c3b8a4533a76cb248dac086b997c9f62f4278a6d98d587b6e56f48
+git fd93b831483f78a49b9157a7bcf2374568f50052
+bergeron.csv 4488 b78204d635ab8d8189dd38cffb7657da35ee2655de2a9276a1ee23ef19090488
+git 4288a318fcb33f73c5c7149234b743726adf5b1b
+numaro.json 9429 091bb1ee0616d50d6ecadcdca2c25106d26ffb2b4e82e86b124281b7e2da3a5f
+git 31c3be6b7c30da41d44d65cf9b34e87dea75889e
+derived-v5.csv 245 2d31457347a0e9762cc1f3d99db90ecf841eb390ec7b52f457ef2ff7c0043056
+actual 0 subsets=8436 tests=1054500 singletons=186584 missing=0
+wildcard 2 
+extra line 2 
+mutated last column 1 subsets=8436 tests=1054500 singletons=173865 missing=66600
+tiers Counter({'CITED': 13982, 'VERIFIED': 6134, 'SCREENED': 194, 'FAILED_PENDING_RECHECK': 3, 'DISPUTED': 3})
+width>=38 Counter({'CITED': 136, 'VERIFIED': 32, 'SCREENED': 1})
+eligible 168 [(361, 44, 'VERIFIED', 14466), (365, 52, 'CITED', 1736), (365, 54, 'VERIFIED', 18544), (372, 61, 'VERIFIED', 20275)]
+frozen 132 [(365, 52, 'CITED', 1736), (373, 55, 'CITED', 1737), (404, 82, 'CITED', 1738), (465, 96, 'CITED', 1739)]
+exact width 1 [(546, 38, 'VERIFIED', 14079)]
+frozen through 55 [('6', '125'), ('7', '170'), ('10', '185'), ('12', '225'), ('24', '245'), ('31', '249'), ('36', '349'), ('52', '365'), ('55', '373')]
+max frozen k 10000
+t=3 v=5 N=343 []
+lower bounds for k<=38 {''}
+all tiers rows 20316 t=3 v=5 205 max width 100000 applicable 169
+minimum after restriction (361, 3, 5, 44, 361)
+Bergeron rows 78 t=3 v=5 6 max width 37 applicable 0
+minimum after restriction (930, 3, 7, 58, 930)
+Numaro rows 40 t=3 v=5 0 max width None applicable 0
+minimum after restriction (2615, 3, 10, 41, 2615)
+derived rows 3 t=3 v=5 3 max width 75080 applicable 3
+minimum after restriction (1425, 3, 5, 17874, 1425)
+CA_325_3_36_5.txt 325 36 matching hash lines [14178]
+CA_339_3_37_5.txt 339 37 matching hash lines [19124]
+CA_350_3_37_5.txt 350 37 matching hash lines [14179]
+CA_361_3_44_5.txt 361 44 matching hash lines [14466]
+CA_373_3_56_5.txt 373 56 matching hash lines [16860]
+CA_385_3_62_5.txt 385 62 matching hash lines [14709]
+laverdi344.txt 344 37 matching hash lines [16045]
+gcy343.txt 343 37 matching hash lines []
+known-paths.txt possible hits []
+TROPHY_CASE.md possible hits []

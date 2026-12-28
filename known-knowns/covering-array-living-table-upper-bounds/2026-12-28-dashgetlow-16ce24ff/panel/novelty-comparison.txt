@@ -1,0 +1,76 @@
+table 0b01d63e24c3b8a4533a76cb248dac086b997c9f62f4278a6d98d587b6e56f48 manual e9fa3a5b10dfb3a3d2b909d649e3808939e285124978881d134c829ec2a3260c
+width 31 live / frozen (249, 31, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1734) (249, 31, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1734)
+width 32 live / frozen (290, 32, 5, 3, 'VERIFIED', 'pr-122', 16483) (349, 36, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1735)
+width 33 live / frozen (319, 33, 5, 3, 'VERIFIED', 'pr-230', 18021) (349, 36, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1735)
+width 34 live / frozen (323, 34, 5, 3, 'VERIFIED', 'pr-347', 19382) (349, 36, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1735)
+width 35 live / frozen (324, 35, 5, 3, 'VERIFIED', 'pr-347', 19381) (349, 36, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1735)
+width 36 live / frozen (325, 36, 5, 3, 'VERIFIED', 'pr-1', 14178) (349, 36, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1735)
+width 37 live / frozen (339, 37, 5, 3, 'VERIFIED', 'pr-302', 19124) (365, 52, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1736)
+width 38 live / frozen (361, 44, 5, 3, 'VERIFIED', 'pr-8', 14466) (365, 52, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1736)
+width 39 live / frozen (361, 44, 5, 3, 'VERIFIED', 'pr-8', 14466) (365, 52, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1736)
+width 44 live / frozen (361, 44, 5, 3, 'VERIFIED', 'pr-8', 14466) (365, 52, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1736)
+width 45 live / frozen (365, 52, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1736) (365, 52, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1736)
+width 52 live / frozen (365, 52, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1736) (365, 52, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1736)
+width 54 live / frozen (365, 54, 5, 3, 'VERIFIED', 'pr-293', 18544) (373, 55, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1737)
+width 55 live / frozen (372, 61, 5, 3, 'VERIFIED', 'pr-424', 20275) (373, 55, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1737)
+width 56 live / frozen (372, 61, 5, 3, 'VERIFIED', 'pr-424', 20275) (404, 82, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1738)
+width 61 live / frozen (372, 61, 5, 3, 'VERIFIED', 'pr-424', 20275) (404, 82, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1738)
+width 62 live / frozen (373, 62, 5, 3, 'VERIFIED', 'dospayev-t3-singer-cphf-2026-12', 18027) (404, 82, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1738)
+width 63 live / frozen (404, 82, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1738) (404, 82, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1738)
+exact width 38 [(546, 38, 5, 3, 'VERIFIED', '', 14079)]
+at least 38 by tier Counter({'CITED': 136, 'VERIFIED': 32, 'SCREENED': 1})
+all tiers <=343, width>=38 []
+residual 3 v (5,) minimum (N after, original N,k,v,line) (361, 361, 44, 5, 14466)
+residual 3 v range(6, 26) minimum (N after, original N,k,v,line) (624, 624, 104, 6, 2223)
+residual 4 v (5,) minimum (N after, original N,k,v,line) (493, 2465, 41, 5, 1880)
+residual 4 v range(6, 26) minimum (N after, original N,k,v,line) (1027, 7189, 49, 7, 16721)
+residual 5 v (5,) minimum (N after, original N,k,v,line) (672, 16804, 40, 5, 18920)
+residual 5 v range(6, 26) minimum (N after, original N,k,v,line) (1451, 52260, 40, 6, 20206)
+residual 6 v (5,) minimum (N after, original N,k,v,line) (849, 106225, 41, 5, 2003)
+residual 6 v range(6, 26) minimum (N after, original N,k,v,line) (1959, 672259, 44, 7, 14355)
+doubling inputs [(40, 21, 5, 2, 'CITED', 'colbourn-2024-11-ug', 1667), (245, 24, 5, 3, 'CITED', 'colbourn-2024-11-ug', 1733)]
+bergeron.csv 78 (t=3,v=5): [(32, 324), (33, 325), (34, 325), (35, 325), (36, 325), (37, 350)]
+derived-v5.csv 3 (t=3,v=5): [(17874, 1425), (36549, 1545), (75080, 1665)]
+numaro.json 40 (t=3,v=5): []
+known-paths.txt 4310 matching lines []
+TROPHY_CASE.md 100 matching lines []
+candidate 16ce24ff880ee9fa22608a144b45fc0ed4f4325b95602a65e6df5ae130cb9f52
+shape (343, 38) max column count 71
+top-5 mass >=143 276 max pair bin 29
+checked triples 8436 min unique per row 119
+CA_325_3_36_5.txt b52353d109b04fabcd05b934d5b827f837a4333722af2e411c0f1cadbd80800f live lines [14178]
+shape (325, 36) max column count 65
+top-5 mass >=143 0 max pair bin 25
+excesses (2115, 7) (1812, 0) (1880, 0) (1880, 191) min cell edits 61
+CA_339_3_37_5.txt 2c0df7519abe239845a9327d32334f66e219bf43fd5c9c4a7a9219e576cd5f51 live lines [19124]
+shape (339, 37) max column count 75
+top-5 mass >=143 0 max pair bin 32
+excesses (2032, 1370) (477, 0) (947, 0) (947, 553) min cell edits 57
+CA_350_3_37_5.txt e10a077a8cedfd3bc9f89f1a2159216a3557fa8933840eb66b2309a43c84eddc live lines [14179]
+shape (350, 37) max column count 70
+top-5 mass >=143 306 max pair bin 30
+excesses (1542, 1601) (796, 1039) (858, 95) (1530, 95) min cell edits 45
+CA_361_3_44_5.txt 2d7d34365c8d25b25d87f190811dc20c4f054c86b24ca1e44fac796a0e39aa00 live lines [14466]
+shape (361, 44) max column count 73
+top-5 mass >=143 58 max pair bin 34
+excesses (16475, 18528) (14000, 18412) (0, 18179) (0, 18179) min cell edits 501
+checked triples 13244 min unique per row 248
+disjoint singleton triples per row (capped) Counter({7: 361})
+CA_373_3_56_5.txt c6557a246bdf9dd657195c0b72835aa7dd760affd8cbed11227a362852869866 live lines [16860]
+shape (373, 56) max column count 75
+top-5 mass >=143 93 max pair bin 35
+excesses (13358, 16148) (11684, 15962) (0, 15799) (0, 15799) min cell edits 437
+CA_385_3_62_5.txt 23f6abba2ec4ca334d093e50ae8243eadf005b4f2d718e96123390f6d8d891e8 live lines [14709]
+shape (385, 62) max column count 77
+top-5 mass >=143 0 max pair bin 25
+excesses (0, 4994) (0, 4976) (0, 4975) (0, 4975) min cell edits 135
+gcy343.txt 0f7fc033794b8ddf54f66e42a3ce025af767a5740eee17eaa59739ac7320caed live lines []
+shape (343, 37) max column count 73
+top-5 mass >=143 300 max pair bin 29
+excesses (3388, 3319) (2733, 1268) (1350, 1722) (1350, 1722) min cell edits 95
+laverdi344.txt f254f27d9e7045f45f0ea1ebe019acaa90e52ebe63eb25985c22764712f9164d live lines [16045]
+shape (344, 37) max column count 73
+top-5 mass >=143 276 max pair bin 30
+excesses (2504, 2503) (1694, 829) (773, 1045) (1300, 1045) min cell edits 70
+CPHF_3_62_5_3 Counter({75: 1798, 173: 93})
+excesses (13358, 16148) (10982, 15962) (0, 15799) (0, 15799) min cell edits 437
