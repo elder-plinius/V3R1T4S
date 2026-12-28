@@ -1,0 +1,19 @@
+Mon Dec 28 00:34:37 2026 ['clang++', '-O3', '-std=c++17', PosixPath('../../claim/attempts/cover/code/orbit.cpp'), '-o', 'orbit']
+pid 10228
+Mon Dec 28 00:34:39 2026 exit 0
+Mon Dec 28 00:34:39 2026 ['./orbit', '4', '131341', '10000000', '10000', 'regenerated.txt']
+pid 10240
+orbit.log b'order 4 size 7 fixed 0 period2-teams 8 free ' b'e 0\nfull board at 12899\ncompleted 0 capped 0 total 12899 deep 5 found 1 nodes by depth 1 172 5192 7484 49 1 0 0 0 0 0 0\n'
+Mon Dec 28 00:34:41 2026 exit 0
+Rebuilt from supplied catalogues. Exact bytes. Classes [9, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+Mon Dec 28 00:34:41 2026 ['clang++', '-O3', '-std=c++17', 'verify-data.cpp', '-o', 'verify-data']
+pid 10245
+Mon Dec 28 00:34:43 2026 exit 0
+Mon Dec 28 00:34:43 2026 ['./verify-data']
+pid 10257
+verify-data.log b'7 24 geometry and strict order verified\n8 17' b'metry and strict order verified\n8 17032 geometry and strict order verified\n9 5107252 geometry and strict order verified\n'
+Mon Dec 28 00:34:43 2026 exit 0
+Mon Dec 28 00:34:43 2026 ['python3', '-B', 'signcheck.py']
+pid 10259
+signcheck.log b'A 311 flips, checked every literal of 110416' b'ry literal of 139188 clauses\nB 290510 interval clauses are a literal prefix of the restricted control after the headers\n'
+Mon Dec 28 00:34:45 2026 exit 0

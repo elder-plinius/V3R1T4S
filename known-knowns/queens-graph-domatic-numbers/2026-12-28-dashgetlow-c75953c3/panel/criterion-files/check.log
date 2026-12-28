@@ -1,0 +1,8 @@
+class sizes {8: 20, 9: 1}
+Teams and both parity lemmas verified. Minimum squares for >=22 classes 171
+Independent B clause comparison passed 21
+Independent B clause comparison passed 22
+class sizes {8: 20, 9: 1}
+A strengthened SAT control verified up to permutation
+class sizes {8: 20, 9: 1}
+B strengthened SAT control verified up to permutation

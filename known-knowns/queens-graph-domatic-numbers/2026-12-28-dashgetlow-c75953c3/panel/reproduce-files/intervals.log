@@ -1,0 +1,5 @@
+nice: setpriority: Operation not permitted
+Mon Dec 28 00:27:46 2026 ['../../claim/tools/drat-trim', '../../claim/proof/range/A22.cnf', '../../claim/proof/lift/A-full.drat']
+Mon Dec 28 00:29:23 2026 0 b'clause; start verification via backward checking\n\rc 4058 of 246059 clauses in core                            \n\rc 6055190 of 6702502 lemmas in core using 471455560 resolution steps\n\rc 11220 RAT lemmas in core; 326740 redundant literals in core lemmas\n\rs VERIFIED\n\rc verification time: 97.149 seconds\n'
+Mon Dec 28 00:29:23 2026 ['../../claim/tools/drat-trim', '../../claim/proof/range/B22.cnf', '../../claim/proof/lift/B-full.drat']
+Mon Dec 28 00:31:52 2026 0 b'ause; start verification via backward checking\n\rc 15612 of 295945 clauses in core                            \n\rc 5039162 of 5349789 lemmas in core using 232580590 resolution steps\n\rc 11220 RAT lemmas in core; 211609 redundant literals in core lemmas\n\rs VERIFIED\n\rc verification time: 148.745 seconds\n'
