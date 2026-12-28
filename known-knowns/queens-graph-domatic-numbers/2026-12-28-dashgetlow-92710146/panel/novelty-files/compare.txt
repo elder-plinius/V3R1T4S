@@ -1,0 +1,11 @@
+witness Counter({8: 13, 7: 8, 9: 1})
+oriented seven-sets 288 reps 41
+published subsets by class [[14], [14], [14], [14], [25], [25], [25], [25], [], [], [], [], [], [], [], [], [], [], [], [], [], []]
+marked hits Counter({1: 168, 2: 100, 3: 20})
+avoid corners and centre 112
+PR1618 13 classes 21 matched at most 42 changed at least 127
+PR1615 12 classes 19 matched at most 44 changed at least 100
+PR1609 12 classes 19 matched at most 43 changed at least 101
+Stackruns12 12 classes 21 matched at most 54 changed at least 90
+Stackruns11 11 classes 19 matched at most 53 changed at least 68
+PR1062 12 classes 21 matched at most 54 changed at least 90

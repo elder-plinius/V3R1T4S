@@ -1,0 +1,22 @@
+288 validated and matched in both files
+Multiplicity of hits Counter({1: 168, 2: 100, 3: 20})
+A22.cnf 4097 81118 bytes match
+22 classes, size histogram [(7, 8), (8, 13), (9, 1)]
+22 classes, size histogram [(7, 8), (8, 13), (9, 1)]
+A22 solver output matches
+A23.cnf 4370 86949 bytes match
+Contradiction from 106 propagated literals
+saved A DRAT verified
+fresh A DRAT verified
+A23 solver output matches
+B 22 overlaps 13508 groups 13
+B22.cnf 7610 66058 bytes match
+22 classes, size histogram [(7, 8), (8, 13), (9, 1)]
+22 classes, size histogram [(7, 8), (8, 13), (9, 1)]
+B22 solver output matches
+B 23 overlaps 13508 groups 13
+B23.cnf 8168 72206 bytes match
+Contradiction from 203 propagated literals
+saved B DRAT verified
+fresh B DRAT verified
+B23 solver output matches

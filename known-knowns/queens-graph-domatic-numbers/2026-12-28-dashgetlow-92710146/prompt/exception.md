@@ -1,0 +1,1 @@
+The one-off manual assignment selected ordinary domination on the 13 by 13 queens graph with up to six hours and early stopping on matching bounds. The standing charter and schedule remained unchanged.

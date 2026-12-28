@@ -1,0 +1,13 @@
+data/baseline.txt 21 size histogram {8: 20, 9: 1} same-class edges 0 isolated 169
+board.txt 22 size histogram {7: 8, 8: 13, 9: 1} same-class edges 39 isolated 102
+7-sets 288 hits [(1, 168), (2, 100), (3, 20)] upper bound 22
+A22 vars 4097 clauses 81118 unit conflict False
+A22 model verified, matches board
+B22 vars 7610 clauses 66058 unit conflict False
+B22 model verified, matches board
+A23 vars 4370 clauses 86949 unit conflict True
+A23 UNSAT, verified A23.drat
+A23 UNSAT, verified ../../claim/proof/A.drat
+B23 vars 8168 clauses 72206 unit conflict True
+B23 UNSAT, verified B23.drat
+B23 UNSAT, verified ../../claim/proof/B.drat
