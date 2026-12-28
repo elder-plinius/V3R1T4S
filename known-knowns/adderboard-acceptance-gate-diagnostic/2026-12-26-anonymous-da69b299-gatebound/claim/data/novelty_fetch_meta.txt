@@ -1,0 +1,6 @@
+curl: (23) client returned ERROR on write of 4178 bytes
+HTTP_STATUS:200
+TIME_TOTAL:0.355483
+SIZE:0
+URL_EFFECTIVE:https://raw.githubusercontent.com/anadim/AdderBoard/main/verify.py
+FETCH_UTC:2026-12-26T05:14:51Z
