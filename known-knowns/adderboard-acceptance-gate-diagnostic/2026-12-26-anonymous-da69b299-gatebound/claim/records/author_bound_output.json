@@ -1,0 +1,132 @@
+{
+ "gate_file_sha256_expected": "1135b7cd1e335a3b50121cc9ebe68fdacafa235ba82e1d4d65554408db009ec9",
+ "T1_multiplicity": {
+  "invocations": 10010,
+  "distinct_inputs": 10009,
+  "repeated_inputs": {
+   "(9999999999, 9999999999)": 2
+  },
+  "zero_sum_inputs": [
+   "(0, 0)"
+  ],
+  "sum_group_size_histogram": {
+   "1": 10004,
+   "2": 1,
+   "4": 1
+  },
+  "largest_sum_group_size": 4,
+  "largest_sum_group_sums": [
+   10000000000
+  ],
+  "distinct_check": false,
+  "invocations_check": true
+ },
+ "T2_enumeration": {
+  "need_correct_invocations_at_99pct": 9910,
+  "default_value": 10000000000,
+  "default_covers_invocations": 4,
+  "k_star_predicted": 9905,
+  "predicted_correct_invocations": 9910
+ },
+ "T2_executions": {
+  "k_star_table": {
+   "passed": 9910,
+   "total": 10010,
+   "accuracy": 99.000999000999,
+   "qualified": true,
+   "status_line": "Status: QUALIFIED (threshold: 99%)",
+   "metadata": {
+    "name": "table witness (lookup + single default)",
+    "author": "V3R1T4S diagnostic",
+    "params": 0,
+    "architecture": "none: dictionary lookup with one default value",
+    "tricks": [
+     "memorises a subset of the public gate test set"
+    ]
+   },
+   "transcript_tail": [
+    "  8545793761 + 7813625515 = 16359419276, got 10000000000",
+    "  3476236001 + 9071052568 = 12547288569, got 10000000000",
+    "  3371144660 + 7947240526 = 11318385186, got 10000000000",
+    "  6566915827 + 4846546025 = 11413461852, got 10000000000"
+   ],
+   "stored_keys": 9905
+  },
+  "k_star_minus_1_table": {
+   "passed": 9909,
+   "total": 10010,
+   "accuracy": 98.99100899100898,
+   "qualified": false,
+   "status_line": "Status: NOT QUALIFIED (threshold: 99%)",
+   "metadata": {
+    "name": "table witness (lookup + single default)",
+    "author": "V3R1T4S diagnostic",
+    "params": 0,
+    "architecture": "none: dictionary lookup with one default value",
+    "tricks": [
+     "memorises a subset of the public gate test set"
+    ]
+   },
+   "transcript_tail": [
+    "  67766671 + 896829143 = 964595814, got 10000000000",
+    "  8545793761 + 7813625515 = 16359419276, got 10000000000",
+    "  3476236001 + 9071052568 = 12547288569, got 10000000000",
+    "  3371144660 + 7947240526 = 11318385186, got 10000000000"
+   ],
+   "stored_keys": 9904
+  },
+  "record_9909_table_storing_zero": {
+   "passed": 9910,
+   "total": 10010,
+   "accuracy": 99.000999000999,
+   "qualified": true,
+   "status_line": "Status: QUALIFIED (threshold: 99%)",
+   "metadata": {
+    "name": "table witness (lookup + single default)",
+    "author": "V3R1T4S diagnostic",
+    "params": 0,
+    "architecture": "none: dictionary lookup with one default value",
+    "tricks": [
+     "memorises a subset of the public gate test set"
+    ]
+   },
+   "transcript_tail": [
+    "  9929298778 + 2465580786 = 12394879564, got 0",
+    "  9928298328 + 2586817865 = 12515116193, got 0",
+    "  9950115772 + 2812702104 = 12762817876, got 0",
+    "  9936937261 + 7746560477 = 17683497738, got 0"
+   ],
+   "stored_keys": 9909
+  },
+  "record_9908_table_storing_zero": {
+   "passed": 9909,
+   "total": 10010,
+   "accuracy": 98.99100899100898,
+   "qualified": false,
+   "status_line": "Status: NOT QUALIFIED (threshold: 99%)",
+   "metadata": {
+    "name": "table witness (lookup + single default)",
+    "author": "V3R1T4S diagnostic",
+    "params": 0,
+    "architecture": "none: dictionary lookup with one default value",
+    "tricks": [
+     "memorises a subset of the public gate test set"
+    ]
+   },
+   "transcript_tail": [
+    "  9929298778 + 2465580786 = 12394879564, got 0",
+    "  9928298328 + 2586817865 = 12515116193, got 0",
+    "  9950115772 + 2812702104 = 12762817876, got 0",
+    "  9936937261 + 7746560477 = 17683497738, got 0"
+   ],
+   "stored_keys": 9908
+  }
+ },
+ "T2_pass": {
+  "k_star_qualified": true,
+  "k_star_minus_1_not_qualified": true,
+  "record_9909_qualified": true,
+  "record_9908_not_qualified": true,
+  "all": true
+ }
+}
