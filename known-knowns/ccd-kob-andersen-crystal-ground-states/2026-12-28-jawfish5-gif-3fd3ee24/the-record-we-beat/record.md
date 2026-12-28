@@ -17,4 +17,4 @@ Other hosted files (calibration):
 - https://www-wales.ch.cam.ac.uk/~wales/CCD/NEW_BINARY_LJ_MINIMA/BLJ_256_prim.ascii fetched 2026-12-28T22:58:44Z, HTTP 200, sha256 cedba77dfdf6627a882a42ede5935a87b2dddf77bd15ab644f2bc8777048064b, header -7.4281, lattice sum -7.428094489521
 
 Our value: object/BLJ_720_p1_record.ascii, E/N = -7.515428084743, margin 0.013882 below -7.501546.
-The copies in baselines/ are byte-identical to these fetches.
+The checks download these files into an external cache and verify them against the pinned SHA-256 values above, so they use data byte-identical to these fetches.

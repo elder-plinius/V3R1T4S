@@ -17,7 +17,7 @@ From this folder, in a fresh shell (needs `sh`, `sha256sum`, `gcc` and `python3`
 ```sh
 sh verify-it-yourself/run_checks.sh
 ```
-Expected last line: `PASS`. Rough laptop time: well under a minute. The script checks `SHA256SUMS` and the pinned hashes of the witness and of the frozen `how-we-built-it/PREREG.md`, compiles `verify-it-yourself/verify_c.c` into a temporary directory, calibrates the C and Python verifiers on the three hosted baselines in `baselines/`, checks `object/BLJ_720_p1_record.ascii` against every p1 condition, checks C/Python agreement on E/N to better than 1e-11, and requires all six negative controls (NC1 to NC6) to be rejected. Real output is in `verify-it-yourself/RECEIPTS.md`.
+Expected last line: `PASS`. Rough laptop time: well under a minute. The script checks `SHA256SUMS` and the pinned hashes of the witness and of the frozen `how-we-built-it/PREREG.md`, downloads the three hosted baselines from the Cambridge Cluster Database into an external cache and verifies them against pinned SHA-256 hashes (see `baselines/SOURCES.md`), compiles `verify-it-yourself/verify_c.c` into a temporary directory, calibrates the C and Python verifiers on those baselines, checks `object/BLJ_720_p1_record.ascii` against every p1 condition, checks C/Python agreement on E/N to better than 1e-11, and requires all six negative controls (NC1 to NC6) to be rejected. Real output is in `verify-it-yourself/RECEIPTS.md`.
 
 ## Compared to
 Cambridge Cluster Database, Kob-Andersen crystal files linked from https://www-wales.ch.cam.ac.uk/CCD.html (Amsler and Goedecker putative ground states, files dated 2011-02-28):

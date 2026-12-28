@@ -1,6 +1,6 @@
 # Hosted calibration baselines
 
-Copies of the Cambridge Cluster Database Kob-Andersen crystal files, fetched with single plain requests (User-Agent "V3R1T4S-verifier") on 2026-12-28. They are included only so the calibration runs offline.
+Sources for the Cambridge Cluster Database Kob-Andersen crystal files, first fetched with single plain requests (User-Agent "V3R1T4S-verifier") on 2026-12-28. These files are not included in this package. `verify-it-yourself/fetch_baselines.py`, called by `verify-it-yourself/run_checks.sh`, downloads them into a cache outside the package (`${XDG_CACHE_HOME:-$HOME/.cache}/v3r1t4s-kob-andersen/`) and verifies every downloaded or cached file against the pinned SHA-256 values below. A mismatch fails the check.
 
 | file | url | fetched (UTC) | HTTP | sha256 |
 |---|---|---|---|---|

@@ -1,6 +1,7 @@
 #!/bin/sh
 # run_checks.sh - run from the package folder:  sh verify-it-yourself/run_checks.sh
 # Needs only POSIX sh, sha256sum, gcc (or cc) and python3 (standard library only).
+# The first run needs internet access to download the CCD baselines into ${XDG_CACHE_HOME:-$HOME/.cache}/v3r1t4s-kob-andersen/.
 # Last output line is PASS (exit 0) only if every check passes and every negative control is rejected;
 # otherwise the last line is FAIL (exit 1).
 # RUN_CHECKS_INNER=1 skips the NC6 full-checker rerun (used only by that inner rerun, to avoid recursion).
@@ -31,6 +32,13 @@ got=$(sha256sum "$WITNESS" | cut -d' ' -f1)
 got=$(sha256sum how-we-built-it/PREREG.md | cut -d' ' -f1)
 [ "$got" = "$PREREG_SHA" ] && echo "how-we-built-it/PREREG.md sha256 $got (matches frozen preregistration)" || bad "PREREG.md sha256 $got differs from frozen $PREREG_SHA"
 
+echo "== CCD baselines: downloaded from the Cambridge Cluster Database into an external cache"
+if ! python3 verify-it-yourself/fetch_baselines.py "$WORK/ccd_cache_path"; then
+  bad "CCD baselines unavailable or failed pinned SHA-256 verification"
+  echo FAIL; exit 1
+fi
+CCD_CACHE=$(cat "$WORK/ccd_cache_path")
+
 echo "== 2. C float64 full-lattice-sum verifier (compiled into a temporary directory)"
 if ! "$CC" -O2 -o "$WORK/verify_c" verify-it-yourself/verify_c.c -lm 2>"$WORK/cc.log"; then
   cat "$WORK/cc.log"; bad "compiling verify_c.c"; echo FAIL; exit 1
@@ -38,7 +46,7 @@ fi
 echo "compiled verify-it-yourself/verify_c.c with $CC"
 for spec in "BLJ_60_prim -7.490330" "BLJ_256_prim -7.428094" "BLJ_320_prim -7.501546"; do
   set -- $spec
-  if "$WORK/verify_c" --calib "baselines/$1.ascii" "$2"; then :; else bad "C calibration baselines/$1.ascii"; fi
+  if "$WORK/verify_c" --calib "$CCD_CACHE/$1.ascii" "$2"; then :; else bad "C calibration CCD $1.ascii"; fi
 done
 if "$WORK/verify_c" --claim "$WITNESS" >"$WORK/c_claim.log" 2>&1; then
   cat "$WORK/c_claim.log"
@@ -56,10 +64,10 @@ fi
 PEN=$(grep '^EN=' "$WORK/py_claim.log" | cut -d= -f2)
 for spec in "BLJ_60_prim -7.490330" "BLJ_256_prim -7.428094" "BLJ_320_prim -7.501546"; do
   set -- $spec
-  if python3 verify-it-yourself/verify_py.py --calib "baselines/$1.ascii" "$2" >/dev/null 2>&1; then
-    echo "Python calibration baselines/$1.ascii: OK"
+  if python3 verify-it-yourself/verify_py.py --calib "$CCD_CACHE/$1.ascii" "$2" >/dev/null 2>&1; then
+    echo "Python calibration CCD $1.ascii: OK"
   else
-    bad "Python calibration baselines/$1.ascii"
+    bad "Python calibration CCD $1.ascii"
   fi
 done
 if python3 -c "import sys; d=abs(float(sys.argv[1])-float(sys.argv[2])); print('C E/N=%s  Python E/N=%s  |C-Python|=%.3e (limit 1e-11)' % (sys.argv[1], sys.argv[2], d)); sys.exit(0 if d < 1e-11 else 1)" "$CEN" "$PEN"; then :; else bad "C/Python E/N disagreement"; fi
@@ -81,7 +89,7 @@ nc() {
 }
 nc "NC1 (atom 0 displaced by +0.2)" "$WORK/nc1_perturb.ascii"
 nc "NC2 (wrong composition 575A+145B)" "$WORK/nc2_comp.ascii"
-nc "NC3 (hosted baseline BLJ_320_prim.ascii, no improvement)" baselines/BLJ_320_prim.ascii
+nc "NC3 (hosted baseline BLJ_320_prim.ascii, no improvement)" "$CCD_CACHE/BLJ_320_prim.ascii"
 nc "NC4 (overlapping atoms, r=0.01)" "$WORK/nc4_overlap.ascii"
 nc "NC5 (cell scaled by 1.02, non-zero stress)" "$WORK/nc5_stress.ascii"
 
