@@ -1,0 +1,715 @@
+{
+ "source": "Read-only GitHub connector search_prs, query on title and body data, 2026-12-28 UTC",
+ "filter": "/\\b3[\\s_,;|]+(?:3[78]|44|5[0246]|6[12])[\\s_,;|]+5\\b|[Rr]aaphorst|Bergeron|(?:\\b3[\\s_,;|]+5[\\s_,;|]+(?:38|4[0-4]))\\b/",
+ "requests": [
+  {
+   "args": {
+    "query": "is:pr created:<2026-11-22",
+    "repository_full_name": "chrispbsmolen/ca-tools",
+    "state": "closed",
+    "topn": 100
+   },
+   "count": 72,
+   "ids": [
+    83,
+    82,
+    81,
+    80,
+    79,
+    78,
+    77,
+    76,
+    75,
+    74,
+    73,
+    72,
+    71,
+    70,
+    69,
+    68,
+    67,
+    66,
+    65,
+    64,
+    63,
+    60,
+    59,
+    58,
+    57,
+    56,
+    55,
+    53,
+    52,
+    51,
+    49,
+    48,
+    46,
+    45,
+    44,
+    43,
+    42,
+    41,
+    40,
+    39,
+    38,
+    37,
+    36,
+    35,
+    34,
+    33,
+    32,
+    31,
+    29,
+    28,
+    27,
+    26,
+    25,
+    24,
+    23,
+    22,
+    21,
+    20,
+    17,
+    16,
+    15,
+    14,
+    13,
+    12,
+    11,
+    10,
+    9,
+    8,
+    7,
+    4,
+    3,
+    1
+   ],
+   "hits": [
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/83",
+     "Certificates: a three-row covering perfect hash family from two copies of PG(2, 16), CA(12286; 3, 546, 16)"
+    ],
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/35",
+     "bai-xundi-2026-11-part10: 11 covering arrays below the table (t = 3, 4; Bergeron and Shokri-Moura-Stevens ingredients)"
+    ],
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/8",
+     "bai-xundi-2026-10-part1: 17 covering arrays below the table (t = 2, 3; v = 5 to 19)"
+    ],
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/1",
+     "Submission bergeron-rms-2026-10: 23 strength-3 arrays from Bergeron's RMS extension"
+    ]
+   ]
+  },
+  {
+   "args": {
+    "query": "is:pr created:2026-11-22..2026-12-01",
+    "repository_full_name": "chrispbsmolen/ca-tools",
+    "state": "closed",
+    "topn": 100
+   },
+   "count": 61,
+   "ids": [
+    147,
+    146,
+    145,
+    144,
+    143,
+    142,
+    141,
+    140,
+    139,
+    138,
+    137,
+    136,
+    135,
+    134,
+    133,
+    132,
+    131,
+    130,
+    129,
+    128,
+    127,
+    126,
+    125,
+    124,
+    123,
+    122,
+    121,
+    120,
+    119,
+    118,
+    117,
+    116,
+    115,
+    114,
+    113,
+    112,
+    111,
+    110,
+    109,
+    108,
+    107,
+    106,
+    105,
+    104,
+    103,
+    102,
+    101,
+    100,
+    99,
+    98,
+    97,
+    96,
+    95,
+    94,
+    93,
+    92,
+    91,
+    90,
+    89,
+    88,
+    84
+   ],
+   "hits": []
+  },
+  {
+   "args": {
+    "query": "is:pr created:2026-12-02..2026-12-09",
+    "repository_full_name": "chrispbsmolen/ca-tools",
+    "state": "closed",
+    "topn": 100
+   },
+   "count": 90,
+   "ids": [
+    237,
+    236,
+    235,
+    234,
+    233,
+    232,
+    231,
+    230,
+    229,
+    228,
+    227,
+    226,
+    225,
+    224,
+    223,
+    222,
+    221,
+    220,
+    219,
+    218,
+    217,
+    216,
+    215,
+    214,
+    213,
+    212,
+    211,
+    210,
+    209,
+    208,
+    207,
+    206,
+    205,
+    204,
+    203,
+    202,
+    201,
+    200,
+    199,
+    198,
+    197,
+    196,
+    195,
+    194,
+    193,
+    192,
+    191,
+    190,
+    189,
+    188,
+    187,
+    186,
+    185,
+    184,
+    183,
+    182,
+    181,
+    180,
+    179,
+    178,
+    177,
+    176,
+    175,
+    174,
+    173,
+    172,
+    171,
+    170,
+    169,
+    168,
+    167,
+    166,
+    165,
+    164,
+    163,
+    162,
+    161,
+    160,
+    159,
+    158,
+    157,
+    156,
+    155,
+    154,
+    153,
+    152,
+    151,
+    150,
+    149,
+    148
+   ],
+   "hits": [
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/217",
+     "Add 44 covering arrays, including CA(467181; 5, 25, 11) extending Bai XunDi’s genus-2 construction"
+    ],
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/192",
+     "Credit check: read source_detail for starting arrays too"
+    ],
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/189",
+     "Family round five G2B: 38 covering arrays"
+    ],
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/188",
+     "Family round five G2A: 38 covering arrays"
+    ],
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/187",
+     "Family round five G1B: 21 covering arrays"
+    ],
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/186",
+     "Family round five G1A: 21 covering arrays"
+    ],
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/161",
+     "kimdohyeon-t3-v13-k520-2026-12: CA(8449; 3, 520, 13) via external.csv"
+    ],
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/159",
+     "kimdohyeon-t3-v15-v16-k768-2026-12: CA(N; 3, k, 15/16) at k = 798 and 832 (15854, 15856, 15869, 15871) via external.csv"
+    ]
+   ]
+  },
+  {
+   "args": {
+    "query": "is:pr created:2026-12-10..2026-12-16",
+    "repository_full_name": "chrispbsmolen/ca-tools",
+    "state": "closed",
+    "topn": 100
+   },
+   "count": 45,
+   "ids": [
+    282,
+    281,
+    280,
+    279,
+    278,
+    277,
+    276,
+    275,
+    274,
+    273,
+    272,
+    271,
+    270,
+    269,
+    268,
+    267,
+    266,
+    265,
+    264,
+    263,
+    262,
+    261,
+    260,
+    259,
+    258,
+    257,
+    256,
+    255,
+    254,
+    253,
+    252,
+    251,
+    250,
+    249,
+    248,
+    247,
+    246,
+    245,
+    244,
+    243,
+    242,
+    241,
+    240,
+    239,
+    238
+   ],
+   "hits": [
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/269",
+     "submissions/yuan-2026-12-gemini-t2-t6: 243 covering arrays (t=2,3,4,5,6,7,8,9,10; v=2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24), each below the table"
+    ],
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/243",
+     "Submission: dospayev-t3-singer-cphf-2026-12 — seven strength-3 CPHF certificates (176 cells)"
+    ]
+   ]
+  },
+  {
+   "args": {
+    "query": "is:pr created:2026-12-17..2026-12-21",
+    "repository_full_name": "chrispbsmolen/ca-tools",
+    "state": "closed",
+    "topn": 100
+   },
+   "count": 56,
+   "ids": [
+    340,
+    339,
+    338,
+    337,
+    336,
+    335,
+    334,
+    333,
+    332,
+    331,
+    330,
+    329,
+    328,
+    327,
+    326,
+    324,
+    323,
+    322,
+    321,
+    320,
+    319,
+    318,
+    317,
+    316,
+    315,
+    314,
+    313,
+    312,
+    311,
+    310,
+    309,
+    308,
+    307,
+    306,
+    305,
+    304,
+    303,
+    302,
+    301,
+    300,
+    299,
+    298,
+    297,
+    296,
+    295,
+    294,
+    293,
+    292,
+    291,
+    290,
+    289,
+    288,
+    287,
+    285,
+    284,
+    283
+   ],
+   "hits": [
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/302",
+     "Submission gettings-2026-12-t3v5: CA(339; 3, 37, 5)"
+    ]
+   ]
+  },
+  {
+   "args": {
+    "query": "is:pr created:>=2026-12-22",
+    "repository_full_name": "chrispbsmolen/ca-tools",
+    "state": "closed",
+    "topn": 100
+   },
+   "count": 91,
+   "ids": [
+    434,
+    433,
+    432,
+    431,
+    430,
+    429,
+    428,
+    427,
+    426,
+    425,
+    424,
+    423,
+    422,
+    421,
+    420,
+    419,
+    418,
+    416,
+    415,
+    414,
+    413,
+    412,
+    411,
+    410,
+    409,
+    408,
+    407,
+    406,
+    405,
+    404,
+    403,
+    402,
+    401,
+    400,
+    399,
+    398,
+    397,
+    396,
+    395,
+    394,
+    393,
+    392,
+    391,
+    390,
+    389,
+    388,
+    387,
+    386,
+    385,
+    384,
+    383,
+    382,
+    381,
+    380,
+    379,
+    378,
+    377,
+    376,
+    375,
+    373,
+    372,
+    371,
+    370,
+    369,
+    368,
+    367,
+    366,
+    365,
+    364,
+    363,
+    362,
+    361,
+    360,
+    359,
+    358,
+    357,
+    356,
+    355,
+    354,
+    353,
+    352,
+    350,
+    349,
+    348,
+    347,
+    346,
+    345,
+    344,
+    343,
+    342,
+    341
+   ],
+   "hits": [
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/347",
+     "Add six strength-3 covering array upper bounds (v=5,6,7,9)"
+    ]
+   ]
+  },
+  {
+   "args": {
+    "query": "is:pr",
+    "repository_full_name": "chrispbsmolen/ca-tools",
+    "state": "open",
+    "topn": 100
+   },
+   "count": 2,
+   "ids": [
+    435,
+    417
+   ],
+   "hits": [
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/435",
+     "Submit 54 strength-2 covering arrays (v = 7, 8, 9, 16, 21, 22; focused tabu column extension)"
+    ],
+    [
+     "https://github.com/chrispbsmolen/ca-tools/pull/417",
+     "Five strength 3 arrays"
+    ]
+   ]
+  },
+  {
+   "args": {
+    "query": "\"covering array\" in:title",
+    "repository_full_name": "elder-plinius/V3R1T4S",
+    "state": "all",
+    "topn": 100
+   },
+   "count": 1,
+   "ids": [
+    1508
+   ],
+   "hits": [
+    [
+     "https://github.com/elder-plinius/V3R1T4S/pull/1508",
+     "[claim] covering-array-living-table-upper-bounds: CAN(3, 37, 5) ≤ 339"
+    ]
+   ]
+  },
+  {
+   "args": {
+    "query": "\"covering-array-living-table-upper-bounds\" in:title",
+    "repository_full_name": "elder-plinius/V3R1T4S",
+    "state": "all",
+    "topn": 100
+   },
+   "count": 1,
+   "ids": [
+    1508
+   ],
+   "hits": [
+    [
+     "https://github.com/elder-plinius/V3R1T4S/pull/1508",
+     "[claim] covering-array-living-table-upper-bounds: CAN(3, 37, 5) ≤ 339"
+    ]
+   ]
+  }
+ ],
+ "files": [
+  "submissions/groemping-5-strength-3-arrays/CA_19888_3_44_22.txt",
+  "submissions/groemping-5-strength-3-arrays/CA_25968_3_48_24.txt",
+  "submissions/groemping-5-strength-3-arrays/CA_45_3_14_3.txt",
+  "submissions/groemping-5-strength-3-arrays/CA_51_3_16_3.txt",
+  "submissions/groemping-5-strength-3-arrays/CA_66_3_22_3.txt",
+  "submissions/groemping-5-strength-3-arrays/How.md",
+  "submissions/groemping-5-strength-3-arrays/claims.csv"
+ ],
+ "codeSearch": [
+  {
+   "args": {
+    "query": "\"CA_343_3_38_5\"",
+    "topn": 50
+   },
+   "urls": []
+  },
+  {
+   "args": {
+    "query": "\"CAN(3, 38, 5)\"",
+    "topn": 50
+   },
+   "urls": []
+  },
+  {
+   "args": {
+    "query": "\"CA(343;3,38,5)\"",
+    "topn": 50
+   },
+   "urls": []
+  },
+  {
+   "args": {
+    "query": "\"CA(343; 3, 38, 5)\"",
+    "topn": 50
+   },
+   "urls": []
+  },
+  {
+   "args": {
+    "query": "\"3,5,38,\" \"CPHF\"",
+    "topn": 50
+   },
+   "urls": [
+    "https://github.com/RuffledZest/covering-arrays/blob/1e4f694db5befe830e6f5547fb7623f01e39f5d9/docs/phase-5a/runs.csv",
+    "https://github.com/Justus42/covering-arrays-theory/blob/c15398cbdf1e2088678ead6dc4f747a60d83490e/docs/landkarte/zellen.csv"
+   ]
+  }
+ ],
+ "commitSearch": [
+  {
+   "args": {
+    "query": "\"CA_343_3_38_5\" committer-date:>=2024-12-28",
+    "topn": 50
+   },
+   "matches": 0
+  },
+  {
+   "args": {
+    "query": "\"CAN(3, 38, 5)\" committer-date:>=2024-12-28",
+    "topn": 50
+   },
+   "matches": 0
+  },
+  {
+   "args": {
+    "query": "\"covering arrays\" \"RMS\" committer-date:>=2024-12-28",
+    "topn": 50
+   },
+   "matches": "403 (limit)"
+  }
+ ],
+ "repositories": [
+  "chrispbsmolen/ca-tools",
+  "walkframe/covertable",
+  "ugroempi/CAs",
+  "j-carlos-perez/covering-arrays",
+  "jcperto/covering-arrays",
+  "RuffledZest/covering-arrays",
+  "arhancanli/quantavane-covering-arrays",
+  "dzoba/covering-arrays-2026",
+  "LiJiaHua1024/cyclic-covering-arrays",
+  "Justus42/covering-arrays-theory",
+  "falconcine/cphf-covering-arrays",
+  "MichelBacon/covering-arrays-rms-extension",
+  "yukta31/simulated-annealing-covering-arrays",
+  "verifyhash/record-covering-arrays-can",
+  "hyh31415-maker/covering-array-profile-stability",
+  "MichelBacon/CAs",
+  "PalomarArchive/jasonjche--covering-array-bounds--f965077ca1db",
+  "tns-research/covering-array-records",
+  "0100001001101111/aletheia-30-covering-array-records-2026-12-15",
+  "n1ghtr1der365/covering-array-record"
+ ]
+}

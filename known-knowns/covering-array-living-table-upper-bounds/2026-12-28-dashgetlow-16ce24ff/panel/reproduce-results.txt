@@ -1,0 +1,28 @@
+{'N': 343, 'k': 38, 'v': 5, 't': 3, 'sha256': '16ce24ff880ee9fa22608a144b45fc0ed4f4325b95602a65e6df5ae130cb9f52'}
+bytes 26068 triples 8436 requirements 1054500
+certificate status 0
+shape=343x38 alphabet=0..4 triples=8436 row_projections=2893548 defective_triples=0 missing=0
+multiplicity:frequency 1:186584 2:566206 3:102361 4:46486 5:64983 6:44885 7:9111 8:8941 9:13356 10:216 11:239 12:566 13:446 19:315 20:3637 21:4434 24:777 25:957
+requirements=1054500 weighted=2893548
+repeat identical
+out of alphabet status 2
+reject: symbol
+wildcard status 2
+reject: symbol
+extra row status 2
+reject: extra data or read error
+short row status 2
+reject: shape or delimiter
+missing row status 2
+reject: symbol
+copy col 1 to col 0 status 1
+first missing (zero-based) cols=(0,1,2) tuple=(1,0,0)
+shape=343x38 alphabet=0..4 triples=8436 row_projections=2893548 defective_triples=36 missing=3600
+multiplicity:frequency 0:3600 1:185968 2:564409 3:100792 4:46558 5:64840 6:44686 7:8921 8:8909 9:13357 10:214 11:241 12:589 13:1033 14:101 15:8 16:24 17:120 19:315 20:3637 21:4434 23:1 24:777 25:966
+requirements=1054500 weighted=2893548
+single-edit row 124 first three entries 3 0 3
+single edit status 1
+first missing (zero-based) cols=(0,1,2) tuple=(3,0,3)
+shape=343x38 alphabet=0..4 triples=8436 row_projections=2893548 defective_triples=45 missing=45
+multiplicity:frequency 0:45 1:186738 2:565827 3:102467 4:46570 5:64965 6:44897 7:9105 8:8953 9:13341 10:221 11:239 12:567 13:445 19:315 20:3637 21:4434 24:777 25:957
+requirements=1054500 weighted=2893548
