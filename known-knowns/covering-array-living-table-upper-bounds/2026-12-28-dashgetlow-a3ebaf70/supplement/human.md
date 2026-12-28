@@ -1,0 +1,1 @@
+On 28 December 2026 the contributor personally confirmed the rows k=134, eCAN=2169 and k=140, eCAN=2185 on the rendered t3v9 table. The assistant read the remaining rows. This public summary omits the private conversation.

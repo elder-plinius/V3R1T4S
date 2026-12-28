@@ -1,0 +1,1 @@
+Only the relevant excerpt and a summary of the human reading are included. The archived hashes in panel/local-supplement-digests.txt refer to the complete local evidence, not the excerpt. The panel reports refer to the review workspace. The complete table and third-party comparison objects remain with their sources. Use the top-level SHA256SUMS for this distribution.

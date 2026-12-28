@@ -1,0 +1,10 @@
+supplement/colbourn.txt verified
+supplement/human.md verified
+supplement/recorded-utc.txt verified
+supplement/source.md verified
+ca_table.csv imported rows 74 matching Colbourn transcription True
+novelty-live.csv imported rows 74 matching Colbourn transcription True
+all 89 at least 102 79 min 2169 where [113, 120, 133, 134]
+C 74 at least 102 67 min 2169 where [134]
+e 15 at least 102 12 min 2169 where [113, 120, 133]
+all step values agree at widths 4 through 10000
