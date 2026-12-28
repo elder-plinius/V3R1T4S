@@ -1,0 +1,224 @@
+2026-12-28T00:27:58Z corr.pdf start
+200 https://www.dmlett.com/archive/v18/DML26_v18_pp34-35.pdf 274739 bytes
+2026-12-28T00:28:00Z corr.pdf end
+b4eb41f90a01eb7af70ff6b8428bf9fa67d0f7b7aff37b48b7865acc2956d154  corr.pdf
+2026-12-28T00:28:01Z A292192.html start
+200 https://oeis.org/A292192 15529 bytes
+2026-12-28T00:28:02Z A292192.html end
+c87ff3341effe9af226a0995094834bbe030b9396c883d8676fe9a3edd0e174c  A292192.html
+2026-12-28T00:28:03Z A075458.html start
+200 https://oeis.org/A075458 25099 bytes
+2026-12-28T00:28:03Z A075458.html end
+51f263fc04cd9c27e2bbb150724997cff49c09d411b8910e7cd36f8da3f68d43  A075458.html
+2026-12-28T00:28:04Z A075324.html start
+200 https://oeis.org/A075324 20673 bytes
+2026-12-28T00:28:04Z A075324.html end
+addb54b7cc4375082b9cf14b10ce863855c6c7d289387a416c4ee94834f49ca3  A075324.html
+2026-12-28T00:28:05Z lauri.pdf start
+200 https://www.dmlett.com/archive/v16/DML25_v16_pp94-99.pdf 409525 bytes
+2026-12-28T00:28:08Z lauri.pdf end
+e7e77062dda8a203f63481c8b19f908ecf875a7ef1a83bd792b6c25b6b71b384  lauri.pdf
+2026-12-28T00:28:20Z tree.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/git/trees/HEAD?recursive=1 4765672 bytes
+2026-12-28T00:28:21Z tree.json end
+138fd3c81b2b66b0b25f29bce607aaf5a40bcf4e0ba46565cc5fe9fec6f697f5  tree.json
+2026-12-28T00:28:22Z release.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/releases?per_page=100 2 bytes
+2026-12-28T00:28:22Z release.json end
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  release.json
+2026-12-28T00:28:23Z pull1.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=1 1988267 bytes
+2026-12-28T00:28:24Z pull1.json end
+d0e1b131d30c62e7296a4c84b7b2d9eab60f266181ab88a924cbf1e1742c7b98  pull1.json
+2026-12-28T00:28:25Z trophy.md start
+200 https://raw.githubusercontent.com/elder-plinius/V3R1T4S/HEAD/TROPHY_CASE.md 31306 bytes
+2026-12-28T00:28:25Z trophy.md end
+83af764f5a6551a5a27bbb135324931659bda04e60b66a2c0e711b991b356113  trophy.md
+2026-12-28T00:28:49Z pull2.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=2 1983513 bytes
+2026-12-28T00:28:49Z pull2.json end
+12b69dd62a533ef7b2c9cbd192e9d59ca18dd8db1ab60669c8c192cf88123edb  pull2.json
+2026-12-28T00:28:50Z pull3.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=3 2073414 bytes
+2026-12-28T00:28:51Z pull3.json end
+429a32d8a9fa79e53747dcc0bbcfe47786ec11c3e2cd9c56c8a7d444427311ce  pull3.json
+2026-12-28T00:28:52Z pull4.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=4 2004982 bytes
+2026-12-28T00:28:53Z pull4.json end
+8b76a29723beb3ec4327feaa5c96352ccbc967827c7e41cb9c47de044001ec11  pull4.json
+2026-12-28T00:28:54Z pull5.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=5 2028624 bytes
+2026-12-28T00:28:55Z pull5.json end
+eb6cd052c32d3a6c61b00022ca2f70e8af0e4901d0f946877a81341a20edfb3e  pull5.json
+2026-12-28T00:28:56Z pull6.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=6 2007622 bytes
+2026-12-28T00:28:57Z pull6.json end
+137635c942025fa4a5d98b50cd916ffe26e005352f19027798494189bd1682ba  pull6.json
+2026-12-28T00:28:58Z pull7.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=7 1924857 bytes
+2026-12-28T00:28:59Z pull7.json end
+7715edb77b9a3b20e8015aa90ae1b5e9a710d64def441139cee40f8ba7801772  pull7.json
+2026-12-28T00:29:00Z pull8.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=8 1981676 bytes
+2026-12-28T00:29:01Z pull8.json end
+43271e007d672463d19aaf623ce7c26d42bc9ddca22c529c540a10e0868daec5  pull8.json
+2026-12-28T00:29:02Z pull9.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=9 2091262 bytes
+2026-12-28T00:29:02Z pull9.json end
+9a2bd218d694fc14eec0b051fc64346ee586c229f04af00907c2c4ce66194b48  pull9.json
+2026-12-28T00:29:03Z pull10.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=10 1919674 bytes
+2026-12-28T00:29:05Z pull10.json end
+08531efa7f907709fe50393273acf853ed6854645f5181ecccdac4bd91cf0a39  pull10.json
+2026-12-28T00:29:06Z pull11.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=11 2158288 bytes
+2026-12-28T00:29:06Z pull11.json end
+cc8cb7f883e05ce5d374a6829e80906428c7ac6fdaf290804afb30f107793e86  pull11.json
+2026-12-28T00:29:07Z pull12.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=12 2265029 bytes
+2026-12-28T00:29:08Z pull12.json end
+63bf623d35b02255d3ba1c7bce41109d9054b2b759783e20e9e0954b5d94edd1  pull12.json
+2026-12-28T00:29:09Z pull13.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=13 1741712 bytes
+2026-12-28T00:29:10Z pull13.json end
+cc64b1b811996ca3a81ed1a17300757f9055e3afc42e3a4546c0392b0d9e1192  pull13.json
+2026-12-28T00:29:11Z pull14.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=14 1984643 bytes
+2026-12-28T00:29:11Z pull14.json end
+a3b6c15da401433c2140fd8611193abb3512fbb92959d4f137fded1b9f702b06  pull14.json
+2026-12-28T00:29:12Z pull15.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=15 1797527 bytes
+2026-12-28T00:29:13Z pull15.json end
+042b54db542ecd4e8d98215db29e61482ab3f5d1c5f5f221284bfa649519caf0  pull15.json
+2026-12-28T00:29:14Z pull16.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=16 1059618 bytes
+2026-12-28T00:29:15Z pull16.json end
+c531d6fbd16c279e08e0c5bb4b043023cf45d8c64035bfd1282a4cde55110142  pull16.json
+2026-12-28T00:29:16Z pull17.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls?state=all&per_page=100&page=17 2 bytes
+2026-12-28T00:29:16Z pull17.json end
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  pull17.json
+2026-12-28T00:29:17Z prior.txt start
+200 https://raw.githubusercontent.com/elder-plinius/V3R1T4S/f74d96a764569e8c1b6c59984784c593bca07cc4/known-knowns/queens-graph-domatic-numbers/2026-11-11-mohand-h-max-211f9188/object/tdom-Q10-16-partition.txt 250 bytes
+2026-12-28T00:29:17Z prior.txt end
+211f9188400687ad9e5fbe69cb47cf465acd1de52e9476992e0c7497efd034ec  prior.txt
+2026-12-28T00:29:18Z 1615.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls/1615/files?per_page=100 105036 bytes
+2026-12-28T00:29:19Z 1615.json end
+519a3aae989f7db917a7738ee5acfc63a8b854ced83f85d7aa7fc4faeae76673  1615.json
+2026-12-28T00:29:20Z 1609.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls/1609/files?per_page=100 82779 bytes
+2026-12-28T00:29:20Z 1609.json end
+01efda8bfe9bf90b21b1e2c6f4a7b41c986adec708b613881e1f34300bd5bfe1  1609.json
+2026-12-28T00:29:32Z 954.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls/954/files?per_page=100 92915 bytes
+2026-12-28T00:29:33Z 954.json end
+2707eb0b88c3a4f8f70ba1efce26f8957e3c1287159e46933764e2b19bc2fba3  954.json
+2026-12-28T00:29:34Z 1062.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls/1062/files?per_page=100 105597 bytes
+2026-12-28T00:29:34Z 1062.json end
+c5428824be77d4a47efc1d52112c7ab8166bf3a91bfcc890ef1ed7148d3cc154  1062.json
+2026-12-28T00:29:35Z 1358.json start
+200 https://api.github.com/repos/elder-plinius/V3R1T4S/pulls/1358/files?per_page=100 46232 bytes
+2026-12-28T00:29:36Z 1358.json end
+0c9b36e7e689773848f8b7ac551ded39146afcc7d1efa1da351f97de3dc4aced  1358.json
+2026-12-28T00:29:37Z daviesTree.json start
+200 https://api.github.com/repos/jasondavies/queen-domination/git/trees/HEAD?recursive=1 178070 bytes
+2026-12-28T00:29:38Z daviesTree.json end
+8185f3eaf6642f249d7348e96f3c1683c54b1ed0b046077e8188c37fcb900936  daviesTree.json
+2026-12-28T00:29:39Z daviesReleases.json start
+200 https://api.github.com/repos/jasondavies/queen-domination/releases?per_page=100 2 bytes
+2026-12-28T00:29:39Z daviesReleases.json end
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  daviesReleases.json
+2026-12-28T00:29:40Z neuhausTree.json start
+200 https://api.github.com/repos/stefanneuhaus/queens-domination-solutions/git/trees/HEAD?recursive=1 10109 bytes
+2026-12-28T00:29:41Z neuhausTree.json end
+bebac7d30cb61c920b1fc2d5c9e5c906209cd32c09f7f9f970d1c08d933c089a  neuhausTree.json
+2026-12-28T00:29:42Z neuhausReleases.json start
+200 https://api.github.com/repos/stefanneuhaus/queens-domination-solutions/releases?per_page=100 2 bytes
+2026-12-28T00:29:42Z neuhausReleases.json end
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  neuhausReleases.json
+2026-12-28T00:29:43Z forkTree.json start
+200 https://api.github.com/repos/dashgetlow/V3R1T4S/git/trees/HEAD?recursive=1 4712527 bytes
+2026-12-28T00:29:44Z forkTree.json end
+bde3f07ad3102f79943c9c0fec75d22771628c8f2403bf53fd27edf5d165fab5  forkTree.json
+2026-12-28T00:29:45Z forkReleases.json start
+200 https://api.github.com/repos/dashgetlow/V3R1T4S/releases?per_page=100 2 bytes
+2026-12-28T00:29:45Z forkReleases.json end
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  forkReleases.json
+2026-12-28T00:30:01Z davies13.xz start
+200 https://raw.githubusercontent.com/jasondavies/queen-domination/HEAD/data/xcheck35/ctl/all_13_7.jsonl.xz 3180 bytes
+2026-12-28T00:30:01Z davies13.xz end
+cc102a7d0d6705a15edccede5f9506b58ac17e32a93429fd58ec6c1c9b60c6ba  davies13.xz
+2026-12-28T00:30:02Z davies.md start
+200 https://raw.githubusercontent.com/jasondavies/queen-domination/HEAD/README.md 34589 bytes
+2026-12-28T00:30:03Z davies.md end
+4743dd895efff0688fe2feabe30bf2bd3c82db6ac91e31b9345c56b1aea56ae0  davies.md
+2026-12-28T00:30:04Z search-dom.json start
+200 https://api.github.com/search/repositories?q=queens+domatic+in:name,description,readme&per_page=100 5615 bytes
+2026-12-28T00:30:04Z search-dom.json end
+d41a1eb3fd34cc88313fb2c6ab429ac5a315d2c9730a551be7aa46c4d3f2105e  search-dom.json
+2026-12-28T00:30:05Z search-ido.json start
+200 https://api.github.com/search/repositories?q=queen+idomatic+in:name,description,readme&per_page=100 10350 bytes
+2026-12-28T00:30:06Z search-ido.json end
+0ccb9f77577e139ae68ae158d777a0a42b34cbc09a3dfe9a443afd9c1deae9a0  search-ido.json
+2026-12-28T00:30:07Z search-fall.json start
+200 https://api.github.com/search/repositories?q=queen+%22fall+coloring%22+in:name,description,readme&per_page=100 55 bytes
+2026-12-28T00:30:07Z search-fall.json end
+4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f  search-fall.json
+2026-12-28T00:30:08Z otherReleases.json start
+200 https://api.github.com/repos/mohand-h-max/V3R1T4S-n10-contribution/releases?per_page=100 2 bytes
+2026-12-28T00:30:08Z otherReleases.json end
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  otherReleases.json
+2026-12-28T00:30:09Z nicolasReleases.json start
+200 https://api.github.com/repos/SrNicolas/V3R1T4S/releases?per_page=100 2 bytes
+2026-12-28T00:30:09Z nicolasReleases.json end
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  nicolasReleases.json
+2026-12-28T00:30:29Z progress.md start
+200 https://raw.githubusercontent.com/12fn/open-math-progress/HEAD/README.md 237922 bytes
+2026-12-28T00:30:30Z progress.md end
+1846161339697219de474c8dfbc6b7b19fb1ee9d6b68236c6e5010066464f979  progress.md
+2026-12-28T00:30:31Z progressReleases.json start
+200 https://api.github.com/repos/12fn/open-math-progress/releases?per_page=100 2 bytes
+2026-12-28T00:30:31Z progressReleases.json end
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  progressReleases.json
+2026-12-28T00:30:32Z progressTree.json start
+200 https://api.github.com/repos/12fn/open-math-progress/git/trees/HEAD?recursive=1 9795354 bytes
+2026-12-28T00:30:34Z progressTree.json end
+d1703976a128e119b4215a57fe2dc03328343bcc4672c3c9f5c22c5929d07f4d  progressTree.json
+2026-12-28T00:30:35Z search-ido2.json start
+200 https://api.github.com/search/repositories?q=queens+idomatic+in:name,description,readme&per_page=100 5379 bytes
+2026-12-28T00:30:35Z search-ido2.json end
+f6e143e19c62a0d6017d1c6d63b9c95bce20b16cafd1cd94ef236c0dd643e4a8  search-ido2.json
+2026-12-28T00:30:36Z search-dom2.json start
+200 https://api.github.com/search/repositories?q=queen+domatic+in:name,description,readme&per_page=100 55 bytes
+2026-12-28T00:30:36Z search-dom2.json end
+4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f  search-dom2.json
+2026-12-28T00:31:31Z stack.html start
+200 https://stackruns.com/blog/2026-10-12-coherent-the-domatic-number-of-the-queens-graph/ 17362 bytes
+2026-12-28T00:31:31Z stack.html end
+e32198c1f936b1fe8591d1e7046a4f5d2ef5217d3df66e74490f21f61485e43a  stack.html
+2026-12-28T00:31:37Z stack.svg start
+200 https://stackruns.com/images/2026-10-12-coherent-the-domatic-number-of-the-queens-graph/bild-i1-en.svg 70920 bytes
+2026-12-28T00:31:38Z stack.svg end
+a9e1dba4a0f03a99a44eb752add37e9352b258e39432a62731163f702074cf3f  stack.svg
+2026-12-28T00:32:15Z colReleases.json start
+200 https://api.github.com/repos/bsubercaseaux/QueenColoringEncodings/releases?per_page=100 2 bytes
+2026-12-28T00:32:16Z colReleases.json end
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  colReleases.json
+2026-12-28T00:32:17Z colTree.json start
+200 https://api.github.com/repos/bsubercaseaux/QueenColoringEncodings/git/trees/HEAD?recursive=1 7036 bytes
+2026-12-28T00:32:17Z colTree.json end
+d09a224e94ce1d86b9cf874fbcd8c8a484189467ed2dcf1d43ab0475068a19af  colTree.json
+2026-12-28T00:32:18Z col.md start
+200 https://raw.githubusercontent.com/bsubercaseaux/QueenColoringEncodings/HEAD/README.md 4746 bytes
+2026-12-28T00:32:19Z col.md end
+ea182c20b3a8e0b1c1792cf8bf3b0a37e3eca71dfbd3f620239d1cb54b16646b  col.md
+2026-12-28T00:32:20Z search-issues.json start
+200 https://api.github.com/search/issues?q=queens+domatic+created:%3E2024-12-27&per_page=100 49473 bytes
+2026-12-28T00:32:21Z search-issues.json end
+20d359cf7e861ce19189eae144cf0705233d9324de636b8307056537693e8661  search-issues.json
+2026-12-28T00:32:22Z search-commits.json start
+200 https://api.github.com/search/commits?q=queens+domatic+committer-date:%3E2024-12-27&per_page=100 7687 bytes
+2026-12-28T00:32:22Z search-commits.json end
+699e13c2fec5de943108003e68afbb2a377a6d4a1d0423750a836be674aea6ac  search-commits.json

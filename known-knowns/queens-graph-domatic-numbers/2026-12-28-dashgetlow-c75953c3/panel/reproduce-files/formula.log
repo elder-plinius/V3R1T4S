@@ -1,0 +1,12 @@
+../../claim/proof/A/21.cnf 3827 110416 all clauses agree
+../../claim/proof/A/shade21.cnf 3827 110500 all clauses agree
+../../claim/proof/range/A21.cnf 8264 246306 all clauses agree
+../../claim/proof/A/22.cnf 3976 117384 all clauses agree
+../../claim/proof/A/shade22.cnf 3976 117468 all clauses agree
+../../claim/proof/range/A22.cnf 8243 246059 all clauses agree
+../../claim/proof/B/21.cnf 5145 139188 all clauses agree
+../../claim/proof/B/holes21.cnf 5145 142604 all clauses agree
+../../claim/proof/range/B21.cnf 10818 290510 all clauses agree
+../../claim/proof/B/22.cnf 5390 152420 all clauses agree
+../../claim/proof/B/holes22.cnf 5390 155836 all clauses agree
+../../claim/proof/range/B22.cnf 10818 295945 all clauses agree

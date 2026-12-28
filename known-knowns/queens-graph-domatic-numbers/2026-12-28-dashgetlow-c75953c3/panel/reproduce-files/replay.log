@@ -1,0 +1,170 @@
+Mon Dec 28 00:31:53 2026 ['clang++', '-O3', '-std=c++17', 'census.cpp', '-o', 'census']
+pid 9121
+Mon Dec 28 00:31:56 2026 exit 0
+Mon Dec 28 00:31:56 2026 ['./census']
+pid 9134
+census-nodes.log b'depth 0 nodes 1\ndepth 1 nodes 37\ndepth 2 nod' b'nodes 789\ndepth 3 nodes 11417\ndepth 4 nodes 116476\ndepth 5 nodes 858704\ndepth 6 nodes 4550616\ndepth 7 nodes 24\ntotal 24\n'
+Mon Dec 28 00:32:01 2026 exit 0
+Mon Dec 28 00:32:01 2026 ['python3', '-B', 'census.py']
+pid 9179
+census.log b'1 0\n2 0\n3 0\n4 0\n5 0\n6 0\n7 24\n(0, 18, 50, 68,' b' 4, 8, 10, 12]]\n(22, 44, 66, 102, 124, 146, 168) [168] [[0, 2, 4, 6, 8, 10], [0, 2, 4, 6, 8, 10]]\nweight upper bound 21\n'
+Mon Dec 28 00:32:02 2026 exit 0
+Mon Dec 28 00:32:02 2026 [PosixPath('../../claim/tools/cadical'), '-q', PosixPath('../../claim/proof/A/shade22.cnf'), PosixPath('A-1.drat')]
+pid 9180
+A-1-solve.log b's UNSATISFIABLE\n' b's UNSATISFIABLE\n'
+Mon Dec 28 00:32:02 2026 exit 20
+Mon Dec 28 00:32:02 2026 [PosixPath('../../claim/tools/cadical'), '-q', PosixPath('../../claim/proof/A/shade22.cnf'), PosixPath('A-2.drat')]
+pid 9181
+A-2-solve.log b's UNSATISFIABLE\n' b's UNSATISFIABLE\n'
+Mon Dec 28 00:32:02 2026 exit 20
+saved trace byte identical to fresh? True
+Mon Dec 28 00:32:02 2026 [PosixPath('../../claim/tools/drat-trim'), PosixPath('../../claim/proof/A/shade22.cnf'), PosixPath('../../claim/proof/A/A-shade22-cert.drat')]
+pid 9188
+A-0-verify.log b'\rc turning on binary mode checking\n\rc parsin' b'on steps\n\rc 0 RAT lemmas in core; 249 redundant literals in core lemmas\n\rs VERIFIED\n\rc verification time: 0.289 seconds\n'
+Mon Dec 28 00:32:02 2026 exit 0
+Mon Dec 28 00:32:02 2026 [PosixPath('../../claim/tools/drat-trim'), PosixPath('../../claim/proof/A/shade22.cnf'), PosixPath('A-1.drat')]
+pid 9190
+A-1-verify.log b'\rc turning on binary mode checking\n\rc parsin' b'on steps\n\rc 0 RAT lemmas in core; 249 redundant literals in core lemmas\n\rs VERIFIED\n\rc verification time: 0.306 seconds\n'
+Mon Dec 28 00:32:03 2026 exit 0
+Mon Dec 28 00:32:03 2026 [PosixPath('../../claim/tools/drat-trim'), PosixPath('../../claim/proof/A/shade22.cnf'), PosixPath('A-2.drat')]
+pid 9191
+A-2-verify.log b'\rc turning on binary mode checking\n\rc parsin' b'on steps\n\rc 0 RAT lemmas in core; 249 redundant literals in core lemmas\n\rs VERIFIED\n\rc verification time: 0.302 seconds\n'
+Mon Dec 28 00:32:03 2026 exit 0
+Mon Dec 28 00:32:03 2026 [PosixPath('../../claim/tools/cadical'), '-q', '--plain', '--forcephase', '--no-phase', PosixPath('../../claim/proof/A/sat21.cnf')]
+pid 9198
+A-1-sat.log b's SATISFIABLE\nv -1 -2 -3 -4 -5 -6 -7 -8 -9 -' b'8 -3809 -3810 -3811 -3812 -3813 -3814 -3815 -3816 -3817 -3818\nv -3819 -3820 -3821 -3822 -3823 -3824 -3825 -3826 -3827 0\n'
+Mon Dec 28 00:32:03 2026 exit 10
+../../claim/proof/A/sat21.cnf 3827 110416 satisfied
+../../claim/proof/A/21.cnf 3827 110416 satisfied
+../../claim/proof/A/shade21.cnf 3827 110500 satisfied
+A-1-sat.log decoded [8, 8, 8, 8, 8, 9, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+Mon Dec 28 00:32:05 2026 [PosixPath('../../claim/tools/cadical'), '-q', '--plain', '--forcephase', '--no-phase', PosixPath('../../claim/proof/A/sat21.cnf')]
+pid 9216
+A-2-sat.log b's SATISFIABLE\nv -1 -2 -3 -4 -5 -6 -7 -8 -9 -' b'8 -3809 -3810 -3811 -3812 -3813 -3814 -3815 -3816 -3817 -3818\nv -3819 -3820 -3821 -3822 -3823 -3824 -3825 -3826 -3827 0\n'
+Mon Dec 28 00:32:05 2026 exit 10
+../../claim/proof/A/sat21.cnf 3827 110416 satisfied
+../../claim/proof/A/21.cnf 3827 110416 satisfied
+../../claim/proof/A/shade21.cnf 3827 110500 satisfied
+A-2-sat.log decoded [8, 8, 8, 8, 8, 9, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+../../claim/proof/A/sat21.cnf 3827 110416 satisfied
+../../claim/proof/A/21.cnf 3827 110416 satisfied
+../../claim/proof/A/shade21.cnf 3827 110500 satisfied
+../../claim/jobs/A-sat21-ctrl.out decoded [8, 8, 8, 8, 8, 9, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+../../claim/proof/range/A.cnf 57673 787311 satisfied
+../../claim/proof/range/A21.cnf 8264 246306 satisfied
+../../claim/jobs/range-sat-A.out decoded [9, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+Mon Dec 28 00:32:10 2026 [PosixPath('../../claim/tools/cadical'), '-q', PosixPath('../../claim/proof/B/holes22.cnf'), PosixPath('B-1.drat')]
+pid 9242
+B-1-solve.log b's UNSATISFIABLE\n' b's UNSATISFIABLE\n'
+Mon Dec 28 00:32:10 2026 exit 20
+Mon Dec 28 00:32:10 2026 [PosixPath('../../claim/tools/cadical'), '-q', PosixPath('../../claim/proof/B/holes22.cnf'), PosixPath('B-2.drat')]
+pid 9246
+B-2-solve.log b's UNSATISFIABLE\n' b's UNSATISFIABLE\n'
+Mon Dec 28 00:32:11 2026 exit 20
+saved trace byte identical to fresh? True
+Mon Dec 28 00:32:11 2026 [PosixPath('../../claim/tools/drat-trim'), PosixPath('../../claim/proof/B/holes22.cnf'), PosixPath('../../claim/proof/B/B-holes22-cert.drat')]
+pid 9247
+B-0-verify.log b'\rc turning on binary mode checking\n\rc parsin' b'n steps\n\rc 0 RAT lemmas in core; 1083 redundant literals in core lemmas\n\rs VERIFIED\n\rc verification time: 0.611 seconds\n'
+Mon Dec 28 00:32:12 2026 exit 0
+Mon Dec 28 00:32:12 2026 [PosixPath('../../claim/tools/drat-trim'), PosixPath('../../claim/proof/B/holes22.cnf'), PosixPath('B-1.drat')]
+pid 9255
+B-1-verify.log b'\rc turning on binary mode checking\n\rc parsin' b'n steps\n\rc 0 RAT lemmas in core; 1083 redundant literals in core lemmas\n\rs VERIFIED\n\rc verification time: 0.621 seconds\n'
+Mon Dec 28 00:32:12 2026 exit 0
+Mon Dec 28 00:32:12 2026 [PosixPath('../../claim/tools/drat-trim'), PosixPath('../../claim/proof/B/holes22.cnf'), PosixPath('B-2.drat')]
+pid 9256
+B-2-verify.log b'\rc turning on binary mode checking\n\rc parsin' b'n steps\n\rc 0 RAT lemmas in core; 1083 redundant literals in core lemmas\n\rs VERIFIED\n\rc verification time: 0.591 seconds\n'
+Mon Dec 28 00:32:13 2026 exit 0
+Mon Dec 28 00:32:13 2026 [PosixPath('../../claim/tools/cadical'), '-q', '--plain', '--forcephase', '--no-phase', PosixPath('../../claim/proof/B/sat21.cnf')]
+pid 9264
+B-1-sat.log b's SATISFIABLE\nv -1 -2 -3 -4 -5 -6 -7 -8 -9 -' b'v -5127 -5128 -5129 -5130 -5131 -5132 -5133 -5134 -5135 -5136 -5137 -5138\nv -5139 -5140 -5141 -5142 -5143 -5144 -5145 0\n'
+Mon Dec 28 00:32:13 2026 exit 10
+../../claim/proof/B/sat21.cnf 5145 139188 satisfied
+../../claim/proof/B/21.cnf 5145 139188 satisfied
+../../claim/proof/B/holes21.cnf 5145 142604 satisfied
+B-1-sat.log decoded [9, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+Mon Dec 28 00:32:14 2026 [PosixPath('../../claim/tools/cadical'), '-q', '--plain', '--forcephase', '--no-phase', PosixPath('../../claim/proof/B/sat21.cnf')]
+pid 9272
+B-2-sat.log b's SATISFIABLE\nv -1 -2 -3 -4 -5 -6 -7 -8 -9 -' b'v -5127 -5128 -5129 -5130 -5131 -5132 -5133 -5134 -5135 -5136 -5137 -5138\nv -5139 -5140 -5141 -5142 -5143 -5144 -5145 0\n'
+Mon Dec 28 00:32:14 2026 exit 10
+../../claim/proof/B/sat21.cnf 5145 139188 satisfied
+../../claim/proof/B/21.cnf 5145 139188 satisfied
+../../claim/proof/B/holes21.cnf 5145 142604 satisfied
+B-2-sat.log decoded [9, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+../../claim/proof/B/sat21.cnf 5145 139188 satisfied
+../../claim/proof/B/21.cnf 5145 139188 satisfied
+../../claim/proof/B/holes21.cnf 5145 142604 satisfied
+../../claim/jobs/B-sat21-ctrl.out decoded [9, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+../../claim/proof/range/B.cnf 60227 831515 satisfied
+../../claim/proof/range/B21.cnf 10818 290510 satisfied
+../../claim/jobs/range-sat-B.out decoded [9, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+Mon Dec 28 00:32:20 2026 ['python3', '-B', PosixPath('../../claim/proof/A/generate.py'), '21']
+pid 9331
+proof/A/21.cnf 3827 110416 cap 8
+Mon Dec 28 00:32:22 2026 exit 0
+Mon Dec 28 00:32:22 2026 ['python3', '-B', PosixPath('../../claim/proof/B/lines.py'), '21']
+pid 9348
+proof/B/21.cnf 5145 139188 8
+Mon Dec 28 00:32:23 2026 exit 0
+Mon Dec 28 00:32:23 2026 ['python3', '-B', PosixPath('../../claim/proof/A/shade.py'), '21']
+pid 9360
+A 21 3826 3827 110500
+Mon Dec 28 00:32:23 2026 exit 0
+Mon Dec 28 00:32:23 2026 ['python3', '-B', PosixPath('../../claim/proof/B/holes.py'), '21']
+pid 9364
+B 21 3416 142604
+Mon Dec 28 00:32:23 2026 exit 0
+Mon Dec 28 00:32:23 2026 ['python3', '-B', PosixPath('../../claim/proof/range/A.py'), '21']
+pid 9365
+range A 21 37 8264 246306 opt {0: 8248, 21: 8249, 22: 8250, 23: 8251, 24: 8252, 25: 8253, 26: 8254, 27: 8255, 28: 8256, 29: 8257, 30: 8258, 31: 8259, 32: 8260, 33: 8261, 34: 8262, 35: 8263, 36: 8264}
+Mon Dec 28 00:32:25 2026 exit 0
+Mon Dec 28 00:32:25 2026 ['python3', '-B', PosixPath('../../claim/proof/range/B.py'), '21']
+pid 9381
+range B 21 37 10818 290510 active flags 10782 10818
+Mon Dec 28 00:32:26 2026 exit 0
+Mon Dec 28 00:32:26 2026 ['python3', '-B', PosixPath('../../claim/proof/A/generate.py'), '22']
+pid 9389
+proof/A/22.cnf 3976 117384 cap 7
+Mon Dec 28 00:32:28 2026 exit 0
+Mon Dec 28 00:32:28 2026 ['python3', '-B', PosixPath('../../claim/proof/B/lines.py'), '22']
+pid 9400
+proof/B/22.cnf 5390 152420 7
+Mon Dec 28 00:32:28 2026 exit 0
+Mon Dec 28 00:32:28 2026 ['python3', '-B', PosixPath('../../claim/proof/A/shade.py'), '22']
+pid 9408
+A 22 3976 3976 117468
+Mon Dec 28 00:32:29 2026 exit 0
+Mon Dec 28 00:32:29 2026 ['python3', '-B', PosixPath('../../claim/proof/B/holes.py'), '22']
+pid 9409
+B 22 3416 155836
+Mon Dec 28 00:32:29 2026 exit 0
+Mon Dec 28 00:32:29 2026 ['python3', '-B', PosixPath('../../claim/proof/range/A.py'), '22']
+pid 9414
+range A 22 37 8243 246059 opt {0: 8228, 22: 8229, 23: 8230, 24: 8231, 25: 8232, 26: 8233, 27: 8234, 28: 8235, 29: 8236, 30: 8237, 31: 8238, 32: 8239, 33: 8240, 34: 8241, 35: 8242, 36: 8243}
+Mon Dec 28 00:32:30 2026 exit 0
+Mon Dec 28 00:32:30 2026 ['python3', '-B', PosixPath('../../claim/proof/range/B.py'), '22']
+pid 9428
+range B 22 37 10818 295945 active flags 10782 10818
+Mon Dec 28 00:32:32 2026 exit 0
+Mon Dec 28 00:32:32 2026 ['python3', '-B', PosixPath('../../claim/proof/A/phase.py'), PosixPath('../../claim/candidates/quarter.txt'), '5']
+pid 9442
+Mon Dec 28 00:32:34 2026 exit 0
+Mon Dec 28 00:32:34 2026 ['python3', '-B', PosixPath('../../claim/proof/B/sign.py'), PosixPath('../../claim/candidates/quarter.txt'), '20']
+pid 9452
+Mon Dec 28 00:32:35 2026 exit 0
+IDENTICAL proof/A/21.cnf
+IDENTICAL proof/A/22.cnf
+IDENTICAL proof/A/flip.json
+IDENTICAL proof/A/sat21.cnf
+IDENTICAL proof/A/shade21.cnf
+IDENTICAL proof/A/shade22.cnf
+IDENTICAL proof/B/21.cnf
+IDENTICAL proof/B/22.cnf
+IDENTICAL proof/B/flip.json
+IDENTICAL proof/B/holes21.cnf
+IDENTICAL proof/B/holes22.cnf
+IDENTICAL proof/B/sat21.cnf
+IDENTICAL proof/range/A21.cnf
+IDENTICAL proof/range/A22.cnf
+IDENTICAL proof/range/B21.cnf
+IDENTICAL proof/range/B22.cnf
+DIRECT AND REPLAY PASS

@@ -1,0 +1,51 @@
+witness sizes Counter({8: 20, 9: 1})
+seven-sets (representative, orbit size, distinct rows from bottom, parity imbalance, corner/center hits)
+((0, 0), (1, 5), (3, 11), (5, 3), (7, 9), (9, 1), (11, 7)) 8 [13, 12, 10, 8, 6, 4, 2] 7 [(0, 0)]
+((0, 0), (2, 6), (4, 12), (6, 4), (8, 10), (10, 2), (12, 8)) 8 [13, 11, 9, 7, 5, 3, 1] 7 [(0, 0)]
+((0, 2), (2, 8), (4, 0), (6, 6), (8, 12), (10, 4), (12, 10)) 4 [13, 11, 9, 7, 5, 3, 1] 7 [(6, 6)]
+((1, 3), (3, 7), (5, 11), (6, 6), (7, 1), (9, 5), (11, 9)) 4 [12, 10, 8, 7, 6, 4, 2] 7 [(6, 6)]
+Seven-team seed overlap, maximum squares 3
+source, n, classes, independent classes, embeddings, maximum agreement upper bound, minimum changes, maximum intact classes
+affine11_2 11 11 11 12168 33 88 0
+affine11_3 11 11 11 12168 33 88 0
+affine11_4 11 11 11 12168 33 88 0
+affine11_5 11 11 11 12168 33 88 0
+affine11_6 11 11 11 12168 33 88 0
+affine11_7 11 11 11 12168 33 88 0
+affine11_8 11 11 11 12168 33 88 0
+affine11_9 11 11 11 12168 33 88 0
+affine13_2 13 13 13 2 44 125 0
+affine13_3 13 13 13 2 36 133 0
+affine13_4 13 13 13 2 36 133 0
+affine13_5 13 13 13 2 33 136 0
+affine13_6 13 13 13 2 44 125 0
+affine13_7 13 13 13 2 44 125 0
+affine13_8 13 13 13 2 33 136 0
+affine13_9 13 13 13 2 36 133 0
+affine13_10 13 13 13 2 36 133 0
+affine13_11 13 13 13 2 44 125 0
+stack11 11 19 5 12168 42 79 0
+stack12 12 21 1 338 46 98 0
+lauri-dom9 9 13 0 50 26 55 0
+lauri-tdom9 9 14 0 50 24 57 0
+lauri-idom9 9 14 14 50 30 51 1
+lauri-dom10 10 16 5 32 30 70 0
+lauri-dom11 11 18 7 12168 42 79 1
+lauri-dom12 12 20 0 338 52 92 0
+lauri-tdom10 10 15 0 32 27 73 0
+lauri-tdom11 11 16 0 12168 37 84 0
+lauri-tdom12 12 18 0 338 41 103 0
+lauri-idom10 10 15 15 32 34 66 0
+lauri-idom11 11 17 17 12168 42 79 0
+lauri-idom12 12 18 18 338 42 102 0
+corr-dom9 9 15 9 50 27 54 0
+corr-idom9 9 15 15 50 28 53 0
+corr-dom10 10 17 8 32 34 66 0
+corr-idom10 10 16 16 32 33 67 0
+corr-idom11 11 18 18 12168 43 78 0
+known-1063 10 16 0 32 29 71 0
+pr-954 11 19 6 12168 44 77 0
+pr-1062 12 21 1 338 46 98 0
+pr-1358 11 17 0 12168 38 83 0
+pr-1609 12 19 0 338 38 106 0
+pr-1615 12 19 19 338 40 104 0

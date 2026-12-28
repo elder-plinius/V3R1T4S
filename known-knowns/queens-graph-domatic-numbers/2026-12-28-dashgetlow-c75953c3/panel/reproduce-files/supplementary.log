@@ -1,0 +1,19 @@
+Mon Dec 28 00:32:49 2026 [PosixPath('../../claim/tools/cadical'), '-q', PosixPath('../../claim/proof/range/A.cnf')]
+pid 9524
+A-range-new.log b's SATISFIABLE\nv -1 -2 -3 -4 -5 -6 -7 -8 -9 -' b'4 57655 57656 57657 57658 57659 57660 57661\nv 57662 57663 57664 57665 57666 57667 57668 57669 57670 57671 57672 57673 0\n'
+Mon Dec 28 00:33:05 2026 exit 10
+../../claim/proof/range/A.cnf 57673 787311 satisfied
+../../claim/proof/range/A21.cnf 8264 246306 satisfied
+A-range-new.log decoded [9, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+Mon Dec 28 00:33:09 2026 [PosixPath('../../claim/tools/cadical'), '-q', PosixPath('../../claim/proof/range/B.cnf')]
+pid 9672
+B-range-new.log b'' b''
+Mon Dec 28 00:34:32 2026 exit -2
+Traceback (most recent call last):
+  File "./supplementary.py", line 5, in <module>
+    command([claim/'tools/cadical','-q',claim/f'proof/range/{s}.cnf'],10,out,300)
+  File "./direct.py", line 16, in command
+    assert rc==expected
+AssertionError
+
+The optional repeat of B was deliberately interrupted (SIGINT) while still running in background QoS to free the serial slot. No solver result, no contradictory model. See replay.log for verification of the stored B model. Traceback source paths made relative.

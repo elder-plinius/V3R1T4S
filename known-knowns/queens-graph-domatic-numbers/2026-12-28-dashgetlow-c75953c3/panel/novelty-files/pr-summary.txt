@@ -1,0 +1,23 @@
+1555 1555 Counter({'closed': 929, 'open': 626})
+80 closed [submission] snake-coil-in-the-box: Q_13 symmetric_coil L=2870 (p1, 916098a5)
+86 closed [submission] snake-coil-in-the-box: Q_13 coil L=2930 (p3, 342cc9c7)
+89 closed [submission] snake-coil-in-the-box: Q_13 snake L=2946 (p3, 1708be3f)
+393 closed bank: live values as of 2026-10-18 (snake-in-the-box, covering designs)
+552 closed [claim] snake-coil-in-the-box: Q12 snake of length 1480 equals the live record, new equivalence class (partial win p3)
+553 closed [claim] snake-coil-in-the-box: Q12 symmetric coil of length 1454 beats the live 1434 (partial win p1)
+554 closed [claim] snake-coil-in-the-box: Q13 coil of length 2930 equals the live record, new equivalence class (partial win p3)
+555 open [claim] snake-coil-in-the-box: Q13 snake of length 2946 equals the live record, new equivalence class (partial win p3)
+556 closed [claim] snake-coil-in-the-box: Q13 symmetric coil of length 2886 beats the live 2830 (partial win p1)
+855 closed [bank] non-attacking-queens-game-nimbers-a344227: exact nimber a(18), 20x20 outcome, and toroidal Conjecture T1
+954 open [claim] queens-graph-domatic-numbers: Q_11 has a domatic 19-partition, dom(Q_11) >= 19 (partial win p1)
+1062 open [claim] queens-graph-domatic-numbers: Q_12 has a domatic 21-partition, dom(Q_12) >= 21 (partial win p1)
+1063 closed [claim] queens-graph-domatic-numbers: Q_10 has a total domatic 16-partition, tdom(Q_10) >= 16 (partial win p1)
+1069 open [claim] queens-graph-domatic-numbers: Q_11 has no domatic 20-partition, dom(Q_11) <= 19, by a chain of drat-trim-checked proo
+1094 open [claim] itc2007-exam-timetabling-bks: set5 timetable with total penalty 2,305 (OptHub best 2,327)
+1123 closed [claim] indus-temporal-heldout-structure: M77-only positional-trigram object-type predictor beats KN-3-gram + synthetic on po
+1222 open [claim] Toroidal non-attacking queens: a size-14 counterexample to Conjecture T1
+1358 open [claim] queens-graph-domatic-numbers: Q_11 has a total domatic 17-partition, tdom(Q_11) >= 17 (partial win p1)
+1609 open [claim] queens-graph-domatic-numbers: a 19-team total domatic partition of Q₁₂ (p1)
+1610 open [claim] queens-graph-domatic-numbers: no 20-team total domatic partition of Q₁₂ (p2)
+1615 open [claim] queens-graph-domatic-numbers: a 19-team independent domatic partition of Q₁₂ (p1)
+1616 open [claim] queens-graph-domatic-numbers: no 20-team independent domatic partition of Q₁₂ (p2)
