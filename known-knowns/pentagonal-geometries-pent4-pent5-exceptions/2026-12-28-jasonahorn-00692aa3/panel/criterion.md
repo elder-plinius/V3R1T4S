@@ -1,0 +1,13 @@
+context: fresh headless Hermes oneshot in an isolated claim copy
+confirmed_scope: The 123 lines in object/lines.txt exhibit an unrestricted PENT(4,12) on 41 points, resolving the possible exception at r = 12 in Theorem 4.2 of Forbes, Griggs and Stokes.
+
+Full success, not a partial win. CLAIM.md requires one listed pair, not the entire spectrum. For (4,12), rk − r + k + 1 = 41 and vr/k = 123. The file matches the claimed SHA-256. Both supplied programs exited zero on it. They parse independently: check.py records point pairs and tests missing sets against the line set; incidence.cpp bounds intersections of distinct lines and intersects incidence columns of the absent points. Positive replication excludes the point itself in the latter test. Four absent points on a common four-point line give equality, not just containment.
+
+My direct co-incidence counts in review/scope.py give 123 distinct four-subsets, 12 occurrences of every label, 738 pairs covered once and 82 uncovered, with no repetitions. For each label 0 through 32 the missing set equals the input row numbered one higher (rows counted from 1); labels 33–36 give row 34 and 37–40 give row 35. The quantifier is one line for each point, not different lines for different points. The last eight points form a separate K4,4 in the deficiency graph, so this does not establish connectedness or girth at least five. Neither is required. This is neither a nonexistence proof nor a type-A result for block size five.
+
+Control: review/null.txt has the same dimensions, replications and pair histogram, but none of its 41 missing sets is a line. Both programs rejected it specifically at opposition (review/results.txt). The incidence counts alone would not suffice.
+
+Status: I checked the unrestricted list directly at https://ajc.maths.uq.edu.au/pdf/82/ajc_v82_p095.pdf (p. 105, Theorem 4.2). It explicitly leaves 12 possible. Theorem 6.6 of https://arxiv.org/pdf/2111.13599 concerns girth at least five and cannot serve as the unrestricted list; it also leaves 12 possible. The 12 in the construction table on p. 27 is a residue, not a construction at r = 12. I checked the claim-time search in TABLE.md against fresh Forbes ORCID and arXiv author results and a math.CO query covering both PENT(4,r) and PENT(5,r). The response hashes matched, with 57 work summaries, 17 author results and six topic results respectively (review/orcid.receipt, review/author.receipt, review/both.receipt). I found no result subsuming this case in the checked sources; this is not a guarantee of worldwide priority.
+
+injection_suspected: false
+pass: true
