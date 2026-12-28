@@ -1,0 +1,29 @@
+{
+  "target_id": "erdos-1023-union-free-n8",
+  "claim_type": "partial-win-p1",
+  "title": "OEIS A347025 / Erdos #1023: explicit union-free family of 284 subsets of {1..10}",
+  "author": "Edd Withers (with AI research assistance)",
+  "date_utc": "2026-12-11",
+  "object_file": "object/union_free_n10_284.txt",
+  "object_sha256": "07100a5e98aff8335453cf6e7bdbd6b82cbc4fbeb2f2b9f548f03082451d44bf",
+  "n": 10,
+  "family_size": 284,
+  "layer_profile": {
+    "k3": 2,
+    "k4": 40,
+    "k5": 242
+  },
+  "prior_bounds": {
+    "oeis_a347025_schoenfield_2022": 270,
+    "zivkovic_2012_literature": 276,
+    "loo_2015_upper_bound": 356
+  },
+  "margin_over_literature": 8,
+  "margin_over_oeis": 14,
+  "verdict": "CONFIRMED_PARTIAL",
+  "panel": {
+    "skeptic1": "PASS",
+    "skeptic2": "PASS",
+    "skeptic3": "PASS"
+  }
+}
