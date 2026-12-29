@@ -11,4 +11,4 @@ category: optimization-benchmarks
 ## 2. Evaluation Metric & Thresholds
 - Hard constraints: H1 (RoomGenderMix), H2 (PatientRoomCompatibility), H3 (SurgeonOvertime), H4 (OperatingTheaterOvertime), H5 (MandatoryUnscheduledPatients), H6 (AdmissionDay), H7 (RoomCapacity), H8 (NursePresence), H9 (UncoveredRoom). All must equal 0.
 - Soft objective: weighted sum of S1 (RoomAgeMix), S2 (RoomSkillLevel), S3 (ContinuityOfCare), S4 (ExcessiveNurseWorkload), S5 (OpenOperatingTheater), S6 (SurgeonTransfer), S7 (PatientDelay), S8 (ElectiveUnscheduledPatients).
-- Threshold: Objective strictly lower than official live BKS 28013.
+- Threshold: Objective strictly lower than official 2026-10-27T15:11:07Z table BKS 28013.
