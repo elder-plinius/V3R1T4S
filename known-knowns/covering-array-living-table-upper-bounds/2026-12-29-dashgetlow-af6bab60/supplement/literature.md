@@ -1,0 +1,8 @@
+# Literature evidence, 29 December 2026 UTC
+
+Targeted 2024–2026 web and arXiv searches for covering arrays, strength 3, eleven symbols, 146 columns, 3970, Sherwood, orthogoval planes, RMS extensions, shifted copies and generalizations of Bush. No result found supplied a covering array of strength at least three on eleven symbols with at least 146 columns in at most 3970 rows. This is a bounded search.
+
+* [Shokri and Moura](https://doi.org/10.1002/jcd.21963) discuss the 2q³−1 construction with q²+q+1 columns, which gives only 133 at q=11. [Bergeron](https://github.com/MichelBacon/covering-arrays-rms-extension) adds m=13 columns with ceil(13×9/11)=11 layers, giving 3993 rows. His explicit improvements stop at 145 for this alphabet.
+* [Shokri, Moura and Stevens](https://arxiv.org/abs/2612.15106) construct CPHFs with (n−1)(t−1)+1 rows, width q^n+1 or q^n for Sherwood. At t=3 and n=2 the widths are 122 or 121, at n=3 the five-block expansion is too large. The extra column for even q is inapplicable. Their [strength-four construction](https://arxiv.org/abs/2510.13122) would require at least 11^4 rows to have strength four at this alphabet.
+* [Earlier nine-symbol contribution](https://github.com/elder-plinius/V3R1T4S/pull/1628) is prior work for the matching, ports and shared grids. Separate the cyclic support proof for the family and explicit eleven-symbol instance from the earlier special case. No claim of priority for the underlying ingredients.
+* Supporting data in claim/ include the explicit Bergeron improvements, Numaro results, derived rows and table. The primary verification snapshot is supplement/novelty-live.csv. The complete printed Colbourn staircase is in supplement/colbourn.txt.

@@ -1,0 +1,1 @@
+The panel references the original review workspace. Local manifests refer to the original inputs, including the decimal file, full snapshots and private confirmation. The distribution contains a historical excerpt and summary only. Use SHA256SUMS for the distributed files. The offline replay requires no third-party datasets.

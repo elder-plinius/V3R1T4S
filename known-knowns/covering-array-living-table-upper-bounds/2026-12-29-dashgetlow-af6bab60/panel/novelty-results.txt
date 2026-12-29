@@ -1,0 +1,38 @@
+panel/novelty-live.csv 330e89d7304b6cd18d66a046c2307a3efcacb19e40eb06a6c93936d6f1709844 20126
+staircase [(133, 2661), (134, 3749), (135, 3751), (144, 3751), (145, 3872), (146, 3971), (181, 3971), (182, 3971), (192, 3971), (193, 4378)]
+attainers [('CITED', '181', 'colbourn-2024-11-ug'), ('VERIFIED', '192', 'yuan-2026-12-gemini-t2-t6')]
+claim/ca_table.csv 6266b3a5446f606341887535d5435247ae3ed011cd2f3c9428a97c52a9e7693f 20124
+staircase [(133, 2661), (134, 3749), (135, 3751), (144, 3751), (145, 3872), (146, 3971), (181, 3971), (182, 3971), (192, 3971), (193, 4378)]
+attainers [('CITED', '181', 'colbourn-2024-11-ug'), ('VERIFIED', '192', 'yuan-2026-12-gemini-t2-t6')]
+historical Counter({'C': 48, 'e': 10})
+Bergeron, Numaro, derived 78 40 1483 145 10461
+current f74d96a764569e8c1b6c59984784c593bca07cc4 11284
+pinned f3b19b475065f35d0a7f93e8a6078c9b2f12566e 4310
+array 19829733fe4ee893224a7f42e9c52e7d5d2cda5190cd536c259d840c75e15881 Counter({(360, 361, 361, 361, 361, 361, 361, 361, 361, 361, 361): 132, (351, 351, 351, 351, 351, 351, 351, 351, 351, 351, 460): 12, (341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 560): 2})
+yuan 5f6be4408ddc75b7bfa210e471773761a0947f9c89e9e316092aeba3882798c6 Counter({(361, 361, 361, 361, 361, 361, 361, 361, 361, 361, 361): 192})
+derive/fuse (3971, 3, 11, 181, 3971)
+derive/fuse (6411, 4, 11, 176, 70521)
+derive/fuse (4377, 3, 12, 183, 4378)
+doubling base (2651, 3, 11, 113, 2651)
+derive/fuse (5291, 3, 11, 629, 5291)
+derive/fuse (6651, 4, 11, 248, 73161)
+derive/fuse (8747, 3, 13, 912, 8749)
+doubling base (5291, 3, 11, 629, 5291)
+CK, CMTW34, add1 4961 4825 5082
+related, no extra claim 9 102 2168 2168
+related, no extra claim 11 146 3971 3970
+related, no extra claim 13 198 6565 6564
+related, no extra claim 17 326 13693 14704
+related, no extra claim 19 402 20539 20538
+related, no extra claim 23 578 31219 36454
+related, no extra claim 25 678 39335 46824
+panel/novelty-walker.txt target 1 triples per row. Rows short 0
+1:3971
+claim/yuan.txt target 47 triples per row. Rows short 0
+47:3971
+claim/array.txt target 1 triples per row. Rows short 0
+1:3970
+m=5..41 passed
+Prior nine-symbol masks work also on the 5th pair? False
+q=11 old-style finite enumeration, attempts 493 solution [12, 20, 24, 40, 10, 18, 36, 48, 34, 66, 6, 28]
+508080 sets, 2017077600 projections, missing 0
