@@ -1,0 +1,27 @@
+{
+  "id": "breakthrough-7x7-exact-value",
+  "name": "Breakthrough on the original 7 by 7 board: determine the winner under perfect play",
+  "category": "graphs-games-automata",
+  "kind": "moonshot",
+  "tractability": 1,
+  "compute_profile": "laptop-hours to calibrate on small boards. Full 7 by 7 search and certificate replay costs are unknown and may exceed laptop resources.",
+  "statement": "On Dan Troyka's 7 by 7 Breakthrough board, White fills ranks 1 and 2 with pawns and advances toward rank 7. Black fills ranks 6 and 7 and advances toward rank 1. White moves first. Turns alternate, and each player must move one pawn. A pawn may move one square straight forward into an empty square or one square diagonally forward into an empty square or onto an opposing pawn, capturing it. A player wins immediately by reaching the opponent's home rank or capturing their last pawn. In any nonterminal position, a most advanced pawn of the side to move has a legal diagonal step. The sum of the live pawns' remaining distances to their goal ranks starts at 154 and strictly decreases on every move. Considine's Table 3 gives outcomes on smaller boards. Björnsson, Jónsson, Benjamínson, Steinarsson, Saussoy and Winands reported a first-player win on 6 by 6 in 2026, then the largest board instance solved. The outcome from the initial 7 by 7 position remains open.",
+  "success_criterion": "Name the player who wins from the initial 7 by 7 position under perfect play. Supply a complete winning-strategy certificate that an independent checker can replay from the starting board. Recheck the cited work and later literature for a prior 7 by 7 solution.",
+  "partial_wins": [],
+  "verification_method": "Rebuild the initial board with White to move. With a standalone checker, traverse the certificate from that root and regenerate legal moves and successor states, including the side to move. At each reachable position where the claimed winner moves, check the move chosen by the certificate. At each reachable position where the opponent moves, require coverage of every legal reply. Every terminal position must be a win for the claimed winner. Any tablebase or race-pattern shortcut must include a replayable proof for the states it replaces. Calibrate the move generator and outcome rules on small cases from Considine Table 3, including 3 by 5 (second-player win) and 3 by 6 (first-player win), with dimensions given as width by height.",
+  "primary_sources": [
+    "https://arxiv.org/html/2411.07273v3",
+    "https://cris.maastrichtuniversity.nl/en/publications/solving-breakthrough-for-the-6x6-board/",
+    "https://www.abstractgames.org/uploads/1/1/6/4/116462923/abstract_games_issue_7.pdf"
+  ],
+  "status_source": "https://cris.maastrichtuniversity.nl/en/publications/solving-breakthrough-for-the-6x6-board/",
+  "status_checked": "2026-11-29",
+  "disclosure": "open",
+  "angles": [
+    "Measure scaling on solved boards before attempting 7 by 7. Considine uses compressed retrograde sets. Björnsson et al. combine proof-number search, tablebases and race patterns."
+  ],
+  "pitfalls": [
+    "Rectangular dimensions are width by height. Considine reports a first-player win on 5 by 6 and a second-player win on 6 by 5.",
+    "A diagonal advance into an empty square is legal. A straight capture is illegal. Stop immediately at a home-rank win or a last-pawn capture."
+  ]
+}
