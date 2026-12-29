@@ -1,7 +1,7 @@
 51043017831d859f785cc3dddd679d52d9d2c38b1803c36240383b1ed21d3036  ./HOW_WE_FOUND_IT.md
 4993586581c63a3e396cda9a67de0c4c58d1dc4d08d6b1b871de0e4c9a8802b8  ./INDEX.csv
 8500e95bf42ed1e8682cdf2a2209030c16739dfad085ddea7967f2efba391ac5  ./README.md
-1bcaf8bc52a4cb2473a5b36043202c0d6deb0f15cff9201af5ed7e24545dc558  ./RUN_IT_YOURSELF.md
+88a40e36ed182700b05522575395390135fda6bb412828270f8851a9f50f3e1b  ./RUN_IT_YOURSELF.md
 bd7dc80f511dde59b5c1a464d1ec748c3e8412e505bb49c992cab4af7936bdb7  ./how-we-built-it/COMMANDS.md
 465e3d044cdd95af6dec5c9fc4fdb7a5f275a655995af413139e260e7989de77  ./how-we-built-it/PREREG.md
 e0627683d2a92016da8a4b8ab7f30ab27da4b3676d4f1994df11a5f09b5ebdf7  ./how-we-built-it/baseline/leader_table.txt
@@ -17,6 +17,6 @@ cc10b8cc3238e5987bfaa3175a17f9fb46b9ad09f58e9416a5ab58d7087004b6  ./prompt/RUN_P
 607855f7e4c88b50e20510368a7307ef4395c9ebc3b3b03fa336b0b737985758  ./prompt/charter.md
 60acd583c34ebbeecc3470aa128534d4e7c5e6b39c0f4773aaad2d50e91017dc  ./the-record-we-beat/record.txt
 869286ae4b25b08771eaefb6067590e2448e1cc79905da615eca6cf5ecc6c73a  ./verify-it-yourself/RECEIPTS.md
-43b07b8ed3d8c4210c38e2467ce74738a8022ca65a1303bd403960eaee473ade  ./verify-it-yourself/check.py
+4847bc350815073723a6ccaa147e0468c2e914102e2b4608ae0cb3505c5bf7c4  ./verify-it-yourself/check.py
 7c560b09bfcb743aaa266795258eb72b51d75b138b514b8463e4b98c090cd4cc  ./verify-it-yourself/requirements.txt
 6f48b2ed740de90ecbd27f45f654e102033f4df606e3f6575173d551ee766436  ./verify-it-yourself/run_checks.sh

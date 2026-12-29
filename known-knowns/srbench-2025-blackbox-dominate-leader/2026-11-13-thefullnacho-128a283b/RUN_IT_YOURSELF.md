@@ -14,6 +14,8 @@ What it does:
    - downloads PMLB dataset 522_pm10 (12 KB) and verifies its sha256;
    - downloads the live results-table pointer and verifies its sha256 against the value recorded at claim time (proving the table is unchanged);
    - verifies `object/expressions.json` against its sha256 in `INDEX.csv`;
+   - checks that the 30 expressions use 30 distinct seeds, exactly the 30
+     split seeds in results.feather for 522_pm10 (a duplicated or missing seed fails);
    - re-scores all 30 expressions on their splits (sklearn `train_test_split`, train_size 0.75, random_state = each listed seed), computing test R^2 and SRBench complexity for each;
    - checks the medians against the claimed values and the bar.
 
@@ -23,6 +25,7 @@ Expected output (last lines):
 dataset OK: 500 rows, 7 features, sha256 matches
 live table OK: LFS pointer oid matches the recorded table sha256
 object integrity OK: expressions.json sha256 matches INDEX.csv
+seed check OK: 30 distinct seeds, exactly the 30 SRBench splits for 522_pm10
 re-scored 30/30 splits: median R2 = 0.3313, median complexity = 145.5
 bar check OK: median R2 0.3313 > 0.3009 and median complexity 145.5 <= 4996.5
 PASS
