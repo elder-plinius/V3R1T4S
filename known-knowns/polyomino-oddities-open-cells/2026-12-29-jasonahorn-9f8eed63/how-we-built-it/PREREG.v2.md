@@ -1,0 +1,4 @@
+# Supplemental reconstruction protocol — 2026-12-29T04:27:23Z
+
+This is a retrospective verification, not a blind preregistration. The original PREREG.md and stopping rule are unchanged. Original exploration stopped at the first checked construction. A later local reviewer reported the simplification from 69 to 67 by exchanging two tiles and removing an antipodal pair. This account is known before testing; no new exploration is authorized. Rebuild the original solver output, then test that exact change. Require the unchanged success criterion: an explicit odd connected exact half-turn figure of congruent copies for the main-table unsolved shape. Reject any mismatch in the shape, counts, coverage, symmetry, source identification, provenance, or a prior answer. Require separate constructive, novelty and criterion reviews of the new bytes. No best-count or statistical assertion.
+null_test: not needed because this is a finite exact existence check.
