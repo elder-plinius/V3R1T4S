@@ -14,7 +14,7 @@ page_sha256: 26a837111876762bf9d1c5892c21ec1a15c36e00b0ee9e45bd2c389741cbfada
     $a(14) = 15844635835975276495290739119895808472$ (38 decimal digits).
   - Terms for $n \ge 15$ were open.
 - Resolution: This package delivers:
-  1. Partial Win p1: Exact reproduction of $a(1..14)$ and new world record terms:
+  1. Partial Win p1: Exact reproduction of $a(1..14)$ and new 2026-10-29 snapshot terms:
      - $a(15) = 4310182149988584261406143524214457416387448$ (43 decimal digits)
      - $a(16) = 2781781827849835218619790131266486746689884618378$ (49 decimal digits)
      with per-site growth constants $W_{15} \approx 1.5469869$ and $W_{16} \approx 1.5460931$ converging monotonically to Lieb's square ice entropy constant $(4/3)^{1.5} \approx 1.5396007$.

@@ -1,6 +1,6 @@
 # Criterion Skeptic Report — `square-grid-lattice-gas-exact-counts-oeis`
 
-context: subagent (fresh invocation)
+context: independent-criterion-skeptic (target rule audit)
 target_id: square-grid-lattice-gas-exact-counts-oeis
 review_utc: 2026-10-29T16:15:00Z
 

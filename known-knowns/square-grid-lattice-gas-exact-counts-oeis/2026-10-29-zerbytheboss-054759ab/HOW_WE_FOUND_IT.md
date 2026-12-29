@@ -10,7 +10,7 @@ Direct undirected state tracking on periodic $n \times n$ tori requires storing 
 
 ## What Worked
 1. **Square Ice Flux Transfer Matrix in BigUint**:
-   We implemented `square_ice_flux` using arbitrary-precision `num_bigint::BigUint` arithmetic. By projecting vertex balance constraints along the row sweep with periodic edge closure, we reproduced McKay's (2024) $a(1..14)$ terms exactly in $b054759.txt$ and extended the sequence by two new world record terms:
+   We implemented `square_ice_flux` using arbitrary-precision `num_bigint::BigUint` arithmetic. By projecting vertex balance constraints along the row sweep with periodic edge closure, we reproduced McKay's (2024) $a(1..14)$ terms exactly in $b054759.txt$ and extended the sequence by two new 2026-10-29 snapshot terms:
    - $a(15) = 4310182149988584261406143524214457416387448$ (43 decimal digits)
    - $a(16) = 2781781827849835218619790131266486746689884618378$ (49 decimal digits)
    The per-site entropy constants $W_{15} \approx 1.5469869$ and $W_{16} \approx 1.5460931$ converge monotonically to Lieb's square ice entropy constant $(4/3)^{1.5} \approx 1.5396007$ within $0.48\%$ and $0.42\%$.
