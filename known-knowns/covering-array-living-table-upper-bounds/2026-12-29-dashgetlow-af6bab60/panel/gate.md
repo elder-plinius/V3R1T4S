@@ -1,0 +1,12 @@
+status: CONFIRMED_SOLUTION
+confirmed_scope: The construction proves CAN(3,q²+2q+3,q) ≤ 3q³−2q−1 for every odd prime power q ≥ 9 and gives one exhaustively verified CA(3970;3,146,11) improving both the 29 December 2026 live and November 2024 frozen bounds of 3971, with no equal or better result found in the specified comparisons.
+
+## One contribution for covering-array-living-table-upper-bounds
+
+I read the three independent reports, checked the frozen evidence and accept all three affirmative votes. The theorem constructs the single numerical record under review. No other record is counted. This is a deterministic proof with a fully enumerated instance. No distributional inference or capped exclusion is involved.
+
+The proof separates distinct origins by inversion, reduces the exceptional triples to disjoint pairs, and covers all repeated origins with planes and two grids. The seven-plane certificate covers every completed matching at q = 9. For q ≥ 11 the cyclic supports remain distinct after restricting to common active positions, including the two mutual losses at q = 11. The independent rebuild matches the original 3970 × 146 decimal array byte for byte. All 676,254,480 requirements are covered.
+
+The earlier nine-symbol work already used the projective line, matching, complementary ports, grids and deleted zero. A short search can find a schedule at eleven. The uniform argument and its explicit record instance survive the prior-art challenge together. Walker’s same-width design cannot lose a row. Yuan’s wider design cannot lose one after any projection to 146 columns. Symbol frequencies also exclude projection and deletion from standard three-block Sherwood expansions. No literal CLS matrix is claimed to have been tested.
+
+The designated CSV returned HTTP 200 at 00:27:57 UTC on 29 December 2026. The minimum over all 51 eligible entries is 3971. The historical series agrees, with all 41 applicable original entries checked and human corroboration at 181 and 184. The two additional live rows since the frozen claim do not affect the comparison. No prior tie or stronger construction was found in the documented search. The large secondary cells export and thesis were unavailable directly. The reviewer checked the underlying families, publication formulas and related records. Neither is a missing required table. No assertion of exhaustive literature coverage, broad priority, optimality or external acceptance is made.

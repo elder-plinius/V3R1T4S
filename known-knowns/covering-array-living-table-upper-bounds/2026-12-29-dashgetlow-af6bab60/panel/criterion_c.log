@@ -1,0 +1,2 @@
+../claim/array.txt N=3970 k=146 triples=508080 cells=676254480 missing=0 singles=88506753 min_singles_per_row=340 min_disjoint_per_row=3
+../claim/yuan.txt N=3971 k=192 triples=1161280 cells=1545663680 missing=0 singles=36981560 min_singles_per_row=6816 min_disjoint_per_row=57

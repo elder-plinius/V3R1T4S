@@ -1,0 +1,16 @@
+sha256 live 330e89d7304b6cd18d66a046c2307a3efcacb19e40eb06a6c93936d6f1709844 array 19829733fe4ee893224a7f42e9c52e7d5d2cda5190cd536c259d840c75e15881
+all/eligible/frozen/derived/Bergeron/Numaro: total | t3v11 | wide enough | best | ties
+20326 73 52 3971 [('181', 'CITED'), ('192', 'VERIFIED')]
+20126 72 51 3971 [('181', 'CITED'), ('192', 'VERIFIED')]
+13641 48 41 3971 [('181', 'CITED')]
+1483 2 2 10461 [('20726', None)]
+78 12 0 None []
+40 0 0 None []
+least by conditioning + alphabet collapse, different t or v: (4378, 3, 12, 183, 4378)
+expected missing under iid uniform: 34217207.23409328
+m=5 schedule, 20 pair witnesses and 110 parity witnesses OK
+cyclic schedules m=6..40 OK
+secants, matching [(0, 4), (1, 3), (5, 10), (6, 9), (7, 8)] [(0, 4), (1, 3), (5, 10), (6, 9), (7, 8), (2, 11)]
+all construction entries agree
+transcript c997439091a6cf98c372f8c35eb2f2263a19eb807277978246347714b9e816b5 58 C 48 only transcript set() only import set()
+historical C and extra rows match
