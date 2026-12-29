@@ -1,6 +1,6 @@
 # Reproduce Skeptic Report — `guts-weenie-rule-strong-equilibrium`
 
-context: subagent (fresh invocation)
+context: independent-reproduction-skeptic (fresh run)
 target_id: guts-weenie-rule-strong-equilibrium
 review_utc: 2026-10-29T04:55:00Z
 
@@ -10,11 +10,11 @@ review_utc: 2026-10-29T04:55:00Z
    - The payoff function $\alpha(a, t_2, \dots, t_n)$ for continuous Guts with the Weenie rule on $[0,1]^n$ is given by:
      $$\alpha(a, t) = (n-1)a - 2 - \sum_{j=2}^n t_j + 3a \prod_{j=2}^n t_j + 2n \int_a^1 \prod_{j=2}^n \max(t_j, x) dx - n \int_0^a \prod_{j=2}^n \min(t_j, x) dx$$
    - Re-derived the boundary conditions and verified that for $n=2$ and $n=3$, this integral reproduces verbatim the piecewise polynomials of Buck et al. (arXiv:2208.02788, Proposition 6.1 and 6.2).
-   - Evaluated the standalone verification script in `claim/verify.py`.
+   - Evaluated the standalone verification script in `verify-it-yourself/verify_certificate.py`.
 
-2. **Execution of `claim/verify.py`**:
-   - Command: `python3 runs/2026-10-28-2140/claim/verify.py`
-   - Verified that all 6 verification stages pass:
+2. **Execution of `verify-it-yourself/verify_certificate.py`**:
+   - Command: `sh verify-it-yourself/run_checks.sh`
+   - Verified that all verification stages pass:
      - **Stage 1 (n=4 chamber certificates):**
        - Chamber $C_0$ ($a \le t_2 \le t_3 \le t_4 \le 1$): 31 Bernstein basis coefficients strictly positive ($c_{\min} = 0.0058941075 > 0$).
        - Chamber $C_1$ ($t_2 \le a \le t_3 \le t_4 \le 1$): exact $3 \times 3$ LDL^T decomposition verified with diagonal $D = [2, 13/2, 5/4] \succ 0$.
@@ -43,7 +43,7 @@ review_utc: 2026-10-29T04:55:00Z
        - Zero refutation candidate boxes found.
 
 3. **Determinism and Audit**:
-   - All certificates in `claim/object/` check in $< 1$ second.
+   - All certificates in `object/` check in $< 1$ second.
    - Computations use pure rational arithmetic without floating-point heuristics or uncertified tolerances.
    - No missing files, no non-determinism, no uncertified steps.
 

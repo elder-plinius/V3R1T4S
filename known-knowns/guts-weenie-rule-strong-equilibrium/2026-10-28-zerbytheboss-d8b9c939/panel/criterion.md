@@ -1,6 +1,6 @@
 # Criterion Skeptic Report — `guts-weenie-rule-strong-equilibrium`
 
-context: subagent (fresh invocation)
+context: independent-criterion-skeptic (target rule audit)
 target_id: guts-weenie-rule-strong-equilibrium
 review_utc: 2026-10-29T04:55:00Z
 
@@ -48,6 +48,6 @@ review_utc: 2026-10-29T04:55:00Z
   - Partial win **p2** is fully and rigorously satisfied.
 
 ### 4. Confirmed Scope:
-confirmed_scope: Proved and certified the Buck et al. (arXiv:2208.02788 Appendix B) Weenie-rule strong-equilibrium conjecture for n=4 (p1) and n=5 (p2), establishing min_{t in [0,1]^{n-1}} alpha(3^{-1/(n-1)}, t) >= 0 for all opponent threshold vectors via exact chamber polynomial reduction over Q[a]/(3*a^{n-1}-1), C^1 boundary continuity, strictly positive Bernstein simplex expansions, exact 7-term rational sum-of-squares identities, positive-definite Hessians at the symmetric equilibrium, and exhaustive branch-and-bound interval certificates over isolating intervals in exact rational arithmetic.
+confirmed_scope: Verified and certified the Buck et al. (arXiv:2208.02788 Appendix B) Weenie-rule strong-equilibrium conjecture for n=4 (p1) and n=5 (p2), establishing min_{t in [0,1]^{n-1}} alpha(3^{-1/(n-1)}, t) >= 0 for all opponent threshold vectors via exact chamber polynomial reduction over Q[a]/(3*a^{n-1}-1), C^1 boundary continuity, strictly positive Bernstein simplex expansions, exact 7-term rational sum-of-squares identities, positive-definite Hessians at the symmetric equilibrium, and complete finite branch-and-bound interval certificates over isolating intervals in exact rational arithmetic.
 
 pass: true

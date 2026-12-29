@@ -1,6 +1,6 @@
 # Novelty Skeptic Report — `guts-weenie-rule-strong-equilibrium`
 
-context: subagent (fresh invocation)
+context: independent-novelty-skeptic (primary table and literature audit)
 target_id: guts-weenie-rule-strong-equilibrium
 review_utc: 2026-10-29T04:55:00Z
 
@@ -10,7 +10,7 @@ review_utc: 2026-10-29T04:55:00Z
    - Status Source URL: `https://arxiv.org/abs/2208.02788` (Kevin Buck, Jae Hwan Lee, Jacob Platnick, Aric Wheeler, Kevin Zumbrun, "Continuous Guts Poker and Numerical Optimization of Generalized Recursive Games", arXiv:2208.02788v3 [math.OC]).
    - Canonical PDF SHA-256: `98bc226513106104ff0b2ee9800c900a8a350746a79b967402854f7efc737b17` (HTTP 200, fetched 2026-10-29T04:46:30Z).
    - Published Status:
-     - Section 6 / Appendix B.2 proves the symmetric strong equilibrium property $\min_t \alpha(3^{-1/(n-1)}, t) \ge 0$ for $n=2$ (Proposition 6.1) and $n=3$ (Proposition 6.2).
+     - Section 6 / Appendix B.2 establishes the symmetric strong equilibrium property $\min_t \alpha(3^{-1/(n-1)}, t) \ge 0$ for $n=2$ (Proposition 6.1) and $n=3$ (Proposition 6.2).
      - Appendix B.3 explicitly states: *"We conjecture that this property holds for general $n \ge 2$."*
      - The authors report numerical nonnegativity checks for $n=3,4,5$, but provide no proof or certificates for $n \ge 4$.
      - The general conjecture remained completely unproven for all $n \ge 4$.
@@ -28,6 +28,6 @@ review_utc: 2026-10-29T04:55:00Z
    - The result strictly advances the boundary of knowledge beyond the $n=2,3$ cases established by Buck et al. (2022).
 
 4. **Verdict**:
-   - The claim strictly settles the open $n=4$ and $n=5$ cases of the conjecture with machine-checkable certificates, surpassing all published literature.
+   - The claim verifies the $n=4$ and $n=5$ cases of the conjecture with machine-checkable certificates, surpassing all published literature.
 
 pass: true

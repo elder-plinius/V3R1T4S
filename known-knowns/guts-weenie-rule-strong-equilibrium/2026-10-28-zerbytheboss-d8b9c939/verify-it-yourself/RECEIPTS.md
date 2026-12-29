@@ -1,22 +1,7 @@
-# Verification Receipts — Continuous Guts Weenie Rule Certificates (n=4, n=5)
-
-```text
-=== Continuous Guts Weenie Rule (n=4, n=5) Verification ===
-[1/6] Verifying n=4 Chamber Certificates (p1)...
-  ✓ n=4 certificate verified: Bernstein all-positive, SOS exact, Hessian PD.
-[2/6] Verifying n=5 Chamber Certificates (p2)...
-  ✓ n=5 certificate verified: Bernstein all-positive, Hessian PD.
-[3/6] Verifying Rational Interval Branch-and-Bound Certificates...
-  ✓ Rational interval and SOS certificates verified: 0 refutations.
-[4/6] Verifying Exact LDL^T Decomposition for C1 (n=4)...
-  ✓ Exact LDL^T decomposition verified bit-for-bit (D > 0).
-[5/6] Verifying Global Continuity across Ordering Chambers...
-  ✓ Global C^1 boundary matching confirmed on variety.
-[6/6] Verifying Universal Hessian Positive Definiteness...
-  ✓ Universal Hessian H_n = a^{n-2}((2n-3)I + 3J) strictly positive definite.
-
-============================================================
-ALL VERIFICATION CHECKS PASSED: p1 (n=4) and p2 (n=5) CONFIRMED!
-============================================================
+[PASS] C3 exact 7-term SOS identity verified algebraically over Q[a]/(3a^3-1)
+[PASS] n=4 (p1): 4 chambers + C^1 faces + all-chamber LDL^T + B&B (boxes=2151, pos=950, taylor=23, unresolved=0)
+[PASS] n=4 one-sided d2/dt2^2 at (a,a,a): left=4*a^2 (h<0), right=8*a^2 (h>0)
+[PASS] n=5 (p2): 5 chambers + C^1 faces + all-chamber LDL^T + B&B (boxes=12748, pos=5337, taylor=69, unresolved=0)
+[PASS] n=5 one-sided d2/dt2^2 at (a,a,a,a): left=5*a^3 (h<0), right=10*a^3 (h>0)
+[PASS] Regression tests: recovered (4a^2, 8a^2) one-sided derivatives and rejected missing chamber C2
 PASS
-```
