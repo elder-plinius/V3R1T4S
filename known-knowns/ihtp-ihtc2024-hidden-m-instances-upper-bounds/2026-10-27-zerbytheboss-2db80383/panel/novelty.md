@@ -1,9 +1,9 @@
 # Novelty Skeptic Report — `ihtp-ihtc2024-hidden-m-instances-upper-bounds` (`m24` Cost `30363`)
 
-context: subagent (fresh invocation)
+context: independent-novelty-skeptic (primary table and literature audit)
 
 Role: NOVELTY skeptic.
-Question under test: Does the feasible schedule in `object/sol_m24_30363.json` (`Total violations = 0`, `Total cost = 30363`) strictly beat every known upper bound for the IHTC-2024 instance `m24` across the official live status page, the 2024-2026 literature, `TROPHY_CASE.md`, and open pull requests? A tie is not a record.
+Question under test: Does the feasible schedule in `object/sol_m24_30363.json` (`Total violations = 0`, `Total cost = 30363`) strictly beat every known upper bound for the IHTC-2024 instance `m24` across the official 2026-10-27T15:11:07Z status snapshot, the 2024-2026 literature, `TROPHY_CASE.md`, and open pull requests? A tie is not a record.
 
 Note on contributor identity: Contributor handle `zerbytheboss` operates GitHub account `HindsightWise`.
 
@@ -18,12 +18,16 @@ Each primary table and repository endpoint was fetched once (HTTP 200, no retrie
 | Open pull requests | `https://api.github.com/repos/elder-plinius/V3R1T4S/pulls` | `2026-10-27T15:11:07Z` | `200` | live API | Zero open pull requests touch target `ihtp-ihtc2024-hidden-m-instances-upper-bounds` or instance `m24`. |
 
 ## 2. Literature Audit (Last 24 Months, 2024–2026)
-- **Ceschia et al. (2024–2026), Official IHTC-2024 Repository (`https://ihtc2024.github.io/ihtp/index.html`)**: The authoritative live Best Known Solution for `m24` is `30870`.
-- **Sylejmani et al. (2026), arXiv:2610.00044**: Reoptimization baselines are already reflected on the live page; no published or preprint result reports a feasible objective for `m24` below `30363`.
+- **Ceschia et al. (2024–2026), Official IHTC-2024 Repository (`https://ihtc2024.github.io/ihtp/index.html`)**: At the 2026-10-27T15:11:07Z snapshot, the listed Best Known Solution for `m24` is `30870`.
+- **Alfonso Gippini Requeijo (2026), arXiv:2610.00044** (*Improved upper bounds for five IHTC-2024 benchmark instances via exact reoptimization of the nurse-to-room layer*): Covers five other instances (`i02`, `i05`, `m01`, `m03`, `m04`); at the 2026-10-27T15:11:07Z audit, no published or preprint result reported a feasible objective for `m24` below `30363`.
 
 ## 3. Exact Novelty Comparison
-- **Official live BKS (`https://ihtc2024.github.io/ihtp/index.html`)**: `30870`
+- **Official 2026-10-27T15:11:07Z BKS (`https://ihtc2024.github.io/ihtp/index.html`)**: `30870`
 - **Candidate (`object/sol_m24_30363.json`)**: **`30363`** (`Total violations = 0`; `RoomAgeMix 70, RoomSkillLevel 0, ContinuityOfCare 2242, ExcessiveNurseWorkload 926, OpenOperatingTheater 1640, SurgeonTransfer 180, PatientDelay 5355, ElectiveUnscheduledPatients 19950`).
-- **Strict improvement**: Margin `-507` vs live BKS `30870`.
+- **Strict improvement**: Margin `-507` vs 2026-10-27T15:11:07Z table BKS `30870`.
+
+
+
+Post-submission date note (2026-12-29): Subsequent submissions on https://ihtc2024.github.io/ihtp/index.html lowered `m24` to `29693 (28/12/2026; 29697 on 27/12/2026)` (Ahmad Mahir Othman); the submitted `object/sol_m24_30363.json` claim remains dated strictly against the `2026-10-27T15:11:07Z` snapshot (`30870`).
 
 pass: true
