@@ -1,0 +1,52 @@
+{
+ "id": "glof-dates-within-a-week",
+ "name": "Glacier lake outburst floods since 2018 dated only to a window of 8 days or more (711 in the global GLOF database): narrow the date to 7 days or less with open satellite images",
+ "category": "uncharted",
+ "kind": "harvest",
+ "tractability": 4,
+ "compute_profile": "laptop-hours (windowed reads of Sentinel-1 RTC, Sentinel-2 L2A and Landsat Collection 2 cloud-optimized GeoTIFFs; a few MB per lake)",
+ "statement": "The global glacier lake outburst flood (GLOF) database of Natalie Lützow, Georg Veh and Oliver Korup (University of Potsdam; Earth System Science Data 15, 2983, 2023; newest release version 4.2, 2026-07-28, CC BY 4.0) gives each flood a reported day (Date) or a first and last possible day (Date_Min, Date_Max). Counted by the proposer on 2026-12-28 from version 4.2: 1110 entries since 2018 have a usable date or window. 214 have a known day (a reported day, or the same first and last day), 178 only a window of 1 to 7 days, 483 only a window of 8 to 31 days, 228 only a longer one, and 7 only one readable end. So 711 floods are dated only to a window of 8 days or more. Dates matter: a forecast that learns from a lake's own earlier floods can be no sharper than the dates it learns from. Sentinel-2 (every 5 days or better), Sentinel-1 radar (every 6 to 12 days, also through cloud) and Landsat are open and cover these lakes. Open task: narrow the windows. This differs from glof-not-in-potsdam-glof-database, which looks for unlisted floods and whose p3 covers only windows longer than a year.",
+ "success_criterion": "A saved bundle (scene IDs with acquisition times, one fixed measuring polygon per lake, water thresholds, code, result table) for at least 100 different floods since 2018 that have no reported day and whose window in the newest release (Date_Max minus Date_Min) is 8 days or more, where for each flood: (1) a 'before' and an 'after' image inside the listed window are at most 7 days apart; (2) between them the water area inside the polygon falls by at least 30% and by at least 0.01 km^2; (3) at least 80% of the polygon is free of cloud, shadow and lake ice in both images, or both are Sentinel-1 images of the same relative orbit; (4) same event: all usable images inside the listed window fit one single drainage, full up to 'before' and low from 'after' on, with no gap of more than 12 days between usable images or between one of them and an end of the window; where the database gives lake areas before and after the flood, the measured ones agree within 30%. If a refill or a second drainage is seen, or could hide in a longer gap, the flood is inconclusive: it is listed and does not count. And (5) the same code passes a blind test on a fixed cohort: all floods since 2018 in release 4.2 with a known day (a full Date, or Date_Min equal to Date_Max) whose listed lake areas fall by at least 30% and by at least 0.01 km^2 (135 floods by the proposer's count). None is added or dropped. (a) The method gets only a masked table: an ID, the lake position and a 31-day search window that contains the day at a randomly drawn place. Every other column is withheld (Date, Date_Min, Date_Max, lake areas, image dates, scene names, comments, references), and so is the random seed. Polygons are drawn from the masked table and the images alone, and the area comparison of (4) is left out. (b) The predictions are saved and hashed (SHA-256) before the answers are opened, and a re-run from the masked table alone gives the identical file. The code, polygons and settings are saved with them and contain no flood days. (c) Every flood in the cohort is scored and listed as hit (a window of 7 days or less that contains the day), miss (such a window without the day) or abstention (no such window). Pass: at least one third of the cohort gets a window of 7 days or less, and at least 90% of these windows are hits.",
+ "partial_wins": [
+  {
+   "id": "p1",
+   "statement": "10 floods in one RGI region meeting (1) to (4), with the blind test (5) passed."
+  },
+  {
+   "id": "p2",
+   "statement": "25 floods meeting (1) to (4), with the blind test (5) passed."
+  },
+  {
+   "id": "p3",
+   "statement": "A dating method that needs no hand work, tested blind as in (5): same fixed cohort, same masking, saving and re-run rules. Here windows may be longer than 7 days, every flood in the cohort counts, and an abstention is a miss with a length of 31 days. Pass: the windows contain the day for at least 90% of the whole cohort, and their median length is 12 days or less."
+  },
+  {
+   "id": "p4",
+   "statement": "At least 5 floods where a continuous record proves the listed window wrong: an open river gauge or lake-level record with at least one value a day that covers the whole window, shows the flood outside it and none inside, and agrees with every usable image in the window and with images from two different sensors (lake full before that flood, low after it). Images alone never prove it: a lake that drains on day 3 of a day 1 to 8 window, refills by day 7 and looks full on day 9 is not a database error. Cases without such a record are inconclusive: they are listed and do not count."
+  }
+ ],
+ "verification_method": "The skeptic re-reads the listed scenes from a public archive (Microsoft Planetary Computer, Earth Search or the Copernicus Data Space), recomputes the water area in the saved polygons with the saved thresholds, checks the gaps between usable images, and compares the windows with the newest database release. For the blind test the skeptic rebuilds the cohort from release 4.2 by the stated rule, re-runs the code where only the masked table and not the answers can be read, checks that the code and settings hold no flood days and that the prediction file has the saved SHA-256, and only then scores it. Minutes per flood.",
+ "primary_sources": [
+  "https://zenodo.org/records/23370149",
+  "https://essd.copernicus.org/articles/15/2983/2023/",
+  "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a",
+  "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+  "https://tc.copernicus.org/articles/19/1085/2025/"
+ ],
+ "status_source": "https://zenodo.org/records/7330344/latest",
+ "status_checked": "2026-12-29",
+ "disclosure": "open",
+ "angles": [
+  "Catalogue count by the proposer on 150 floods with such windows (2026-12-28, cloud percentages only, no pictures read): Sentinel-2 images with less than 60% cloud would shorten the median window from 18 to about 8 days (windows of 8 to 31 days) and from 48 to about 13 days (longer ones). About a third would reach 7 days or less without radar.",
+  "Start in the far north, where Sentinel-2 passes overlap and come more often than every 5 days.",
+  "Many ice-dammed lakes drain nearly every year: one good polygon per lake serves several floods."
+ ],
+ "pitfalls": [
+  "Many windows run from the last image with a full lake to the first with an empty one. Never take Date_Max as the flood day.",
+  "Lakes move as the glacier in front of them changes: a polygon from an earlier flood can lie in the wrong place. Check it by eye against the image before the flood.",
+  "Radar can take smooth bare ground for water. Mountain shadow inside the polygon can make a full lake look half empty.",
+  "Lake ice and floating ice make a full lake look empty in a water index.",
+  "Lakes refill and drain again: Desolation Lake in Alaska has drained at least 48 times since 1972 (Lützow and others, The Cryosphere 19, 1085, 2025). A full lake after Date_Max does not show that the listed window is wrong.",
+  "The known days are public, so a method can peek without meaning to. Keep the answers and the random seed out of its reach until the predictions are saved."
+ ]
+}
