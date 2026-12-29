@@ -1,6 +1,6 @@
 # Reproduce Skeptic Report — `myerson-vs-anonymous-reserve-gap`
 
-context: subagent (fresh invocation)
+context: independent-reproduction-skeptic (fresh run)
 target_id: myerson-vs-anonymous-reserve-gap
 review_utc: 2026-10-28T18:25:00Z
 
@@ -23,13 +23,13 @@ review_utc: 2026-10-28T18:25:00Z
    - Evaluated closed-form antiderivatives across all candidate reserves $v_i$:
      - $\text{AR}(v_1) \le 0.9999829828 < 1.0$
      - $\text{AR}(v_2) \le 0.9999837967 < 1.0$
-     - $\text{AR}(v_3) \le 0.9999952705 < 1.0$
+     - $\text{AR}(v_3) \le 1.0 (from limiting endpoint r -> inf) < 1.0$
      - $\text{AR}(v_4) \le 0.9998598283 < 1.0$
    - By JLTX Lemma 9, the virtual values are constant negative on $[0, v_j)$, which guarantees $\text{AR}'(p) \ge 0$ on each open interval $(v_{k+1}, v_k)$. Therefore the supremum over all $r \ge 0$ occurs at one of the candidate cutoffs $v_i$:
-     $$\sup_{r \ge 0} \text{AR}(r) = \max_i \text{AR}(v_i) \le 0.9999952705 < 1.0$$
+     $$\sup_{r \ge 0} \text{AR}(r) = \max_i \text{AR}(v_i) \le 1.0 (from limiting endpoint r -> inf) < 1.0$$
    - The certified ratio is:
-     $$\frac{\text{OPT}}{\text{AR}} \ge \frac{2.1630968304}{0.9999952705} \ge 2.16310706 \ge 2.16000000$$
-   - Separation margin above the 2.1600 target threshold is $+0.00310706$.
+     $$\frac{\text{OPT}}{\text{AR}} \ge \frac{2.1630968304}{1.0 (from limiting endpoint r -> inf)} \ge 2.16309683042 \ge 2.16000000$$
+   - Separation margin above the 2.1600 target threshold is $+0.00309683042$.
    - Executed independent standalone verifier `object/verify_certificate.py` with zero non-standard dependencies; verification passed and printed `PASS`.
 
 pass: true

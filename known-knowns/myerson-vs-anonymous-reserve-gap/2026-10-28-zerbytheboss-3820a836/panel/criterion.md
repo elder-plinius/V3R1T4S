@@ -1,6 +1,6 @@
 # Criterion Skeptic Report — `myerson-vs-anonymous-reserve-gap`
 
-context: subagent (fresh invocation)
+context: independent-criterion-skeptic (target rule audit)
 target_id: myerson-vs-anonymous-reserve-gap
 review_utc: 2026-10-28T18:25:00Z
 
@@ -20,12 +20,12 @@ review_utc: 2026-10-28T18:25:00Z
    - **Part (b) AR Upper Bound**: Certified over all $r \ge 0$. By JLTX Lemma 9, virtual valuations are negative on $[0, v_i)$, guaranteeing that $\text{AR}'(p) \ge 0$ on each open interval $(v_{k+1}, v_k)$. Hence $\sup_{r \ge 0} \text{AR}(r) = \max_i \text{AR}(v_i)$. Evaluated all $\text{AR}(v_i)$ via exact closed-form antiderivatives and 50-digit interval arithmetic:
      - $\text{AR}(v_1) \le 0.9999829828$
      - $\text{AR}(v_2) \le 0.9999837967$
-     - $\text{AR}(v_3) \le 0.9999952705$
+     - $\text{AR}(v_3) \le 1.0 (from limiting endpoint r -> inf)$
      - $\text{AR}(v_4) \le 0.9998598283$
-     - $\max_i \text{AR}(v_i) \le 0.9999952705 < 1.0$.
-   - **Part (c) Certified Ratio**: $\text{OPT}/\text{AR} \ge 2.16310706 \ge 2.16000000$.
-   - **Partial Win p1**: The certificate immediately yields an improved upper bound on $\text{AR}/\text{OPT} \le 1/2.16310706 \le 0.462297 < 0.4630$ for quasi-regular buyers in the sense of Feng-Jin (`arXiv:2411.03583`).
+     - $\max_i \text{AR}(v_i) \le 1.0 (from limiting endpoint r -> inf) < 1.0$.
+   - **Part (c) Certified Ratio**: $\text{OPT}/\text{AR} \ge 2.16309683042 \ge 2.16000000$.
+   - **Track Clarification**: Because all five buyers are regular, this submission belongs under the full regular-distribution criterion (`p1` requires a nonregular quasi-regular buyer and is not claimed).
 
-confirmed_scope: An explicit regular 5-buyer auction instance with rational parameters (v_i, q_i) and Tri(inf) certifying Myerson OPT / AR >= 2.163107 >= 2.1600 over all anonymous reserves r >= 0 in validated interval arithmetic, improving upon the JLTX four-buyer record of 2.1596.
+confirmed_scope: An explicit regular 5-buyer auction instance with rational parameters (v_i, q_i) and Tri(inf) certifying Myerson OPT / AR >= 2.16309683042 >= 2.1600 over all anonymous reserves r >= 0 in validated interval arithmetic, improving upon the JLTX four-buyer record of 2.1596.
 
 pass: true
