@@ -1,16 +1,13 @@
-context: subagent
+context: independent-novelty-skeptic (primary table and literature audit)
 
-# Skeptic Novelty Report: Complex Line Packings
+# Skeptic Novelty Report: Complex Line Packing (5, 47)
 
-Independent novelty audit comparing discovered configurations against the live leaderboard:
+Independent novelty audit comparing `object/5x47_v3r1t4s.txt` against the live README leaderboard and public PRs:
 
-1. **Leaderboard Baseline**:
-   - Compared against live repository `https://github.com/gnikylime/GameofSloanes` (README table at master commit):
-   - $(d=5, n=47)$: previous best was `0.53660699` (`oai`); candidate achieves `0.53654835...` ($\Delta \mu = 5.86 \times 10^{-5} > 10^{-8}$).
-   - $(d=6, n=40)$: previous best was `0.42511243` (`oai`); candidate achieves `0.42506066...` ($\Delta \mu = 5.17 \times 10^{-5} > 10^{-8}$).
-   - $(d=6, n=41)$: previous best was `0.43054987` (`oai`); candidate achieves `0.43048184...` ($\Delta \mu = 6.80 \times 10^{-5} > 10^{-8}$).
-   - $(d=4, n=11)$: previous best was `0.42514727` (`bmem`); candidate achieves `0.42514703...` ($\Delta \mu = 2.32 \times 10^{-7} > 10^{-8}$).
-2. **Acceptance Threshold**:
-   - All improvements strictly exceed the maintainers' acceptance resolution of $10^{-8}$.
+1. **Leaderboard Baseline (`2026-10-30T11:20:00Z`)**:
+   - Merged `https://github.com/gnikylime/GameofSloanes` README table for $(d=5, n=47)$ lists `0.53660699` (`oai`).
+   - Candidate achieves `0.5365483510672764` (`0.5365483510672764280564821576972643110073`), lowering the merged README row by $\Delta \mu = 5.86389 \times 10^{-5} > 10^{-8}$.
+2. **Unmerged PR #14 Note**:
+   - `https://github.com/gnikylime/GameofSloanes/pull/14` (Dustin Mixon) contains an unmerged `5x47` packing giving `0.5289906413`. Per the target definition, the comparison bar is the merged README leaderboard table (`0.53660699`), while PR #14 is explicitly credited and disclosed.
 
 pass: true

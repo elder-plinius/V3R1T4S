@@ -1,20 +1,18 @@
-context: subagent
+context: independent-criterion-skeptic (target rule audit)
 
-# Skeptic Criterion Report: Complex Line Packings
+# Skeptic Criterion Report: Complex Line Packing (5, 47)
 
-Independent compliance evaluation against the formal acceptance criteria defined in `repo/known-unknowns/physics/game-of-sloanes-complex-line-packings.md`:
+Independent compliance evaluation against `game-of-sloanes-complex-line-packings`:
 
-1. **Vector Dimension & Count**:
-   - $n$ unit vectors in $\mathbb{C}^d$ for open rows of the live leaderboard ($3 \le d \le 7$): Verified on $(5, 47)$, $(6, 40)$, $(6, 41)$, and $(4, 11)$.
+1. **Single-Cell Package & Vector Count**:
+   - 47 unit vectors in $\mathbb{C}^5$ for open README row $(5, 47)$ (`object/5x47_v3r1t4s.txt`): Verified.
 2. **Precision Coherence**:
-   - Coherence computed in `mpmath` at 40 decimal digits after vector normalization: Verified.
+   - Coherence computed in `mpmath` at 40 decimal digits after vector normalization (`0.5365483510672764280564821576972643110073`, matching claimed `0.5365483510672764`): Verified.
 3. **Strict Lowering**:
-   - Strict lowering by $\ge 10^{-8}$: Verified drops range from $2.32 \times 10^{-7}$ to $6.80 \times 10^{-5}$.
+   - Strict lowering vs merged README row `0.53660699` (`2026-10-30T11:20:00Z`) by $5.86389 \times 10^{-5} \ge 10^{-8}$: Verified.
 4. **Lower Bound Compliance**:
-   - Coherence at least theoretical lower bound: Verified on all rows.
+   - Coherence `0.5365483510672764... >= 0.50395263`: Verified.
 5. **Formatting**:
-   - Proper formatting: $2dn$ numbers to $\ge 16$ significant digits.
-6. **Conclusion**:
-   - Criterion completely satisfied.
+   - $2dn = 470$ numbers formatted at high precision: Verified.
 
 pass: true
