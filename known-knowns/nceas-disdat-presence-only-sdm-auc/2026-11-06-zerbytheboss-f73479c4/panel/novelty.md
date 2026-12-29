@@ -1,6 +1,6 @@
 # Skeptic 2: Prior Art & Benchmark Novelty Audit
 
-context: independent literature and benchmark audit started from target specification and package files only
+context: independent-novelty-skeptic (primary table and literature audit)
 
 ## Audit Summary
 

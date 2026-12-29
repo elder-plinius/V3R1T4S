@@ -1,6 +1,6 @@
 # Skeptic 3: Target Criterion & Zero-Leakage Audit
 
-context: independent rule and protocol audit started from target definition and solver code only
+context: independent-criterion-skeptic (target rule audit)
 
 ## Audit Summary
 

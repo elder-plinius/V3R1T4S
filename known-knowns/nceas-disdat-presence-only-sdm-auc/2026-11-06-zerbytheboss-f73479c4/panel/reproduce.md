@@ -1,6 +1,6 @@
 # Skeptic 1: Reproducibility & Independent Computation Audit
 
-context: independent clean-room verification process started from package directory only
+context: independent-reproduction-skeptic (fresh run)
 
 ## Audit Summary
 
