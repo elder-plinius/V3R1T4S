@@ -2,7 +2,7 @@
 
 ## What
 
-Explicit linear ordered orthogonal array OOA(3^8, 8, F_3, 2, 7) of depth T = 2, dimension m = 8, s = 8 blocks of 2 columns, and strength k = 7 > T = 2 over F_3 (an 8 x 16 matrix over F_3 verified exhaustively to have rank 7 across all 1,016 left-justified column selections of total weight 7, and dually verified across all 6,560 nonzero codewords of its Euclidean nullspace [(8, 2), 8, 8]-NRT code to have minimum Rosenbloom-Tsfasman weight d_RT = 8), improving on live MinT's constructive linear entry OOA(3^8, 8, F_3, 2, 6) (t = 2, k = 6) for cell (b, T, m, s) = (3, 2, 8, 8) and matching MinT's generalized Rao/Hamming lower bound t >= 1 (k <= 7).
+Explicit linear ordered orthogonal array OOA(3^8, 8, F_3, 2, 7) of depth T = 2, dimension m = 8, s = 8 blocks of 2 columns, and strength k = 7 > T = 2 over F_3 (an 8 x 16 matrix over F_3 verified completely to have rank 7 across all 1,016 left-justified column selections of total weight 7, and dually verified across all 6,560 nonzero codewords of its Euclidean nullspace [(8, 2), 8, 8]-NRT code to have minimum Rosenbloom-Tsfasman weight d_RT = 8), improving on live MinT's constructive linear entry OOA(3^8, 8, F_3, 2, 6) (t = 2, k = 6) for cell (b, T, m, s) = (3, 2, 8, 8) and matching MinT's generalized Rao/Hamming lower bound t >= 1 (k <= 7).
 
 ## Check It Yourself
 

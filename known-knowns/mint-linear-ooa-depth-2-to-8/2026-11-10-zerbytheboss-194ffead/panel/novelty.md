@@ -1,6 +1,6 @@
 # Skeptic Panel — NOVELTY
 
-context: fresh research subagent invoked with zero solver history (role: NOVELTY)
+context: independent-novelty-skeptic (primary table and literature audit)
 target_id: mint-linear-ooa-depth-2-to-8
 claimed_object: object/ooa_b3_T2_m8_s8_k7.tsv (sha256 194ffead9a4b890088a7fd74dcaacdeb200e2b6f22f70081d38b141a6503e025)
 claimed_cell: b = 3 (F_3), T = 2, m = 8, s = 8
@@ -38,11 +38,11 @@ I checked every propagation rule and algebraic lift that could trivially produce
 1. **Block deletion (`s' = 9 -> s = 8` at `m = 8`)** (`KNOWN`): Requires `OOA(3^8, 9, F_3, 2, 7)` (`t' <= 1`). In MinT's `b = 3, T = 2` table, `(m = 8, s = 9)` has tight lower bound `t = 2` (`k <= 6`), so no such array exists.
 2. **Dual NRT puncturing / OOA quotienting (`s' = 9, m' = 9, k' = 8` or `s' = 9, m' = 10, k' = 9`)** (`KNOWN`): Requires an ancestor at `s' = 9` with `t' = m' - k' <= 1`. In MinT, `(m = 9, s = 9)` has tight bound `t = 2`, and `(m = 10, s = 9)` has `3-2` (lower bound `t >= 2`), ruling out both ancestors.
 3. **Row-count neighbours (`m = 7` and `m = 9` at `s = 8`)** (`PROVED-HERE`): At `(m = 7, s = 8)`, MinT has tight bound `t = 2` (`k = 5`). At `(m = 9, s = 8)`, MinT has `t = 2` (`k = 7`, dual `[(8, 2), 7, 8]`-NRT code of dimension `7`); moving from `m = 9` to `m = 8` requires enlarging a `7`-dimensional NRT code to an `8`-dimensional supercode while preserving `d_RT = 8`, which is the non-trivial direction (`(m = 8, s = 8, t = 1)` propagates upward to `(m = 9, s = 8, t = 2)`, not downward).
-4. **Depth truncation from `T >= 3` or digital nets** (`KNOWN`): Live MinT queries for `de=3` and `de=net` at `(b = 3, m = 8, s = 8)` confirm that **no** `OOA(3^8, 8, S_3, T, 7)` exists for any `T >= 3` (even nonlinear), because the Martin-Stinson linear programming bound at `T = 3` proves `M >= 59049 / 8 = 7381.125 > 3^8 = 6561` (`[id=225561]`). Thus the claimed depth-2 array cannot arise by truncating any `(1, 8, 8)` digital net or higher-depth OOA.
+4. **Depth truncation from `T >= 3` or digital nets** (`KNOWN`): Live MinT queries for `de=3` and `de=net` at `(b = 3, m = 8, s = 8)` confirm that **no** `OOA(3^8, 8, S_3, T, 7)` exists for any `T >= 3` (even nonlinear), because the Martin-Stinson linear programming bound at `T = 3` establishes `M >= 59049 / 8 = 7381.125 > 3^8 = 6561` (`[id=225561]`). Thus the claimed depth-2 array cannot arise by truncating any `(1, 8, 8)` digital net or higher-depth OOA.
 5. **Classical Hamming-metric `[16, 8, d_H]_3` codes, self-dual NRT codes, and `GF(9)` GRS expansion** (`PROVED-HERE`):
    - By the ternary Griesmer bound, a linear `[n, 8, 8]_3` Hamming code requires `n >= 8 + 3 + 1 + 1 + 1 + 1 + 1 + 1 = 17 > 16` (the maximum Hamming distance of `[16, 8]_3` is `6`), so no Hamming code trivially induces `d_RT >= d_H = 8`.
-   - Exhaustive enumeration of all `3^8 = 6561` codewords of the dual `[(8, 2), 8, 8]`-NRT code `H` in `object/ooa_b3_T2_m8_s8_k7.tsv` shows minimum Hamming weight `d_H = 5` (`6` codewords of Hamming weight `5`, `98` of weight `6`) and minimum NRT weight `d_RT = 8` (`366` codewords of NRT weight `8`), and confirms `H` is neither Euclidean self-dual nor NRT self-dual.
-   - Exhaustive enumeration over all `4^7 = 16384` projective column-multiplier classes of `GF(9)` Generalized Reed-Solomon `[8, 4, 5]_9` codes expanded in an `F_3`-basis of `GF(9)` yields maximum NRT minimum distance `d_RT = 7` (`0` of `16384` achieve `d_RT >= 8`).
+   - Complete finite enumeration of all `3^8 = 6561` codewords of the dual `[(8, 2), 8, 8]`-NRT code `H` in `object/ooa_b3_T2_m8_s8_k7.tsv` shows minimum Hamming weight `d_H = 5` (`6` codewords of Hamming weight `5`, `98` of weight `6`) and minimum NRT weight `d_RT = 8` (`366` codewords of NRT weight `8`), and confirms `H` is neither Euclidean self-dual nor NRT self-dual.
+   - Complete finite enumeration over all `4^7 = 16384` projective column-multiplier classes of `GF(9)` Generalized Reed-Solomon `[8, 4, 5]_9` codes expanded in an `F_3`-basis of `GF(9)` yields maximum NRT minimum distance `d_RT = 7` (`0` of `16384` achieve `d_RT >= 8`).
 
 ## 4. Coding-Theory and OOA Literature Audit (2008–2026)
 

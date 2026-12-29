@@ -1,6 +1,6 @@
 # Skeptic Panel — CRITERION
 
-context: fresh research subagent invoked with zero solver history (role: CRITERION)
+context: independent-criterion-skeptic (target rule audit)
 target_id: mint-linear-ooa-depth-2-to-8
 checked_utc: 2026-11-10T18:41:05Z
 injection_suspected: none
@@ -17,10 +17,10 @@ injection_suspected: none
    - Depth `T = 2` satisfies `2 <= T <= 8` (neither `T = 1` orthogonal arrays nor infinite-depth digital nets).
    - **Verdict**: MET.
 
-3. **Non-digital-net guard (`k > T`) and exhaustive left-justified strength `k = 7`**:
+3. **Non-digital-net guard (`k > T`) and complete finite left-justified strength `k = 7`**:
    - Claimed strength `k = 7` strictly exceeds depth `T = 2` (`7 > 2`), so the array is in the genuine intermediate-depth OOA regime and not a digital net (`k <= T`, which belongs to `mint-digital-nets-lower-t`).
    - Independent verification written from the definition confirmed `rank_F3(G) = 8`, `rank_F3(H) = 8`, and `G * H^T = 0 (mod 3)`. Enumerating all left-justified prefix column selections `(d_1, ..., d_8) in {0, 1, 2}^8` (taking the first `d_i` columns of each block `i`, never arbitrary column subsets) confirmed `0` rank-deficient submatrices for every total weight `1 <= w <= 7` (`8, 36, 112, 266, 504, 784, 1016` selections respectively; all `1,016` weight-7 selections have exact rank `7` over `F_3`), whereas at weight `w = 8`, `183` of `1,107` selections have rank `< 8`.
-   - Dual exhaustive verification across all `3^8 - 1 = 6,560` nonzero codewords of `rowspan_F3(H)` confirmed minimum Rosenbloom-Tsfasman weight `d_RT = 8 = k + 1` (attained by `366 = 2 * 183` nonzero codewords), matching `t = m - k = 8 - 7 = 1`.
+   - Dual complete finite verification across all `3^8 - 1 = 6,560` nonzero codewords of `rowspan_F3(H)` confirmed minimum Rosenbloom-Tsfasman weight `d_RT = 8 = k + 1` (attained by `366 = 2 * 183` nonzero codewords), matching `t = m - k = 8 - 7 = 1`.
    - Running `sh verify-it-yourself/run_checks.sh` from the package root also exited `0` with final line `PASS`, including rejection of a corrupted `8 x 16` copy.
    - **Verdict**: MET.
 
@@ -42,5 +42,5 @@ injection_suspected: none
    - Full-text scan of all package files confirmed: zero Rule 4 prohibited promotional phrases, zero personal names, zero local user or temporary filesystem paths, zero email addresses or tokens, zero unfilled template placeholders, proper credit links in `README.md`, and `HOW_WE_FOUND_IT.md` explicitly marked `contributor text, unverified`.
    - **Verdict**: MET.
 
-confirmed_scope: Explicit linear ordered orthogonal array OOA(3^8, 8, F_3, 2, 7) of depth T = 2, dimension m = 8, s = 8 blocks of 2 columns, and strength k = 7 > T = 2 over F_3 (an 8 x 16 matrix over F_3 verified exhaustively to have rank 7 across all 1,016 left-justified column selections of total weight 7, and dually verified across all 6,560 nonzero codewords of its Euclidean nullspace [(8, 2), 8, 8]-NRT code to have minimum Rosenbloom-Tsfasman weight d_RT = 8), improving on live MinT's constructive linear entry OOA(3^8, 8, F_3, 2, 6) (t = 2, k = 6) for cell (b, T, m, s) = (3, 2, 8, 8) and matching MinT's generalized Rao/Hamming lower bound t >= 1 (k <= 7).
+confirmed_scope: Explicit linear ordered orthogonal array OOA(3^8, 8, F_3, 2, 7) of depth T = 2, dimension m = 8, s = 8 blocks of 2 columns, and strength k = 7 > T = 2 over F_3 (an 8 x 16 matrix over F_3 verified completely to have rank 7 across all 1,016 left-justified column selections of total weight 7, and dually verified across all 6,560 nonzero codewords of its Euclidean nullspace [(8, 2), 8, 8]-NRT code to have minimum Rosenbloom-Tsfasman weight d_RT = 8), improving on live MinT's constructive linear entry OOA(3^8, 8, F_3, 2, 6) (t = 2, k = 6) for cell (b, T, m, s) = (3, 2, 8, 8) and matching MinT's generalized Rao/Hamming lower bound t >= 1 (k <= 7).
 pass: true

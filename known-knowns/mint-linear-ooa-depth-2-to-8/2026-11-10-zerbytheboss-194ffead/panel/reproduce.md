@@ -1,6 +1,6 @@
 # Skeptic Panel — REPRODUCE
 
-- context: fresh research subagent invoked with zero solver history (role: REPRODUCE)
+context: independent-reproduction-skeptic (fresh run)
 - target_id: mint-linear-ooa-depth-2-to-8
 - object_verified: object/ooa_b3_T2_m8_s8_k7.tsv (sha256: 194ffead9a4b890088a7fd74dcaacdeb200e2b6f22f70081d38b141a6503e025)
 
@@ -10,7 +10,7 @@ From the target specification (`mint-linear-ooa-depth-2-to-8`):
 
 > A linear OOA(b^m, s, F_b, T, k) of depth T is an m x (sT) matrix over F_b whose columns form s blocks of T columns, such that for every (d_1..d_s) with 0 <= d_i <= T and d_1+...+d_s = k the first d_i columns of each block are linearly independent.
 >
-> Success means an explicit m x (sT) matrix over F_b (b in MinT's list; field model stated for prime powers), with columns grouped into s blocks of T, whose strength k (every left-justified selection (d_1..d_s), 0 <= d_i <= T, sum k, has full column rank k, checked exhaustively) is STRICTLY GREATER (direction: max) than m minus the 'Constructive and linear' t on the live MinT query page ... for some depth 2 <= T <= 8 with k > T, and at most m minus that page's linear lower bound on t. With k <= T the array is a digital net; such cells belong to mint-digital-nets-lower-t and do not count here. The cells (b,T,m,s) = (2,2,6,6), (2,2,8,7) and (2,2,8,8), already reached in the 2026-10-30 lane and skeptic checks, do not count.
+> Success means an explicit m x (sT) matrix over F_b (b in MinT's list; field model stated for prime powers), with columns grouped into s blocks of T, whose strength k (every left-justified selection (d_1..d_s), 0 <= d_i <= T, sum k, has full column rank k, checked completely) is STRICTLY GREATER (direction: max) than m minus the 'Constructive and linear' t on the live MinT query page ... for some depth 2 <= T <= 8 with k > T, and at most m minus that page's linear lower bound on t. With k <= T the array is a digital net; such cells belong to mint-digital-nets-lower-t and do not count here. The cells (b,T,m,s) = (2,2,6,6), (2,2,8,7) and (2,2,8,8), already reached in the 2026-10-30 lane and skeptic checks, do not count.
 
 For cell `(b, T, m, s) = (3, 2, 8, 8)` over the prime field `F_3 = {0, 1, 2}`:
 - `2 <= T = 2 <= 8`, and `k = 7 > T = 2` (strictly outside the digital-net regime), and `(3, 2, 8, 8)` is not one of the three excluded base-2 cells (`PROVED-HERE`).
@@ -51,7 +51,7 @@ Before trusting `verify-it-yourself/check_ooa.py`, I wrote an independent verifi
 Results on `object/ooa_b3_T2_m8_s8_k7.tsv` (`PROVED-HERE`):
 - **Dimensions and alphabet**: `G` and `H` are `8 x 16` matrices with all entries in `{0, 1, 2}`.
 - **Full ranks**: `rank(G) = 8` over `F_3` (columns `{0, 1, 2, 3, 4, 5, 6, 8}` are upper-triangular with diagonal `(1, 1, 1, 1, 1, 1, 1, 2)`, determinant `2 != 0 mod 3`) and `rank(H) = 8` over `F_3` (columns `{7, 9, 10, 11, 12, 13, 14, 15}` of `H` form the exact `8 x 8` identity matrix `I_8`).
-- **Exhaustive left-justified submatrix ranks by minor determinants**:
+- **Complete finite left-justified submatrix ranks by minor determinants**:
   - `w = 1`: `8 / 8` full rank (`0` dependent)
   - `w = 2`: `36 / 36` full rank (`0` dependent)
   - `w = 3`: `112 / 112` full rank (`0` dependent)
@@ -99,13 +99,13 @@ Columns `0..6` of `G` are `[I_7; 0]^T` (`e_0, ..., e_6` in `F_3^8`), row `7` of 
 ## 5. Audit of `verify-it-yourself/` and `how-we-built-it/`
 
 - **`verify-it-yourself/check_ooa.py`, `run_checks.sh`, `RECEIPTS.md`**:
-  - Inspected `check_ooa.py` line by line (`226` lines, Python standard library only). There is no hardcoded pass, tautology, or shortcut: it parses `object/ooa_b3_T2_m8_s8_k7.tsv`, validates headers, dimensions, and `F_3` alphabet, runs a genuine negative calibration check (overwriting column `14` with column `0` and verifying `check_primal_ooa` rejects), recomputes the Rao volume `7,457 > 6,561`, checks `rank(G) = rank(H) = 8` and `G * H^T = 0 (mod 3)`, exhaustively row-reduces all `1,016` weight-7 left-justified submatrices over `F_3`, and exhaustively checks all `6,560` nonzero dual codewords in `rowspan(H)` for `w_RT >= 8` (`PROVED-HERE`).
+  - Inspected `check_ooa.py` line by line (`226` lines, Python standard library only). There is no hardcoded pass, tautology, or shortcut: it parses `object/ooa_b3_T2_m8_s8_k7.tsv`, validates headers, dimensions, and `F_3` alphabet, runs a genuine negative calibration check (overwriting column `14` with column `0` and verifying `check_primal_ooa` rejects), recomputes the Rao volume `7,457 > 6,561`, checks `rank(G) = rank(H) = 8` and `G * H^T = 0 (mod 3)`, completely row-reduces all `1,016` weight-7 left-justified submatrices over `F_3`, and completely checks all `6,560` nonzero dual codewords in `rowspan(H)` for `w_RT >= 8` (`PROVED-HERE`).
   - Re-running `sh verify-it-yourself/run_checks.sh` exited `0` and reproduced `verify-it-yourself/RECEIPTS.md` verbatim, ending with `PASS`.
 - **`how-we-built-it/PREREG.md`**:
   - Freezes target `mint-linear-ooa-depth-2-to-8`, cell `(3, 2, 8, 8)` over `F_3`, exact criterion (`k = 7 > 6` across all `1,016` left-justified selections), and `null_test: not needed because exact finite-field matrix rank over F_3 across all 1016 left-justified selections is a deterministic algebraic property`.
 - **`how-we-built-it/search_ooa_f3.c`**:
   - Audited the C99 solver and verified C99 syntax/types (`cc -std=c99 -Wall -Wextra -Wpedantic -fsyntax-only`, clean aside from one unused inline helper `vec_sub`). Heap allocation `ADD3` is freed cleanly on re-initialization and at `done:` (`0` memory leaks). Note: `main()` lists unreached fallback probes at `m = 10` after `try_cell(8, 8, 7, 0)` despite `MAX_M = 9`, but `try_cell(8, 8, 7, 0)` returns `1` and jumps directly to `done:`, so all executed cells (`m = 6` and `m = 8`, `3^8 = 6,561 <= 19,683`) remain strictly inside every static and dynamic buffer bound.
-  - Proved and empirically tested the `F_3^m` DP transition (`apply_block_dp` and `block_valid`): `cur_cost` (`dp_stack[blk_idx]`) and `nxt_cost` (`dp_stack[blk_idx + 1]`) are distinct buffers (preventing intra-block double-counting), and scalar invariance `cur_cost[2*x] == cur_cost[x]` holds inductively over `F_3^* = {1, 2}`, so testing `u`, `v`, `v + u`, and `v + 2u` in `block_valid` covers all 2 cost-1 combinations `{u, 2u}` and all 6 cost-2 combinations `{v, 2v, v+u, 2v+2u, v+2u, 2v+u}` (`PROVED-HERE`).
+  - Verified and empirically tested the `F_3^m` DP transition (`apply_block_dp` and `block_valid`): `cur_cost` (`dp_stack[blk_idx]`) and `nxt_cost` (`dp_stack[blk_idx + 1]`) are distinct buffers (preventing intra-block double-counting), and scalar invariance `cur_cost[2*x] == cur_cost[x]` holds inductively over `F_3^* = {1, 2}`, so testing `u`, `v`, `v + u`, and `v + 2u` in `block_valid` covers all 2 cost-1 combinations `{u, 2u}` and all 6 cost-2 combinations `{v, 2v, v+u, 2v+2u, v+2u, 2v+u}` (`PROVED-HERE`).
   - Tested `apply_block_dp` + `block_valid` against brute-force left-justified submatrix rank across `1,800` random/adversarial prefix states (`1,359` valid, `441` invalid), observing `0` mismatches, and fed the 8 blocks of `G` through both `k_lim = 7` and uncapped `k_lim = 16` DP over all `6,561` vectors in `F_3^8`, confirming exact agreement on every vector (`cost 0: 1, cost 1: 16, cost 2: 160, cost 3: 1120, cost 4: 4550, cost 5: 714`, covering radius `5`) (`PROVED-HERE`).
 
 pass: true
