@@ -35,6 +35,15 @@ BAR_SIZE = 3270
 CLAIMED_MEDIAN_R2 = 0.3911
 CLAIMED_MEDIAN_CX = 75.5
 
+# The 30 split seeds SRBench 2025 used for 1028_SWD: the distinct random_state
+# values for this dataset in results.feather (sha256 TABLE_SHA256 above).
+# Every expression must sit on one of these seeds, each seed exactly once.
+REQUIRED_SEEDS = frozenset([
+    769, 860, 1685, 2433, 4426, 5051, 5311, 5390, 6265, 8322,
+    11284, 11363, 11964, 14423, 15795, 16023, 16850, 21575, 21962, 22118,
+    23333, 23654, 26967, 27495, 28020, 29802, 29910, 30187, 32052, 32157,
+])
+
 
 def fail(msg):
     print("FAIL: " + msg)
@@ -70,6 +79,27 @@ def parse_expr(s):
     loc.update({"sqrt": sp.sqrt, "log": sp.log, "exp": sp.exp, "Abs": sp.Abs,
                 "Min": sp.Min, "Max": sp.Max})
     return sp.sympify(s, locals=loc)
+
+
+def check_seeds(per):
+    """Each expression must sit on one of the 30 SRBench splits, each split once.
+    A duplicated, missing, extra or non-integer seed fails."""
+    if len(per) != 30:
+        fail("expected 30 expressions, found %d" % len(per))
+    seeds = []
+    for o in per:
+        sd = o.get("seed")
+        if isinstance(sd, bool) or not isinstance(sd, int):
+            fail("seed %r is not an integer" % (sd,))
+        seeds.append(sd)
+    dupes = sorted({sd for sd in seeds if seeds.count(sd) > 1})
+    if dupes:
+        fail("duplicated seed(s) %s: each of the 30 splits must appear exactly once"
+             % dupes)
+    if set(seeds) != REQUIRED_SEEDS:
+        fail("seeds differ from the 30 SRBench splits: missing %s, unexpected %s"
+             % (sorted(REQUIRED_SEEDS - set(seeds)), sorted(set(seeds) - REQUIRED_SEEDS)))
+    return seeds
 
 
 def main():
@@ -109,12 +139,12 @@ def main():
     # 4. Re-score all 30 expressions on their splits.
     res = json.loads(obj.read_text())
     per = res["per_split"]
-    if len(per) != 30:
-        fail("expected 30 expressions, found %d" % len(per))
+    check_seeds(per)
+    print("seed check OK: 30 distinct seeds, exactly the 30 SRBench splits for 1028_SWD")
     r2s, cxs = [], []
     for o in per:
         tr_i, te_i = sk_tts(np.arange(len(y)), train_size=0.75, test_size=0.25,
-                            random_state=int(o["seed"]))
+                            random_state=o["seed"])
         expr = parse_expr(o["expr"])
         fn = sp.lambdify([sp.Symbol(f"x_{i}") for i in range(1, 11)], expr,
                          modules="numpy")

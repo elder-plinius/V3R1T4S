@@ -17,6 +17,8 @@ What it does:
    - downloads the live results-table pointer and verifies its sha256
      against the value recorded at claim time (proving the table is unchanged);
    - verifies `object/expressions.json` against its sha256 in `INDEX.csv`;
+   - checks that the 30 expressions use 30 distinct seeds, exactly the 30
+     split seeds in results.feather for 1028_SWD (a duplicated or missing seed fails);
    - re-scores all 30 expressions on their splits (sklearn
      `train_test_split`, train_size 0.75, random_state = each listed seed),
      computing test R^2 and SRBench complexity for each;
@@ -28,6 +30,7 @@ Expected output (last lines):
 dataset OK: 1000 rows, 10 features, sha256 matches
 live table OK: LFS pointer oid matches the recorded table sha256
 object integrity OK: expressions.json sha256 matches INDEX.csv
+seed check OK: 30 distinct seeds, exactly the 30 SRBench splits for 1028_SWD
 re-scored 30/30 splits: median R2 = 0.3911, median complexity = 75.5
 bar check OK: median R2 0.3911 > 0.3800 and median complexity 75.5 <= 3270
 PASS
