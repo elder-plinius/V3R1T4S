@@ -1,0 +1,22 @@
+[package]
+name = "lattice_gas_solvers"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+num-bigint = "0.4.6"
+num-traits = "0.2.19"
+rayon = "1.12.0"
+serde_json = "1.0.149"
+
+[[bin]]
+name = "square_ice_flux"
+path = "square_ice_flux.rs"
+
+[[bin]]
+name = "square_ice_crt"
+path = "square_ice_crt.rs"
+
+[[bin]]
+name = "broken_profile_rectangular"
+path = "broken_profile_rectangular.rs"
