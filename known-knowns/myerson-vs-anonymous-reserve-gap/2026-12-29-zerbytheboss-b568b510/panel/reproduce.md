@@ -1,6 +1,6 @@
 # Reproduce Skeptic Report — `myerson-vs-anonymous-reserve-gap`
 
-context: subagent-reproduce-skeptic (fresh context)
+context: independent reproduction verifier (fresh 2026-12-29 audit)
 target_id: myerson-vs-anonymous-reserve-gap
 
 ## Independent Verification Summary

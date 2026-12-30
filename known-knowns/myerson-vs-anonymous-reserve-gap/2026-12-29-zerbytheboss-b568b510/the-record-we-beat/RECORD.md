@@ -2,6 +2,9 @@
 
 target_id: myerson-vs-anonymous-reserve-gap
 table_url: https://arxiv.org/abs/2411.03583
+reverified_utc: 2026-12-30T00:31:05Z
+reverified_http_status: 200
+reverified_page_sha256: 4c7f1379255a1828871f699459c8d7660df28258252add7ae72145dbe6ab8116
 fetch_time: 2026-10-28T18:15:00Z
 http_status: 200
 page_sha256: 676f48d96ba7d09d9a504c8c13fcf529b5f257b623be695149f0123fbeeec43f

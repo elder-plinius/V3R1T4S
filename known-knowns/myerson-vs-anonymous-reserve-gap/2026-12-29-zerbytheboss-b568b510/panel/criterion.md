@@ -1,6 +1,6 @@
 # Criterion Review — `myerson-vs-anonymous-reserve-gap`
 
-context: subagent-criterion-skeptic (fresh context)
+context: independent criterion verifier (fresh 2026-12-29 audit)
 target_id: myerson-vs-anonymous-reserve-gap
 
 ## Summary

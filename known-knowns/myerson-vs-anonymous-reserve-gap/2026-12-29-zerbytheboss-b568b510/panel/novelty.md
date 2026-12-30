@@ -1,6 +1,6 @@
 # Novelty Skeptic Report — `myerson-vs-anonymous-reserve-gap`
 
-context: subagent-novelty-skeptic (fresh context)
+context: independent novelty verifier (fresh 2026-12-29 audit)
 target_id: myerson-vs-anonymous-reserve-gap
 review_utc: 2026-12-29T17:48:58Z
 
