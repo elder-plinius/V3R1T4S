@@ -24,7 +24,7 @@ All comparisons are against the primary benchmark paper by Borko Bošković and 
 | Sequence | $L$ | $D = 2L-5$ | Published Best $-E$ (`arXiv:1903.01456` Table 10 `DE2P`) | Raw Table 11/12 Recomputed $-E$ | Our Polished $-E^*$ (`object/ab_3d_records_F89_2EWH_1CRN_1PCH.json`) | Gain over Table 10 | Angle-Space $\|\nabla E\|_2$ | Max Bond Length Error |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | **`F89`** | `89` | `173` | `86.4318` (Kim 2016: `73.1065`) | `86.431771` (`\|\nabla E\|_2 = 2.84\times 10^{-2}`) | **`87.179252`** | **`+0.747452`** (`>= 0.5`, `p1` + Full Win) | **`2.801e-12`** | **`2.22e-16`** |
-| **`2EWH`** | `98` | `191` | `257.0741` (Narloch & Parpinelli 2020: `257.3538`) | `257.074144` (`\|\nabla E\|_2 = 1.41\times 10^{-1}`) | **`257.505676`** | **`+0.431576`** (`+0.151876` vs 2020 GPU DE) | **`6.688e-12`** | **`2.22e-16`** |
+| **`2EWH`** | `98` | `191` | `257.0741` (Dias, Boiani & Parpinelli SSCAD 2020 Table 1: `257.3538`) | `257.074144` (`\|\nabla E\|_2 = 1.41\times 10^{-1}`) | **`257.505676`** | **`+0.431576`** (`+0.151876` vs Dias, Boiani & Parpinelli 2020 Table 1) | **`6.688e-12`** | **`2.22e-16`** |
 | **`1CRN`** | `46` | `87` | `95.3159` | `95.315913` (`\|\nabla E\|_2 = 1.62\times 10^{-2}`) | **`95.720530`** | **`+0.404630`** (Full Win) | **`4.718e-12`** | **`2.22e-16`** |
 | **`1PCH`** | `87` | `169` | `166.7194` | `166.719373` (`\|\nabla E\|_2 = 5.44\times 10^{-2}`) | **`166.978884`** | **`+0.259484`** (Full Win) | **`3.606e-12`** | **`2.22e-16`** |
 

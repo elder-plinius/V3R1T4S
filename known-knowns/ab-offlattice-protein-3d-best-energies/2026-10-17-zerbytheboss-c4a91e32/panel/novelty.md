@@ -30,7 +30,7 @@ We checked the citing literature of Bošković and Brest (`doi:10.1016/j.swevo.2
 | B. Bošković, J. Brest (2018), *Inf. Sci.* 454-455, 178-199, `doi:10.1016/j.ins.2018.04.072` / `arXiv:1710.07031` (Table 10 `DElscr`) | DElscr | `83.5761` | `245.5193` | `92.9853` | `156.5252` |
 | H. Rakhshani et al. (2019), *Swarm Evol. Comput.* 50, 100503, `doi:10.1016/j.swevo.2019.01.009` (Table 10 `SGDE`) | SGDE | none | `201.0500` | `78.2451` | none |
 | B. Bošković, J. Brest (2020), *Swarm Evol. Comput.* 57, 100708, `doi:10.1016/j.swevo.2020.100708` / `arXiv:1903.01456` (Table 10 `DE2P`) | DE2P | `86.4318` | `257.0741` | `95.3159` | `166.7194` |
-| P. H. Narloch, R. S. Parpinelli (2020), *WSCAD 2020*, `doi:10.5753/wscad.2020.14080` & (2021) *Concurr. Comput. Pract. Exp.* 33(23), e6745, `doi:10.1002/cpe.6745` | cuDSMjDE | none | `257.3538` (no angles published) | `94.5862` | `164.0593` |
+| Dias, Boiani, and Parpinelli (SSCAD 2020, pp. 323-334, `doi:10.5753/wscad.2020.14080`, Table 1; journal follow-up Parpinelli, Boiani, and Dias 2021, *Concurr. Comput. Pract. Exp.* 35(17), `doi:10.1002/cpe.6745`, not read for these values) | cuDSMjDE | none | `257.3538` (2020 Table 1; no angles published) | `94.5862` (2020 Table 1) | `164.0593` (2020 Table 1) |
 | B. S. Yildiz et al. (2023), *IJACSA* 14(3), 400-405, `doi:10.14569/ijacsa.2023.0140345` | ELAMO | none (`N <= 34` only) | `146.81` | none | none |
 | **This package (`object/ab_3d_records_F89_2EWH_1CRN_1PCH.json`)** | **$C^2$ Homotopy + $S^2\times S^1$ Polish** | **`87.179252`** | **`257.505676`** | **`95.720530`** | **`166.978884`** |
 
@@ -43,9 +43,9 @@ We checked the citing literature of Bošković and Brest (`doi:10.1016/j.swevo.2
      - Our conformation `-E*`: **`87.179252478342`** (`E* = -87.179252478342`, `E_bb = 3.945563924209`, `E_lj = -91.124816402551`), with `||grad E||_2 = 2.801e-12` (well below `1e-8`), `||grad E||_inf = 5.256e-13`, and max bond length error `2.22e-16`.
      - Strict gain: **`+0.747452`** (`+0.747452478342` over Table 10, `+14.072752` over Kim 2016), exceeding both the `1e-3` full-win threshold (`747.5x`) and the `0.5` partial-win `p1` threshold on `F89`.
   2. **`2EWH` (`L = 98`, `D = 191`)**:
-     - Published best `-E`: `257.0741` in Table 10 of `arXiv:1903.01456` (and `257.3538` without published angles in Narloch & Parpinelli 2020 `doi:10.5753/wscad.2020.14080`).
+     - Published best `-E`: `257.0741` in Table 10 of `arXiv:1903.01456` (and `257.3538` without published angles in Dias, Boiani & Parpinelli, SSCAD 2020, pp. 323-334, Table 1, `doi:10.5753/wscad.2020.14080`).
      - Our conformation `-E*`: **`257.505676299754`** (`E* = -257.505676299754`, `E_bb = 9.236057908470`, `E_lj = -266.741734208224`), with `||grad E||_2 = 6.688e-12` (well below `1e-8`), `||grad E||_inf = 1.249e-12`, and max bond length error `2.22e-16`.
-     - Strict gain: **`+0.431576`** over Table 10 (`+0.151876` over Narloch & Parpinelli 2020).
+     - Strict gain: **`+0.431576`** over Table 10 (`+0.151876` over Dias, Boiani & Parpinelli 2020 Table 1).
   3. **`1CRN` (`L = 46`, `D = 87`)**:
      - Published best `-E`: `95.3159` (Table 10 `DE2P` of `arXiv:1903.01456`).
      - Our conformation `-E*`: **`95.720529801173`** (`E* = -95.720529801173`, `E_bb = 1.626304826130`, `E_lj = -97.346834627302`), with `||grad E||_2 = 4.718e-12` (well below `1e-8`), `||grad E||_inf = 1.519e-12`, and max bond length error `2.22e-16`.

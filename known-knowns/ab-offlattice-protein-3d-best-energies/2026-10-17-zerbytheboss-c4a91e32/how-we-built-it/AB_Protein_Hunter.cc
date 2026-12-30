@@ -22,7 +22,7 @@
 #include <mutex>
 #include <atomic>
 #include <chrono>
-#include "/tmp/ihtp_hunt/json.hpp"
+#include "nlohmann/json.hpp"
 
 using json = nlohmann::json;
 
@@ -795,7 +795,7 @@ void save_solution(const Instance& inst, const std::vector<double>& x_rad, Works
     }
     j_out["angles_rad"] = rad;
     j_out["angles_deg"] = deg;
-    std::ofstream ofs("/tmp/ab_protein/best_" + inst.label + ".json");
+    std::ofstream ofs("output/best_" + inst.label + ".json");
     ofs << j_out.dump(2) << "\n";
 }
 
@@ -803,7 +803,7 @@ void hunt_instance(const Instance& inst, double seconds_budget, int num_threads)
     const double deg2rad = M_PI / 180.0;
     std::vector<double> global_best_x(inst.D);
 
-    std::string saved_path = "/tmp/ab_protein/best_" + inst.label + ".json";
+    std::string saved_path = "output/best_" + inst.label + ".json";
     std::ifstream ifs(saved_path);
     if (ifs.good()) {
         json js = json::parse(ifs);
@@ -915,7 +915,7 @@ int main(int argc, char** argv) {
     double secs_per_inst = (argc > 1) ? std::stod(argv[1]) : 60.0;
     std::string filter = (argc > 2) ? argv[2] : "LONG3";
 
-    std::ifstream f("/tmp/ab_protein/benchmarks.json");
+    std::ifstream f("benchmarks.json");
     json j = json::parse(f);
     std::vector<Instance> insts;
     for (auto& item : j) {

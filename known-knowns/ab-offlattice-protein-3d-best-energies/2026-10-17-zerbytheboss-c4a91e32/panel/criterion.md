@@ -17,7 +17,7 @@
 2. **Energy Formula, Sign Convention, High-Precision Confirmation, and Margin (`-E* > B + 1e-3` and `p1 >= 0.5`)**:
    - Using the 3D AB off-lattice energy function of `arXiv:1903.01456` Section 3, Eq. (1) (`E = E_bb + E_lj` with excluded sum over `|i - j| >= 2` and coefficients `c(A,A) = 1`, `c(B,B) = 1/2`, `c(A,B) = c(B,A) = -1/2`), verified in both IEEE 754 `float64` and 50-digit arithmetic (`decimal.Decimal` at 55 digits precision):
      - **`F89`**: `-E* = 87.179252478342` (`E_bb = 3.945563924209`, `E_lj = -91.124816402551`) vs Table 10 best `B = 86.4318` (and Kim 2016 CSA `-E = 73.1065`; note that Kim 2016 covers `F89` only and does not study `2EWH`, `1CRN`, or `1PCH`), achieving a gain of **`+0.747452`** (`747.5x` the `1e-3` Full Win threshold and exceeding the `0.5` energy-unit threshold for Partial Win `p1`).
-     - **`2EWH`**: `-E* = 257.505676299754` (`E_bb = 9.236057908470`, `E_lj = -266.741734208224`) vs Table 10 best `B = 257.0741` (and Narloch & Parpinelli 2020 `257.3538`), achieving a gain of **`+0.431576`** over Table 10 (`+0.151876` over Narloch & Parpinelli 2020).
+     - **`2EWH`**: `-E* = 257.505676299754` (`E_bb = 9.236057908470`, `E_lj = -266.741734208224`) vs Table 10 best `B = 257.0741` (and Dias, Boiani & Parpinelli, SSCAD 2020 Table 1, `257.3538`), achieving a gain of **`+0.431576`** over Table 10 (`+0.151876` over Dias, Boiani & Parpinelli 2020 Table 1).
      - **`1CRN`**: `-E* = 95.720529801173` (`E_bb = 1.626304826130`, `E_lj = -97.346834627302`) vs Table 10 best `B = 95.3159`, achieving a gain of **`+0.404630`**.
      - **`1PCH`**: `-E* = 166.978883682418` (`E_bb = 5.537609970091`, `E_lj = -172.516493652509`) vs Table 10 best `B = 166.7194`, achieving a gain of **`+0.259484`**.
 

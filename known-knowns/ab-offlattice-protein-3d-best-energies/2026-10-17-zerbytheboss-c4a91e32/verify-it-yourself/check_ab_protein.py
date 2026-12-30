@@ -197,15 +197,15 @@ def main():
         E, E_bb, E_lj, grad, grad_l2, grad_inf, max_bond_err, coords = eval_float64(exp_seq, angles_rad)
         negE = -E
 
-        # Exact field consistency checks
-        assert r["negE"] == negE, f"{lbl} negE mismatch"
-        assert r["E"] == E, f"{lbl} E mismatch"
-        assert r["E_bb"] == E_bb, f"{lbl} E_bb mismatch"
-        assert r["E_lj"] == E_lj, f"{lbl} E_lj mismatch"
-        assert r["gain_over_table10"] == negE - exp_tab10, f"{lbl} gain mismatch"
-        assert r["grad_l2_norm"] == grad_l2, f"{lbl} grad_l2 mismatch"
-        assert r["grad_inf_norm"] == grad_inf, f"{lbl} grad_inf mismatch"
-        assert r["max_bond_length_error"] == max_bond_err, f"{lbl} max_bond_err mismatch"
+        # Cross-platform tight tolerance field consistency checks (libm-safe)
+        assert abs(r["negE"] - negE) < 1e-11, f"{lbl} negE mismatch: {r['negE']} vs {negE}"
+        assert abs(r["E"] - E) < 1e-11, f"{lbl} E mismatch: {r['E']} vs {E}"
+        assert abs(r["E_bb"] - E_bb) < 1e-11, f"{lbl} E_bb mismatch"
+        assert abs(r["E_lj"] - E_lj) < 1e-11, f"{lbl} E_lj mismatch"
+        assert abs(r["gain_over_table10"] - (negE - exp_tab10)) < 1e-11, f"{lbl} gain mismatch"
+        assert abs(r["grad_l2_norm"] - grad_l2) < 1e-10, f"{lbl} grad_l2 mismatch"
+        assert abs(r["grad_inf_norm"] - grad_inf) < 1e-10, f"{lbl} grad_inf mismatch"
+        assert abs(r["max_bond_length_error"] - max_bond_err) < 1e-13, f"{lbl} max_bond_err mismatch"
         assert len(r["angles_deg"]) == exp_D
         for a_r, a_d in zip(angles_rad, r["angles_deg"]):
             assert abs(a_r * (180.0 / math.pi) - a_d) < 1e-11, f"{lbl} deg/rad mismatch"
@@ -213,7 +213,7 @@ def main():
         assert len(stored_coords) == exp_L
         for i in range(exp_L):
             for k in range(3):
-                assert stored_coords[i][k] == coords[i][k], f"{lbl} coord mismatch"
+                assert abs(stored_coords[i][k] - coords[i][k]) < 1e-15, f"{lbl} coord mismatch"
 
         # Bond length, gradient, and 50-digit Decimal checks
         assert max_bond_err < 1e-9, f"{lbl} bond length violation: {max_bond_err}"
@@ -221,6 +221,7 @@ def main():
 
         E_dec = eval_decimal50(exp_seq, angles_rad)
         negE_dec = -E_dec
+        assert abs(negE_dec - Decimal(repr(r["negE"]))) < Decimal("1e-11"), f"{lbl} stored negE vs 50-digit Decimal diff"
         assert abs(float(negE_dec) - negE) < 1e-11, f"{lbl} float64 vs 50-digit Decimal diff"
 
         # 4th-order Richardson finite-difference gradient check
