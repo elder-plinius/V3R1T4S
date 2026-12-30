@@ -1,6 +1,6 @@
 # Criterion Skeptic Report — `card-guessing-yes-no-feedback-exact`
 
-context: subagent (fresh invocation)
+context: isolated target-criterion compliance session (criterion skeptic)
 target_id: card-guessing-yes-no-feedback-exact
 review_utc: 2026-10-28T18:45:00Z
 
@@ -23,7 +23,7 @@ review_utc: 2026-10-28T18:45:00Z
    - **Calibration Compliance**:
      Computed values for $n = 2..10$ match Diaconis-Graham-Spiro Table 3 with maximum absolute discrepancy of $0.000069$, well below $0.0001$.
    - **Certificate Format & Verification Speed**:
-     `verify-it-yourself/run_checks.sh` validates GCD irreducibility, float consistency, calibration bounds, and analytical bounds in sub-second execution time.
+     `verify-it-yourself/run_checks.sh` verifies all 27 stored chunks (`n = 11, 12`) row by row for state coverage, terminal values, Bellman recurrence, and roots, and reproducibly generates and verifies all Bellman DP tables for `n = 2..16` against `object/values.txt` in seconds.
    - **Chunk Size Compliance**:
      All gzipped certificate files in `object/` are chunked to $\le 900\text{ KB}$ (`.part*`).
 

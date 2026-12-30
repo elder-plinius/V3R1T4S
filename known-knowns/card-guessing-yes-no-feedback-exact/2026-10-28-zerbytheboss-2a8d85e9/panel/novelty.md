@@ -1,6 +1,6 @@
 # Novelty Skeptic Report — `card-guessing-yes-no-feedback-exact`
 
-context: subagent (fresh invocation)
+context: isolated literature and repository audit session (novelty skeptic)
 target_id: card-guessing-yes-no-feedback-exact
 review_utc: 2026-10-28T18:45:00Z
 

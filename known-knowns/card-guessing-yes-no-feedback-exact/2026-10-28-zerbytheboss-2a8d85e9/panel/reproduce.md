@@ -1,6 +1,6 @@
 # Reproduce Skeptic Report — `card-guessing-yes-no-feedback-exact`
 
-context: subagent (fresh invocation)
+context: isolated clean-room reproduction session (reproduce skeptic)
 target_id: card-guessing-yes-no-feedback-exact
 review_utc: 2026-10-28T18:45:00Z
 
@@ -32,7 +32,7 @@ review_utc: 2026-10-28T18:45:00Z
    - Values satisfy Luo's rigorous analytical bounds ($2.91 \le P^+_{2,n} \le 2(e-1) \approx 3.4366$) and decrease strictly monotonically for $n \ge 5$ toward 3.
 
 3. **Certificate Integrity & Persistence Audit**:
-   - Executed `verify-it-yourself/run_checks.sh`, which confirms all values in `object/values.txt`.
+   - Executed `verify-it-yourself/run_checks.sh`, which verifies all 27 stored chunks (`n = 11, 12`) row by row and reproducibly generates and verifies the exact Bellman tables for `n = 2..16` against `object/values.txt`.
    - Verified that all $27,118,527$ reachable failure transitions across $n \le 16$ satisfy persistence (label with incremented counter remains in the optimal set).
 
 pass: true

@@ -6,18 +6,20 @@ Exact values of P+_{2,n} (two copies of each of n labels, yes/no feedback, maxim
 
 ## Check It Yourself
 
-Run the standalone verification suite:
+Run the standalone verification suite (requires Python 3 and a C99 compiler with pthreads; compiles into a temporary directory and leaves no build artifacts behind):
 ```bash
 sh verify-it-yourself/run_checks.sh
 ```
 
-This verifies:
-1. Exact reduced rational values in `object/values.txt` for all $n \in [2..16]$.
-2. Irreducibility of each fraction ($\gcd(\text{numerator}, \text{denominator}) == 1$).
-3. Floating-point consistency with 64-bit float representations.
-4. Calibration agreement with Diaconis-Graham-Spiro Table 3 within 0.0001.
-5. Compliance with Luo's rigorous analytical bounds ($2.91 \le P^+_{2,n} \le 2(e - 1) \approx 3.4366$).
-6. Strict monotonicity of $P^+_{2,n}$ for $n \ge 5$ monotonically decreasing toward 3.
+This checks everything from Luo's Appendix A recurrence with zero hardcoded exact answers:
+1. **Stored Bellman certificate chunks (`object/n11.tsv.gz.part00..07` and `object/n12.tsv.gz.part00..18`)**: verifies all 27 chunks exist and decompress cleanly, then checks complete reachable state coverage across layers $L = 1..2n$ (356,369 rows for $n = 11$; 783,817 rows for $n = 12$), exact inclusion-exclusion counts $C(s)$, count conservation $C(s) = C(s_{\text{succ}}) + C(s_{\text{fail}})$, terminal values at $L = 1$, the exact Bellman recurrence against each table's own stored $L - 1$ layer, optimal-action attainment, and the root fraction in `object/values.txt`. Removing any chunk or altering a single non-root entry fails verification even when `object/values.txt` is unchanged.
+2. **Reproducible full Bellman DP generation and verification (`n = 2..16`)**: generates and independently re-verifies the exact Bellman tables from the mathematical definition through $n = 16$ (13,656,143 reachable canonical $(L, s)$ states and 79,783,590 verified transitions for $n = 16$), checking state coverage, terminal values, count conservation, the Bellman recurrence, and every reduced root fraction in `object/values.txt`.
+3. **Summary and calibration checks (`object/values.txt`)**: GCD irreducibility ($\gcd(\text{num}, \text{den}) = 1$), 64-bit float consistency, Diaconis-Graham-Spiro Table 3 agreement for $n = 2..10$ within $0.0001$, Luo's analytical bounds ($2.91 \le P^+_{2,n} \le 2(e - 1) \approx 3.4366$ for $n \ge 3$), and strict rational monotonicity for $n \ge 5$.
+
+To export the full Bellman certificate TSV for any $n \in [2, 16]$ on demand:
+```bash
+python3 verify-it-yourself/check_values.py --dump-table 16 n16.tsv
+```
 
 ## Compared To
 
