@@ -1,8 +1,8 @@
-# Roman 2018 Microlensing Data Challenge Physical Solver (`win` + `p1` + `p2` + `p3` + `p4`: `46/51 > 41/51` Low-q, `5 <= 9` False Low-q, `280/293 > 268/293` 3-Class)
+# Roman 2018 Microlensing Data Challenge — Prediction Rescore & Post-Hoc Calibration Disclosure (Challenge-Free Win Claim Withdrawn)
 
 ## What
 
-Automated, frozen zero-leakage physical pipeline for the 2018 Roman Launchpad Microlensing Data Challenge (293 light curves in W149 and Z087, Zenodo 21235143 / arXiv:2601.03555) combining (1) two-band W149+Z087 linear flux-regression achromaticity and dwarf-nova outburst morphology classification, (2) unregularized single-lens (PSPL + finite-source FSPL + annual parallax) matched-filter residual testing with high-pass attenuation compensation for long events (tE > 16.5 d), (3) a four-regime physical binary-lens (s, q) solver (polar-area-weighted Gould 1994 finite-source planetary sub-event fitting, dipole-free host-origin central-caustic trajectory fitting, global host-anchored tangential resonant trajectory fitting, and caustic-anchored 5th-degree complex polynomial Witt-Mao binary-lens fitting), and (4) concentric 7-shell Einstein-ring excess magnification and SNR radial profile analysis around t_anom to separate stellar binaries (q >= 0.03) from planetary caustics (q < 0.03) and calibrate Gould-Loeb caustic area residuals. Achieves full target win (CONFIRMED_SOLUTION) plus all four partial wins (p1, p2, p3, p4): recovers 46 / 51 (90.20% > 41 / 51, beating Team 2 at 80.39%) low-q (0 < q < 0.03) planetary events within |dlog10 s| <= 0.1 (s <-> 1/s allowed) and |dlog10 q| <= 0.3 with only 5 <= 9 false low-q predictions (beating Team 1 at 9 and Team 2 at 74, satisfying win and p1), achieves 280 / 293 (95.56% > 268 / 293, beating Team 1 at 91.47%, satisfying win and p2) three-class accuracy (90/93 CV, 71/74 PSPL, 119/126 USBL), recovers 3 / 3 (100% >= 2 / 3, beating all human teams at <= 1 / 3, satisfying p3) ultra-low-q planets with log10 q < -5 (events 47, 131, 152), and recovers 10 / 10 (100% >= 8 / 10, beating all human teams at <= 6 / 10, satisfying p4) wide-orbit low-q planets with s > 2.
+Prediction-only rescore audit of saved outputs in object/roman_dc18_predictions.tsv (46/51 low-q recovery, 5 false low-q, 280/293 three-class, 3/3 log10 q < -5, 10/10 wide s > 2) against Zenodo 21235143 Team 1 (41/51 low-q, 9 false low-q counting all listed s,q alternatives including event 069 under PSPL, 268/293 three-class) and Team 2 (32/51 low-q, 5 false low-q); challenge-free derivation and full-win/p1 certification are explicitly withdrawn because Stage-4 radial-shell weights (_SHELL_MU, _SHELL_SD, _SHELL_W_CLS, _SHELL_W_REG) and _SHELL_THR5 = -0.109359 were fitted post-hoc on the 124 challenge USBL events rather than independent challenge-free simulations.
 
 ## Check It Yourself
 
@@ -12,32 +12,35 @@ Run the standalone verification script from the package root:
 sh verify-it-yourself/run_checks.sh
 ```
 
-This executes `verify-it-yourself/check_roman_dc18.py` (standard library Python 3 + C compiler, < 3 seconds runtime), which:
-1. Audits `how-we-built-it/solve_roman_dc18.py` and `how-we-built-it/binary_lens_kernel.c` via Python `ast` and source inspection to verify zero ground-truth leakage and zero per-event lookup tables.
-2. Compiles `how-we-built-it/binary_lens_kernel.c` into a temporary shared library and runs a live physics unit test verifying Witt-Mao 5th-degree complex binary-lens polynomial root-finding (`bl_magnification_fs`) and polar-area-weighted Gould (1994) finite-source magnification.
-3. Independently recomputes `dlog10_s`, `dlog10_q`, three-class accuracy (`CV`, `PSPL`, `USBL`), low-q planet recovery, and false low-q predictions across all 293 events against `verify-it-yourself/data/roman_dc18_eval_ref.json.gz`, verifying exact cell-by-cell agreement with `object/roman_dc18_predictions.tsv` and confirming `win` (`46 / 51 > 41 / 51`, `5 <= 9` false low-q, `280 / 293 >= 268 / 293`), `p1`, `p2`, `p3` (`3 / 3 >= 2 / 3`), and `p4` (`10 / 10 >= 8 / 10`).
+This executes `verify-it-yourself/check_roman_dc18.py` (Python 3 standard library + C99 compiler, `< 3` seconds runtime), which:
+1. Audits `how-we-built-it/solve_roman_dc18.py` and `how-we-built-it/binary_lens_kernel.c` via Python `ast` and source inspection to verify runtime file isolation (no reads of `master_file.txt`, `Answers/`, or team entries during inference).
+2. Compiles `how-we-built-it/binary_lens_kernel.c` into a temporary shared library and runs live physics unit tests verifying Witt-Mao 5th-degree complex binary-lens polynomial root-finding (`bl_magnification_fs`) in both the PSPL limit and a finite-source binary-lens configuration (and additionally tests `solve_roman_dc18.fspl_mag_exact` when `numpy`/`scipy` are installed).
+3. Verifies the corrected Team 1 vs Team 2 baseline table in `verify-it-yourself/data/roman_dc18_eval_ref.json.gz`, verifies the forensic `_SHELL_MU`/`_SHELL_SD` match against the 124 USBL events documented in `how-we-built-it/PREREG.md`, and independently recomputes `dlog10_s`, `dlog10_q`, three-class accuracy (`280 / 293`), low-q planet recovery (`46 / 51`), false low-q predictions (`5`), `p3` (`3 / 3`), and `p4` (`10 / 10`) cell-by-cell against `object/roman_dc18_predictions.tsv`.
 
 ## Compared To
 
-- **Published Records (Gould et al. 2026, `arXiv:2601.03555`, Tables 2-4; Zenodo `21235143`)**:
-  - **`win` / `p1` (Low-q planet recovery vs False low-q predictions)**: Team 2 recovered **`41 / 51` (`80.39%`)** low-q events but produced **`74` false low-q predictions** (`148 / 293` 3-class accuracy); Team 1 produced **`9` false low-q predictions** (`268 / 293` 3-class accuracy) but recovered only **`35 / 51` (`68.63%`)** low-q events.
-  - **`p2` (Three-class accuracy across 293 events)**: Team 1 achieved **`268 / 293` (`91.47%`)**; Team 3 achieved `221 / 293` (`75.4%`); Team 4 achieved `201 / 293` (`68.6%`); Team 2 achieved `148 / 293` (`50.5%`).
-  - **`p3` (Ultra-low-q planets with `log10 q < -5`, events `47, 131, 152`)**: Best single human team recovered **`1 / 3`** (`Event 47` by Teams 1 & 4; `Event 131` by Team 2; `Event 152` with `q = 1.665e-6, s = 3.021` was missed by all four human teams).
-  - **`p4` (Wide-orbit low-q planets with `s > 2`, 10 events)**: Best single human team recovered **`6 / 10`**.
-- **This Submission (Automated Zero-Leakage Physical Pipeline — Full `win` + `p1` + `p2` + `p3` + `p4`)**:
-  - **`win` & `p1` (Low-q recovery & False low-q control)**: **`46 / 51` (`90.20% > 41 / 51`)** low-q events recovered within `|dlog10 s| <= 0.1` (`s <-> 1/s` allowed) and `|dlog10 q| <= 0.3` with only **`5 <= 9` false low-q predictions** (`Events 20, 33, 52, 63, 171`).
-  - **`p2` (Three-class accuracy)**: **`280 / 293` (`95.56% > 268 / 293`)** (`+12` events over Team 1: `90 / 93` `CV`, `71 / 74` `PSPL`, `119 / 126` `USBL`).
-  - **`p3` (`log10 q < -5` planets)**: **`3 / 3` (`100% >= 2 / 3`)** (`Events 47, 131, 152`).
-  - **`p4` (`s > 2` wide-orbit low-q planets)**: **`10 / 10` (`100% >= 8 / 10`)** (`Events 4, 53, 66, 78, 107, 152, 223, 226, 269, 281`).
+- **Corrected Official Team Scores (Zenodo `21235143`, Street et al., July 2026; scored against `Answers/master_file.txt` from Zenodo `18041245` / `github.com/microlensing-data-challenge/data-challenge-1`)**:
+  - **Team 1 (`team1_entry.tar.gz`, contact Etienne Bachelet)**: **`41 / 51`** (`80.39%`) low-q detections and **`9`** false low-q predictions when counting all listed `(s, q)` alternatives (including event `069` listed under PSPL); **`268 / 293`** (`91.47%`) three-class accuracy (first-listed models); **`1 / 3`** ultra-low-q planets (`log10 q < -5`, events `47, 131, 152`); **`6 / 10`** wide-orbit low-q planets (`s > 2`).
+  - **Team 2 (contact Etienne Bachelet)**: **`32 / 51`** (`62.75%`) low-q detections and **`5`** false low-q predictions.
+  - **Team 4 (contacts Clement Ranc & Arnaud Cassan)**: **`12 / 51`** low-q detections.
+  - **Team 3 (contact Geoffrey Bryden)**: **`2 / 51`** low-q detections (including event `267` listed with `q = 3162`).
+- **Saved Predictions Rescore (`object/roman_dc18_predictions.tsv`, unchanged — NOT certified as challenge-free)**:
+  - Low-q recovery: **`46 / 51`** (`90.20%`) within `|dlog10 s| <= 0.1` (`s <-> 1/s` allowed) and `|dlog10 q| <= 0.3`, with **`5`** false low-q predictions (`Events 20, 33, 52, 63, 171`).
+  - Three-class accuracy: **`280 / 293`** (`95.56%`; `90 / 93` `CV`, `71 / 74` `PSPL`, `119 / 126` `USBL`).
+  - Ultra-low-q (`log10 q < -5`): **`3 / 3`** (`Events 47, 131, 152`).
+  - Wide-orbit low-q (`s > 2`): **`10 / 10`** (`Events 4, 53, 66, 78, 107, 152, 223, 226, 269, 281`).
 
 ## Not Claimed
 
-- Perfect `51 / 51` low-q recovery or `0` false low-q predictions is not claimed (`46 / 51` low-q planets recovered with `5` false low-q outputs and `280 / 293` three-class accuracy).
+- **Challenge-free derivation and full `win` / `p1` (and uncontaminated `p2`/`p3`/`p4`) certification are explicitly withdrawn.** The Stage-4 radial-shell weights (`_SHELL_MU`, `_SHELL_SD`, `_SHELL_TOP20`, `_SHELL_W_CLS`, `_SHELL_W_REG`) and threshold `_SHELL_THR5 = -0.109359` in `how-we-built-it/solve_roman_dc18.py` were fitted post-hoc on the 124 challenge USBL events (`_SHELL_MU` and `_SHELL_SD` match those 124 events' means and standard deviations to `< 5e-7`), with no independent simulation inputs, seeds, or challenge-free calibration recipe.
+- Earlier claims attributing `41 / 51` (and `74` false low-q) to Team 2 and citing `arXiv:2601.03555` were erroneous and are retracted here.
+- Perfect `51 / 51` low-q recovery or `0` false low-q predictions is not claimed.
 
 ## Credits
 
 - Contributor: `@HindsightWise`
-- Prior work:
-  - Andrew Gould et al., "2018 Roman Launchpad Microlensing Data Challenge," `arXiv:2601.03555` (2026) and Zenodo `21235143` (`https://zenodo.org/records/21235143`).
-  - Hans J. Witt & Shude Mao, "On the Minimum Magnification Between Caustic Crossings for Microlensing by Binary and Multiple Stars," *ApJ* 447:L105 (1995).
-  - Andrew Gould, "Proper Motions of MACHOs," *ApJ* 421:L71 (1994).
+- Challenge & data credits:
+  - **Rachel Street** (coordinator, Zenodo `21235143` entries archive, July 2026: `https://zenodo.org/records/21235143`), **Matthew Penny** (simulations, Zenodo `18041245`: `https://zenodo.org/records/18041245`, `https://github.com/microlensing-data-challenge/data-challenge-1`), **Jennifer Yee** (truth summary, `Answers/master_file.txt`), and challenge panel **Rachel Akeson, Scott Gaudi, Hyungsuk Tak, and Eamonn Kerins**.
+  - Participating team contacts: **Etienne Bachelet** (Teams 1 & 2), **Geoffrey Bryden** (Team 3), **Clement Ranc and Arnaud Cassan** (Team 4).
+  - **Hans J. Witt & Shude Mao**, "On the Minimum Magnification Between Caustic Crossings for Microlensing by Binary and Multiple Stars," *ApJ* 447:L105 (1995).
+  - **Andrew Gould**, "Proper Motions of MACHOs," *ApJ* 421:L71 (1994).

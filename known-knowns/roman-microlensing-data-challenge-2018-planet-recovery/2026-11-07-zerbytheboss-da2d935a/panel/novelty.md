@@ -1,15 +1,16 @@
-# Skeptic 2: Prior Art & Benchmark Novelty Audit
+# Skeptic 2: Prior Art & Team Attribution Audit
 
-- Context: Fresh independent verification from the package root against published 2018 Roman Microlensing Data Challenge records (`arXiv:2601.03555`, Zenodo `21235143`).
-- Question: Does the submission strictly beat the published benchmark records on full `win` as well as partial wins `p1`, `p2`, `p3`, and `p4`?
+context: independent novelty verifier (2026-12-30 Zenodo 21235143 Team 1 vs Team 2 attribution audit)
+
+- Question: Are the official team baselines from Zenodo `21235143` accurately attributed across `the-record-we-beat/record.md`, `INDEX.csv`, `README.md`, `how-we-built-it/baseline/baseline_summary.md`, and `verify-it-yourself/data/roman_dc18_eval_ref.json.gz`?
 
 ## Audit Summary
 
-1. Audited the official 2018 Roman Launchpad Microlensing Data Challenge paper and Zenodo archive (Gould et al. 2026, `arXiv:2601.03555`, Tables 2-4; Zenodo `21235143`):
-   - `win` & `p1` (Low-q planet recovery vs false low-q outputs): Team 2 recovered `41 / 51` (`80.39%`) low-q events at the cost of `74` false low-q predictions (`148 / 293` 3-class accuracy); Team 1 achieved `9` false low-q predictions and `268 / 293` 3-class accuracy but recovered only `35 / 51` (`68.63%`) low-q events.
-   - `p2` (Three-class accuracy across `CV`, `PSPL`, `USBL`): best official submission is Team 1 at `268 / 293` (`91.47%`; Team 2 = `148 / 293`, Team 3 = `221 / 293`, Team 4 = `201 / 293`).
-   - `p3` (Planets with `log10 q < -5`, events `47, 131, 152`): best single team recovered `1 / 3` (`Event 47` by Team 1 and Team 4; `Event 131` by Team 2; `Event 152` was missed by all four human teams).
-   - `p4` (Wide-orbit low-q planets with `s > 2`, 10 events): best single team recovered `6 / 10`.
-2. Verified that this automated physical pipeline simultaneously achieves `46 / 51` (`90.20% > 41 / 51`) low-q planet recovery, only `5 <= 9` false low-q predictions (`win` and `p1`), `280 / 293` (`95.56% > 268 / 293`) three-class accuracy (`win` and `p2`), `3 / 3` (`100% >= 2 / 3`) recovery on `log10 q < -5` planets including `Event 152` (`p3`), and `10 / 10` (`100% >= 8 / 10`) recovery on wide-orbit `s > 2` low-q planets (`p4`).
+1. Corrected the prior misattribution in this package (`Team 2` had been wrongly credited with `41 / 51` low-q and `74` false low-q, and an unrelated paper `arXiv:2601.03555` had been cited):
+   - **Team 1** (`team1_entry.tar.gz`, Zenodo `21235143`, contact Etienne Bachelet): **`41 / 51`** (`80.39%`) low-q detections and **`9`** false low-q predictions when counting all listed `(s, q)` alternatives (including event `069` listed under PSPL); **`268 / 293`** (`91.47%`) three-class accuracy (first-listed models); **`1 / 3`** ultra-low-q (`log10 q < -5`); **`6 / 10`** wide-orbit low-q (`s > 2`).
+   - **Team 2** (contact Etienne Bachelet): **`32 / 51`** (`62.75%`) low-q detections and **`5`** false low-q predictions.
+   - **Team 4** (Clement Ranc & Arnaud Cassan): **`12 / 51`** low-q detections; **Team 3** (Geoffrey Bryden): **`2 / 51`** low-q detections (including event `267` with `q = 3162`).
+2. Verified that the corrected credits reference Rachel Street (Zenodo `21235143`, July 2026), Matthew Penny (Zenodo `18041245` / `data-challenge-1`), Jennifer Yee (`Answers/master_file.txt`), and the official panel and team contacts.
+3. Confirmed that while saved prediction numbers (`46 / 51`, `5` false low-q, `280 / 293`) numerically exceed Team 1's `41 / 51`, `9`, and `268 / 293`, this comparison is **not** certified as a challenge-free win because Stage-4 `_SHELL_*` / `_SHELL_THR5 = -0.109359` were calibrated post-hoc on the challenge events (claim withdrawn in `panel/gate.md`).
 
 pass: true
