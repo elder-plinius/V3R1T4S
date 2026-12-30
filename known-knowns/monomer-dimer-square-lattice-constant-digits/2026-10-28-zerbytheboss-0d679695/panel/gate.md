@@ -1,0 +1,10 @@
+# Honesty Gate — `monomer-dimer-square-lattice-constant-digits`
+
+status: CONFIRMED_SOLUTION
+confirmed_scope: Verified 28 stable fractional digits of the square-lattice monomer-dimer entropy constant h2 = 0.6627989728337459151551962343 and growth rate kappa = 1.9402153514832679617073980181 on the frozen object file (extending Yong Kong's 2006 11-12 decimals by 16-17 digits and exceeding the 20-decimal criterion), supported by two independent converged methods agreeing to 33+ fractional digits across at least three truncation increases (converged h2 = 0.66279897283374591515519623439772556...), exact OEIS A028420 counts for n <= 14, and a separate rigorous width-15/16 Collatz-Wielandt enclosure [0.6627989727893191, 0.6627989728449089] sharing 9 decimal places (explicitly not claiming p1).
+
+## Gate Audit Summary
+- **REPRODUCE (`panel/reproduce.md`)**: `pass: true` (Independent verification of OEIS A028420 for $n \le 14$; exact integer full-vector Collatz-Wielandt verification for $W \in \{12, 13, 14, 15, 16\}$ with outward rounding yielding the 9-place enclosure $[0.6627989727893191, 0.6627989728449089]$; dual-method CTMRG and VUMPS convergence tables agreeing on 33+ fractional digits across three consecutive truncation increases; reconciliation of decimal place 29 on frozen `object/h2_monomer_dimer_certified_digits.txt` to 28 verified fractional digits; standalone `sh verify-it-yourself/run_checks.sh` passes cleanly with all regression self-tests).
+- **NOVELTY (`panel/novelty.md`)**: `pass: true` (Status source arXiv cond-mat/0610690 verified, HTTP 200, SHA-256 confirmed; Kong's 2006 11-12 decimal record extended by 16-17 digits to $D = 28 \ge 20$; TROPHY_CASE.md and open PRs contain zero prior claims).
+- **CRITERION (`panel/criterion.md`)**: `pass: true` (Clause-by-clause satisfaction of verbatim success criterion for the numerical estimate $D = 28 \ge 20$; partial win `p1` explicitly dropped because the rigorous width-15/16 enclosure shares 9 decimal places, below the 12-decimal `p1` bar).
+- **Final Verdict**: CONFIRMED_SOLUTION (numerical estimate only; `p1` not claimed).
