@@ -37,7 +37,8 @@ Novelty evaluation against live status sources, literature, and merged repositor
    - Multiplicative lexicographic products $A[B]$ ($n_1 \cdot n_2 = 17$, $n_1, n_2 > 1$) do not exist because 17 is prime, whereas direct sums and Thurber's Appendix C constructions do apply at n = 17.
    - Best direct sum ($\sum n_i = 17$) of today's best published and merged blocks: **195,472**, achieved by $16 \oplus 1$ ($195,472 \times 1$). Every other partition yields at most 103,552 ($12 \oplus 5 = 6,472 \times 16 = 103,552$; $13 \oplus 4 = 9,836 \times 10 = 98,360$; $9 \oplus 8 = 365 \times 268 = 97,820$; $10 \oplus 7 = 1,000 \times 85 = 85,000$; $11 \oplus 6 = 1,690 \times 48 = 81,120$; $14 \oplus 3 = 24,992 \times 3 = 74,976$; $15 \oplus 2 = 30,362 \times 2 = 60,724$).
    - Best Thurber (2002) Appendix C value at n = 17: **200,832** (listed in OEIS A357271, A069156, and A069124, realized by $G_{17}$, equivalently bordering $G_{16} = 195,472$ by one pair; unequal-block $G_8 \circ Ong_9$ gives 98,211 and doubly-bordered `ed514711` gives 30,788; note that Thurber's 2002 PDF `doi:10.1016/S0012-365X(01)00194-7` / CORE is behind a Cloudflare gate so additional Appendix C formulas beyond OEIS A357271/A069156/A069124 were not read from the full PDF).
-   - Both the Thurber Appendix C bound (200,832) and the best direct sum (195,472) are strictly below 206,728.
+   - Post-review December 2026 preprint check: Tohid Atashbar (`hexagon:2612.00383v1`, https://hexagonmath.org/pdf/2612.00383v1) increases $n=9$ to $420$ and $n=11$ to $1,854$, yielding $9 \oplus 8 = 420 \times 268 = 112,560$ and $11 \oplus 6 = 1,854 \times 48 = 88,992$ (neither doubles to $n=17$ because $17$ is odd), so $16 \oplus 1 = 195,472$ remains the largest direct sum.
+   - Both the Thurber Appendix C bound (200,832) and the best direct sum (195,472) remain strictly below 206,728.
 
 5. Comparison:
    - Candidate instance stable matching count: 206,728.
