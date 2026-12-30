@@ -1,8 +1,8 @@
-# Dark Machines Unsupervised Anomaly Detection — 27-Invariant POT Detector (`p1`: `cha300 TI = 1.40 / 1.60 > 1.10`, `cha400 TI = 1.60 / 1.70 > 1.00`, `Min_TI = 1.00 >= 0.90`)
+# Dark Machines Unsupervised Anomaly Detection — Floor-Qualified `PotHull_Hybrid_Lp3` (`cha300 TI = 1.40 > 1.10`, `cha400 TI = 1.60 > 1.00`, `Min_TI = 1.00 >= 0.90`; Post-Hoc Disclosure)
 
 ## What
 
-Strictly unsupervised 27-invariant Upper-Tail Log-Survival Peaks-Over-Threshold (POT) detectors (PotHull_Hybrid_Lp3, PotStrataZ_Lp3, and PotHull_L1_L2_Hull) trained exclusively on odd-event_ID Standard Model background events per channel in the Dark Machines Anomaly Score Challenge (Zenodo 3961917, 4 channels, 34 channel-signal files, 19 BSM signals), with tie-aware thresholds calibrated on even-event_ID SM background events and signal efficiencies rounded to 2 decimals per notebooks/04-SignificanceImprovement.ipynb. Achieves partial win p1 by beating all 1,040 challenge detectors on both chargino-neutralino bottleneck signals in Channel 2a: chaneut_cha300_neut100 TI = 1.4000 (PotHull_Hybrid_Lp3) and 1.6000 (PotStrataZ_Lp3) > 1.1000 (best of 1,040 detectors), and chaneut_cha400_neut200 TI = 1.6000 (PotHull_Hybrid_Lp3) and 1.7000 (PotStrataZ_Lp3) > 1.0000 (best of 1,040 detectors; Flow-Efficient_Likelihood is 0.9000), while simultaneously achieving Min_TI = 1.0000 >= 0.9000 across all 19 BSM signals (PotHull_Hybrid_Lp3 and PotHull_L1_L2_Hull) and TI = 24.0000 > 15.0000 on gluino_1000.0_neutralino_1.0.
+Strictly unsupervised 27-invariant Upper-Tail Log-Survival POT detector PotHull_Hybrid_Lp3 trained exclusively on odd-event_ID Standard Model background events per channel in the Dark Machines Anomaly Score Challenge (Zenodo 3961917, 4 channels, 34 channel-signal files, 19 BSM signals) with tie-aware even-event_ID thresholds and 2-decimal eps_S rounding, achieving floor-qualified chaneut_cha300_neut100 TI = 1.4000 (> 1.1000 best of 1,040), chaneut_cha400_neut200 TI = 1.6000 (> 1.0000 best of 1,040), and Min_TI = 1.0000 (>= 0.9000) across all 19 BSM signals (secondary floor-qualified PotHull_L1_L2_Hull: 1.2000 / 1.6000, Min_TI = 1.0000); exploratory PotStrataZ_Lp3 (1.6000 / 1.7000) drops to Min_TI = 0.6325 on pp23mt_50 (< 0.9000) and is excluded from the floor-qualified claim; no original pre-run PREREG.md or same-split step-3c baseline replay was archived from the 2026-11-07 run, so this package is explicitly scoped as an unpreregistered post-hoc audit pending a fresh preregistered replication.
 
 ## Check It Yourself
 
@@ -12,30 +12,35 @@ Run the standalone verification script from the package root:
 sh verify-it-yourself/run_checks.sh
 ```
 
-This executes `verify-it-yourself/check_darkmachines.py` (`< 3` seconds runtime), which:
-1. Retrains `PotHull_Hybrid_Lp3`, `PotStrataZ_Lp3`, and `PotHull_L1_L2_Hull` live from scratch on the `11,628` odd-`event_ID` SM background events of Channel `2a` (`verify-it-yourself/data/chan2a_bg_odd.npz`), calibrates exact tie-aware thresholds on the `8,377` even-`event_ID` SM background events (`chan2a_bg_even.npz`), and scores all 7 Channel `2a` BSM signals (`chan2a_signals.npz`).
-2. Independently verifies all 102 signal-channel rows (`34` channel-signal pairs $\times$ `3` models) in `object/darkmachines_27invariant_pot_results.csv` and all 19 per-signal Total Improvement summaries in `object/darkmachines_19signals_summary.tsv`.
-3. Confirms `p1` (`chaneut_cha300_neut100` $\text{TI} = 1.4000 / 1.6000 > 1.1000$ and `chaneut_cha400_neut200` $\text{TI} = 1.6000 / 1.7000 > 1.0000$) and $\text{Min\_TI} = 1.0000 \ge 0.9000$.
+This executes `verify-it-yourself/check_darkmachines.py` (`< 3` seconds runtime, Python 3 + NumPy), which from a clean copy:
+1. **Audits the odd/even split and signal isolation**: checks `how-we-built-it/run_darkmachines_pot.py` via AST/source inspection for `(eids % 2) == 1` training, `~odd` evaluation, and zero signal reads during training/thresholding, and verifies per-channel background split sizes (`chan 1: 108,473/105,712`, `chan 2a: 11,628/8,377`, `chan 2b: 177,640/162,628`, `chan 3: 4,282,867/4,261,244`).
+2. **Verifies tie-aware thresholding and 2-decimal rounding**: runs synthetic tie-mass unit tests on `compute_exact_threshold` (including tie masses crossing $\epsilon_B$, all-equal arrays, and $\lfloor \epsilon_B N \rfloor = 0$) and a rounding-order unit test, then retrains all three detectors live from scratch on Channel `2a` (`11,628` odd / `8,377` even), confirming exact tie-aware tightness and **zero integer count difference** across all 63 Channel `2a` pass counts (`7 signals x 3 models x 3 WPs`) against `object/darkmachines_27invariant_pot_results.csv`.
+3. **Verifies all 102 CSV rows, all 19 per-model minima inputs, and baseline tolerances (`<= 1e-4`)**: recomputes all 19 signal summaries in `object/darkmachines_19signals_summary.tsv`, confirms `PotHull_Hybrid_Lp3` (`Min_TI = 1.0000 >= 0.90`, argmins `chacha_cha300_neut140` / `chaneut_cha250_neut150`, `Median_TI = 2.8000`) and `PotHull_L1_L2_Hull` (`Min_TI = 1.0000 >= 0.90`) are floor-qualified while confirming `PotStrataZ_Lp3` (`Min_TI = 0.6325 < 0.90` on `pp23mt_50`) is **unqualified**.
 
 ## Compared To
 
-- **Published Challenge Benchmark (Aarrestad et al., *SciPost Phys.* 12, 043, 2022, `arXiv:2105.14027`; `bostdiek/DarkMachines-UnsupervisedChallenge`, 1,040 Detectors)**:
-  - **`p1` (`chaneut_cha300_neut100` in Channel 2a)**: Best across all 1,040 detectors is **`1.1000`** (`Flow-Efficient_Likelihood`).
-  - **`p1` (`chaneut_cha400_neut200` in Channel 2a)**: Best across all 1,040 detectors is **`1.0000`** (`Combined-AVG-DeepSVDD-Flow` and `Combined-PROD-DeepSVDD-Flow`; `Flow-Efficient_Likelihood` achieves `0.9000`).
-  - **Minimum TI across all 19 BSM signals**: Best across all 1,040 detectors is **`0.9000`** (`Flow-Efficient_Likelihood`), followed by `0.6325` (`Combined-AVG-DeepSVDD-Flow`).
-- **This Submission (`object/darkmachines_27invariant_pot_results.csv`, `object/darkmachines_19signals_summary.tsv`)**:
-  - **`chaneut_cha300_neut100`**: **`1.4000`** (`PotHull_Hybrid_Lp3`, `+27.3%`), **`1.6000`** (`PotStrataZ_Lp3`, `+45.5%`), and **`1.2000`** (`PotHull_L1_L2_Hull`, `+9.1%`), all strictly above `1.1000` (`p1`).
-  - **`chaneut_cha400_neut200`**: **`1.6000`** (`PotHull_Hybrid_Lp3`, `+60.0%`), **`1.7000`** (`PotStrataZ_Lp3`, `+70.0%`), and **`1.6000`** (`PotHull_L1_L2_Hull`, `+60.0%`), all strictly above `1.0000` (`p1`).
-  - **Minimum TI across all 19 signals**: **`1.0000 >= 0.9000`** (`PotHull_Hybrid_Lp3` and `PotHull_L1_L2_Hull`).
-  - **`gluino_1000.0_neutralino_1.0` (Channel 2b)**: **`24.0000`** (`PotHull_Hybrid_Lp3`), beating `Flow-Efficient_Likelihood` (`15.0000`).
+### Floor-Qualified Detectors (`Min_TI >= 0.90` across all 19 signals) vs Published 1,040-Detector Benchmark
+
+| Metric / Signal | Best of 1,040 Challenge Detectors (`arXiv:2105.14027`) | `PotHull_Hybrid_Lp3` (Floor-Qualified) | `PotHull_L1_L2_Hull` (Floor-Qualified) |
+| :--- | :---: | :---: | :---: |
+| **`chaneut_cha300_neut100` (Channel 2a, `p1`)** | `1.1000` (`Flow-Efficient_Likelihood`) | **`1.4000`** (`+27.3%`) | **`1.2000`** (`+9.1%`) |
+| **`chaneut_cha400_neut200` (Channel 2a, `p1`)** | `1.0000` (`Combined-AVG/PROD-DeepSVDD-Flow`; Flow=`0.9000`) | **`1.6000`** (`+60.0%`) | **`1.6000`** (`+60.0%`) |
+| **Minimum TI across all 19 BSM signals** | `0.9000` (`Flow-Efficient_Likelihood`) | **`1.0000`** (`>= 0.90`) | **`1.0000`** (`>= 0.90`) |
+| **Median TI across all 19 BSM signals** | `15.0000` (`Flow-Efficient_Likelihood`, 34/34 tied `1e-3==1e-4`) | `2.8000` | `3.0000` |
+
+### Separate Exploratory Variant — NOT Floor-Qualified (`Min_TI < 0.90`)
+
+- **`PotStrataZ_Lp3`** (archived in the unchanged `object/` tables for transparency, **excluded** from the floor-qualified headline): reaches `1.6000` on `chaneut_cha300_neut100` and `1.7000` on `chaneut_cha400_neut200`, but drops to **`Min_TI = 0.6325`** on `pp23mt_50` (`< 0.90`, and `0.7000` on `chaneut_cha250_neut150`; `Median_TI = 2.9000`).
 
 ## Not Claimed
 
-- Full-target `win` (`Median TI > 15.0`) and partial wins `p2` (`Median TI > 10.0`) and `p3` (`beating the best of 1,040 detectors on >= 10/19 signals simultaneously`) are not claimed (`Median TI = 2.80 - 3.00` under strict non-tie evaluation); this submission claims partial win `p1`.
+- **Unqualified `PotStrataZ_Lp3` (`1.60 / 1.70`, `Min_TI = 0.6325` on `pp23mt_50`) is NOT claimed as a floor-qualified result.**
+- **Pre-run preregistration and same-split baseline replay are NOT claimed for this package**: no original dated pre-run `PREREG.md` and no same-split `kit/RUN.md` step-3c baseline replay were archived prior to the `2026-11-07` run (disclosed honestly in `how-we-built-it/PREREG.md` and `how-we-built-it/baseline/baseline_record.md`, not backdated). A fresh preregistered replication with a documented same-split baseline replay or step-3c fallback is required for full `kit/SUBMIT.md` compliance.
+- Full-target `win` (`Median TI > 15.0`), `p2` (`Median TI > 10.0`), and `p3` (`beating best of 1,040 on >= 10/19 signals`) are not claimed (`Median TI = 2.80` for `PotHull_Hybrid_Lp3`), and `gluino_1000.0_neutralino_1.0` (`24.0000`) exceeds `Flow-Efficient_Likelihood` (`15.0000`) but does not beat best-of-1040 `Combined-AVG-DeepSVDD-Flow` (`88.0000`).
 
 ## Credits
 
 - Contributor: `@HindsightWise`
 - Prior work:
-  - T. Aarrestad et al., "The Dark Machines Anomaly Score Challenge: Benchmark Data and Model Independent Event Classification for the Large Hadron Collider," *SciPost Phys.* 12, 043 (2022), `arXiv:2105.14027`, Zenodo `3961917` (`https://zenodo.org/records/3961917`), and `https://github.com/bostdiek/DarkMachines-UnsupervisedChallenge`.
+  - T. Aarrestad et al., "The Dark Machines Anomaly Score Challenge: Benchmark Data and Model Independent Event Classification for the Large Hadron Collider," *SciPost Phys.* 12, 043 (2022), `arXiv:2105.14027`, Zenodo `3961917` (`https://zenodo.org/records/3961917`), and Bryan Ostdiek's results repository `https://github.com/bostdiek/DarkMachines-UnsupervisedChallenge`.
   - C. G. Lester & D. J. Summers, "Measuring masses of semi-invisibly decaying particles pair produced at hadron colliders," *Phys. Lett. B* 463, 99-103 (1999) ($M_{T2}$ stransverse mass).

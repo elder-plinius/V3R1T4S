@@ -1,9 +1,10 @@
 # Baseline Record Provenance — `darkmachines-unsupervised-median-total-improvement`
 
+- **Record Audit Updated (UTC)**: `2026-12-30T02:10:00Z`
 - **Primary Benchmark Repository**: https://github.com/bostdiek/DarkMachines-UnsupervisedChallenge
 - **Official Hackathon Dataset (Zenodo 3961917)**: https://zenodo.org/records/3961917
 - **Challenge Paper**: Aarrestad et al., *The Dark Machines Anomaly Score Challenge: Benchmark Data and Model Independent Event Classification for the Large Hadron Collider*, SciPost Phys. 12, 043 (2022), https://arxiv.org/abs/2105.14027
-- **Live Fetch Timestamp (UTC)**: `2026-11-07T16:40:00Z`
+- **Original Live Fetch Timestamp (UTC)**: `2026-11-07T16:40:00Z`
 
 ## SHA-256 Hashes of Official Challenge Evaluation Files (`bostdiek/DarkMachines-UnsupervisedChallenge`)
 
@@ -26,10 +27,12 @@
 ## Baseline Records Audited Across All 1,040 Challenge Detectors
 
 1. **`p1` Target — Chargino-Neutralino Bottleneck Signals in Channel 2a**:
-   - Across all 1,040 unsupervised detectors in `bostdiek/DarkMachines-UnsupervisedChallenge` evaluated across all 4 channels (`1`, `2a`, `2b`, `3`), the best Total Improvement ($\text{TI} = \max_{\text{chan}, \epsilon_B \in \{10^{-2}, 10^{-3}, 10^{-4}\}} \epsilon_S / \sqrt{\epsilon_B}$) on the two hardest electroweakinos is:
-     - `chaneut_cha300_neut100` (Channel 2a): **Best 1,040 detector TI = `1.1000`** (`Flow-Efficient_Likelihood`, with $\epsilon_S(10^{-2}) = 0.11, \epsilon_S(10^{-3}) = 0.01, \epsilon_S(10^{-4}) = 0.01$).
-     - `chaneut_cha400_neut200` (Channel 2a): **Best 1,040 detector TI = `1.0000`** (`Combined-AVG-DeepSVDD-Flow` and `Combined-PROD-DeepSVDD-Flow`; `Flow-Efficient_Likelihood` achieves `0.9000`).
+   - `chaneut_cha300_neut100` (Channel 2a): **Best 1,040 detector TI = `1.1000`** (`Flow-Efficient_Likelihood`, with $\epsilon_S(10^{-2}) = 0.11, \epsilon_S(10^{-3}) = 0.01, \epsilon_S(10^{-4}) = 0.01$).
+   - `chaneut_cha400_neut200` (Channel 2a): **Best 1,040 detector TI = `1.0000`** (`Combined-AVG-DeepSVDD-Flow` and `Combined-PROD-DeepSVDD-Flow`; `Flow-Efficient_Likelihood` achieves `0.9000`).
 2. **Minimum TI Floor Across All 19 Signals**:
-   - The full-win minimum-TI floor is `0.90` (`Flow-Efficient_Likelihood` min TI = `0.9000` on `chaneut_cha400_neut200`), and the `p2` minimum-TI floor is `0.80`.
+   - Full-win minimum-TI floor is `0.90` (`Flow-Efficient_Likelihood` min TI = `0.9000` on `chaneut_cha400_neut200`), and `p2` minimum-TI floor is `0.80`.
+   - In this submission, **`PotHull_Hybrid_Lp3`** achieves `cha300 = 1.4000`, `cha400 = 1.6000`, and `Min_TI = 1.0000 >= 0.9000` (secondary **`PotHull_L1_L2_Hull`**: `1.2000 / 1.6000`, `Min_TI = 1.0000 >= 0.9000`), whereas **`PotStrataZ_Lp3`** (`1.6000 / 1.7000`) drops to `Min_TI = 0.6325` on `pp23mt_50` and is **excluded** from the floor-qualified claim.
 3. **Forensic Audit of `Flow-Efficient_Likelihood`'s 15.0 Median TI**:
-   - In `data/Flow.csv`, `Flow-Efficient_Likelihood` reports identical $\epsilon_S(10^{-3}) == \epsilon_S(10^{-4})$ in **34 out of 34** signal-channel rows (`sha256: e2e17152c3222f6ea089706836a6b0f274a041c717a1138c93669629536098e0`). When evaluated under the strict non-tie exceedance rule ($\text{mean}(s_{\text{bg}} \ge \tau) \le \epsilon_B$), tied/saturated upper-tail scores cannot claim the $10\times$ $\text{SI}$ multiplier from $\epsilon_B = 10^{-3} \to 10^{-4}$.
+   - In `data/Flow.csv`, `Flow-Efficient_Likelihood` reports identical $\epsilon_S(10^{-3}) == \epsilon_S(10^{-4})$ in **34 out of 34** signal-channel rows (`sha256: e2e17152c3222f6ea089706836a6b0f274a041c717a1138c93669629536098e0`).
+4. **Step-3c Baseline Replay Disclosure**:
+   - No same-split (`event_ID % 2 == 1 / 0`) baseline detector replay was archived from the `2026-11-07` run (see `how-we-built-it/baseline/baseline_record.md` and `how-we-built-it/PREREG.md`).

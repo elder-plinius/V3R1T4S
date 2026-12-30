@@ -16,7 +16,6 @@ import glob
 import math
 import os
 import numpy as np
-import pandas as pd
 
 LOG1P_COLS = [
     0, 1, 2, 3, 4, 5, 6, 7, 10,

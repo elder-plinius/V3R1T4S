@@ -1,12 +1,13 @@
-# Skeptic 3: Target Criterion & Protocol Compliance Audit
+# Skeptic 3: Target Criterion & Preregistration/Baseline Compliance Audit
 
-- Context: Fresh independent audit of `how-we-built-it/dm_featurize.c`, `how-we-built-it/run_darkmachines_pot.py`, and `object/` against the `darkmachines-unsupervised-median-total-improvement` specification in `bank/targets.json`.
-- Question: Does the submission strictly obey the odd/even `event_ID` background split, zero signal leakage, tie-aware FPR thresholding, 2-decimal `eps_S` rounding, and `p1` partial-win criteria?
+context: independent criterion verifier (2026-12-30 kit/SUBMIT.md PREREG and step-3c baseline disclosure audit)
+
+- Question: Does the package honestly separate floor-qualified `PotHull_Hybrid_Lp3` from unqualified `PotStrataZ_Lp3`, verify the odd/even split, ties, rounding, 19 per-model minima, and baseline tolerances, and disclose the missing original `PREREG.md` and step-3c baseline replay?
 
 ## Audit Summary
 
-1. **Odd/Even Background Split & Zero Signal Leakage**: Inspected `how-we-built-it/run_darkmachines_pot.py` and `how-we-built-it/dm_featurize.c`; confirmed that detector training and feature weighting use only SM background events with `event_ID % 2 == 1`, and that signal files are never opened or read prior to evaluation scoring.
-2. **Tie-Aware Thresholding & 2-Decimal `eps_S` Rounding**: Confirmed in `compute_exact_threshold` that at each working point $\epsilon_B \in \{10^{-2}, 10^{-3}, 10^{-4}\}$, the threshold $\tau$ leaves at most $\lfloor \epsilon_B N_{\text{bg,even}} \rfloor$ background events with $s_{\text{bg}} \ge \tau$ (counting ties as passing), and that each $\epsilon_S$ is rounded to two decimal places before computing $\text{SI} = \epsilon_S / \sqrt{\epsilon_B}$.
-3. **Partial Win `p1`**: Confirmed that both `chaneut_cha300_neut100` (`TI = 1.4000` / `1.6000 > 1.1000`) and `chaneut_cha400_neut200` (`TI = 1.6000` / `1.7000 > 1.0000`) strictly exceed the best of the 1,040 challenge detectors under the full-win protocol.
+1. **Odd/Even Split, Ties, Rounding, and 19 Minima**: Verified in `verify-it-yourself/check_darkmachines.py` that training uses only `event_ID % 2 == 1`, thresholding uses only `event_ID % 2 == 0` with tie-inclusive FPR compliance, `eps_S` is rounded to 2 decimals before computing `SI`, and all 19 per-model minima inputs are checked (`PotHull_Hybrid_Lp3` `Min_TI = 1.0000 >= 0.90`; `PotStrataZ_Lp3` `Min_TI = 0.6325 < 0.90` on `pp23mt_50`).
+2. **Floor-Qualified Separation**: Confirmed `PotStrataZ_Lp3` (`1.60 / 1.70`, `Min_TI = 0.6325`) is explicitly separated from floor-qualified `PotHull_Hybrid_Lp3` (`1.40 / 1.60`, `Min_TI = 1.00`) across `README.md`, `INDEX.csv`, `panel/gate.md`, and the PR title/body.
+3. **Honest `kit/RUN.md` Step 3b/3c Disclosure**: Confirmed that no original pre-run `PREREG.md` and no same-split baseline replay were archived from the `2026-11-07` run. Rather than backdating or fabricating either record, `how-we-built-it/PREREG.md` and `how-we-built-it/baseline/baseline_record.md` disclose both omissions honestly (dated `2026-12-30`), and `panel/gate.md` explicitly scopes this package as an unpreregistered post-hoc audit pending a fresh preregistered replication.
 
 pass: true
