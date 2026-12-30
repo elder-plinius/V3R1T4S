@@ -1,0 +1,54 @@
+{
+  "target_id": "kings-hard-core-entropy-a247413-digits",
+  "constant_name": "King's hard-core gas entropy constant (OEIS A247413)",
+  "claimed_fractional_digits": 36,
+  "stored_object_value": "1.3426439511246012978517301618757403957",
+  "stored_fractional_digits": 37,
+  "converged_dual_method_consensus_39_frac": "1.342643951124601297851730161875740395719",
+  "method_1": {
+    "name": "Baxter IRF Corner Transfer Matrix RG (192-bit MPFR)",
+    "source": "how-we-built-it/ctmrg_king_mpfr.cpp",
+    "truncation_parameter": "chi (bond dimension per spin sector)",
+    "precision_bits": 192,
+    "convergence_tol": "1e-48",
+    "runs": [
+      {"truncation": 16, "steps": 92, "kappa": "1.342643951124601297851728953179135232707072160"},
+      {"truncation": 24, "steps": 24, "kappa": "1.342643951124601297851730161865955202241711434"},
+      {"truncation": 32, "steps": 20, "kappa": "1.342643951124601297851730161875732108110507984"},
+      {"truncation": 44, "steps": 20, "kappa": "1.342643951124601297851730161875740395529847174"},
+      {"truncation": 48, "steps": 16, "kappa": "1.342643951124601297851730161875740395691159133"},
+      {"truncation": 52, "steps": 16, "kappa": "1.342643951124601297851730161875740395717717331"},
+      {"truncation": 56, "steps": 16, "kappa": "1.342643951124601297851730161875740395719330198"},
+      {"truncation": 60, "steps": 16, "kappa": "1.342643951124601297851730161875740395719416454"},
+      {"truncation": 64, "steps": 16, "kappa": "1.342643951124601297851730161875740395719437166"}
+    ]
+  },
+  "method_2": {
+    "name": "Reflection-Symmetric Row-to-Row MPO VUMPS (192-bit MPFR)",
+    "source": "how-we-built-it/vumps_king_mpfr.cpp",
+    "truncation_parameter": "D (boundary MPS bond dimension)",
+    "precision_bits": 192,
+    "gradient_tol": "1e-23",
+    "runs": [
+      {"truncation": 16, "iterations": 90, "grad": "1.63e-23", "kappa": "1.342643951124601297851368646816299811841676330"},
+      {"truncation": 28, "iterations": 27, "grad": "6.66e-24", "kappa": "1.342643951124601297851730161607566979352889924"},
+      {"truncation": 40, "iterations": 14, "grad": "4.34e-24", "kappa": "1.342643951124601297851730161875735704190799824"},
+      {"truncation": 48, "iterations": 9,  "grad": "9.14e-24", "kappa": "1.342643951124601297851730161875740378340168495"},
+      {"truncation": 52, "iterations": 21, "grad": "8.85e-24", "kappa": "1.342643951124601297851730161875740393231778728"},
+      {"truncation": 56, "iterations": 8,  "grad": "9.08e-24", "kappa": "1.342643951124601297851730161875740395584803510"},
+      {"truncation": 60, "iterations": 4,  "grad": "4.20e-24", "kappa": "1.342643951124601297851730161875740395707407188"},
+      {"truncation": 64, "iterations": 5,  "grad": "5.13e-24", "kappa": "1.342643951124601297851730161875740395717464993"},
+      {"truncation": 68, "iterations": 2,  "grad": "9.17e-24", "kappa": "1.342643951124601297851730161875740395719168816"}
+    ]
+  },
+  "rigorous_collatz_wielandt_enclosure": {
+    "meets_p1_12_decimal_threshold": false,
+    "p1_claimed": false,
+    "widths": [16, 20, 24],
+    "orbit_counts": {"16": 143, "20": 766, "24": 4341},
+    "kappa_lower_W24_over_W20": "1.3426438426051860068438247",
+    "kappa_upper_W24": "1.3426439524786839214392354",
+    "width": "1.098734979145954107e-7",
+    "shared_decimal_places": 6
+  }
+}

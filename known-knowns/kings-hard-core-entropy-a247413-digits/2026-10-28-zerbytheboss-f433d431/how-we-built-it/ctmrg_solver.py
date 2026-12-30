@@ -164,9 +164,9 @@ def run_ctmrg_level(chi, max_steps=36):
         for k in F: F[k] /= norm_F
 
         # Check convergence
-        if step >= 30:
+        if step >= 20:
             cur_k = eval_kappa_ctm(A, F)
-            if prev_k is not None and abs(cur_k - prev_k) < mp.mpf('1e-35'):
+            if prev_k is not None and abs(cur_k - prev_k) < mp.mpf('1e-45'):
                 return cur_k
             prev_k = cur_k
 
@@ -186,7 +186,7 @@ def main():
     results = {}
     for chi in chis:
         t0 = time.time()
-        k_val = run_ctmrg_level(chi, max_steps=36)
+        k_val = run_ctmrg_level(chi, max_steps=160)
         dt = time.time() - t0
         results[chi] = k_val
         print(f"chi = {chi:2d} (t={dt:5.1f}s): kappa = {mp.nstr(k_val, 45)}")

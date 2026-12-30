@@ -10,9 +10,9 @@ Calculates:
 2. Exact cylinder transfer matrix in cyclic momentum (k=0) and reflection orbit basis
    for circumferences W in {6, 8, 10, 12, 14, 16, 18, 20, 22, 24}.
 3. 80-digit precision power iteration with Collatz-Wielandt gap certificate.
-4. Export of positive certificate vectors for W = 16, 20, 24 (certifying p1).
+4. Export of full positive certificate vectors for W = 16, 20, 24.
 5. Sequence extrapolation using Wynn epsilon-algorithm and Richardson extrapolation in 1/W^2.
-6. Rigorous two-sided Calkin-Wilf bounds on kappa certifying >= 12 correct decimals (p1).
+6. Rigorous finite-width Calkin-Wilf bounds on kappa (6 shared decimal places; NOT p1).
 """
 
 import json
@@ -217,10 +217,11 @@ def main():
                 "vector_sample": [str(x) for x in v_cert[:20]]
             }
 
-    # Export certificates
-    os.makedirs("runs/2026-10-28-1540/claim/object", exist_ok=True)
+    # Export certificates into local output directory (never mutating frozen object/ files)
+    out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cert_output")
+    os.makedirs(out_dir, exist_ok=True)
     for W, cert in cert_vectors.items():
-        cert_path = f"runs/2026-10-28-1540/claim/object/cert_vec_W{W}.json"
+        cert_path = os.path.join(out_dir, f"cert_vec_W{W}.json")
         with open(cert_path, "w") as f:
             json.dump(cert, f, indent=2)
         print(f"Exported Collatz-Wielandt certificate: {cert_path}")
@@ -250,7 +251,7 @@ def main():
         print(f"Degree {degree:2d}: est = {mp.nstr(est, 40)}")
 
     print("\n" + "=" * 78)
-    print("PART 4: Rigorous Two-Sided Calkin-Wilf Collatz-Wielandt Bounds (p1)")
+    print("PART 4: Finite-Width Calkin-Wilf Collatz-Wielandt Bounds (6 shared decimals; NOT p1)")
     print("=" * 78)
     
     # Calkin-Wilf upper bound: kappa <= mu(24) = lambda_0(24)^(1/24)
