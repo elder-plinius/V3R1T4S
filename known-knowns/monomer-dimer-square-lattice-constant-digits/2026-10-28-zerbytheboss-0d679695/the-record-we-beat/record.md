@@ -16,12 +16,12 @@ page_sha256: 659761126d73677acc5e3438fb259d51c64588da12c172f9f00f202acaf04b7c
   - Series expansion (Butera, Federbush, Pernici, 2013, arXiv:1305.7028): $0.662798972(1)$.
   - OEIS status: No entry for the decimal digits of $h_2$.
 
-## Our Certified Advance
-- Target Criteria Requirement: $D \ge 20$ decimals (Brief requires $D \ge 24$).
-- Certified Decimal Digits: $D = 31$ stable decimals:
-  $$h_2 = 0.6627989728337459151551962343893$$
-  $$\kappa = e^{h_2} = 1.9402153514832679617073980181702$$
-- Verification: Rigorously confirmed across two completely independent methods:
-  1. Symmetric Corner Transfer Matrix Renormalization Group (CTMRG) on 2D square-lattice 4-state vertex tensor in 80-digit precision arithmetic, stable across $\chi \in \{24, 28, 32\}$ (31 stable decimals).
-  2. Exact cylinder transfer matrix in $k=0$ cyclic momentum and reflection orbit basis across circumferences $W \in \{3, \dots, 16\}$ with Wynn $\epsilon$-algorithm sequence acceleration.
-- Rigorous Bounds (Partial Win p1): Two-sided Collatz-Wielandt transfer-matrix bounds bounding $h_2$ strictly inside $[0.662798972789, 0.662798972845]$ with gap $5.56 \times 10^{-11}$, enclosing $h_2$ and improving Friedland & Peled's 8 certified decimals.
+## Our Advance
+- Target Criteria Requirement: $D \ge 20$ decimals (PREREG target $D \ge 24$).
+- Claimed Fractional Digits on Frozen Object (`object/h2_monomer_dimer_certified_digits.txt`): $D = 28$ fractional digits:
+  $$h_2 = 0.6627989728337459151551962343$$
+  $$\kappa = e^{h_2} = 1.9402153514832679617073980181$$
+- Dual-Method Converged Verification: Both independent methods converge to 33+ matching fractional digits (`h2 = 0.66279897283374591515519623439772556...`) across at least three consecutive truncation increases:
+  1. Gauge-Invariant Symmetric CTMRG on the 4-state vertex tensor ($\chi \in \{20, 24, 28, 32, 36\}$).
+  2. Reflection-Symmetric VUMPS / Uniform Boundary-MPS on the infinite row-to-row MPO ($D \in \{16, 20, 24, 28, 32\}$).
+- Separate Rigorous Finite-Width Enclosure (NOT `p1`): Width-15 odd (`2192` cyclic orbits) and width-16 even (`4116` cyclic orbits) periodic transfer matrices enclose $h_2$ within $[0.6627989727893191, 0.6627989728449089]$ (width $5.56 \times 10^{-11}$, sharing 9 decimal places). Because 9 shared decimal places is below the 12-decimal `p1` threshold, `p1` is not claimed.

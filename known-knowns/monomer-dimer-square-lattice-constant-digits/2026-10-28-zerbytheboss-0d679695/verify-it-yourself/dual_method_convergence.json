@@ -1,0 +1,118 @@
+{
+  "target_id": "monomer-dimer-square-lattice-constant-digits",
+  "precision_note": "Both independent methods were run to full fixed-point convergence in arbitrary-precision MPFR arithmetic. The converged thermodynamic value is h2 = 0.66279897283374591515519623439772556609329... (kappa = 1.94021535148326796170739801818645201570863...). The frozen object/h2_monomer_dimer_certified_digits.txt file (kept byte-identical to preserve submission commitment 0d679695) came from an earlier 34-step log(norm_t) CTMRG run and matches the converged dual-method value through 28 fractional digits (0.6627989728337459151551962343), diverging at decimal place 29 ('8' vs true '9').",
+  "claimed_fractional_digits_on_frozen_object": 28,
+  "first_divergent_decimal_in_frozen_object": 29,
+  "converged_dual_method_h2_35_decimals": "0.66279897283374591515519623439772556",
+  "converged_dual_method_kappa_35_decimals": "1.94021535148326796170739801818645201",
+  "method_1": {
+    "name": "Gauge-Invariant Symmetric CTMRG on Rank-4 Monomer-Dimer Vertex Tensor",
+    "arithmetic": "MPFR 332-bit (~100 decimal digits), fixed-point tolerance 1e-75",
+    "truncation_parameter": "chi",
+    "runs": [
+      {
+        "truncation": 8,
+        "steps": 45,
+        "h2": "0.662798972833745915132959080462867659451351211",
+        "kappa": "1.940215351483267961664253150748744147182421550"
+      },
+      {
+        "truncation": 12,
+        "steps": 26,
+        "h2": "0.662798972833745915155196233912265072221620679",
+        "kappa": "1.940215351483267961707398017244554112960167021"
+      },
+      {
+        "truncation": 16,
+        "steps": 21,
+        "h2": "0.662798972833745915155196234397310340516387843",
+        "kappa": "1.940215351483267961707398018185646388669994705"
+      },
+      {
+        "truncation": 20,
+        "steps": 21,
+        "h2": "0.662798972833745915155196234397725148728539713",
+        "kappa": "1.940215351483267961707398018186451205931133091"
+      },
+      {
+        "truncation": 24,
+        "steps": 19,
+        "h2": "0.662798972833745915155196234397725566058251853",
+        "kappa": "1.940215351483267961707398018186452015640647214"
+      },
+      {
+        "truncation": 28,
+        "steps": 16,
+        "h2": "0.662798972833745915155196234397725566093069688",
+        "kappa": "1.940215351483267961707398018186452015708201312"
+      },
+      {
+        "truncation": 32,
+        "steps": 17,
+        "h2": "0.662798972833745915155196234397725566093292507",
+        "kappa": "1.940215351483267961707398018186452015708633630"
+      },
+      {
+        "truncation": 36,
+        "steps": 15,
+        "h2": "0.662798972833745915155196234397725566093293128",
+        "kappa": "1.940215351483267961707398018186452015708634835"
+      }
+    ]
+  },
+  "method_2": {
+    "name": "Reflection-Symmetric VUMPS (Uniform Boundary-MPS on Infinite Row-to-Row MPO)",
+    "arithmetic": "MPFR 192-bit (~58 decimal digits), gradient norm <= 1e-23 (eigenvalue error <= 1e-46)",
+    "truncation_parameter": "D",
+    "runs": [
+      {
+        "truncation": 12,
+        "iterations": 10,
+        "grad_norm": "3.14e-24",
+        "h2": "0.662798972833745915155196233912265072221618459",
+        "kappa": "1.940215351483267961707398017244554112960162714"
+      },
+      {
+        "truncation": 16,
+        "iterations": 11,
+        "grad_norm": "9.20e-24",
+        "h2": "0.662798972833745915155196234397310340516385883",
+        "kappa": "1.940215351483267961707398018185646388669990901"
+      },
+      {
+        "truncation": 20,
+        "iterations": 10,
+        "grad_norm": "9.18e-24",
+        "h2": "0.662798972833745915155196234397725148728197411",
+        "kappa": "1.940215351483267961707398018186451205930468952"
+      },
+      {
+        "truncation": 24,
+        "iterations": 3,
+        "grad_norm": "5.62e-25",
+        "h2": "0.662798972833745915155196234397725566058251851",
+        "kappa": "1.940215351483267961707398018186452015640647211"
+      },
+      {
+        "truncation": 28,
+        "iterations": 2,
+        "grad_norm": "1.39e-25",
+        "h2": "0.662798972833745915155196234397725566093069688",
+        "kappa": "1.940215351483267961707398018186452015708201312"
+      },
+      {
+        "truncation": 32,
+        "iterations": 2,
+        "grad_norm": "4.65e-25",
+        "h2": "0.662798972833745915155196234397725566093292507",
+        "kappa": "1.940215351483267961707398018186452015708633629"
+      }
+    ]
+  },
+  "enclosure_summary": {
+    "p1_claimed": false,
+    "p1_threshold_decimals": 12,
+    "rigorous_enclosure_shared_decimals": 9,
+    "note": "Width-15 odd and width-16 even periodic cylinder transfer matrices rigorously enclose h2 to 9 shared decimal places (gap 5.56e-11), which improves Friedland-Peled (8 decimals) but does NOT meet the 12-decimal p1 threshold."
+  }
+}

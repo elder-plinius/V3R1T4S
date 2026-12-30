@@ -1,5 +1,5 @@
 #!/bin/sh
-python3 verify-it-yourself/verify_certificate.py
+python3 -B verify-it-yourself/verify_certificate.py
 if [ $? -eq 0 ]; then
     echo "PASS"
     exit 0

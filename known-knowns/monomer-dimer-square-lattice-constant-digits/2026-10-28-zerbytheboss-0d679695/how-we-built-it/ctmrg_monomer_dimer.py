@@ -124,7 +124,7 @@ def run_ctmrg_solver():
         converged_step = 0
         norm_t = mp.mpf(1)
         
-        for step in range(1, 35):
+        for step in range(1, 120):
             # Precompute M[n, w] = T[n].T * C * T[w]
             M = {}
             for n in range(2):
@@ -181,17 +181,35 @@ def run_ctmrg_solver():
             norm_t = max(abs(T_next[s][i, j]) for s in range(2) for i in range(new_chi) for j in range(new_chi))
             T = [T_next[s] / norm_t for s in range(2)]
             dc = new_chi
-            
-            cur_h2 = mp.log(norm_t)
-            if prev_h2 is not None and abs(cur_h2 - prev_h2) < mp.mpf('1e-50'):
+
+            # Gauge-invariant CTMRG partition function per site:
+            # kappa = (Tr(C^4) * sum_{n,e,s,w} W[n,e,s,w] Tr(C T_n C T_e C T_s C T_w)) / (sum_s Tr(C^2 T_s C^2 T_s))^2
+            C2 = C * C
+            C4 = C2 * C2
+            num1 = sum(C4[i, i] for i in range(dc))
+            CT = [C * T[s] for s in range(2)]
+            num2 = mp.mpf(0)
+            for n in range(2):
+                for e in range(2):
+                    for s in range(2):
+                        for w in range(2):
+                            if W[(n, e, s, w)] != 0:
+                                prod = CT[n] * CT[e] * CT[s] * CT[w]
+                                num2 += sum(prod[i, i] for i in range(dc))
+            den = mp.mpf(0)
+            for s in range(2):
+                prod = C2 * T[s] * C2 * T[s]
+                den += sum(prod[i, i] for i in range(dc))
+            kappa_val = (num1 * num2) / (den * den)
+            cur_h2 = mp.log(kappa_val)
+            if prev_h2 is not None and abs(cur_h2 - prev_h2) < mp.mpf('1e-55'):
                 converged_step = step
                 break
             prev_h2 = cur_h2
             converged_step = step
             
         dt = time.time() - t0
-        kappa_val = norm_t
-        h2_val = mp.log(norm_t)
+        h2_val = mp.log(kappa_val)
         results[chi] = (kappa_val, h2_val)
         
         print(f"chi = {chi:2d} (converged at step {converged_step:2d}, {dt:.2f}s):")
