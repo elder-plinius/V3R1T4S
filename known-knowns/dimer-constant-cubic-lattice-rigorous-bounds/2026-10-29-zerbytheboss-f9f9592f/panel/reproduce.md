@@ -1,6 +1,6 @@
 # Panel Review: Reproducibility Skeptic
 
-context: fresh skeptic subagent started from scratch to independently verify reproducibility of dimer bound certificates and Collatz-Wielandt iterations
+context: fresh independent skeptic session 1 started from scratch to verify reproducibility of dimer bound certificates and Collatz-Wielandt iterations
 
 ## Findings
 1. All three certificate files were independently loaded and verified in exact integer arithmetic:
