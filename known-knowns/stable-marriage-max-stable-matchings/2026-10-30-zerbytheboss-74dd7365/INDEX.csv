@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+stable-marriage-max-stable-matchings,n=19 (historical 2026-10-30 snapshot; current-record claim withdrawn),642696,"637336 (OEIS A357271 as of 2026-10-30; superseded Dec 2026 by Atashbar 648064)",2026-10-30T11:20:00Z,object/instance_n19.txt,74dd73657f01b9ab73fabca46ed2d2835be4909b3d8bb8c06fdc6379a71af617
