@@ -1,7 +1,7 @@
 # Undirected 3-Player Shapley Network Design Price of Stability Record (118/75)
 
 ## What
-Explicit 3-player undirected network design instance with integer edge costs achieving Price of Stability 118/75 > 1769/1126 with a strictly unique pure Nash equilibrium, and exhaustive certification for n=4 that GSP pure Nash PoA <= 1.259134 across all 24 rankings in S_4.
+Explicit 3-player undirected network design instance with integer edge costs achieving Price of Stability 118/75 > 1769/1126 with a strictly unique pure Nash equilibrium across all 125 simple-path profiles.
 
 ## Check It Yourself
 Run the standalone checker from this package folder:
@@ -31,10 +31,11 @@ Runtime is under 1 second on a standard laptop.
 - **Our Value**: Certified integer edge-cost assignment {c_01: 2928, c_02: 599, c_13: 1692, c_14: 3545, c_23: 2967, c_24: 1483, c_34: 2226} achieving PoS = 118/75 = 1.57333333..., strictly beating the Disser et al. record by +193/84450 approx +0.00228538.
 
 ## Not Claimed
-- We do not claim that 118/75 is the global supremum across all topologies on >= 6 vertices; we prove that on the canonical 5-vertex topology, 118/75 strictly surpasses 1769/1126.
+- No Generalized Second-Price (GSP) auction Price of Anarchy bound is claimed in this package; this submission covers the 3-player undirected Shapley network design 118/75 instance only.
+- We do not claim that 118/75 is the global supremum across all topologies on >= 6 vertices; we show that on the canonical 5-vertex topology, 118/75 strictly surpasses 1769/1126.
 - We do not claim this bound applies to directed graphs (where H_k applies).
 
 ## Credits
 - Yann Disser, Andreas E. Feldmann, Max Klimm, and Matus Mihalak for the original 5-vertex construction and potential-optimal family (TCS 2015, arXiv:1211.2090).
 - Vittorio Bilo and Giovanna Bove for the potential-optimal upper bound 286/175 (2011).
-- V3R1T4S autonomous multi-agent discovery architecture.
+- Contributor: `zerbytheboss` (GitHub account `HindsightWise`).
