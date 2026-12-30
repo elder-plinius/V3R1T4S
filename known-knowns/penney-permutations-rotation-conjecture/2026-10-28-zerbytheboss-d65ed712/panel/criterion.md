@@ -1,31 +1,27 @@
 # Criterion Skeptic Report — `penney-permutations-rotation-conjecture`
 
-context: subagent (fresh invocation)
+context: independent criterion verifier (S_4 p1 certification and S_5 H=16 interval scope)
 target_id: penney-permutations-rotation-conjecture
-review_utc: 2026-10-28T18:50:00Z
+review_utc: 2026-12-29T00:00:00Z
 
 ## Criterion Compliance Audit
 
 1. **Target Specification & Win Criterion**:
-   - Criterion (from `repo/bank/targets.json` and `repo/known-unknowns/graphs-games-automata/penney-permutations-rotation-conjecture.md`):
-     - Partial win `p1`: "Pr(sigma precedes tau) < 1/2 for all sigma in S_4"
-     - Partial win `p2`: "Pr(sigma precedes tau) < 1/2 for all sigma in S_5"
-     - Full win: "A specific k >= 4 and sigma in S_k whose right rotation tau satisfies Pr(sigma precedes tau) >= 1/2"
+   - Partial win `p1`: `Pr(sigma precedes tau) < 1/2` for all `sigma in S_4`.
+   - Partial win `p2`: `Pr(sigma precedes tau) < 1/2` for all `sigma in S_5` (remains open here).
+   - Full win: A specific `k >= 4` and `sigma in S_k` whose right rotation `tau` satisfies `Pr(sigma precedes tau) >= 1/2`.
 
-2. **Evaluation of Submitted Results for Claim `p1` and Exploration of `p2`**:
-   - For all 24 permutations $\sigma \in S_4$, taking $\tau = (\sigma_2, \sigma_3, \sigma_4, \sigma_1)$:
+2. **Evaluation of Submitted Results for Claim `p1` and `S_5` Intervals**:
+   - For all 24 permutations $\sigma \in S_4$, taking the right cyclic rotation $\tau = (\sigma_4, \sigma_1, \sigma_2, \sigma_3)$ (for example, `1234 -> 4123` and `2341 -> 1234`):
      - An exact finite horizon $H \le 36$ is exhibited.
-     - Exact non-negative integer counts $A(H), B(H), R(H)$ are computed where $A(H) + B(H) + R(H) = H!$.
-     - In every case, $2 \cdot (A(H) + R(H)) < H!$, which implies $(A(H) + R(H))/H! < 1/2$ and $B(H)/H! > 1/2$.
-     - Because $\Pr(\sigma \prec \tau) \le (A(H) + R(H))/H!$, this rigorously proves $\Pr(\sigma \prec \tau) < 1/2$.
-   - For $S_5$:
-     - Exact integer DP counts $A(16), B(16), R(16)$ are computed for all 120 permutations, strictly satisfying $A + B + R = 16! = 20,922,789,888,000$.
-     - Bob's rotation wins with conditional probability $B / (A + B) > 54.78\%$ across all 120 permutations, confirming zero counterexamples.
-     - True probabilities are bounded within explicit two-sided rational intervals $[A/16!, (A+R)/16!]$.
-   - Independent verification scripts recompute and verify all counts, bounds, and symmetries in pure Python in seconds.
-   - All conditions for Partial Win `p1` are completely satisfied.
+     - Exact non-negative integer counts $A(H), B(H), R(H)$ are recomputed directly from $(\sigma, \tau, H)$ and satisfy $A(H) + B(H) + R(H) = H!$.
+     - In every case, $2(A(H) + R(H)) < H!$, which implies $(A(H) + R(H))/H! < 1/2$ and $B(H)/H! > 1/2$, certifying $\Pr(\sigma \prec \tau) < 1/2$.
+   - For $S_5$ (intervals only; `p2` open):
+     - Exact integer DP counts $A(16), B(16), R(16)$ are recomputed for all 120 permutations under right cyclic rotation $\tau = (\sigma_5, \sigma_1, \sigma_2, \sigma_3, \sigma_4)$, satisfying $A + B + R = 16! = 20,922,789,888,000$.
+     - All 120 two-sided rational intervals $[A/16!, (A+R)/16!]$ contain $1/2$, leaving `p2` open (intervals only, not a `p2` certification).
+   - All conditions for Partial Win `p1` are satisfied.
 
 3. **Status Declaration**:
-   - Because $S_5$ crossing to $(A+R)/H! < 1/2$ and the full conjecture for general $k$ remain open, this claim is properly and strictly classified as `CONFIRMED_PARTIAL` (`p1`).
+   - Because `p2` for $S_5$ (all 120 $H=16$ intervals contain $1/2$) and the general-$k$ problem remain open, this claim is classified strictly as `CONFIRMED_PARTIAL` (`p1` only).
 
 pass: true
