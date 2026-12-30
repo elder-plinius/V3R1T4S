@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+vertex-minor-ramsey-rvm5,k=8 largest N with beta(G) <= 7,30 (bordered Paley graph P_29 + K_1; beta = 7; R_vm(8) >= 31),22 (Bae arXiv:2604.13434v1 Corollary 6.3; face-value propagated bar 29 and verified 25 from Danielsen & Parker arXiv:0804.2576v2 Table 6),2026-12-30T17:42:41Z,object/p30.g6,d89350fea6ea2b2c33ac5afd617e77fd028ee8adb38acccbdc2d09acb31c9ee2
