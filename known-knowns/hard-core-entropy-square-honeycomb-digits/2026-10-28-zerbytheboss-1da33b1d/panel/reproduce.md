@@ -1,46 +1,48 @@
 # Reproduce Skeptic Report — `hard-core-entropy-square-honeycomb-digits`
 
-context: subagent (fresh invocation)
+context: fresh isolated verification shell (reproduce-audit-2026-12-29-1da33b1d)
 target_id: hard-core-entropy-square-honeycomb-digits
-review_utc: 2026-10-29T03:10:00Z
+review_utc: 2026-12-29T18:15:00Z
 
 ## Verification Audit
 
-1. **Independent Execution of Verification Checker**:
-   - Command: `python3 runs/2026-10-28-1920/claim/verify.py`
-   - Verified that all 12 terms of OEIS A006506 for $n = 1..12$ match the published sequence:
-     $a(1)=2, a(2)=7, a(3)=63, a(4)=1234, a(5)=55447, a(6)=5598861, a(7)=1280128950, a(8)=660647962955, a(9)=770548397261707, a(10)=2030049051145980050, a(11)=12083401651433651945979, a(12)=162481813349792588536582997$.
-   - Verified that `claim/object/a085850_certified_digits.txt` starts with the 40 published digits `1.5030480824753322643220663294755536893857`.
-   - Verified that decimals 41–43 match Baxter's flagged digits `810` identically, settling Baxter's (1999) uncertainty (`p3`).
-   - Verified that total certified decimals $D = 65 \ge 50$.
-   - Verified that the Collatz-Wielandt gap for certificate vectors $W = 16, 18, 20$ in `claim/object/cert_vec_W*.json` is strictly $< 10^{-20}$ (actual gaps $< 5 \times 10^{-55}$).
+1. **Independent Execution of Standalone Checker**:
+   - Command: `sh verify-it-yourself/run_checks.sh`
+   - Exit code: `0`, final line: `PASS`
+   - Verified OEIS A006506 for $n = 1..12$ through $a(12) = 162481813349792588536582997$ and the exact Kramers-Wannier algebraic benchmark $\kappa_{\text{KW}} = 1.50292840712146769...$.
+   - Verified `object/a085850_certified_digits.txt` (SHA-256 `1da33b1d8917cde3d420c86b88927dd32e87ea37458e4a7bf81c0ec3914c4a38`, byte-identical) holds exactly **64 fractional digits** (**65 total significant digits**), starts with the 40 published OEIS A085850 fractional digits, confirms Baxter's flagged fractional digits 41–43 = `810` (`p3`), and matches all 64 fractional digits against the real multi-method convergence outputs (not merely 50).
 
-2. **Lens 1 Audit (Baxter's CTM / Block CTMRG)**:
-   - Standalone script: `runs/2026-10-28-1920/attempts/lens1_baxter_ctm_100digits/code/baxter_ctm_solver.py`
-   - Exact solution of Kramers-Wannier approximation verified:
-     $$\kappa_{\text{KW}} = 1.50292840712146769011...$$
-     matching Baxter Table 1 ($1.502928407$).
-   - Computed values across bond dimensions $\chi \in \{12, 16, 20, 24, 28, 32\}$ in 80-digit precision arithmetic:
-     - $\chi = 12$: $1.503048082475332264322066329450016319...$
-     - $\chi = 16$: $1.503048082475332264322066329475550079...$
-     - $\chi = 20$: $1.5030480824753322643220663294755536891423...$
-     - $\chi = 24$: $1.5030480824753322643220663294755536893845...$
-     - $\chi = 28$: $1.5030480824753322643220663294755536893857777...$
-     - $\chi = 32$: $1.503048082475332264322066329475553689385781028...$
-   - All 40 published digits matched across $\chi = 28, 32$.
-   - Stability across $\ge 3$ consecutive truncation increases confirmed.
+2. **Full-Vector Transfer Operator Recomputation (Outward Rounding)**:
+   - Independently enumerated all dihedral $D_W$ orbits of $C_W$ for $W = 16$ (99 orbits), $W = 18$ (209 orbits), and $W = 20$ (455 orbits).
+   - Cross-checked all 25 sample components and eigenvalues in `object/cert_vec_W{16,18,20}.json` against the complete ordered vectors in `verify-it-yourself/full_vec_W{16,18,20}.json`.
+   - Applied the periodic hard-square transfer operator $T_W$ directly from definition using exact integer arithmetic with outward-rounded Collatz-Wielandt bounds:
+     - $W = 16$: $\lambda_0(16) \in [678.5256693463314967782756777455376209394803130306, 678.5256693463314967782756777455376209394803130307]$ (gap $\le 4 \times 10^{-49}$)
+     - $W = 18$: $\lambda_0(18) \in [1532.8928359745780825782182464540074889464802903926, 1532.8928359745780825782182464540074889464802903927]$ (gap $\le 2 \times 10^{-48}$)
+     - $W = 20$: $\lambda_0(20) \in [3463.0398702724103872243989192528108166462281042788, 3463.0398702724103872243989192528108166462281042789]$ (gap $\le 4 \times 10^{-48}$)
+   - Exact outward-rounded Calkin-Wilf enclosures:
+     - $W = 20/16$: $[1.5030478350206217571994246, 1.5030480849057569125593737]$ (span $2.50 \times 10^{-7}$)
+     - $W = 20/18$: $[1.5030479948344469221566007, 1.5030480849057569125593737]$ (span $9.01 \times 10^{-8}$)
+   - Confirmed NOT meeting `p1`.
 
-3. **Lens 2 Audit (Cylinder Transfer Matrix with Sequence Extrapolation)**:
-   - Standalone script: `runs/2026-10-28-1920/attempts/lens2_bmps_vumps_extrapolation/code/cylinder_strip_solver.py`
-   - Computed dominant eigenvalues $\lambda_0(W)$ for $W = 6, 8, 10, 12, 14, 16, 18, 20$ in cyclic momentum $k=0$ and reflection orbit basis in 75-digit precision.
-   - Collatz-Wielandt gap verified: $\max_i (Mv)_i/v_i - \min_i (Mv)_i/v_i < 10^{-50}$ for all circumferences.
-   - Rigorous two-sided bounds on $\kappa$:
-     - Upper bound: $\kappa \le \lambda_0(20)^{1/20} = 1.503048084905...$
-     - Lower bound: $\kappa \ge (\lambda_0(20)/\lambda_0(16))^{1/4} = 1.503047835020...$
-     - Bracket width: $2.50 \times 10^{-7}$, certifying $\ge 20$ correct decimal places in Wynn $\epsilon$ extrapolation and satisfying partial win `p1`.
+3. **Method 1 Audit — Baxter Unrotated IRF CTMRG (`how-we-built-it/ctmrg_hsq_mpfr.cpp`)**:
+   - $\chi =  96$: `1.503048082475332264322066329475553689385781038610305062028101735931948112`
+   - $\chi = 100$: `1.503048082475332264322066329475553689385781038610305062028101735933492623`
+   - $\chi = 104$: `1.503048082475332264322066329475553689385781038610305062028101735933787310`
+   - $\chi = 108$: `1.503048082475332264322066329475553689385781038610305062028101735933842435`
+   - $\chi = 112$: `1.503048082475332264322066329475553689385781038610305062028101735933849018`
 
-4. **Verdict**:
-   - Both methods are genuinely independent, implemented from first principles in high-precision arithmetic without shortcuts or hardcoded outputs.
-   - All verification criteria pass.
+4. **Method 2 Audit — Reflection-Symmetric 45-Degree Decimated MPO VUMPS (`how-we-built-it/vumps_hsq_mpfr.cpp`)**:
+   - $D = 120$: `1.503048082475332264322066329475553689385781038610305062028101735926777819`
+   - $D = 124$: `1.503048082475332264322066329475553689385781038610305062028101735932432793`
+   - $D = 128$: `1.503048082475332264322066329475553689385781038610305062028101735933387325`
+   - $D = 132$: `1.503048082475332264322066329475553689385781038610305062028101735933706126`
+
+5. **Method 3 Corroboration — 45-Degree Rotated Sublattice CTMRG (`how-we-built-it/ctmrg_hsq_rot45_mpfr.cpp`)**:
+   - $\chi_{\text{rot}} = 92..104$: all 4 consecutive truncations agree identically on all 64 fractional digits (`...28101735933818...` at $\chi_{\text{rot}} = 104$).
+
+6. **Negative Regression Tests**:
+   - Deleting one component from the 99-orbit `W=16` vector fails immediately.
+   - Presenting `[1.503047835, 1.503048085]` or the recomputed width-20/16 enclosure as a 20-place enclosure fails immediately.
+   - Mutating fractional digit 64 of `object/a085850_certified_digits.txt` fails immediately.
 
 pass: true

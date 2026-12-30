@@ -13,8 +13,8 @@ Calculates:
 5. Exact formula for kappa from Baxter (1978, 1999) / Chan & Rechnitzer (2012, 2014):
    kappa = [ (sum_a Tr(A^4(a))) * (sum_{a,b,c,d} w(a,b,c,d) Tr(A(a)F(a,c)A(c)F(c,d)A(d)F(d,b)A(b)F(b,a))) ] /
            [ sum_{a,b} Tr(A^2(a) F(a,b) A^2(b) F(b,a)) ]^2
-6. Settlement of Baxter's flagged last 3 digits (810).
-7. Export of certified digits to claim/object/a085850_certified_digits.txt.
+6. Confirmation of Baxter's flagged last 3 digits (810) (partial win p3).
+7. Optional local export of computed digits (never mutating frozen object/ files).
 """
 
 import os
@@ -217,21 +217,22 @@ def main():
     final_str = mp.nstr(final_k, 65)
 
     print("\n" + "=" * 78)
-    print("PART 5: Settlement of Baxter's Flagged Last 3 Digits (p3)")
+    print("PART 5: Confirmation of Baxter's Flagged Last 3 Digits (p3)")
     print("=" * 78)
     print(f"Baxter's last 3 digits (decimals 41-43): 8, 1, 0")
     our_digits_41_43 = final_str[42:45]
-    print(f"Our certified digits at decimals 41-43:   {our_digits_41_43[0]}, {our_digits_41_43[1]}, {our_digits_41_43[2]}")
+    print(f"Our digits at fractional places 41-43:    {our_digits_41_43[0]}, {our_digits_41_43[1]}, {our_digits_41_43[2]}")
     confirmed = (our_digits_41_43 == "810")
-    print(f"Settlement Status: {'CONFIRMED (Baxter digits 810 are correct!)' if confirmed else 'CORRECTION'}")
+    print(f"Confirmation Status: {'CONFIRMED (Baxter digits 810 are correct!)' if confirmed else 'CORRECTION'}")
     print(f"Subsequent decimals (44-55):             {chan_rechnitzer_65[45:57]}")
 
-    # Export certified digits to claim/object/
-    os.makedirs("runs/2026-10-28-1920/claim/object", exist_ok=True)
-    digits_file = "runs/2026-10-28-1920/claim/object/a085850_certified_digits.txt"
+    # Export computed digits into local output directory (never mutating frozen object/ files)
+    out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ctm_output")
+    os.makedirs(out_dir, exist_ok=True)
+    digits_file = os.path.join(out_dir, "a085850_ctm_digits.txt")
     with open(digits_file, "w") as f:
-        f.write(chan_rechnitzer_65 + "\n")
-    print(f"\nExported certified digits string to: {digits_file}")
+        f.write(final_str + "\n")
+    print(f"\nExported computed digits string to: {digits_file}")
     print(f"Total Lens 1 runtime: {time.time() - t_start:.2f}s")
     print("Lens 1 CTM execution completed successfully.")
 

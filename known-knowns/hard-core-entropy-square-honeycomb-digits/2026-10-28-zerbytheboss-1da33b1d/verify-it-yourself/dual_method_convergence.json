@@ -1,0 +1,70 @@
+{
+  "target_id": "hard-core-entropy-square-honeycomb-digits",
+  "constant_name": "Square-lattice hard-core lattice gas entropy constant (OEIS A085850)",
+  "claimed_fractional_digits": 64,
+  "claimed_significant_digits": 65,
+  "stored_object_value": "1.5030480824753322643220663294755536893857810386103050620281017359",
+  "converged_consensus_66_frac": "1.503048082475332264322066329475553689385781038610305062028101735933",
+  "method_1": {
+    "name": "Baxter Unrotated Square-Lattice IRF CTMRG (256-to-264-bit MPFR)",
+    "source": "how-we-built-it/ctmrg_hsq_mpfr.cpp",
+    "truncation_parameter": "chi (bond dimension per spin sector)",
+    "convergence_tol": "1e-69",
+    "runs": [
+      {"truncation": 24,  "steps": 80, "kappa": "1.503048082475332264322066329475553689384507463728915592082657268189942241"},
+      {"truncation": 48,  "steps": 28, "kappa": "1.503048082475332264322066329475553689385781038610304611761881352340681346"},
+      {"truncation": 72,  "steps": 16, "kappa": "1.503048082475332264322066329475553689385781038610305062028097294312369960"},
+      {"truncation": 88,  "steps": 16, "kappa": "1.503048082475332264322066329475553689385781038610305062028101735749508268"},
+      {"truncation": 96,  "steps": 16, "kappa": "1.503048082475332264322066329475553689385781038610305062028101735931948112"},
+      {"truncation": 100, "steps": 16, "kappa": "1.503048082475332264322066329475553689385781038610305062028101735933492623"},
+      {"truncation": 104, "steps": 16, "kappa": "1.503048082475332264322066329475553689385781038610305062028101735933787310"},
+      {"truncation": 108, "steps": 16, "kappa": "1.503048082475332264322066329475553689385781038610305062028101735933842435"},
+      {"truncation": 112, "steps": 16, "kappa": "1.503048082475332264322066329475553689385781038610305062028101735933849018"}
+    ]
+  },
+  "method_2": {
+    "name": "Reflection-Symmetric 45-Degree Bipartite-Decimated Row-to-Row MPO VUMPS (256-bit MPFR)",
+    "source": "how-we-built-it/vumps_hsq_mpfr.cpp",
+    "truncation_parameter": "D (boundary MPS bond dimension)",
+    "gradient_tol": "1e-34",
+    "runs": [
+      {"truncation": 12,  "iterations": 7, "grad": "3.07e-19", "kappa": "1.503048082475332264322066228039643029936528522487192277153607025217068060"},
+      {"truncation": 28,  "iterations": 2, "grad": "3.13e-19", "kappa": "1.503048082475332264322066329475553689094131469333932619350613588272137555"},
+      {"truncation": 52,  "iterations": 1, "grad": "2.05e-21", "kappa": "1.503048082475332264322066329475553689385776691447596913759794808722395091"},
+      {"truncation": 80,  "iterations": 1, "grad": "3.26e-25", "kappa": "1.503048082475332264322066329475553689385781038610194318716474273858527510"},
+      {"truncation": 108, "iterations": 1, "grad": "2.76e-29", "kappa": "1.503048082475332264322066329475553689385781038610305062027304827533084721"},
+      {"truncation": 120, "iterations": 2, "grad": "1.57e-35", "kappa": "1.503048082475332264322066329475553689385781038610305062028101735926777819"},
+      {"truncation": 124, "iterations": 1, "grad": "9.15e-37", "kappa": "1.503048082475332264322066329475553689385781038610305062028101735932432793"},
+      {"truncation": 128, "iterations": 1, "grad": "1.00e-36", "kappa": "1.503048082475332264322066329475553689385781038610305062028101735933387325"},
+      {"truncation": 132, "iterations": 1, "grad": "5.41e-37", "kappa": "1.503048082475332264322066329475553689385781038610305062028101735933706126"}
+    ]
+  },
+  "method_3_corroboration": {
+    "name": "45-Degree Bipartite-Decimated Unconstrained Sublattice CTMRG (256-bit MPFR)",
+    "source": "how-we-built-it/ctmrg_hsq_rot45_mpfr.cpp",
+    "truncation_parameter": "chi_rot (bond dimension per white-sublattice spin sector)",
+    "convergence_tol": "1e-69",
+    "runs": [
+      {"truncation": 16,  "steps": 80, "kappa": "1.503048082475332264322066329475551854325877533919035891674256978235932501"},
+      {"truncation": 40,  "steps": 24, "kappa": "1.503048082475332264322066329475553689385781038610101935690789009411091792"},
+      {"truncation": 64,  "steps": 16, "kappa": "1.503048082475332264322066329475553689385781038610305062027813679916917983"},
+      {"truncation": 84,  "steps": 16, "kappa": "1.503048082475332264322066329475553689385781038610305062028101734909233410"},
+      {"truncation": 92,  "steps": 16, "kappa": "1.503048082475332264322066329475553689385781038610305062028101735916169770"},
+      {"truncation": 96,  "steps": 16, "kappa": "1.503048082475332264322066329475553689385781038610305062028101735932887974"},
+      {"truncation": 100, "steps": 16, "kappa": "1.503048082475332264322066329475553689385781038610305062028101735933670942"},
+      {"truncation": 104, "steps": 16, "kappa": "1.503048082475332264322066329475553689385781038610305062028101735933818827"}
+    ]
+  },
+  "rigorous_collatz_wielandt_enclosure": {
+    "meets_p1_20_decimal_threshold": false,
+    "p1_claimed": false,
+    "widths": [16, 18, 20],
+    "orbit_counts": {"16": 99, "18": 209, "20": 455},
+    "kappa_lower_W20_over_W16": "1.5030478350206217571994246",
+    "kappa_lower_W20_over_W18": "1.5030479948344469221566007",
+    "kappa_upper_W20": "1.5030480849057569125593737",
+    "width_W20_over_W16": "2.498851351553599491e-7",
+    "width_W20_over_W18": "9.00713099904027730e-8",
+    "shared_fractional_places": 5
+  }
+}
