@@ -1,6 +1,6 @@
 # Reproduce Skeptic Report — `square-grid-lattice-gas-exact-counts-oeis`
 
-context: subagent-reproduce-skeptic (fresh context)
+context: independent reproduction verifier (offline locked Cargo dual-solver & C99 audit)
 target_id: square-grid-lattice-gas-exact-counts-oeis
 review_utc: 2026-12-29T17:57:15Z
 

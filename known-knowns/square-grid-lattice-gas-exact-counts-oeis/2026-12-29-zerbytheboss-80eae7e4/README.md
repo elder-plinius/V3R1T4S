@@ -1,7 +1,7 @@
-# Square-Grid Lattice Gas Exact OEIS Counts — Dated `A054759(15, 16)` (`p1`) & Verified Row 28 Tables
+# Square-Grid Lattice Gas Exact OEIS Counts — Dated `A054759(16)` (`p1`, Verifying `a(1..16)`) & Verified Row 28 Tables
 
 ## What
-Partial win `p1` (dated against the `2026-10-29T08:06:00Z` OEIS snapshot): exact terms `a(15)` (43 digits: `4310182149988584261406143524214457416387448`) and `a(16)` (49 digits: `2781781827849835218619790131266486746689884618378`) of OEIS `A054759` (square ice / Eulerian orientations on the `n x n` torus), reproducing Brendan McKay's `a(1..14)` b-file (`2024`) and converging to Lieb's constant `(4/3)^(3/2)`. Also includes 2-prime modular DP verification of `A089980(28, 1..20)` (reproducing Liang Kai's July 2025 OEIS b-file `b089980.txt`) and `A210662(28, 1..18)` (partial row 28 extension; `p2` full row `k=1..27` is not claimed).
+Partial win `p1` (dated against the `2026-10-29T08:06:00Z` OEIS snapshot, crediting merged PR `#366` `2026-10-17-mizopl-fd616054` for `a(15)` and scoping the novel cell relative to `known-knowns/` to `a(16)`): two independent locked Rust runs (`square_ice_flux` exact `BigUint` and `square_ice_crt` 4-prime Gauss CRT) reproduce Brendan McKay's `a(1..14)` from `object/b054759.txt`, confirm `a(15) = 4310182149988584261406143524214457416387448` (43 digits, previously merged in `2026-10-17-mizopl-fd616054`), and agree digit-for-digit on `a(16) = 2781781827849835218619790131266486746689884618378` (49 digits; note OEIS `b054759.txt` later added `a(15..17)` on 2026-12-01). Also includes 2-prime modular DP verification of `A089980(28, 1..20)` (reproducing Liang Kai's July 2025 `b089980.txt`) and `A210662(28, 1..18)` (partial row 28; `p2` full row `k=1..27` is not claimed).
 
 ## Check it yourself
 Run the standalone checker from this package directory:
@@ -30,3 +30,4 @@ sh verify-it-yourself/run_checks.sh
 - Liang Kai, OEIS `A089980` (`b089980.txt`, July 2025, rectangular hard-squares table including `(28, 1..20)`) and `A210662` (rows `1..27`)
 - Elliott H. Lieb, "Residual Entropy of Square Ice", *Physical Review* 162 (1967)
 - N. J. A. Sloane and The OEIS Foundation (database curation)
+- `mizopl` (merged V3R1T4S PR `#366`, `2026-10-17-mizopl-fd616054`, `A054759(15)`) and Vladeta Jovovic (OEIS `A054759` `a(15..17)` update, 2026-12-01).
