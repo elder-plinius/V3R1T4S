@@ -1,0 +1,101 @@
+# Reviewer region-search rounds after version 8 (2026-12-29 and 2026-12-30)
+# Program: evidence/reviewer_lns/lns.py (sha256 09b225bee75ccced..., the region search of the version 7 and 8 NOVELTY reviewers), unchanged.
+# Region sizes 100-600 slots unless a line says 200-1200 (the larger size the version 8 NOVELTY reviewer used). Rounds of 35 to 60 minutes, one seed per round, each from the best answer so far.
+# Scored by completing the answer with evidence/expand_raw.cpp (0 seconds: completion only, no local search) and the checker. Times: UTC, then Israel time.
+
+## A. Andy's PC, 2026-12-29 (f891f51339, 7e0aa11845, aa5346e0ca, 6ad341a037)
+[11:30:49Z | 13:30 Israel] f891f51339: round 1 (45 min, seed 501) start from 3628936
+[11:31:31Z | 13:31 Israel] 7e0aa11845: round 1 (45 min, seed 501) start from 1050353
+[12:16:12Z | 14:16 Israel] f891f51339: round 1: reviewer 3628936 -> 3628936 (+0), ours 3628873: no move; still above ours by 63
+[12:16:12Z | 14:16 Israel] f891f51339: FINAL NUMBER 3628936 after round 1 (no gain), ours 3628873: OURS HOLDS by 63
+[12:17:08Z | 14:17 Israel] 6ad341a037: round 1 (45 min, seed 501) start from 2014520
+[12:17:22Z | 14:17 Israel] 7e0aa11845: round 1: reviewer 1050353 -> 1050346 (-7), ours 1050282: moved; still above ours by 64
+[12:17:22Z | 14:17 Israel] 7e0aa11845: round 2 (45 min, seed 502) start from 1050346
+[13:03:06Z | 15:03 Israel] 7e0aa11845: round 2: reviewer 1050346 -> 1050340 (-6), ours 1050282: moved; still above ours by 58
+[13:03:06Z | 15:03 Israel] 7e0aa11845: round 3 (45 min, seed 503) start from 1050340
+[13:03:12Z | 15:03 Israel] 6ad341a037: round 1: reviewer 2014520 -> 2014494 (-26), ours 2014319: moved; still above ours by 175
+[13:03:12Z | 15:03 Israel] 6ad341a037: round 2 (45 min, seed 502) start from 2014494
+[13:48:13Z | 15:48 Israel] 7e0aa11845: round 3: reviewer 1050340 -> 1050340 (+0), ours 1050282: no move; still above ours by 58
+[13:48:13Z | 15:48 Israel] 7e0aa11845: FINAL NUMBER 1050340 after round 3 (no gain), ours 1050282: OURS HOLDS by 58
+[13:48:25Z | 15:48 Israel] 6ad341a037: round 2: reviewer 2014494 -> 2014474 (-20), ours 2014319: moved; still above ours by 155
+[13:48:25Z | 15:48 Israel] 6ad341a037: round 3 (45 min, seed 503) start from 2014474
+[13:48:31Z | 15:48 Israel] aa5346e0ca: round 1 (45 min, seed 501) start from 43912321
+[14:34:54Z | 16:34 Israel] 6ad341a037: round 3: reviewer 2014474 -> 2014470 (-4), ours 2014319: moved; still above ours by 151
+[14:34:54Z | 16:34 Israel] 6ad341a037: round 4 (45 min, seed 504) start from 2014470
+[14:34:55Z | 16:34 Israel] 6ad341a037: round 4: NO VALID OUTPUT; row stops, reviewer at 2014470
+[14:35:17Z | 16:35 Israel] aa5346e0ca: round 1: reviewer 43912321 -> 43912321 (+0), ours 43906883: no move; still above ours by 5438
+[14:35:17Z | 16:35 Israel] aa5346e0ca: FINAL NUMBER 43912321 after round 1 (no gain), ours 43906883: OURS HOLDS by 5438
+
+## B. Raspberry Pi worker (Joey), 2026-12-29: rounds of 45 or 60 minutes (one line per round of the Pi log; railway parts only matter here)
+2026-12-29 10:55 Israel: round 46 (60 min) done ~10:53, scored here, violated_hard=0: 0803cb5e95 195399256->195398184 (-1072), 3d12ebd885 22882831->22881908 (-923) still improving (row round 46). Clip-4 partial p0: f980ce9d08 116340->116340, 8e1a344085 73900->73900, final viol 0 (partial, no count). Pi healthy (min avail 5293 MB, throttled=0x0).
+2026-12-29 11:44 Israel: round 47 (45 min) done ~11:41, scored here: 0803cb5e95 195398184->195397899 (-285), 3d12ebd885 22881908->22881397 (-511) violated_hard=0, still improving (row round 47). Clip-4 railway row round 1: f980ce9d08 (seed 57) 116340->116340, final viol 0, expand_pc(0) 116340 VALID hash True: FINAL 116340; our 116343 NOT below (reviewer 3 lower). 8e1a344085 (seed 58) 73900->73898 (-2), VALID hash True, still improving. No Telegram (railway not all done). Freed core -> f6b1ac2b4f in round 48. Pi healthy (min avail 5585 MB, max 60.4C, throttled=0x0).
+2026-12-29 12:47 Israel: round 48 (60 min) done ~12:45, scored here: 0803cb5e95 195397899->195397271 (-628), 3d12ebd885 22881397->22880670 (-727) violated_hard=0, still improving (row round 48). Clip-4 railway: 8e1a344085 row round 2 (seed 59) 73898->73898, final viol 0, VALID hash True: FINAL 73898; our 73901 NOT below (reviewer 3 lower). f6b1ac2b4f row round 1 (seed 60) 185421->185416 (-5), VALID hash True, still improving. No Telegram (railway f6b1ac2b4f still running). Freed core -> RBAC dee1c3978e in round 49. Pi healthy (min avail 5280 MB, max 59.8C, throttled=0x0).
+2026-12-29 13:35 Israel: round 49 (45 min) done ~13:33, scored here: 0803cb5e95 195397271->195396560 (-711), 3d12ebd885 22880670->22880282 (-388) violated_hard=0, still improving (row round 49). Railway f6b1ac2b4f row round 2 (seed 61) 185416->185414 (-2), final viol 0, VALID hash True, still improving. RBAC dee1c3978e row round 1 (seed 62) 134921->134921, tracked=recomputed, hard 0, VALID hash True: FINAL 134921; our 135208 NOT below (reviewer 287 lower). No Telegram (RBAC not all done). Freed core -> 5386b73b52 in round 50. Pi healthy (min avail 4798 MB, max 58.7C, throttled=0x0).
+2026-12-29 14:38 Israel: round 50 (60 min) done ~14:36, scored here: 0803cb5e95 195396560->195396060 (-500), 3d12ebd885 22880282->22879376 (-906) violated_hard=0, still improving (row round 50). Railway f6b1ac2b4f row round 3 (seed 63) 185414->185411 (-3), final viol 0, VALID hash True. RBAC 5386b73b52 row round 1 (seed 64) 140366->140358 (-8), tracked=recomputed, hard 0, VALID hash True. All still improving. Pi healthy (min avail 4711 MB, max 59.3C, throttled=0x0).
+2026-12-29 15:26 Israel: round 51 (45 min) done ~15:24, scored here: 0803cb5e95 195396060->195395402 (-658), 3d12ebd885 22879376->22878888 (-488) violated_hard=0, still improving (row round 51). Railway f6b1ac2b4f row round 4 (seed 65) 185411->185411, final viol 0, VALID hash True: FINAL 185411; our 185422 NOT below (reviewer 11 lower). ALL 3 CLIP-4 RAILWAY ROWS DONE: Telegram sent (ok). RBAC 5386b73b52 row round 2 (seed 66) 140358->140343 (-15), hard 0, VALID hash True, still improving. Freed core -> c17483a1d7 in round 52. Pi healthy (min avail 4760 MB, max 59.3C, throttled=0x0).
+2026-12-29 17:54 Israel: CLIP 5 (Andy's HANDOFF_JOEY_clip5_2026-12-29.md, Boss's go): 3 railway rows queued behind clip 4, order e261b085f6 (start 152911), 6ad341a037 (start 2014470), 4c1825b8c1 (start 25421). All files hash-checked on PC and Pi (~/v3r1t4s-poc/clip5/rail). Each starts on the next freed core at a round boundary (rounds stay synchronized). Telegram once all three clip-5 rows are done.
+2026-12-29 19:05 Israel: round 55 (45 min) done ~19:04, scored here: 0803cb5e95 195393535->195393057 (-478), 3d12ebd885 22876678->22876150 (-528) violated_hard=0, still improving (row round 55). RBAC c17483a1d7 row round 4 (seed 73) 208626->208608 (-18), still improving (reviewer 246 below ours). df26d31e58 row round 2 (seed 74) 201368->201368, tracked=recomputed, hard 0, VALID hash True: FINAL 201368; our 201000 IS strictly below (by 368). No Telegram (RBAC c17483a1d7 still running). Freed core -> clip 5 e261b085f6 in round 56. Pi healthy (min avail 4009 MB, max 59.8C, throttled=0x0).
+2026-12-29 20:09 Israel: round 56 (60 min) done ~20:07, scored here: 0803cb5e95 195393057->195392489 (-568), 3d12ebd885 22876150->22875512 (-638) violated_hard=0, still improving (row round 56). RBAC c17483a1d7 row round 5 (seed 75) 208608->208554 (-54), hard 0, VALID hash True. Clip-5 railway e261b085f6 row round 1 (seed 76) 152911->152909 (-2), final viol 0, expand_pc(0) 152909, VALID hash True: reviewer now 1 BELOW our 152910; keeps running to final. Pi healthy (min avail 4524 MB, max 59.8C, throttled=0x0).
+2026-12-29 20:57 Israel: round 57 (45 min) done ~20:55, scored here: 0803cb5e95 195392489->195392119 (-370), 3d12ebd885 22875512->22875213 (-299) violated_hard=0, still improving (row round 57). RBAC c17483a1d7 row round 6 (seed 77) 208554->208554, hard 0, VALID hash True: FINAL 208554; our 208854 NOT below (reviewer 300 lower). ALL 4 CLIP-4 RBAC ROWS DONE: Telegram sent (ok). Railway e261b085f6 row round 2 (seed 78): Pi tool 152909->152909 (improvements 0, final viol 0) but a different assignment; expand_pc with ILS 0 still runs a local-search (LS) step that lowered it to 152908 (VALID hash True). The r1 answer stays 152909 under the same step. Recorded FINAL 152909 by the reviewer tool's own number (Andy: keep our search out of the reviewer's number); 152908 flagged for Boss. Our 152910 NOT below either way. Freed cores -> clip 5 6ad341a037 and 4c1825b8c1 in round 58. Pi healthy (min avail 4654 MB, max 59.3C, throttled=0x0).
+2026-12-29 22:00 Israel: round 58 (60 min) done ~21:58, scored here: 0803cb5e95 195392119->195391005 (-1114), 3d12ebd885 22875213->22874374 (-839) violated_hard=0, still improving (row round 58). Clip-5 railway row round 1: 6ad341a037 (seed 79) 2014470->2014470, final viol 0, expand_pc LS unchanged, VALID hash True: FINAL 2014470; our 2014319 IS strictly below (by 151). 4c1825b8c1 (seed 80) 25421->25421, same checks: FINAL 25421; our 25417 IS strictly below (by 4). No Telegram (e261b085f6 still to run). Freed cores: e261b085f6 row round 3 (from 152908); 4th core rests (nothing waiting). Pi healthy (min avail 5323 MB, max 59.3C, throttled=0x0).
+2026-12-29 22:46 Israel: round 59 (45 min) done ~22:45, scored here: 0803cb5e95 195391005->195390395 (-610), 3d12ebd885 22874374->22873617 (-757) violated_hard=0, still improving (row round 59). Railway e261b085f6 row round 3 (seed 81) 152908->152907 (-1), final viol 0, expand_pc LS unchanged (152907), VALID hash True, still improving. Pi healthy (min avail 5338 MB, max 58.7C, throttled=0x0).
+2026-12-29 23:49 Israel: round 60 (60 min) done ~23:47, scored here: 0803cb5e95 195390395->195389826 (-569), 3d12ebd885 22873617->22872842 (-775) violated_hard=0, still improving (row round 60). Railway e261b085f6 row round 4 (seed 82) 152907->152907, final viol 0, expand_pc LS unchanged, VALID hash True: FINAL 152907; our 152910 NOT below (reviewer 3 lower). ALL 3 CLIP-5 RAILWAY ROWS DONE: Telegram sent (ok). (A first tg.py call in the same command had a mistyped path that does not exist; it sent nothing.) Round 61: clip-6 df26d31e58 takes e261b085f6's core; 4th core rests. Pi healthy (min avail 5606 MB, max 59.3C, throttled=0x0).
+
+## C. Andy's PC, 2026-12-29 evening: win checks and extra rounds from the reviewer's best (f980ce9d08, 8e1a344085, f6b1ac2b4f, 7570163210)
+[21:33:19Z | 23:33 Israel] 7570163210: win check start (35 min, seed 401) from the reviewer final 458643; ours 458602
+[22:08:34Z | 00:08 Israel] 7570163210: reviewer 458643 -> 458640 (-3), ours 458602: still above ours: WIN CHECK PASSED
+[18:39:32Z | 20:39 Israel] win check start, reclaim5b: f980ce9d08 8e1a344085 f6b1ac2b4f dee1c3978e 5386b73b52
+[18:39:35Z | 20:39 Israel] 8e1a344085: win check start (35 min, seed 401) from the reviewer final 73898; ours 73893 (Charlie)
+[18:39:37Z | 20:39 Israel] f980ce9d08: win check start (35 min, seed 401) from the reviewer final 116340; ours 116333 (Charlie)
+[18:39:44Z | 20:39 Israel] f6b1ac2b4f: win check start (35 min, seed 401) from the reviewer final 185411; ours 185401 (Charlie)
+[19:14:43Z | 21:14 Israel] 8e1a344085: reviewer 73898 -> 73897 (-1), ours 73893: still above ours: WIN CHECK PASSED (but the reviewer moved: not final)
+[19:14:44Z | 21:14 Israel] f980ce9d08: reviewer 116340 -> 116338 (-2), ours 116333: still above ours: WIN CHECK PASSED (but the reviewer moved: not final)
+[19:14:54Z | 21:14 Israel] f6b1ac2b4f: reviewer 185411 -> 185410 (-1), ours 185401: still above ours: WIN CHECK PASSED (but the reviewer moved: not final)
+[19:34:24Z | 21:34 Israel] extra 35-min rounds start: df26d31e58 f980ce9d08 8e1a344085 f6b1ac2b4f
+[19:34:25Z | 21:34 Israel] 8e1a344085: extra 35-min round 1 of up to 2 (seed 402) start from 73897; ours 73893
+[19:34:30Z | 21:34 Israel] f980ce9d08: extra 35-min round 1 of up to 2 (seed 402) start from 116338; ours 116333
+[19:34:36Z | 21:34 Israel] f6b1ac2b4f: extra 35-min round 1 of up to 2 (seed 402) start from 185410; ours 185401
+[20:09:31Z | 22:09 Israel] 8e1a344085: extra round 1: reviewer 73897 -> 73897 (+0): no gain: FINAL NUMBER 73897, ours 73893: ours still below by 4
+[20:09:35Z | 22:09 Israel] f980ce9d08: extra round 1: reviewer 116338 -> 116338 (+0): no gain: FINAL NUMBER 116338, ours 116333: ours still below by 5
+[20:09:45Z | 22:09 Israel] f6b1ac2b4f: extra round 1: reviewer 185410 -> 185406 (-4), ours 185401: ours still below by 5; still moving
+[20:09:45Z | 22:09 Israel] f6b1ac2b4f: extra 35-min round 2 of up to 2 (seed 403) start from 185406; ours 185401
+[20:44:53Z | 22:44 Israel] f6b1ac2b4f: extra round 2: reviewer 185406 -> 185406 (+0): no gain: FINAL NUMBER 185406, ours 185401: ours still below by 5
+[21:31:16Z | 23:31 Israel] 7570 review rounds start: 7570163210
+[21:31:19Z | 23:31 Israel] 7570163210: 35-min review round 1 of up to 2 (seed 402) start from 458640; ours 458602
+[22:06:25Z | 00:06 Israel] 7570163210: review round 1: reviewer 458640 -> 458639 (-1), ours 458602: ours still below by 37; still moving
+[22:06:25Z | 00:06 Israel] 7570163210: 35-min review round 2 of up to 2 (seed 403) start from 458639; ours 458602
+[22:41:28Z | 00:41 Israel] 7570163210: review round 2: reviewer 458639 -> 458638 (-1), ours 458602: ours still below by 36; still moving
+[22:41:28Z | 00:41 Israel] 7570163210: 2 review rounds done, reviewer at 458638, still moving, not final; ours 458602
+
+## D. Andy's PC, night 2026-12-29/30 (7570163210)
+[23:47:45Z | 01:47 Israel] 7570163210: row start on slot 1 (rounds to final), reviewer at 458638, ours 458602, rounds of 35 min
+[23:47:45Z | 01:47 Israel] 7570163210: round 1 (35 min, seed 501) start from 458638; ours 458602
+[23:49:13Z | 01:49 Israel] 7570163210: row start on slot 1 (rounds to final), reviewer at 458638, ours 458602, rounds of 35 min
+[23:49:13Z | 01:49 Israel] 7570163210: round 1 (35 min, seed 501) start from 458638; ours 458602
+[00:24:24Z | 02:24 Israel] 7570163210: round 1: reviewer 458638 -> 458637 (-1), ours 458602: ours below by 35; still moving
+[00:24:24Z | 02:24 Israel] 7570163210: round 2 (35 min, seed 502) start from 458637; ours 458602
+[00:59:29Z | 02:59 Israel] 7570163210: round 2: reviewer 458637 -> 458637 (no gain): FINAL NUMBER 458637, ours 458602: OURS HOLDS by 35
+
+## E. Andy's PC, 2026-12-30 (e261b085f6 win check)
+[08:20:12Z | 10:20 Israel] e261b085f6: row start on slot 1 (win check on Charlie's 152903), reviewer at 152907, ours 152903, rounds of 35 min
+[08:20:12Z | 10:20 Israel] e261b085f6: round 1 (35 min, seed 401) start from 152907; ours 152903
+[08:55:26Z | 10:55 Israel] e261b085f6: round 1: reviewer 152907 -> 152907 (no gain): FINAL NUMBER 152907, ours 152903: OURS HOLDS by 4
+
+## F. Andy's PC, 2026-12-30: regions of 200-1200 slots, 35-min rounds (f6b1ac2b4f, f980ce9d08, 4c1825b8c1, 8e1a344085, e261b085f6)
+[08:58:04Z | 10:58 Israel] big5 start: 5 rows, one 35-min round each, regions 200-1200
+[08:58:11Z | 10:58 Israel] f980ce9d08: bigger-region round (35 min, regions 200-1200, seed 701) start on slot 2 from the final 116338; ours 116333
+[08:58:18Z | 10:58 Israel] f6b1ac2b4f: bigger-region round (35 min, regions 200-1200, seed 701) start on slot 1 from the final 185406; ours 185401
+[09:10:52Z | 11:10 Israel] 4c1825b8c1: bigger-region round (35 min, regions 200-1200, seed 701) start on slot 3 from the final 25421; ours 25417
+[09:10:52Z | 11:10 Israel] 8e1a344085: bigger-region round (35 min, regions 200-1200, seed 701) start on slot 4 from the final 73897; ours 73893
+[09:33:21Z | 11:33 Israel] f980ce9d08: bigger-region round: 116338 -> 116338: NO GAIN; ours 116333 holds by 5
+[09:33:30Z | 11:33 Israel] e261b085f6: bigger-region round (35 min, regions 200-1200, seed 701) start on slot 2 from the final 152907; ours 152903
+[09:33:34Z | 11:33 Israel] f6b1ac2b4f: bigger-region round: 185406 -> 185406: NO GAIN; ours 185401 holds by 5
+[09:45:54Z | 11:45 Israel] 4c1825b8c1: bigger-region round: 25421 -> 25420 (-1): MOVED; ours 25417 still below by 3
+[09:45:56Z | 11:45 Israel] 8e1a344085: bigger-region round: 73897 -> 73897: NO GAIN; ours 73893 holds by 4
+[10:08:37Z | 12:08 Israel] e261b085f6: bigger-region round: 152907 -> 152907: NO GAIN; ours 152903 holds by 4
+[10:08:37Z | 12:08 Israel] big5 finished
+[10:40:56Z | 12:40 Israel] 4c1825b8c1: bigger-region round b2 (35 min, regions 200-1200, seed 702) start from 25420; ours 25417
+[11:15:59Z | 13:15 Israel] 4c1825b8c1: round b2: 25420 -> 25419 (-1): MOVED; ours 25417 still below by 2
+[11:15:59Z | 13:15 Israel] 4c1825b8c1: bigger-region round b3 (35 min, regions 200-1200, seed 703) start from 25419; ours 25417
+[11:51:01Z | 13:51 Israel] 4c1825b8c1: round b3: 25419 -> 25419: NO GAIN: FINAL 25419; ours 25417 holds by 2
+[11:51:01Z | 13:51 Israel] big4c finished

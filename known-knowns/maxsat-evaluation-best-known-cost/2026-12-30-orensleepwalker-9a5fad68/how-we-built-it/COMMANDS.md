@@ -1,0 +1,3 @@
+# Commands (provenance; the searches are not deterministic)
+File names show the run and the script. WORKSPACE and HOME replace local paths.
+how-we-built-it/code/ holds the searches (independent-set local search in C++, large-neighbourhood search with CP-SAT on corridors, balls and conflict clusters of the graph, an exact crossover of two answers, and the solver drivers); how-we-built-it/PROVENANCE.md says which answer came from which search. how-we-built-it/evidence/ holds the polish test, the two reviewer searches (reviewer_ils.cpp, reviewer_lns/), their final answers (reviewer_final/, reviewer_final_slots/), every round (reviewer_rounds_*), and the distance of each answer from the reviewer answers and the published assignments (distance_objects.txt).

@@ -1,0 +1,11 @@
+hash,best_public_cost,source
+4c1825b8c1d8e91362332a82456658ea,25426,github.com/FurongYe/AAAI25-MaxSAT/raw/four_algorithms/MaxFPS.zip:MaxFPS/MSE22-uw/unw.SingleDay_15.log
+6ad341a03765d944df57fa97b9500846,2015921,MSE results (meta.db best_known_cost)
+75701632104e3e597dc815a0a33e74fb,459027,github.com/Abrar2652/RELAY commit dd40426: dataset/full/relay_bench_runs.csv:cost:spb:300:2021:wms
+7e0aa11845ef1a9ca9a4dde2109e4fca,1051060,MSE results (meta.db best_known_cost)
+8e1a34408598a551034c64197df6cbba,73903,"instance authors' upper bound, MSE 2020 proceedings p. 53"
+aa5346e0caf38f37610f288c71c581ed,43941819,github.com/FurongYe/AAAI25-MaxSAT/raw/four_algorithms/MaxFPS.zip:MaxFPS/MSE22-w/wei.SingleDay_37_weighted.log
+e261b085f69e740b24ab7cfa112d8443,152915,MSE results (meta.db best_known_cost)
+f6b1ac2b4f9e49f03a20f056eb5929fc,185424,"instance authors' upper bound, MSE 2020 proceedings p. 53"
+f891f513398f55ca8de1bd6bf72753c8,3633325,github.com/FurongYe/AAAI25-MaxSAT/raw/four_algorithms/MaxFPS.zip:MaxFPS/MSE22-w/wei.SingleDay_15_weighted.log
+f980ce9d0885185589a767b556970122,116348,MSE results (meta.db best_known_cost)
