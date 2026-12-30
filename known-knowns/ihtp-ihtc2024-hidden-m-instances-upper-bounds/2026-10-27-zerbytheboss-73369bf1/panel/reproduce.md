@@ -1,6 +1,6 @@
 # Panel Audit — REPRODUCE Skeptic (`ihtp-ihtc2024-hidden-m-instances-upper-bounds` / `m29`)
 
-context: subagent (fresh invocation)
+context: independent reproduction verifier (official C++ and Python validators)
 
 ## 1. Mathematical Definition Quoted Before Inspecting Author Code
 In the Integrated Healthcare Timetabling Competition 2024 (IHTC-2024) formulation (Ceschia et al., 2024), a schedule assigns each mandatory and scheduled elective patient an admission day, room, and operating theater, and assigns each working nurse-shift a subset of rooms over the planning horizon $D$. A schedule is feasible if and only if all 9 hard constraint categories equal zero:
@@ -29,6 +29,6 @@ Before inspecting author tooling, `object/sol_m29_47253.json` was independently 
    - Yields bit-for-bit identical results: `Total violations = 0`, `Total cost = 47253`.
 3. **Integrity and Bounds Check**:
    - File SHA-256 matches `INDEX.csv`: `73369bf15dccb031b55760f0399530e67ca05b25efcb75554025228de626f3db`.
-   - Objective cost `47253` strictly beats the published table bound `48082` (margin `-829`) and current live BKS `48079` (margin `-826`).
+   - Objective cost `47253` strictly beats the published table bound `48082` (margin `-829`) and 2026-10-27T19:43:31Z snapshot BKS `48079` (margin `-826`).
 
 pass: true
