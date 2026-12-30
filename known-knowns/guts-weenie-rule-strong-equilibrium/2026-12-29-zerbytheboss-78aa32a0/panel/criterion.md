@@ -1,6 +1,6 @@
 # Criterion Skeptic Review — `guts-weenie-rule-strong-equilibrium`
 
-context: subagent-criterion-skeptic (fresh context)
+context: independent criterion verifier (fresh 2026-12-29 audit)
 target_id: guts-weenie-rule-strong-equilibrium
 
 ## 1. Bank Criterion & Scope Alignment (`CONFIRMED_PARTIAL`: `p1` + `p2`)

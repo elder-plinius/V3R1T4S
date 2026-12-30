@@ -1,6 +1,6 @@
 # Reproduce Skeptic Report — `guts-weenie-rule-strong-equilibrium`
 
-context: subagent-reproduce-skeptic (fresh context)
+context: independent reproduction verifier (fresh 2026-12-29 audit)
 target_id: guts-weenie-rule-strong-equilibrium
 
 ## Independent Python Verification (`Q[a]/(3*a^{n-1}-1)` + Exact `Fraction` Intervals)

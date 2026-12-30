@@ -2,6 +2,9 @@
 
 target_id: guts-weenie-rule-strong-equilibrium
 table_url: https://arxiv.org/abs/2208.02788
+reverified_utc: 2026-12-30T00:31:05Z
+reverified_http_status: 200
+reverified_page_sha256: 71b823f742b2169f793170b927efef2a950432e67d0b5cdb5891bf06669e7f91
 fetch_time: 2026-10-29T04:46:30Z
 http_status: 200
 page_sha256: 98bc226513106104ff0b2ee9800c900a8a350746a79b967402854f7efc737b17
