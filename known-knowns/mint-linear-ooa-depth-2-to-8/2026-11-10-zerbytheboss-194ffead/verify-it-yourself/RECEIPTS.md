@@ -1,4 +1,4 @@
-# Verification Receipts — `2026-11-10-zerbytheboss-194ffead`
+# Verification Receipts
 
 Command executed from package root:
 

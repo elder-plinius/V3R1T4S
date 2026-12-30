@@ -36,10 +36,10 @@ PASS
 
 ## Credits
 
-- Contributor: `zerbytheboss` (`@HindsightWise`)
+- Contributor: `@HindsightWise`
 - Compared against and built on definitions from:
-  - R. Schürer and W. Ch. Schmid, *MinT — Digital Net and OOA Tables*, University of Salzburg (`http://mint.sbg.ac.at/`).
+  - R. Schürer and W. Ch. Schmid, *MinT—the database of optimal net, code, OA, and OOA parameters*, University of Salzburg (`http://mint.sbg.ac.at/`, version `2024-09-05`; *Mathematics and Computers in Simulation* 80(6), 1124–1132, 2010, `doi:10.1016/j.matcom.2007.09.010`).
   - M. Yu. Rosenbloom and M. A. Tsfasman, "Codes for the m-metric," *Problems of Information Transmission* 33(1), 45–52 (1997).
   - M. M. Skriganov, "Coding theory and uniform distributions," *St. Petersburg Math. J.* 13(2), 301–337 (2002).
-  - A. G. Castoldi, L. Moura, D. Panario, and B. Stevens, "Ordered Orthogonal Array Construction Using LFSR Sequences," *IEEE Trans. Inf. Theory* 63(2), 1336–1347 (2017) / `arXiv:2208.00333` (2022).
-  - X. Wang, C. Li, and Z. Heng, "New Bounds of Linear Matrix Codes for the Rosenbloom-Tsfasman Metric and Optimal Constructions," *IEEE Trans. Inf. Theory* 71(9), 6844–6856 (2025).
+  - A. G. Castoldi, L. Moura, D. Panario, and B. Stevens, "Ordered Orthogonal Array Construction Using LFSR Sequences," *IEEE Trans. Inf. Theory* 63(2), 1336–1347 (2017), `doi:10.1109/TIT.2016.2634010` / `arXiv:2208.00333` (2022 postprint).
+  - X. Wang, C. Li, and Z. Heng, "New Bounds of Linear Matrix Codes for the Rosenbloom-Tsfasman Metric and Optimal Constructions," *IEEE Trans. Inf. Theory* 71(9), 6844–6856 (2025), `doi:10.1109/TIT.2025.3581994`.

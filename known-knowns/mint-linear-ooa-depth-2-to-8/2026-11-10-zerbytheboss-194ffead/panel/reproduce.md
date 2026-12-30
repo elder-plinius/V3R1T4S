@@ -4,13 +4,13 @@ context: independent-reproduction-skeptic (fresh run)
 - target_id: mint-linear-ooa-depth-2-to-8
 - object_verified: object/ooa_b3_T2_m8_s8_k7.tsv (sha256: 194ffead9a4b890088a7fd74dcaacdeb200e2b6f22f70081d38b141a6503e025)
 
-## 1. Target Definition Quoted from Specification
+## 1. Target Definition and Success Criterion (`bank/targets.json`)
 
 From the target specification (`mint-linear-ooa-depth-2-to-8`):
 
 > A linear OOA(b^m, s, F_b, T, k) of depth T is an m x (sT) matrix over F_b whose columns form s blocks of T columns, such that for every (d_1..d_s) with 0 <= d_i <= T and d_1+...+d_s = k the first d_i columns of each block are linearly independent.
->
-> Success means an explicit m x (sT) matrix over F_b (b in MinT's list; field model stated for prime powers), with columns grouped into s blocks of T, whose strength k (every left-justified selection (d_1..d_s), 0 <= d_i <= T, sum k, has full column rank k, checked completely) is STRICTLY GREATER (direction: max) than m minus the 'Constructive and linear' t on the live MinT query page ... for some depth 2 <= T <= 8 with k > T, and at most m minus that page's linear lower bound on t. With k <= T the array is a digital net; such cells belong to mint-digital-nets-lower-t and do not count here. The cells (b,T,m,s) = (2,2,6,6), (2,2,8,7) and (2,2,8,8), already reached in the 2026-10-30 lane and skeptic checks, do not count.
+
+Criterion summary (`bank/targets.json`): an explicit `m x (sT)` matrix over `F_b` (`b` in MinT's base list, field model stated for prime powers), grouped into `s` blocks of `T` columns (`2 <= T <= 8`), whose strength `k > T` (every left-justified selection `(d_1..d_s)` with `0 <= d_i <= T` and `d_1 + ... + d_s = k` verified to have full column rank `k`) is strictly greater than `m` minus the live MinT `'Constructive and linear'` `t` and at most `m` minus the live MinT linear lower bound on `t`. Digital nets (`k <= T`, belonging to `mint-digital-nets-lower-t`) and the three previously reached binary cells `(2,2,6,6)`, `(2,2,8,7)`, and `(2,2,8,8)` are excluded.
 
 For cell `(b, T, m, s) = (3, 2, 8, 8)` over the prime field `F_3 = {0, 1, 2}`:
 - `2 <= T = 2 <= 8`, and `k = 7 > T = 2` (strictly outside the digital-net regime), and `(3, 2, 8, 8)` is not one of the three excluded base-2 cells (`PROVED-HERE`).

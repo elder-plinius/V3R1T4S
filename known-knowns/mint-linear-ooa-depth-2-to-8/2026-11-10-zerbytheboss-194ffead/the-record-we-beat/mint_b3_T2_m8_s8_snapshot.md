@@ -22,4 +22,4 @@
 - **HTTP Status**: `200 OK`
 - **Response Size**: `41568` bytes
 - **Page SHA-256**: `f9ed86586695a5a120ca499a43d5bd53e99de174806290b493b3739c05473ef8`
-- **Extracted Cell `(m = 8, s = 8)`**: `1 — 2` (lower bound `t = 1`, constructive linear `t = 2`, i.e., `k = 6` vs upper bound `k = 7`).
+- **Extracted Cell `(m = 8, s = 8)`**: `2-1` (constructive linear `t = 2`, linear lower bound `t = 1`, i.e., `k = 6` vs upper bound `k = 7`).

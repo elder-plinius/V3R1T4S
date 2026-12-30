@@ -1,4 +1,4 @@
-# Run It Yourself — `2026-11-10-zerbytheboss-194ffead`
+# Run It Yourself
 
 ## 1. Verify the Claimed Object (`< 1` second, Python 3.8+ stdlib only)
 
@@ -29,6 +29,7 @@ mv object/ooa_b3_T2_m8_s8_k7.tsv object/ooa_b3_T2_m8_s8_k7.tsv.bak
 cc -O3 -std=c99 how-we-built-it/search_ooa_f3.c -o search_ooa_f3
 ./search_ooa_f3 | python3 how-we-built-it/build_ooa_tsv.py --output object/ooa_b3_T2_m8_s8_k7.tsv
 rm -f search_ooa_f3
+cmp object/ooa_b3_T2_m8_s8_k7.tsv.bak object/ooa_b3_T2_m8_s8_k7.tsv && rm -f object/ooa_b3_T2_m8_s8_k7.tsv.bak
 shasum -a 256 object/ooa_b3_T2_m8_s8_k7.tsv
 sh verify-it-yourself/run_checks.sh
 ```
