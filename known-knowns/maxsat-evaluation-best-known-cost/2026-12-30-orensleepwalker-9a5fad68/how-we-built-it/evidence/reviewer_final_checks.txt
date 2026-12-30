@@ -1,0 +1,10 @@
+4c1825b8c1d8e91362332a82456658ea 4c1825b8c1 hard 971354 broken 0 soft 30629 unassigned-literals 0 cost 25419 VALID hash True | slot list completed by expand_raw is identical to reviewer_final: yes
+6ad341a03765d944df57fa97b9500846 6ad341a037 hard 5409657 broken 0 soft 287405 unassigned-literals 0 cost 2014470 VALID hash True | slot list completed by expand_raw is identical to reviewer_final: yes
+75701632104e3e597dc815a0a33e74fb 7570163210 hard 2096818 broken 0 soft 215657 unassigned-literals 0 cost 458637 VALID hash True | slot list completed by expand_raw is identical to reviewer_final: yes
+7e0aa11845ef1a9ca9a4dde2109e4fca 7e0aa11845 hard 3600134 broken 0 soft 253930 unassigned-literals 0 cost 1050340 VALID hash True | slot list completed by expand_raw is identical to reviewer_final: yes
+8e1a34408598a551034c64197df6cbba 8e1a344085 hard 939096 broken 0 soft 169572 unassigned-literals 0 cost 73897 VALID hash True | slot list completed by expand_raw is identical to reviewer_final: yes
+aa5346e0caf38f37610f288c71c581ed aa5346e0ca hard 11063270 broken 0 soft 87039 unassigned-literals 0 cost 43912321 VALID hash True | slot list completed by expand_raw is identical to reviewer_final: yes
+e261b085f69e740b24ab7cfa112d8443 e261b085f6 hard 3600134 broken 0 soft 253930 unassigned-literals 0 cost 152907 VALID hash True | slot list completed by expand_raw is identical to reviewer_final: yes
+f6b1ac2b4f9e49f03a20f056eb5929fc f6b1ac2b4f hard 5409657 broken 0 soft 287405 unassigned-literals 0 cost 185406 VALID hash True | slot list completed by expand_raw is identical to reviewer_final: yes
+f891f513398f55ca8de1bd6bf72753c8 f891f51339 hard 971354 broken 0 soft 30629 unassigned-literals 0 cost 3628936 VALID hash True | slot list completed by expand_raw is identical to reviewer_final: yes
+f980ce9d0885185589a767b556970122 f980ce9d08 hard 2096818 broken 0 soft 215657 unassigned-literals 0 cost 116338 VALID hash True | slot list completed by expand_raw is identical to reviewer_final: yes

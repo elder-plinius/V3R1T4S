@@ -1,0 +1,8 @@
+# 7570163210: the version 7 NOVELTY reviewer's region search (evidence/reviewer_lns/lns.py, Kmin 100, Kmax 600), rounds on a Raspberry Pi 5 from his 458660 answer; each round starts from the previous round's answer; times Israel (UTC+2); each answer scored after expansion to a full assignment (the expansion program's own search set to 0 s or making no change)
+time_israel,row,round,minutes,seed,start,best,change,final_viol,status
+2026-12-28 16:01,7570163210,1,60,23,458660,458653,-7,0,still improving (10 below our 458663)
+2026-12-28 16:49,7570163210,2,45,25,458653,458648,-5,0,still improving (15 below our 458663)
+2026-12-28 17:53,7570163210,3,60,27,458648,458644,-4,0,still improving (19 below our 458663)
+2026-12-28 18:42,7570163210,4,45,29,458644,458643,-1,0,still improving (20 below our 458663)
+2026-12-28 19:46,7570163210,5,60,31,458643,458643,0,0,FINAL 458643 (our 458663 NOT below; reviewer 20 lower)
+2026-12-29 00:08,7570163210,6,35,401,458643,458640,-3,0,win check on Andy's PC (one more 35-min round from the final 458643): 458640; ours 458602 below by 38

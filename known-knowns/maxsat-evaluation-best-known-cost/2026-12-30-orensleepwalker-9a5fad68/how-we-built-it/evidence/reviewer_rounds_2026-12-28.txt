@@ -1,0 +1,14 @@
+[2026-12-27 23:42:43Z] rail 8e1a344085: row start, reviewer at 73906, ours 73901
+[2026-12-27 23:42:43Z] rail 8e1a344085: round 1 (45 min, seed 301) start from 73906
+[2026-12-27 23:42:49Z] rail e261b085f6: row start, reviewer at 152915, ours 152910
+[2026-12-27 23:42:49Z] rail e261b085f6: round 1 (45 min, seed 301) start from 152915
+[2026-12-27 23:42:51Z] rail f980ce9d08: row start, reviewer at 116348, ours 116343
+[2026-12-27 23:42:51Z] rail f980ce9d08: round 1 (45 min, seed 301) start from 116348
+[2026-12-27 23:43:02Z] rail 6ad341a037: row start, reviewer at 2014522, ours 2014319
+[2026-12-27 23:43:02Z] rail 6ad341a037: round 1 (45 min, seed 301) start from 2014522
+[2026-12-28 00:32:45Z] rail 8e1a344085: round 1: no move (73906); FINAL NUMBER 73906, ours 73901 (-5): WIN HOLDS
+[2026-12-28 00:33:00Z] rail f980ce9d08: round 1: no move (116348); FINAL NUMBER 116348, ours 116343 (-5): WIN HOLDS
+[2026-12-28 00:33:11Z] rail e261b085f6: round 1: no move (152915); FINAL NUMBER 152915, ours 152910 (-5): WIN HOLDS
+[2026-12-28 00:33:15Z] rail 6ad341a037: round 1: reviewer 2014522 -> 2014520 (-2), ours 2014319: still moving
+[2026-12-28 00:33:15Z] rail 6ad341a037: round 2 (45 min, seed 302) start from 2014520
+[2026-12-28 01:23:28Z] rail 6ad341a037: round 2: no move (2014520); FINAL NUMBER 2014520, ours 2014319 (-201): WIN HOLDS
