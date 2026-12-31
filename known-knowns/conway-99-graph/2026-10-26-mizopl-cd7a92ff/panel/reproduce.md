@@ -1,5 +1,5 @@
 role: reproduce
-context: fresh research subagent invoked via invoke_subagent
+context: fresh research subagent invoked via isolated subagent
 target_id: conway-99-graph
 claim_targeted: p2
 
