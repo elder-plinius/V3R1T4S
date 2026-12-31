@@ -1,2 +1,2 @@
 target_id,cell,value,table_value,table_fetched_utc,file,sha256
-alternating-sign-hypermatrices-a144017-n7,A144017(7),57106401448859236,absent (OEIS A144017 DATA a(0)..a(6) = 1,1,2,14,924,852960,27729279360),2026-12-30T18:15:39Z,object/witness.json,9ee50eb6bef6e1322d6a37d5d43983b82e66aad55967e6e269cf2c3218f77f1c
+alternating-sign-hypermatrices-a144017-n7,A144017(7),57106401448859236,"absent (OEIS A144017 DATA a(0)..a(6) = 1,1,2,14,924,852960,27729279360)",2026-12-30T18:15:39Z,object/witness.json,9ee50eb6bef6e1322d6a37d5d43983b82e66aad55967e6e269cf2c3218f77f1c
