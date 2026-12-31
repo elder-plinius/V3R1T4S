@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+muonic-molecular-ions-weakly-bound-states-energies,"dt-mu (1,1) main criterion (muon-atomic units; eq. 14 masses of arXiv:2503.17389)",-0.48199152652986526388557363823427076330706765115943,-0.4819915265298649455,2026-12-30T23:41:08Z,object/basis.part1.txt + object/basis.part2.txt + object/basis.part3.txt,a789f2a83d299134a001fb62bcbb494a9bcb30d0fc832db7b869c943f44104c9
