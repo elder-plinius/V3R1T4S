@@ -1,0 +1,3 @@
+From this folder, in a fresh shell: `sh verify-it-yourself/run_checks.sh`. Expected output: verify-it-yourself/RECEIPTS.md.
+Rebuild the object: how-we-built-it/pairs7.py reads the ITS_LIVE cube ITS_LIVE_vel_EPSG32645_G0120_X522200_Y4024300.zarr (public bucket its-live-data, datacubes/timeseries/v2.2); is2.py fetches the ICESat-2 passes of tracks 157, 241 and 599 in the box 87.30,36.29,87.56,36.52;
+refcop.py makes the fixed surface; front.py reads the two Sentinel-2 images S2A_45SWA_20250928_0_L2A and S2B_45SWA_20261006_0_L2A; package.py writes the object. Needs numpy, scipy, pyproj, rasterio, zarr, pyshp.
