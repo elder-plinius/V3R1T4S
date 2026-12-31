@@ -1,4 +1,4 @@
-# `jarvis-small-data-exfoliation-tc-mae` — Record Improvement on NIST JARVIS-Leaderboard `dft_3d_exfoliation_energy` (`28.195924 meV/atom`) plus 5-Fold CV Paired Superiority (`p2`) (`2026-10-20-mizopl-4fc5757e`)
+# `jarvis-small-data-exfoliation-tc-mae` — Record Improvement on NIST JARVIS-Leaderboard `dft_3d_exfoliation_energy` (`28.195924 meV/atom`) plus 5-Fold CV Paired Superiority (`p2`) (`2026-10-20-mizopl-cfaa8987`)
 
 ## What
 

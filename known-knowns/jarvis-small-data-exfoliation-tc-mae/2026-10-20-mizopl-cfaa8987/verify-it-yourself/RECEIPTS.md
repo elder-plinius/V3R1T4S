@@ -1,4 +1,4 @@
-# Verification Receipts (`2026-10-20-mizopl-4fc5757e`)
+# Verification Receipts (`2026-10-20-mizopl-cfaa8987`)
 
 ## 1. Execution Receipt of `sh verify-it-yourself/run_checks.sh`
 
