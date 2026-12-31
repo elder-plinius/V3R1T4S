@@ -1,0 +1,64 @@
+{
+  "target_id": "alternating-sign-hypermatrices-a144017-n7",
+  "tier": "main",
+  "sequence": "OEIS A144017",
+  "definition": "Number of n x n x n alternating sign hypermatrices (ASHMs)",
+  "n": 7,
+  "value": "57106401448859236",
+  "author": "jawfish5-gif, with AI assistance from Grok Bot (Newton)",
+  "date_mst": "2026-12-30",
+  "oeis_recheck_mst": "2026-12-30T10:17:35-07:00",
+  "oeis_live_data_at_check": "1,1,2,14,924,852960,27729279360",
+  "oeis_last_modified": "2026-02-11T16:45:22-05:00",
+  "calibration": {
+    "0": "1",
+    "1": "1",
+    "2": "2",
+    "3": "14",
+    "4": "924",
+    "5": "852960",
+    "6": "27729279360"
+  },
+  "n7_layer_invariants": {
+    "L1_d4_orbits": 694,
+    "L1_states": 5040,
+    "L2_d4_orbits": 390816,
+    "L3_d4_orbits": 8627003,
+    "L3_states": 68938800,
+    "L3_states_oeis_A001501_7": 68938800,
+    "max_F3_single_state": 13027,
+    "max_F4_single_state": 16061648,
+    "all_orbit_divisibility_checks_passed": true
+  },
+  "independent_runs": [
+    {
+      "name": "method_1_forward_mitm",
+      "source": "ashm_m1.cpp",
+      "source_sha256": "ae07021ed73f469b7a3e4bf5e0b4e281d25f06c5f5923b7ec1a0bdcd74781617",
+      "algorithm": "Forward D4-orbit partial-sum DP (0 -> L1 -> L2 -> L3), row-major 49-bit state encoding, row-by-row ASM addition, min-representative D4 canonicalization, read-only L3->L4 meet-in-the-middle sum in exact unsigned __int128",
+      "threads": 3,
+      "wall_time_ms": 583733,
+      "result_n7": "57106401448859236",
+      "calibration_n0_to_n6_match": true
+    },
+    {
+      "name": "method_2_backward_materialized_crt",
+      "source": "ashm_m2.cpp",
+      "source_sha256": "57d11b9eef61c0977aa259e0519a3c9e89063af4fd07622d6bdc192cc221d91c",
+      "algorithm": "Backward D4-orbit partial-sum DP (J -> L6 -> L5 -> L4 -> L3), column-major 49-bit state encoding, column-by-column ASM subtraction, max-representative D4 canonicalization, explicit L4->L3 materialization into pre-keyed atomic table, 2-prime CRT reconstruction",
+      "crt_primes": [
+        "2305843009213693951",
+        "1000000000000000003"
+      ],
+      "crt_residues": [
+        "57106401448859236",
+        "57106401448859236"
+      ],
+      "threads": 3,
+      "wall_time_ms": 625693,
+      "result_n7": "57106401448859236",
+      "calibration_n0_to_n6_match": true
+    }
+  ],
+  "prereg_sha256": "67650dce16f51ebd64db302ffe414e6d1e54e97a84879588e2d047932a29b63f"
+}
