@@ -123,6 +123,8 @@ def verify_all(run_null_test=False):
     re_new_obs = []
     sci_cutouts = []
     ref_cutouts = []
+    real_ap_snrs = []
+    real_forced_snrs = []
     for d in dets:
         sci_p = resolve_obj_path(d["science_cutout_file"])
         ref_p = resolve_obj_path(d["reference_epoch_check"]["ref_cutout_file"])
@@ -147,6 +149,12 @@ def verify_all(run_null_test=False):
         assert det_re is not None
         assert abs(det_re["ra_deg"] - d["ra_deg"]) < 1e-6
         assert abs(det_re["dec_deg"] - d["dec_deg"]) < 1e-6
+        assert det_re["ap_snr"] >= 5.0, f"Detection aperture SNR < 5.0: {det_re['ap_snr']}"
+        assert abs(det_re["ap_snr"] - d["ap_snr"]) < 1e-2
+        sci_forced = fa.measure_forced_aperture_at_ra_dec(hdr, img, det_re["ra_deg"], det_re["dec_deg"])
+        assert sci_forced["forced_snr"] >= 5.0, f"Detection forced SNR < 5.0: {sci_forced['forced_snr']}"
+        real_ap_snrs.append(float(det_re["ap_snr"]))
+        real_forced_snrs.append(float(sci_forced["forced_snr"]))
 
         dra_ap = ((det_re["ra_deg"] - pred["ra_deg"] + 180.0) % 360.0 - 180.0) * cos_d * 3600.0
         ddec_ap = (det_re["dec_deg"] - pred["dec_deg"]) * 3600.0
@@ -212,9 +220,15 @@ def verify_all(run_null_test=False):
             min_snrs.append(m_snr)
             if m_snr >= 5.0:
                 n_pass += 1
+        real_min_ap_snr = min(real_ap_snrs)
+        real_min_forced_snr = min(real_forced_snrs)
         assert n_pass == 0
+        assert real_min_ap_snr >= 5.0 and real_min_forced_snr >= 5.0
+        assert real_min_forced_snr > max(min_snrs)
         print(
-            f"[Null Test] 400 controls on 2019 QT15 cutouts: 0/400 passed (real min_snr=6.3600 vs best_control={max(min_snrs):.4f}, median={float(np.median(min_snrs)):.4f})."
+            f"[Null Test] 400 controls on 2019 QT15 cutouts: 0/400 passed "
+            f"(real min_ap_snr={real_min_ap_snr:.4f}, min_forced_snr={real_min_forced_snr:.4f} "
+            f"vs best_control={max(min_snrs):.4f}, median={float(np.median(min_snrs)):.4f})."
         )
 
     print("PASS")

@@ -1,6 +1,6 @@
 # Panel Skeptic Review — Role: NOVELTY
 
-context: Antigravity fresh subagent (invoke_subagent, role NOVELTY)
+context: Antigravity fresh subagent (isolated subagent, role NOVELTY)
 target_id: asteroid-precovery-arc-extension
 category: sky-archives
 review_utc: 2026-10-21T13:53:00Z

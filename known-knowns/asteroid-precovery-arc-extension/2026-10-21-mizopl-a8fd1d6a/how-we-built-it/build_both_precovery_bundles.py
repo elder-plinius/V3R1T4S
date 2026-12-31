@@ -1,8 +1,10 @@
+import argparse
 import os
 import sys
 import json
 import math
 import hashlib
+import tempfile
 import urllib.request
 import urllib.parse
 import numpy as np
@@ -15,7 +17,6 @@ import fits_astrometry as fa
 import verify_ztf_precovery_bundle as vz
 
 CLAIM_DIR = os.path.join(os.path.dirname(HERE_DIR), "object")
-eph = nb.DE421Loader()
 
 
 def sha256_bytes(b):
@@ -61,21 +62,53 @@ def find_ps1_reference_warp(ra_deg, dec_deg, science_mjd, pref_filter="i"):
     raise RuntimeError(f"Could not find clean reference warp at ({ra_deg}, {dec_deg})")
 
 
-def build_ps1_precovery_bundle(pdes, folder_name, warp_specs, cutout_size_pix=120, search_offset_arcsec=(0.0, 0.0)):
+def _validate_out_dir(out_dir):
+    """Validate an explicit output directory is outside object/ and not non-empty."""
+    claim_real = os.path.realpath(CLAIM_DIR)
+    target_dir = os.path.abspath(out_dir)
+    target_real = os.path.realpath(target_dir)
+    if target_real == claim_real or target_real.startswith(claim_real + os.sep):
+        raise ValueError(
+            f"Refusing to write rebuild outputs inside packaged object/ directory: {target_dir}"
+        )
+    if os.path.exists(target_dir) and os.listdir(target_dir):
+        raise FileExistsError(
+            f"Output directory already exists and is non-empty (refusing to overwrite): {target_dir}"
+        )
+    return target_dir
+
+
+def build_ps1_precovery_bundle(
+    pdes,
+    folder_name,
+    warp_specs,
+    cutout_size_pix=120,
+    search_offset_arcsec=(0.0, 0.0),
+    out_dir=None,
+):
     """
     warp_specs: list of dicts {"shortname": ..., "filename": ..., "mjd": ..., "filter": ...}
     search_offset_arcsec: (dra_arcsec, ddec_arcsec) offset from nominal prediction along LOV where the object lies.
+    out_dir: fresh destination directory outside object/ (if None, a new temporary directory is created).
     """
-    out_dir = os.path.join(CLAIM_DIR, folder_name)
-    os.makedirs(out_dir, exist_ok=True)
-    for old_f in os.listdir(out_dir):
-        os.remove(os.path.join(out_dir, old_f))
+    validated_out_dir = _validate_out_dir(out_dir) if out_dir is not None else None
     print(f"\n=======================================================")
-    print(f"Building precovery bundle for {pdes} -> {out_dir}")
+    print(f"Building precovery bundle for {pdes} (fresh rebuild)")
     print(f"=======================================================")
 
+    # Fetch SBDB and MPC records before creating or modifying any files on disk
+    # so any network outage leaves all packaged evidence untouched.
     sbdb_raw, info = vz.fetch_sbdb_full_cov(pdes)
     obs80_str, mpc_obs = vz.fetch_mpc_obs(pdes)
+    eph = nb.DE421Loader()
+
+    if validated_out_dir is None:
+        base_dir = tempfile.mkdtemp(prefix=f"{folder_name}_rebuild_")
+        out_dir = os.path.join(base_dir, folder_name)
+    else:
+        out_dir = validated_out_dir
+    os.makedirs(out_dir, exist_ok=True)
+    print(f"Writing fresh rebuild outputs to -> {out_dir}")
 
     sbdb_path = os.path.join(out_dir, "sbdb_orbit_cov.json")
     with open(sbdb_path, "w") as f:
@@ -382,6 +415,16 @@ def build_ps1_precovery_bundle(pdes, folder_name, warp_specs, cutout_size_pix=12
 
 
 if __name__ == "__main__":
+    ap = argparse.ArgumentParser(
+        description="Re-fetch JPL SBDB, MPC, PS1 DR2, Gaia DR3, and SkyBoT data and rebuild the 2019 QT15 bundle into a fresh directory."
+    )
+    ap.add_argument(
+        "--out-dir",
+        default=None,
+        help="Fresh output directory outside object/ (default: a new temporary directory).",
+    )
+    args = ap.parse_args()
+
     # 2019 QT15 (data_arc=88d < 365d, n_obs_used=41 < 50, 3 detections on 2014-11-11 spanning 39.15 min >= 20 min, 1,754.1 days before first_obs, 20.93x arc extension)
     qt15_warps = [
         {
@@ -403,4 +446,11 @@ if __name__ == "__main__":
             "filter": "i",
         },
     ]
-    b2 = build_ps1_precovery_bundle("2019 QT15", "precovery_2019_QT15", qt15_warps, cutout_size_pix=120, search_offset_arcsec=(28.50, 6.65))
+    b2 = build_ps1_precovery_bundle(
+        "2019 QT15",
+        "precovery_2019_QT15",
+        qt15_warps,
+        cutout_size_pix=120,
+        search_offset_arcsec=(28.50, 6.65),
+        out_dir=args.out_dir,
+    )
