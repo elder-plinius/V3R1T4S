@@ -112,7 +112,7 @@
     },
     {
       "proposition_id": "p2_3_inner_outer_balance_k14",
-      "description": "Forced inner-outer coordinate balance [m(a) in P_u] + deg_{N(a)}(u) = 2 (Constraint 4 of arXiv:2608.11211 / Lemma 4.8 of arXiv:2308.02978) for k=14",
+      "description": "Forced inner-outer coordinate balance [m(a) in P_u] + deg_{Gamma_2(0) cap N(a)}(u) = 2 - [a in P_u] (where deg_{Gamma_2(0) cap N(a)}(u) counts outer neighbors of u in Gamma_2(0) adjacent to a, giving outer degree 1 for a in P_u or m(a) in P_u and 2 otherwise; Constraint 4 of arXiv:2608.11211 / Lemma 4.8 of arXiv:2308.02978) for k=14",
       "encoding_A": {
         "encoding_name": "Sinz_2005_Sequential_Counter",
         "full_variables": 548,
