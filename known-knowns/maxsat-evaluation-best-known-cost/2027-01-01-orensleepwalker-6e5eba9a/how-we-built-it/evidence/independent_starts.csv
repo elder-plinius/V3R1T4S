@@ -1,0 +1,8 @@
+start,best_cost,note
+run 0,726263903181897,540 s; continued from our own earlier answer 731619153339515
+run 1,726263903181897,540 s; continued from our own earlier answer
+run 2,726653539037124,540 s; continued from our own earlier answer
+run 3,726263903181897,540 s; continued from our own earlier answer (none of its 12 fresh trees was better)
+run 4,726694965328505,540 s; from nothing (fresh tree of cost 728725997187402)
+run 5,726263903181897,540 s; from nothing (fresh tree of cost 729546695189237)
+run of 2027-01-01,726263903181897,from nothing (fresh tree of cost 729505268897856); stopped after about 400 s

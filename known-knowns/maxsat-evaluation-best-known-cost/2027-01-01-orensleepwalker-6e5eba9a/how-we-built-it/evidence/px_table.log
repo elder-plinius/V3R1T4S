@@ -1,0 +1,30 @@
+limit instance    last printed cost   from crossover  assignment printed  MSE verdict
+ 1707 259e7a54b9      726139624307754   yes             no                  no-sol          
+ 1707 26cbedb22d     1554037973017263   no              no                  no-sol          
+ 1707 4a7a9159c6     4580572368472146   yes             yes                 incorrect       
+ 1707 525bb7b659      247264499894450   yes             yes                 incorrect       
+ 1707 ae8b9d05d7      271944789344574   yes             yes                 incorrect         known optimum 271716016106946
+ 1707 af8c165964     1503285141380474   yes             yes                 incorrect       
+ 1707 b772801028     1144302155096290   yes             no                  no-sol          
+ 1707 c4dbadd910      127633752146738   yes             yes                 incorrect         known optimum 127519365527924
+ 1707 df6db306ef     3165684670786059   yes             no                  no-sol          
+  300 259e7a54b9      734819092764093   yes             no                  no-sol          
+  300 26cbedb22d     1553134422432666   yes             yes                 incorrect       
+  300 4a7a9159c6     4589419797183366   yes             yes                 incorrect       
+  300 525bb7b659      248258159132148   no              yes                 248258159132148 
+  300 ae8b9d05d7      270951130106876   yes             yes                 incorrect         known optimum 271716016106946  PRINTED VALUE IS BELOW THE OPTIMUM
+  300 af8c165964     1503188664927474   yes             yes                 incorrect       
+  300 b772801028     1147132925858942   no              no                  no-sol          
+  300 c4dbadd910      128073388456180   yes             yes                 incorrect         known optimum 127519365527924
+  300 df6db306ef     3167270309766294   yes             yes                 incorrect       
+   60 259e7a54b9      730591323880775   yes             yes                 incorrect       
+   60 26cbedb22d     1552438003304974   yes             yes                 incorrect       
+   60 4a7a9159c6     4581014739907707   yes             yes                 incorrect       
+   60 525bb7b659      245505954656682   yes             yes                 incorrect       
+   60 ae8b9d05d7      270625880416248   yes             yes                 incorrect         known optimum 271716016106946  PRINTED VALUE IS BELOW THE OPTIMUM
+   60 af8c165964     1504375277071172   yes             yes                 incorrect       
+   60 b772801028     1146711199715314   yes             yes                 incorrect       
+   60 c4dbadd910      123677025361760   yes             yes                 incorrect         known optimum 127519365527924  PRINTED VALUE IS BELOW THE OPTIMUM
+   60 df6db306ef     3166827938330733   yes             yes                 incorrect       
+runs that ended on a crossover value and were judged: 20; judged incorrect: 20; below a known optimum: 3
+259e7a54b9, 60 s run: printed cost 730591323880775; its printed assignment breaks 363 of 7508608 hard clauses and has real cost 730591323880775
