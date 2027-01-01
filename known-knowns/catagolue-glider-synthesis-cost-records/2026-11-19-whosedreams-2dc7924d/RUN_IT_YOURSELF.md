@@ -36,4 +36,21 @@ Expected: JSON with "ok": true, "n_gliders": 21, "rewind_ok": true, "final_apgco
 cost (49 on 2026-11-19; see how-we-built-it/data/verify_xs25_69ar1mkiczx643_rerun.json).
 
 ## Rebuild the object
-how-we-built-it/COMMANDS.md lists the exact commands of the sweep, lookup, stitching and verification steps.
+how-we-built-it/COMMANDS.md records the sweep, lookup, stitching and verification commands of the harvest run.
+Those stitching commands ran in the harvest run folder and read attempts/multistage/paths.json, which is not in
+this package. To rebuild object/xs25_69ar1mkiczx643.rle from a clean copy of this package, with no attempts/ folder, run from
+the how-we-built-it/ folder (details and expected output: "Rebuild from a clean copy of this package" in
+how-we-built-it/COMMANDS.md):
+```
+test -e data/Shinjuku || git clone https://gitlab.com/parclytaxel/Shinjuku.git data/Shinjuku
+git -C data/Shinjuku checkout 3615babf001146507a1e9ec901cb3eabba9f5fd0
+git -C data/Shinjuku rev-parse HEAD
+OUT=$(mktemp -d)
+nice -n 19 python3 code/compose_ms.py --paths data/paths_entry_xs27_cikm1da4ozxd8711.json --in-apg xs27_cikm1da4ozxd8711 --rot 1 --lane -2 --ph 0 --target xs25_69ar1mkiczx643 --out "$OUT/xs25_69ar1mkiczx643.rle" --pre 32
+sha256sum "$OUT/xs25_69ar1mkiczx643.rle" ../object/xs25_69ar1mkiczx643.rle
+cmp "$OUT/xs25_69ar1mkiczx643.rle" ../object/xs25_69ar1mkiczx643.rle && echo IDENTICAL
+cd ..
+sh verify-it-yourself/run_checks.sh
+```
+Expected: the rebuilt RLE has sha256 2dc7924d56593acd0b25c831b4ffe583fa5b35246901ca7b388abac7c73d43a7, the same as
+object/xs25_69ar1mkiczx643.rle in INDEX.csv, cmp prints IDENTICAL, and the last line is PASS.
