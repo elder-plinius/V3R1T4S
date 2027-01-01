@@ -1,0 +1,2 @@
+# Provenance (not evidence)
+Found by Andy (Claude Code), 2027-01-01, from nothing: hls.cpp searches over the sets of places each truck visits and over package assignments (annealing; 60 s, four of four runs ended at 1348); map.py and comp.cpp turn the plan into a full assignment of the original file by unit propagation. exact3.py then solved the road-network problem exactly and gave the same value. The search was exploratory and not preregistered.

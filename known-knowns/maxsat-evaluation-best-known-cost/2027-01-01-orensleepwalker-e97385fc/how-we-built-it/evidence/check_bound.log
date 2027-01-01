@@ -1,0 +1,3 @@
+CHECK 1 passed: 936 cuts, all road loads within the lengths
+road cost at least 1297.999688, so at least 1298; pick-ups and drops at least 50
+NO RELAXED PLAN COSTS LESS THAN 1348
