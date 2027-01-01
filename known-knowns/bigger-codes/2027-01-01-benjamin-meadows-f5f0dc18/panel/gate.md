@@ -1,0 +1,9 @@
+# Honesty gate: constant-weight-codes A(25,6,11)
+
+gate_by: packaging run, after reading reproduce.md, novelty.md and criterion.md for this claim
+gate_time_utc: 2027-01-01T12:27:57Z
+
+status: CONFIRMED_SOLUTION
+panel: reproduce pass: true; novelty pass: true; criterion pass: true
+confirmed_scope: The file object/A-25-6-11-8905words.txt (sha256 f5f0dc18...) is a list of 8905 distinct binary words of length 25, each of weight 11, with minimum Hamming distance 6 (so A(25,6,14) >= 8905 by complement), which exceeds the lower bound 8867 and does not exceed the upper bound 24630 of the A(25,6,11) cell as recorded in https://aeb.win.tue.nl/codes/Andw.html fetched at 2027-01-01T12:20:06Z (Last-Modified 29 Dec 2026 18:43:25 GMT).
+conditions: the object holds 8905 distinct weight-11 words of length 25 at minimum distance 6 (all 39645060 pairs checked by the REPRODUCE and CRITERION reviewers' own checkers and by the package checker); the NOVELTY and CRITERION reviewers each fetched the table once (12:19:55Z and 12:20:06Z, same page sha256 as RECORD.md) and read 8867 to 24630 for the cell; the largest other claim found is 8894 (pull request #1624, open draft); no end-to-end replay of the search was run and the start codes and intermediate files are not in the package; the CRITERION reviewer confirmed the arXiv condition from abstracts and the table, not from full texts of arXiv:2608.13906 and newer papers; after the panel, two passages of how-we-built-it/COMMANDS.md were reworded without changing the object or any number the panel checked: the step 7 sentence now says the search's header line was replaced by the comment line (the REPRODUCE reviewer found this by rebuilding the sha256 33b6b82c...), and the start-code table now records that the length-26 input shares 13743 words with the code of pull request #1613 (the NOVELTY reviewer raised this input; it is not in the object's recorded chain); README.md "## What" now quotes the CRITERION sentence.
