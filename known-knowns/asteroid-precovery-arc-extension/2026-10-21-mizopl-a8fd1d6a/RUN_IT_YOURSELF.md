@@ -1,17 +1,18 @@
 # Run It Yourself — `2026-10-21-mizopl-a8fd1d6a` (`asteroid-precovery-arc-extension`: `2019 QT15`)
 
-## 0. Environment Setup (`Python >= 3.9`, `NumPy`, and `SciPy`)
+## 0. Environment Setup (`Python >= 3.12`, `NumPy`, and `SciPy`)
 
-From a fresh shell (without touching global packages), create an isolated virtual environment and install `numpy` and `scipy`:
+Requires `Python >= 3.12` (tested on **`Python 3.12.9`**; both pinned releases `numpy==2.6.0` and `scipy==1.18.1` require `Python >= 3.12`).
+
+From a fresh shell (creating the virtual environment **outside** the package directory so the package tree stays clean), create an isolated `Python 3.12` virtual environment and install the pinned packages:
 
 ```sh
-python3 -m venv .venv
-. .venv/bin/activate
-python3 -m pip install --upgrade pip
-python3 -m pip install numpy==2.6.0 scipy==1.18.1
+VENV_DIR="$(mktemp -d)"
+python3.12 -m venv "$VENV_DIR"
+. "$VENV_DIR/bin/activate"
+python -m pip install --upgrade pip
+python -m pip install numpy==2.6.0 scipy==1.18.1
 ```
-
-*(Any recent `numpy >= 1.24` and `scipy >= 1.10` release is compatible; `numpy==2.6.0` and `scipy==1.18.1` are the exact tested versions.)*
 
 ## 1. Verification of Saved FITS Cutouts, Astrometry, N-Body Propagation, and Orbit Refit (`~7` seconds)
 
