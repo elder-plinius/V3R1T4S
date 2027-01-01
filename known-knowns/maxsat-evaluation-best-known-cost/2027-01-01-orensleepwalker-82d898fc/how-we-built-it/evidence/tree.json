@@ -1,0 +1,71 @@
+{
+ "rule": "at split n go to split 2n+1 when A*x+B*y<=C, otherwise to 2n+2; splits 7..14 are the leaves",
+ "splits": [
+  {
+   "split": 0,
+   "x": "chol",
+   "y": "ca",
+   "A": 704,
+   "B": 100000,
+   "C": 191549
+  },
+  {
+   "split": 1,
+   "x": "thalach",
+   "y": "thal",
+   "A": -122,
+   "B": 10000,
+   "C": 8598
+  },
+  {
+   "split": 2,
+   "x": "cp",
+   "y": "thalach",
+   "A": 100,
+   "B": 4,
+   "C": 710
+  },
+  {
+   "split": 3,
+   "x": "chol",
+   "y": "oldpeak",
+   "A": -12,
+   "B": 1000,
+   "C": 508
+  },
+  {
+   "split": 4,
+   "x": "chol",
+   "y": "thalach",
+   "A": 1507,
+   "B": 10000,
+   "C": 1856370
+  },
+  {
+   "split": 5,
+   "x": "age",
+   "y": "ca",
+   "A": -1,
+   "B": 10,
+   "C": -62
+  },
+  {
+   "split": 6,
+   "x": "age",
+   "y": "sex",
+   "A": 62,
+   "B": 1000,
+   "C": 4469
+  }
+ ],
+ "leaf_labels": [
+  1,
+  0,
+  0,
+  1,
+  1,
+  0,
+  1,
+  0
+ ]
+}
