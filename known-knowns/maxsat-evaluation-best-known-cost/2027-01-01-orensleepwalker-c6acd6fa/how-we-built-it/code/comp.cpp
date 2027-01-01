@@ -1,0 +1,9 @@
+// comp INST UNITS OUT RESIDUAL: unit propagation from a partial assignment; writes the assignment and the clauses left open
+#include <bits/stdc++.h>
+using namespace std; int main(int c,char**v){ ifstream f(v[1]); string l; vector<int> L; vector<size_t> st; int n=0; while(getline(f,l)){ if(l[0]!='h')continue; const char*p=l.c_str()+2; st.push_back(L.size()); while(true){char*e;long x=strtol(p,&e,10);p=e;if(!x)break;L.push_back(x);n=max(n,(int)labs(x));} } st.push_back(L.size()); size_t m=st.size()-1;
+ vector<signed char> a(n+1,0); vector<int> q; auto set=[&](int x){int s=x>0?1:-1; int w=abs(x); if(a[w]==s)return; if(a[w]){printf("CONFLICT at %d\n",x);exit(1);} a[w]=s;q.push_back(x);}; ifstream u(v[2]); int x; while(u>>x)set(x);
+ vector<vector<int>> oc(2*n+2); for(size_t i=0;i<m;i++)for(size_t j=st[i];j<st[i+1];j++)oc[2*abs(L[j])+(L[j]<0)].push_back(i);
+ auto chk=[&](size_t i){int fr=0,lit=0;for(size_t j=st[i];j<st[i+1];j++){int y=L[j];int s=a[abs(y)]*(y>0?1:-1);if(s>0)return;if(!s){fr++;lit=y;}} if(!fr){printf("CONFLICT clause");for(size_t j=st[i];j<st[i+1];j++)printf(" %d",L[j]);puts("");exit(1);} if(fr==1)set(lit);};
+ for(size_t i=0;i<m;i++)chk(i); size_t h=0; auto prop=[&]{ for(;h<q.size();h++)for(int i:oc[2*abs(q[h])+(q[h]>0)])chk(i); }; prop(); size_t forced=q.size(); int dec=0; if(c>5)for(int i=1;i<=n;i++)if(!a[i]){dec++; set(-i); prop();} printf("decisions %d (forced before %zu)\n",dec,forced);
+ ofstream r(v[4]); size_t open=0; set_new_handler(0); vector<char> fv(n+1,0); for(size_t i=0;i<m;i++){ bool sat=false,taut=false; string s; for(size_t j=st[i];j<st[i+1];j++){int y=L[j];int z=a[abs(y)]*(y>0?1:-1);if(z>0)sat=true;if(!z){s+=to_string(y)+" ";for(size_t k=st[i];k<j;k++)if(L[k]==-y)taut=true;}} if(sat||taut)continue; open++; r<<s<<"0\n"; }
+ ofstream o(v[3]); int un=0; for(int i=1;i<=n;i++){un+=!a[i]; o<<(a[i]>0?i:a[i]<0?-i:0)<<" ";} printf("vars %d free %d open clauses %zu\n",n,un,open); }
