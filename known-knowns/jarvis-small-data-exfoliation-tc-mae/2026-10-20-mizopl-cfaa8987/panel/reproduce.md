@@ -1,6 +1,6 @@
 # Skeptic Panel Report — Role: REPRODUCE
 
-context: Antigravity fresh subagent (invoke_subagent, role REPRODUCE)
+context: Antigravity fresh subagent (isolated subagent, role REPRODUCE)
 target_id: jarvis-small-data-exfoliation-tc-mae
 
 ## 1. Quoted Definition & Success Criterion

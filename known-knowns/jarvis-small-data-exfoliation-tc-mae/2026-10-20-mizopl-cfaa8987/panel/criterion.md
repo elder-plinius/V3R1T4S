@@ -1,7 +1,7 @@
 # Panelist Review — CRITERION (`jarvis-small-data-exfoliation-tc-mae`)
 
 role: CRITERION
-context: Antigravity fresh subagent (invoke_subagent, role CRITERION)
+context: Antigravity fresh subagent (isolated subagent, role CRITERION)
 target_id: jarvis-small-data-exfoliation-tc-mae
 
 ## 1. Clause-by-Clause Audit of `success_criterion`, `partial_wins` (`p2`), and `verification_method`

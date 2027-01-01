@@ -1,6 +1,6 @@
 # V3R1T4S Skeptic Panel Report — Role: NOVELTY
 
-context: Antigravity fresh subagent (invoke_subagent, role NOVELTY)
+context: Antigravity fresh subagent (isolated subagent, role NOVELTY)
 target_id: jarvis-small-data-exfoliation-tc-mae
 evaluated_utc: 2026-10-20T21:48:00Z
 

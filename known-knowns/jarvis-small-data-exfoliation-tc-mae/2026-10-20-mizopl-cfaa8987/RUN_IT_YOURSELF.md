@@ -2,14 +2,17 @@
 
 ## 1. Clean-Environment Verification of Saved Predictions & ONNX Models (`~1` second)
 
-1. Create an isolated virtual environment (no global packages required) and install the pinned verification dependencies (`Python >= 3.9`):
+Both verification (§1) and the full scratch rebuild (§2) use a single **`Python 3.12–3.13`** environment (tested on **`Python 3.12.9`**; `scipy==1.16.3` and `onnxruntime==1.31.0` require `Python >= 3.11`, `xgboost==3.4.1` in §2 requires `Python >= 3.12`, and `numpy==2.2.6` ships wheels through `Python 3.13`).
+
+1. From a fresh shell (creating the virtual environment **outside** the package directory so the package tree stays clean for `cp -R` and manifest checks), create an isolated `Python 3.12` virtual environment and install the pinned verification dependencies:
    ```sh
-   python3 -m venv .venv
-   . .venv/bin/activate
-   python3 -m pip install --upgrade pip
-   python3 -m pip install numpy==2.2.6 scipy==1.16.3 scikit-learn==1.7.2 onnxruntime==1.31.0
+   VENV_DIR="$(mktemp -d)"
+   python3.12 -m venv "$VENV_DIR"
+   . "$VENV_DIR/bin/activate"
+   python -m pip install --upgrade pip
+   python -m pip install numpy==2.2.6 scipy==1.16.3 scikit-learn==1.7.2 onnxruntime==1.31.0
    ```
-2. From the root of this package directory (with `.venv` active, or passing an explicit `PYTHON=/path/to/python3` override), execute:
+2. From the root of this package directory (with `"$VENV_DIR"` active, or passing an explicit `PYTHON=/path/to/python3` override), execute:
    ```sh
    sh verify-it-yourself/run_checks.sh
    ```
@@ -20,9 +23,9 @@
 
 Because `how-we-built-it/train_and_predict_jarvis_clss.py` writes directly into `object/`, always run the trainer inside a **scratch copy** so the packaged originals remain untouched:
 
-1. In the same isolated virtual environment, install the pinned training/export dependencies:
+1. In the same isolated `Python 3.12` virtual environment, install the pinned training/export dependencies:
    ```sh
-   python3 -m pip install onnx==1.23.2 xgboost==3.4.1 jarvis-tools==2026.6.12
+   python -m pip install onnx==1.23.2 xgboost==3.4.1 jarvis-tools==2026.6.12
    ```
 2. Copy the package to a fresh scratch directory and run the full training, 5-fold CV (`p2`), 400-permutation null control, ONNX export, and prediction rebuild for both `dft_3d_exfoliation_energy` and `tinnet_N_ead`:
    ```sh
